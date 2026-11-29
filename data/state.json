@@ -957,19 +957,6 @@
   }
  },
  "seen_news": [
-  "af0203f0ce7d",
-  "1b80491148d2",
-  "ca24bdc1ebe5",
-  "261bd99b0ebe",
-  "d5671d0a11d8",
-  "2acbf00d876c",
-  "0f684de675da",
-  "4325f22960b8",
-  "213b8f8e6710",
-  "512a17658d06",
-  "246d5a33fb71",
-  "6e16b95c91fb",
-  "cf1b30c4657e",
   "d140ec94b527",
   "842abc969bcd",
   "51cb1cdfbec5",
@@ -3956,7 +3943,20 @@
   "d2422d4fe046",
   "f332bffea844",
   "cc58c431fa37",
-  "e0dcd70e0aca"
+  "e0dcd70e0aca",
+  "ebfd2f5d6127",
+  "cf4229d9a1c4",
+  "d8f70ad980db",
+  "6b4b1e4f30bc",
+  "6abbfd815e06",
+  "6ddc211a78b5",
+  "6ce7564522df",
+  "4b5a2b25483a",
+  "ae2202e071ea",
+  "ae4e8e8e7c98",
+  "6509c2222cb0",
+  "7ec964673f1b",
+  "dcce0f6a2333"
  ],
  "news": [
   {
@@ -3969,6 +3969,30 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "OPEC+ set to keep oil output unchanged as Iran war , capacity rifts persist",
+   "source": "arynews.tv",
+   "theme": "Géopolitique",
+   "link": "https://arynews.tv/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+   "published": "2026-11-29T15:30:00+00:00",
+   "id": "6abbfd815e06",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+   "source": "goskagit.com",
+   "theme": "Géopolitique",
+   "link": "http://www.goskagit.com/news/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks/article_83a3df96-f233-5b26-a199-04dee45ca3be.html",
+   "published": "2026-11-29T15:30:00+00:00",
+   "id": "7ec964673f1b",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6334,34 +6358,9 @@
    "cat": "géopolitique",
    "raison": "Menaces explicites d'escalade et de frappes, incitant aux achats de couverture.",
    "method": "IA"
-  },
-  {
-   "title": "The Middle East war - Oil notches first weekly gain in November on supply fears",
-   "source": "thestar.com.my",
-   "theme": "Géopolitique",
-   "link": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/the-middle-east-war---oil-notches-first-weekly-gain-in-november-on-supply-fears",
-   "published": "2026-11-28T15:15:00+00:00",
-   "id": "986665a1c3b7",
-   "impact": 2,
-   "cat": "inflation",
-   "raison": "Rebond du pétrole alimentant les anticipations d'inflation, favorable à l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Donald Trump Thanksgiving post attacks Commerce Department over GDP revision to 4 . 3 %",
-   "source": "jpost.com",
-   "theme": "Géopolitique",
-   "link": "https://www.jpost.com/american-politics/article-916376",
-   "published": "2026-11-28T15:15:00+00:00",
-   "id": "770360bddf1d",
-   "impact": -2,
-   "cat": "taux",
-   "raison": "PIB solide à 4,3% renforçant le dollar et repoussant les baisses de taux.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|4ef948d269b2": 1794153693.4928598,
   "news|874f43386a40": 1794154575.1109002,
   "news|6b2c3b436350": 1794154576.1197712,
   "news|589b0375d098": 1794154577.06695,
@@ -8262,7 +8261,8 @@
   "news|f719b5f6a37b": 1795967173.1839426,
   "news|d607bb5915db": 1795967177.1759121,
   "news|cbbd0c736c4b": 1795967178.1603935,
-  "news|108c577ece30": 1795967179.14996
+  "news|108c577ece30": 1795967179.14996,
+  "news|6abbfd815e06": 1795968104.6160924
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8750,6 +8750,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T16:01:44.616223+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>OPEC+ set to keep oil output unchanged as Iran war , capacity rifts persist</b>\n📰 arynews.tv · Dim 29/11 16:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://arynews.tv/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
+  },
+  {
    "ts": "2026-11-29T15:46:19.150052+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran says Strait of Hormuz to remain closed until  enemy</b>\n📰 pakistantoday.com.pk · Dim 29/11 15:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.pakistantoday.com.pk/2026/11/29/iran-says-strait-of-hormuz-to-remain-closed-until-enemy-recognises-strength-unity-of-iranian-nation"
@@ -9043,11 +9048,6 @@
    "ts": "2026-11-29T04:46:04.675412+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel’s Walla news site: Tel Aviv is stepping up coordination with Washington to explore the possibility of a preventive strike on Iran</b>\n📰 MTV Lebanon · Sam 28/11 15:43\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfUGsweW10Ylc1Ul9OV0FXU01KTEZhcEx6bDFaVTVkVXkxbWlXUVZwRkhIWHZfdk00MmNDYlVaQWRsZWoxRk1RcWtIWGVvREU?oc=5"
-  },
-  {
-   "ts": "2026-11-29T04:31:35.585972+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’</b>\n📰 Al Jazeera · Dim 29/11 04:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxPelB1cFlMeXFFdlluWmZKX0tFUG9BMDdCczFyUXVZREhISE5PYUFrYlc3S1lxa0NaUDVKUXgtdmc2WlVLWmJSc3QtQmw3TUI4S1dkR3g0cE1GWHpHYVhuX2FBdk93bGRHXzJYcnozUHU2eGRqRjVyQ2VfbldaTXZjLVM3cE9lZ1hiWlU4b0tKNGU0bHhrbG5lMVJGLVdqc0l6ZWJpS1VWWm9wSXdk0gGyAUFVX3lxTE5UeEcxU3JydVVFZXdvR1NZMGJVa1NPUGx5YTJmSzIzU1pQVlJmQzBXOUZ0SnJEM2ZzMnRKZGw4VV96RzNpS1hfcmFrYWZOUEFYRGRmNE5DSV9MQnVvbVRjUUlUUjVoZnF1aFp0dG1jU2NQcGdJaUJmaUs5Q3FiQmhHX2I2cFUycmM1aFQxT19NbmNfMnloakVMQlM2ckNVZnA4RWJabWlDbFRwQUwta0F4WlE?oc=5"
   }
  ],
  "daily_forecast": {
