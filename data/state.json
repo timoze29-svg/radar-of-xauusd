@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1795947355.089674,
+   "ts": 1795969869.5344214,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -957,8 +957,6 @@
   }
  },
  "seen_news": [
-  "38be94847ac0",
-  "2c8e73749a93",
   "52bbbdd71f5c",
   "6dbcb43f262c",
   "be5a2c1beb04",
@@ -3956,9 +3954,23 @@
   "0487192b7ad9",
   "0d1c9e50a454",
   "6a92723ea8e1",
-  "5181d724a637"
+  "5181d724a637",
+  "aaeebf7745b3",
+  "8c3eb047ca8f"
  ],
  "news": [
+  {
+   "title": "Trump tries and fails to break through the Ukraine war deadlock",
+   "source": "The Seattle Times",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDlUYlk4WUxOZjR5VzhSaVRTTXZ2VlFmdG05VWlDa2hwRUtJUXFES19CNThBejAzbUtMSkdUVjFidm5XcEw3Y2Z5eWltRkpDTDQ2NENObXpzcUh4ZEdDa0JrTlRLanhpVWZodjNIWTdfSnVhQm9OVmF4MEtSR2p6bXpUaGhPVE54dUZnRU1uQ0NLZVFaREt1VGlYVVJxQ3Q2U1A0?oc=5",
+   "published": "2026-11-29T16:16:04+00:00",
+   "id": "aaeebf7745b3",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
    "source": "AP News",
@@ -6346,25 +6358,9 @@
    "cat": "géopolitique",
    "raison": "Accusations russes contre l'UE ravivant les craintes d'escalade directe.",
    "method": "IA"
-  },
-  {
-   "title": "US forces repelled suspected  Iranian drone attack  at RAF base",
-   "source": "newarkadvertiser.co.uk",
-   "theme": "Géopolitique",
-   "link": "https://www.newarkadvertiser.co.uk/national/us-forces-repelled-suspected-iranian-drone-attack-at-raf-base-174890/",
-   "published": "2026-11-28T15:30:00+00:00",
-   "id": "299fee5c5f8d",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Attaque directe contre une base militaire, net réflexe d'aversion au risque.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|874f43386a40": 1794154575.1109002,
-  "news|6b2c3b436350": 1794154576.1197712,
-  "news|589b0375d098": 1794154577.06695,
-  "news|873b401f9b3e": 1794155481.22608,
   "news|6a8d6c39f7f8": 1794156369.379405,
   "news|12fa039512e9": 1794158167.648493,
   "news|4cc9e4ee87cd": 1794158168.6402621,
@@ -8263,7 +8259,8 @@
   "news|cbbd0c736c4b": 1795967178.1603935,
   "news|108c577ece30": 1795967179.14996,
   "news|6abbfd815e06": 1795968104.6160924,
-  "news|07b466286cb7": 1795968968.2177398
+  "news|07b466286cb7": 1795968968.2177398,
+  "news|aaeebf7745b3": 1795969890.8079472
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8751,6 +8748,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T16:31:30.808044+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump tries and fails to break through the Ukraine war deadlock</b>\n📰 The Seattle Times · Dim 29/11 17:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDlUYlk4WUxOZjR5VzhSaVRTTXZ2VlFmdG05VWlDa2hwRUtJUXFES19CNThBejAzbUtMSkdUVjFidm5XcEw3Y2Z5eWltRkpDTDQ2NENObXpzcUh4ZEdDa0JrTlRLanhpVWZodjNIWTdfSnVhQm9OVmF4MEtSR2p6bXpUaGhPVE54dUZnRU1uQ0NLZVFaREt1VGlYVVJxQ3Q2U1A0?oc=5"
+  },
+  {
    "ts": "2026-11-29T16:16:08.217821+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Escalates 'SI' Fight</b>\n📰 Newser · Dim 29/11 16:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BPaUNyeVZJdzR0bWMtczVieUJkREtBNlFDc0ZUYkktdHhRcVRjSmoxRXdtUVZaX1VNcTVyemVROFVXeF9uYi1Mc0lhODY3NUZKT0E3bFptdzRwa3VmY0FDejA0dy1QeDhvSmRJYndEQVRieXA0Zzk5SHhfRV82RFNGc1FGWkdxc2VGS05R?oc=5"
@@ -9044,11 +9046,6 @@
    "ts": "2026-11-29T05:16:05.669991+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Iran used Musk's Starlink to coordinate attacks on US forces, report says</b>\n📰 Iran International · Dim 29/11 03:10\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E?oc=5"
-  },
-  {
-   "ts": "2026-11-29T04:46:05.457862+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran Begins Launching Repeated Strikes on Commercial Ships in the Strait of Hormuz</b>\n📰 SFG Media · Sam 28/11 11:51\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxPVnVVclZIVm9GdGhsM2M1R0FlTWdDa0VERXF5cDQ0aFVNeDUxUU5hNUg2SnhpNzBuVlhtbmM5THFDOHhjOGE2M0dRTTBscExnWmpqR0xNdTRsOVZwS2M1UTRiSTBvYy1OdFAzVEtMRWE1OEotUkdvNE50QXdWVG9JanlUb1dtUQ?oc=5"
   }
  ],
  "daily_forecast": {
