@@ -590,101 +590,79 @@
    }
   },
   "calendar": {
-   "ts": 1795926661.5002,
+   "ts": 1795931151.9936078,
    "data": [
     {
-     "title": "Flash Manufacturing PMI",
+     "title": "German Prelim CPI m/m",
+     "country": "EUR",
+     "impact": "Medium",
+     "date": "2026-11-30T02:29:00-05:00",
+     "forecast": "-0.3%",
+     "previous": "-0.2%",
+     "actual": "",
+     "gold_label": "Inflation (CPI) — gros impact via la Fed",
+     "gold_weight": 9
+    },
+    {
+     "title": "Italian Prelim CPI m/m",
+     "country": "EUR",
+     "impact": "Low",
+     "date": "2026-11-30T05:00:00-05:00",
+     "forecast": "-0.2%",
+     "previous": "0.9%",
+     "actual": "",
+     "gold_label": "Inflation (CPI) — gros impact via la Fed",
+     "gold_weight": 9
+    },
+    {
+     "title": "Core CPI Flash Estimate y/y",
+     "country": "EUR",
+     "impact": "Medium",
+     "date": "2026-12-01T05:00:00-05:00",
+     "forecast": "2.6%",
+     "previous": "2.5%",
+     "actual": "",
+     "gold_label": "Inflation (CPI) — gros impact via la Fed",
+     "gold_weight": 9
+    },
+    {
+     "title": "CPI Flash Estimate y/y",
+     "country": "EUR",
+     "impact": "Medium",
+     "date": "2026-12-01T05:00:00-05:00",
+     "forecast": "3.8%",
+     "previous": "4.0%",
+     "actual": "",
+     "gold_label": "Inflation (CPI) — gros impact via la Fed",
+     "gold_weight": 9
+    },
+    {
+     "title": "ISM Manufacturing PMI",
      "country": "USD",
      "impact": "Medium",
-     "date": "2026-11-23T09:45:00-05:00",
-     "forecast": "54.5",
-     "previous": "56.0",
+     "date": "2026-12-01T10:00:00-05:00",
+     "forecast": "55.2",
+     "previous": "55.5",
      "actual": "",
      "gold_label": "Activité (ISM/PMI)",
      "gold_weight": 5
     },
     {
-     "title": "Flash Services PMI",
+     "title": "JOLTS Job Openings",
      "country": "USD",
      "impact": "Medium",
-     "date": "2026-11-23T09:45:00-05:00",
-     "forecast": "55.6",
-     "previous": "57.9",
+     "date": "2026-12-01T10:00:00-05:00",
+     "forecast": "7.49M",
+     "previous": "7.52M",
      "actual": "",
-     "gold_label": "Activité (ISM/PMI)",
-     "gold_weight": 5
-    },
-    {
-     "title": "FOMC Member Williams Speaks",
-     "country": "USD",
-     "impact": "Low",
-     "date": "2026-11-23T16:00:00-05:00",
-     "forecast": "",
-     "previous": "",
-     "actual": "",
-     "gold_label": "Fed — décision / discours",
-     "gold_weight": 10
-    },
-    {
-     "title": "CB Consumer Confidence",
-     "country": "USD",
-     "impact": "Medium",
-     "date": "2026-11-24T10:00:00-05:00",
-     "forecast": "92.4",
-     "previous": "91.7",
-     "actual": "",
-     "gold_label": "",
-     "gold_weight": 4
-    },
-    {
-     "title": "CPI m/m",
-     "country": "AUD",
-     "impact": "High",
-     "date": "2026-11-24T19:30:00-05:00",
-     "forecast": "0.4%",
-     "previous": "0.8%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "CPI y/y",
-     "country": "AUD",
-     "impact": "High",
-     "date": "2026-11-24T19:30:00-05:00",
-     "forecast": "4.7%",
-     "previous": "4.3%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "Trimmed Mean CPI m/m",
-     "country": "AUD",
-     "impact": "High",
-     "date": "2026-11-24T19:30:00-05:00",
-     "forecast": "0.3%",
-     "previous": "0.3%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "BOJ Core CPI y/y",
-     "country": "JPY",
-     "impact": "Low",
-     "date": "2026-11-25T00:00:00-05:00",
-     "forecast": "2.5%",
-     "previous": "2.4%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
+     "gold_label": "Emploi (indicateur avancé)",
+     "gold_weight": 6
     },
     {
      "title": "FOMC Member Bowman Speaks",
      "country": "USD",
      "impact": "Low",
-     "date": "2026-11-25T07:25:00-05:00",
+     "date": "2026-12-01T10:00:00-05:00",
      "forecast": "",
      "previous": "",
      "actual": "",
@@ -692,70 +670,92 @@
      "gold_weight": 10
     },
     {
-     "title": "Core PCE Price Index m/m",
-     "country": "USD",
+     "title": "CPI m/m",
+     "country": "CHF",
      "impact": "High",
-     "date": "2026-11-25T08:30:00-05:00",
-     "forecast": "0.3%",
-     "previous": "0.3%",
-     "actual": "",
-     "gold_label": "Inflation préférée de la Fed",
-     "gold_weight": 8
-    },
-    {
-     "title": "Prelim GDP q/q",
-     "country": "USD",
-     "impact": "High",
-     "date": "2026-11-25T08:30:00-05:00",
-     "forecast": "3.5%",
-     "previous": "3.4%",
-     "actual": "",
-     "gold_label": "Croissance",
-     "gold_weight": 6
-    },
-    {
-     "title": "Prelim GDP Price Index q/q",
-     "country": "USD",
-     "impact": "Medium",
-     "date": "2026-11-25T08:30:00-05:00",
-     "forecast": "2.3%",
-     "previous": "2.3%",
-     "actual": "",
-     "gold_label": "Croissance",
-     "gold_weight": 6
-    },
-    {
-     "title": "Tokyo Core CPI y/y",
-     "country": "JPY",
-     "impact": "Medium",
-     "date": "2026-11-26T18:30:00-05:00",
-     "forecast": "3.0%",
-     "previous": "2.6%",
+     "date": "2026-12-02T02:30:00-05:00",
+     "forecast": "-0.3%",
+     "previous": "0.2%",
      "actual": "",
      "gold_label": "Inflation (CPI) — gros impact via la Fed",
      "gold_weight": 9
     },
     {
-     "title": "French Prelim CPI m/m",
-     "country": "EUR",
+     "title": "ADP Non-Farm Employment Change",
+     "country": "USD",
      "impact": "Low",
-     "date": "2026-11-27T02:45:00-05:00",
-     "forecast": "-0.2%",
+     "date": "2026-12-02T08:15:00-05:00",
+     "forecast": "80K",
+     "previous": "86K",
+     "actual": "",
+     "gold_label": "Emploi US (NFP) — LE gros mouvement de l'or",
+     "gold_weight": 10
+    },
+    {
+     "title": "ISM Services PMI",
+     "country": "USD",
+     "impact": "Medium",
+     "date": "2026-12-03T10:00:00-05:00",
+     "forecast": "54.6",
+     "previous": "54.5",
+     "actual": "",
+     "gold_label": "Activité (ISM/PMI)",
+     "gold_weight": 5
+    },
+    {
+     "title": "Average Hourly Earnings m/m",
+     "country": "USD",
+     "impact": "High",
+     "date": "2026-12-04T08:30:00-05:00",
+     "forecast": "0.3%",
      "previous": "0.4%",
      "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
+     "gold_label": "",
+     "gold_weight": 7
     },
     {
-     "title": "Spanish Flash CPI y/y",
-     "country": "EUR",
-     "impact": "Low",
-     "date": "2026-11-27T03:00:00-05:00",
-     "forecast": "4.7%",
-     "previous": "4.9%",
+     "title": "Non-Farm Employment Change",
+     "country": "USD",
+     "impact": "High",
+     "date": "2026-12-04T08:30:00-05:00",
+     "forecast": "92K",
+     "previous": "165K",
      "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
+     "gold_label": "Emploi US (NFP) — LE gros mouvement de l'or",
+     "gold_weight": 10
+    },
+    {
+     "title": "Unemployment Rate",
+     "country": "USD",
+     "impact": "High",
+     "date": "2026-12-04T08:30:00-05:00",
+     "forecast": "4.1%",
+     "previous": "4.1%",
+     "actual": "",
+     "gold_label": "Chômage",
+     "gold_weight": 6
+    },
+    {
+     "title": "Prelim UoM Consumer Sentiment",
+     "country": "USD",
+     "impact": "Medium",
+     "date": "2026-12-04T10:00:00-05:00",
+     "forecast": "53.1",
+     "previous": "51.0",
+     "actual": "",
+     "gold_label": "Anticipations d'inflation (Michigan)",
+     "gold_weight": 6
+    },
+    {
+     "title": "Prelim UoM Inflation Expectations",
+     "country": "USD",
+     "impact": "Medium",
+     "date": "2026-12-04T10:00:00-05:00",
+     "forecast": "",
+     "previous": "4.3%",
+     "actual": "",
+     "gold_label": "Anticipations d'inflation (Michigan)",
+     "gold_weight": 6
     }
    ]
   },
@@ -957,41 +957,6 @@
   }
  },
  "seen_news": [
-  "1cd28817dac4",
-  "37c90edcbc3a",
-  "e955d5efb088",
-  "ef87e02fa7b7",
-  "8d1f0c44bc3a",
-  "a94e2bf6b528",
-  "30df84c5f47e",
-  "eecada5e7676",
-  "da68e2212bcf",
-  "a29d947dd983",
-  "0236d067fd56",
-  "c822af0773eb",
-  "a2215f6ead61",
-  "b28d96df0ea8",
-  "fef07dff8a1b",
-  "bc6715658ba1",
-  "e1c5aa291850",
-  "a8c729aa32f6",
-  "179ce233a409",
-  "393844d34938",
-  "dc8810573d98",
-  "cfc3fdc918f6",
-  "393b23380c97",
-  "d082a49ff931",
-  "c3adf9d89d50",
-  "06ab6a1f9908",
-  "4a7d7641e9e9",
-  "18c96d633c39",
-  "08eca949347e",
-  "62314b917a5a",
-  "cb4c4802d3ff",
-  "4f7f54c3c73c",
-  "d7f484a0d6fe",
-  "24ea0caed43c",
-  "5350dfee0160",
   "9f822605486d",
   "b0d44622dcca",
   "11d6434f5919",
@@ -3956,9 +3921,140 @@
   "ac0403a7f57b",
   "2d5207b5e7ad",
   "324f59e121b6",
-  "8dd665e3c71f"
+  "8dd665e3c71f",
+  "09421fe43b20",
+  "726a0b06551e",
+  "77a708a69f81",
+  "7122d5a5fddf",
+  "a0e524fb68c1",
+  "fc82dd33b65f",
+  "93a45124f625",
+  "85e174253ee3",
+  "25bcc7b5b8ce",
+  "59519b7f99b7",
+  "59b7a01cad41",
+  "d1dce2a92a7c",
+  "2fcedd41cdb9",
+  "4e8e54b38849",
+  "38275355a8ef",
+  "95f15f3bfac3",
+  "41843ca255d7",
+  "062f10ab88e9",
+  "1ca727ac66a9",
+  "9b9377f21d02",
+  "898ec653d85f",
+  "ce021ad30ea0",
+  "1a86e2c2b9c8",
+  "5a7d05293608",
+  "c88dc4675f67",
+  "ea3b284bd5aa",
+  "5f9387a06354",
+  "c9704920d7d3",
+  "f1785ed16bba",
+  "b661018c7286",
+  "2dd67ce213f8",
+  "c0519ef2cbb6",
+  "b74ac556c43f",
+  "90c285e05527",
+  "980d9b7fe908"
  ],
  "news": [
+  {
+   "title": "Saudi Arabia intercepts missiles as Houthi attacks escalate",
+   "source": "Gulf Business",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjFIeDlFZVdQdjREcWJIdl9zdm1qT0gtb2F3TllKTjJnV2lmakR6TDU3SWp5TDB6cDJKWG5ibjBkeHVaUFotNU53OUZWcEdiRjlOYjRHcVQ3bXlIN255WEc3Nk1YMVpWTi1MUUI4QV9pMTFPX1F3eWJXUmR2MDhCZVZZYllPTTktVlBIT3lPaTVxUHhUdDlkWG1HSy1aSnVuV1pxMQ?oc=5",
+   "published": "2026-11-29T05:40:56+00:00",
+   "id": "726a0b06551e",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Russia gains an edge ? How Elon Musk Starlink is complicating Ukraine drone war",
+   "source": "timesofindia.indiatimes.com",
+   "theme": "Géopolitique",
+   "link": "https://timesofindia.indiatimes.com/world/europe/russia-gains-an-edge-how-elon-musks-starlinks-is-complicating-ukraines-drone-war/articleshow/136259607.cms",
+   "published": "2026-11-29T05:15:00+00:00",
+   "id": "59b7a01cad41",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "New Oregon grant program offers one - time funding to businesses in wake of Trump tariffs",
+   "source": "tillamookheadlightherald.com",
+   "theme": "Géopolitique",
+   "link": "https://www.tillamookheadlightherald.com/news_free/new-oregon-grant-program-offers-one-time-funding-to-businesses-in-wake-of-trump-tariffs/article_ea9abe6a-e9b0-5163-8069-aa3a34e32d6d.html",
+   "published": "2026-11-29T05:15:00+00:00",
+   "id": "4e8e54b38849",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Ex - Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
+   "source": "the-messenger.com",
+   "theme": "Géopolitique",
+   "link": "https://www.the-messenger.com/news/world/article_450eab6e-90df-541b-91ef-39c427a7f21c.html",
+   "published": "2026-11-29T05:15:00+00:00",
+   "id": "95f15f3bfac3",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "The Italian technicians killed in Kuwait by drones : who is behind the attack , the role of Iran and Ukraine , the safety issue for civilian workers",
+   "source": "thevermilion.com",
+   "theme": "Géopolitique",
+   "link": "https://www.thevermilion.com/the-italian-technicians-killed-in-kuwait-by-drones-who-is-behind-the-attack-the-role-of-iran-and-ukraine-the-safety-issue-for-civilian-workers/article_23361/",
+   "published": "2026-11-29T05:15:00+00:00",
+   "id": "41843ca255d7",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran used Starlink in attacks on US forces : report",
+   "source": "dunyanews.tv",
+   "theme": "Géopolitique",
+   "link": "https://dunyanews.tv/en/World/985443-iran-used-starlink-in-attacks-on-us-forces-report",
+   "published": "2026-11-29T05:15:00+00:00",
+   "id": "9b9377f21d02",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran Used Starlink To Support Attacks On US Forces - Report",
+   "source": "i24news.tv",
+   "theme": "Géopolitique",
+   "link": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-iran-used-starlink-to-support-attacks-on-us-forces-report",
+   "published": "2026-11-29T05:15:00+00:00",
+   "id": "1a86e2c2b9c8",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Norse Atlantic Files for Bankruptcy , Halts Flights as Iran War Drives up Fuel Costs",
+   "source": "theepochtimes.com",
+   "theme": "Géopolitique",
+   "link": "https://www.theepochtimes.com/business/norse-atlantic-files-for-bankruptcy-halts-flights-as-iran-war-drives-up-fuel-costs-6130555",
+   "published": "2026-11-29T05:15:00+00:00",
+   "id": "f1785ed16bba",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump administration proposes new round of tariffs, raising risks of price hikes across Texas",
    "source": "Denton Record-Chronicle",
@@ -3972,6 +4068,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+   "source": "The Washington Post",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5",
+   "published": "2026-11-29T05:00:01+00:00",
+   "id": "09421fe43b20",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Sanaa forces report 86 Saudi air and missile attacks in 24 hours",
    "source": "ABNA English",
    "theme": "Moyen-Orient",
@@ -3981,6 +4089,30 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "A lamp & a prayer : Vijay broke DMK - AIADMK duopoly , but Thiruparankundram Deepam controversy & Stalin attack have put his Dravidian credentials to test",
+   "source": "economictimes.indiatimes.com",
+   "theme": "Géopolitique",
+   "link": "https://economictimes.indiatimes.com/news/politics-and-nation/a-lamp-a-prayer-vijay-broke-dmk-aiadmk-duopoly-but-thiruparankundram-deepam-controversy-stalins-attack-have-put-his-dravidian-credentials-to-test/articleshow/136258555.cms",
+   "published": "2026-11-29T04:15:00+00:00",
+   "id": "c0519ef2cbb6",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Midwest economy stagnant ahead of possible December Fed rate hike",
+   "source": "fox6now.com",
+   "theme": "Géopolitique",
+   "link": "https://www.fox6now.com/news/midwest-economy-stagnant-ahead-possible-december-fed-rate-hike",
+   "published": "2026-11-29T04:15:00+00:00",
+   "id": "980d9b7fe908",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6226,138 +6358,6 @@
    "cat": "dollar",
    "raison": "Dollar soutenu par les anticipations de hausse de taux Fed, négatif pour l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Middle East latest: Saudi Arabia intercepts Houthi ballistic missile targeting Al Shuqaiq",
-   "source": "The National",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5",
-   "published": "2026-11-28T03:27:18+00:00",
-   "id": "c4101cbab525",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon",
-   "source": "The Guardian",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcDZrYTlOdTVmYnJEelBReDNXdF9CRXAyZHUyVlhQNjczRTk0Q0RNM0FYdWlHY3RQc3RZTVZPQ0MwOWZLSExFczk2cGlhMXMyNk81dVVVNGZfUHozUDhCV2xaaEZlNGh1ZmtkeFlsTE94dGhzVEp1UGJKOEg4Si1WdnhqVUNKcFlnTm4wd2NBZDc5TzZDeGh0c1F0OUhEcUxLUjJQSjBVVHp0MFpIay1jZXVUZmNSNXAxb3RJNTU1SkJad3VEWVRwRUhyWUNNRmtXdEJQbmtLWjNMN0NTbWhWdXZhbkUtUzQ?oc=5",
-   "published": "2026-11-28T03:22:00+00:00",
-   "id": "bfde4bd80128",
-   "impact": 1,
-   "cat": "politique US",
-   "raison": "Divergences politiques sur l'Ukraine maintenant une incertitude diplomatique latente.",
-   "method": "IA"
-  },
-  {
-   "title": "US Central Command denies Iranian commander's claims about seized tankers, carrier strike, Hormuz toll",
-   "source": "Anadolu Ajansı",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU1FkSTVJaHdsVkRGRW9lV1JkMDA2SDNfUVVsTkRqSWZKUy1lUDJNY2M3bnU1M09XbXNqMS16aVJSYjFNVjJleUgzd1Y2ZEtQTVZaalppRXowOWhiU0Jld1NwcmlnS1hhalVFYU1NTl9Mb3FhU0gtUGVVbW1QdWc5UG1Ycm5fVjdsUnBqZ2x1eXo3d2t1WU01bTU4dEFYVEtEcHRNMWR6cXlXR3hRRDgzWU5KYkt6VVBXaTFQOGpQc0RZc1NYTzFXOFdjZ2YxOUxWUFZvSlRfSVJYUkxERkNxUQ?oc=5",
-   "published": "2026-11-28T02:54:54+00:00",
-   "id": "4885655ac551",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Démenti américain tempérant les rumeurs d'escalade immédiate à Ormuz.",
-   "method": "IA"
-  },
-  {
-   "title": "Ukraine airstrike on bus in Russian-occupied Luhansk kills 9",
-   "source": "DW.com",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkZDbTBvUUI5dERhdXdIc1BFR0RmYm1tWXJQSXhwM0FHSFVIaEdndlY5TkV2YVF1eXJQaGxqUWVKSWJJS2pMUVdOZGprdHNtb292UTR4djNfUXhoNHA3YVRnUkk3TVJYeGRUdVNLUnJJa3ZXeVR5RnBHUWdfb0xTdTdRWGxubzhyRk5IREozRDZQQXBVY2tCMNIBmAFBVV95cUxPd2YwRXlGcGRkSVh3am00VXlfblJuOW9rU1ZIZ0VGZU5tMXRBWTJuVzdBcU1OaG84OWdWd0tOT18teVNPSW1reFRDYklNN1ZMZ2dtLUtnNFJVNzZuVXJDZlhyUVBHTVEwV2hveTg3QnlGemdzdXdDM0FrV21pcjYtbXMwQVhidFJiQ1FCQlBBblVPZm1yOUdWNw?oc=5",
-   "published": "2026-11-28T02:48:32+00:00",
-   "id": "5a343b59001f",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Frappes en Ukraine illustrant le risque géopolitique continu, soutien refuge très modeste.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump proposes double-digit tariff hikes amid global retaliation warnings",
-   "source": "FOX 13 Seattle",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWnVMOTVlNUpqRDBWSE9NVmlTN0pQREVaaFlrNEViQ0FMUlF5SG9rbXNzT01sUWpGeVJPTU5fRUk2MG1aNHhOU2NLVmxicEdYSjNhUjY3UEZrQkdGdXBTUG10X1VSQdIBa0FVX3lxTE5pVWVJY3lvbUwwM3JIaGZqdE1sN0poa3JsZGZ6T0FVWThTWnN4bWQ3R2hnb01iTnQwc0Ztc2Rzd3NwOV9PNWxFZG4yekhHSDdabXpwbjg2RHhuNmFySEZyczlldExNUmhZWVFF?oc=5",
-   "published": "2026-11-28T02:45:26+00:00",
-   "id": "5b40092a1a97",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Menaces tarifaires massives créant une incertitude économique favorable aux valeurs refuges.",
-   "method": "IA"
-  },
-  {
-   "title": "Men accused of orchestrating Iran - linked antisemitic attacks in Sydney and Melbourne named and sanctioned",
-   "source": "aol.co.uk",
-   "theme": "Géopolitique",
-   "link": "https://www.aol.co.uk/articles/men-accused-orchestrating-iran-linked-015617000.html",
-   "published": "2026-11-28T02:30:00+00:00",
-   "id": "4169ab9b27f5",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Tensions diplomatiques avec l'Iran sans impact majeur sur l'offre pétrolière ou macro.",
-   "method": "IA"
-  },
-  {
-   "title": "Putin unveils nuclear - powered sub armed with missiles",
-   "source": "examiner.com.au",
-   "theme": "Géopolitique",
-   "link": "https://www.examiner.com.au/story/9399819/putin-unveils-nuclear-powered-sub-armed-with-missiles/",
-   "published": "2026-11-28T02:30:00+00:00",
-   "id": "a36ef6b261c1",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Posture nucléaire russe agressive maintenant une prime de risque géopolitique modérée.",
-   "method": "IA"
-  },
-  {
-   "title": "Breaking through enemy blockade is underway : Iran Navy chief dismisses US blockade in Strait of Hormuz",
-   "source": "aninews.in",
-   "theme": "Géopolitique",
-   "link": "https://aninews.in/news/world/middle-east/breaking-through-enemy-blockade-is-underway-iran-navy-chief-dismisses-us-blockade-in-strait-of-hormuz20261128042046/",
-   "published": "2026-11-28T02:30:00+00:00",
-   "id": "ac522a5007bb",
-   "impact": 5,
-   "cat": "géopolitique",
-   "raison": "Menace directe sur Ormuz : risque de choc pétrolier et forte demande de valeur refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "UN chief condemns drone attack in Kuwait that killed two Italians",
-   "source": "prokerala.com",
-   "theme": "Géopolitique",
-   "link": "https://www.prokerala.com/news/articles/a1842028.html",
-   "published": "2026-11-28T02:30:00+00:00",
-   "id": "f4bf8b6b59ca",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Élargissement régional des frappes au Koweït alimentant l'aversion au risque mondiale.",
-   "method": "IA"
-  },
-  {
-   "title": "U . S . strikes vessel attempting blockade run near Iran",
-   "source": "hindustantimes.com",
-   "theme": "Géopolitique",
-   "link": "https://www.hindustantimes.com/world-news/us-strikes-vessel-attempting-blockade-run-near-iran-101795809438527.html",
-   "published": "2026-11-28T02:30:00+00:00",
-   "id": "49537a9c2acc",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Action cinétique américaine directe contre l'Iran, nette accélération des flux vers l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Kyiv Says North Korea Paused Missile Deliveries to Russia Over Seoul Outreach",
-   "source": "hngn.com",
-   "theme": "Géopolitique",
-   "link": "https://www.hngn.com/articles/273978/20261127/kyiv-says-north-korea-paused-missile-deliveries-russia-over-seoul-outreach.htm",
-   "published": "2026-11-28T02:30:00+00:00",
-   "id": "4943b11318e7",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Signal marginal d'apaisement dans l'approvisionnement militaire russe, léger reflux de prime de risque.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8236,7 +8236,14 @@
   "news|12e4f7d35fb3": 1795926695.5858567,
   "news|1a013d669be8": 1795927564.6753294,
   "news|97930eb4490b": 1795927565.4577532,
-  "news|f353eb9fbb34": 1795929365.6699216
+  "news|f353eb9fbb34": 1795929365.6699216,
+  "news|726a0b06551e": 1795931176.2064478,
+  "news|41843ca255d7": 1795931179.8051999,
+  "news|9b9377f21d02": 1795931180.7476585,
+  "news|1a86e2c2b9c8": 1795931181.6826627,
+  "news|f1785ed16bba": 1795931182.638491,
+  "news|09421fe43b20": 1795931183.6042984,
+  "news|980d9b7fe908": 1795931184.5430727
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8724,6 +8731,41 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T05:46:24.543210+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Midwest economy stagnant ahead of possible December Fed rate hike</b>\n📰 fox6now.com · Dim 29/11 05:15\n🧠 baissier or (fed) [mots-clés]\n🔗 https://www.fox6now.com/news/midwest-economy-stagnant-ahead-possible-december-fed-rate-hike"
+  },
+  {
+   "ts": "2026-11-29T05:46:23.604430+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran used Elon Musk’s Starlink to help wage attacks against U.S.</b>\n📰 The Washington Post · Dim 29/11 06:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5"
+  },
+  {
+   "ts": "2026-11-29T05:46:22.638625+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Norse Atlantic Files for Bankruptcy , Halts Flights as Iran War Drives up Fuel Costs</b>\n📰 theepochtimes.com · Dim 29/11 06:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.theepochtimes.com/business/norse-atlantic-files-for-bankruptcy-halts-flights-as-iran-war-drives-up-fuel-costs-6130555"
+  },
+  {
+   "ts": "2026-11-29T05:46:21.682835+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Used Starlink To Support Attacks On US Forces - Report</b>\n📰 i24news.tv · Dim 29/11 06:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-iran-used-starlink-to-support-attacks-on-us-forces-report"
+  },
+  {
+   "ts": "2026-11-29T05:46:20.747823+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran used Starlink in attacks on US forces : report</b>\n📰 dunyanews.tv · Dim 29/11 06:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://dunyanews.tv/en/World/985443-iran-used-starlink-in-attacks-on-us-forces-report"
+  },
+  {
+   "ts": "2026-11-29T05:46:19.805338+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>The Italian technicians killed in Kuwait by drones : who is behind the attack , the role of Iran and Ukraine , the safety issue for civilian workers</b>\n📰 thevermilion.com · Dim 29/11 06:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.thevermilion.com/the-italian-technicians-killed-in-kuwait-by-drones-who-is-behind-the-attack-the-role-of-iran-and-ukraine-the-safety-issue-for-civilian-workers/article_23361/"
+  },
+  {
+   "ts": "2026-11-29T05:46:16.206536+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Saudi Arabia intercepts missiles as Houthi attacks escalate</b>\n📰 Gulf Business · Dim 29/11 06:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjFIeDlFZVdQdjREcWJIdl9zdm1qT0gtb2F3TllKTjJnV2lmakR6TDU3SWp5TDB6cDJKWG5ibjBkeHVaUFotNU53OUZWcEdiRjlOYjRHcVQ3bXlIN255WEc3Nk1YMVpWTi1MUUI4QV9pMTFPX1F3eWJXUmR2MDhCZVZZYllPTTktVlBIT3lPaTVxUHhUdDlkWG1HSy1aSnVuV1pxMQ?oc=5"
+  },
+  {
    "ts": "2026-11-29T05:16:05.669991+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Iran used Musk's Starlink to coordinate attacks on US forces, report says</b>\n📰 Iran International · Dim 29/11 03:10\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E?oc=5"
@@ -8987,41 +9029,6 @@
    "ts": "2026-11-28T13:01:43.132813+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Italy says drone that killed two of its citizens was made in Iran</b>\n📰 Arabian Business · Sam 28/11 09:21\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
-  },
-  {
-   "ts": "2026-11-28T12:46:14.524267+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Says US Will Find Out About Reported Potential Iranian Dirty Bomb Plot</b>\n📰 EnergyNow.com · Sam 28/11 11:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNXBQenkwaDVyNXFJVlFpdFh5NFJzU0JLLW84ajhYZ01nNzR1ekhsTUVtUGtRdFFXR3NfMjg4V1VQSkFwNTVhUnpvejNYXzBSQ2JlclBMYzA3U0llc25jSDFFbGtxZ2YtZ1RpdFFIVFVIMmw3U2U5SExodG51Njc1YW5ieXJHcnVzQlpkeGVaRmdqcnMwLS1iTGNmRFg0aG14LTZ1V2VRZ3phVVU?oc=5"
-  },
-  {
-   "ts": "2026-11-28T12:46:13.630634+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>UPDATES: US War on Iran, Day 275 — Strike on Kuwait Kills 2 Italians</b>\n📰 EA WorldView · Sam 28/11 13:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE9kMm9xY2xlR1F4aTRmNVE2V0FBX2hvbVVHVWxUazkzcVN3NXF4dEtiWXJsajhMYTF1X2d2OXFqSjM0VFAwYV9xQjlfYUpES3ktVmRpZGg0cml4WThDZWVJYWlyMkxuS1l2V3JiS1N3NHFEWWRUREYzaWpB?oc=5"
-  },
-  {
-   "ts": "2026-11-28T12:31:35.129849+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>WTI tops $85 as Middle East attacks stoke supply fears ahead of OPEC+ output decision</b>\n📰 VT Markets · Sam 28/11 06:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU3VkbDV1VHJiZVpGUng0b3dRMExzSVpXT3ZBaFEtVHR2S2Y0cnVfY1VCVDgxVzZoRmZKRTJGWjdGN09VQnpIdFk0SExjVHBkZjB3VFM4dE54QkxRS2RqcHQ4TUZ4b3NuSkpLMm5ETE5RQi1yLWIxalk1RGRseXlYWGhHSzdmQ001T0lFN1VQWlhZeENPWjk1VzEyU2xoZ3MtWVJ6RlFnTFVtb05oSXNmTGEwcUQ1cF9wZGs0c0ZSTFNacFRfMjZMZQ?oc=5"
-  },
-  {
-   "ts": "2026-11-28T12:31:31.412028+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>New York dairy farms caught in crosshairs of U.S.-Canada trade war</b>\n📰 Times Union · Sam 28/11 12:12\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxQSm95OW55bS03eUdCblRITVQ5RWFmOWR0d0dZaUUzczRQaVptcHBhLTlqa0VhREtqVEl5NDJ1cWdsNkplUEQwbUszdTlMSk5rR3dFQnBQcWNQN3RpY0VDUTZfOFFYSzQyS0JtbEN2cVNlNVFfeEpvYWw4a1ExZnFvbkctMXBISnc0UkIxOU1jeDFkbzRFaWc4?oc=5"
-  },
-  {
-   "ts": "2026-11-28T11:16:12.266529+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump will have no great legacy from his war with Iran [letter]</b>\n📰 LancasterOnline · Sam 28/11 11:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdmNCcWdZR0o2WjBPcHFQbFVoTTJzZF9SeE1faXR6UTdaNVRiVF9vTjFuWld6U21SUXkyS0pfa25IZ0NqdjQwMzlJc2tFbjFKM3hueXZkbi1PekJsYTQ1MVF4TDhYOWVPU3hKdFEzcllET3lvYm9fNjRaQlRseXVxYUttdUtjdDlaUDRac2FpT1F4bG5sY2RXZmlja2lnUWw2VW1UNGo5N2dqVUVYOVpNUUZDVGR5Y2ZTRWNLdEwwNkF0Y0tqNmpmeEVZdkVPZ25MMTdnNU5VWHM5UE55d2JFWDA3SU9CQUlGd3ZRR0JEQ1hmeU5wT3hrSg?oc=5"
-  },
-  {
-   "ts": "2026-11-28T10:46:07.844074+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>British Pound rises as BoE hawkishness counters Fed rate hike bets</b>\n📰 www.tmgm.com · Ven 27/11 16:40\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxPRWNHcS1aWnZEVndmWFR0MGNkeVk4aXdTVnR3ckpHTzRzRFI5OFBPSmpQaWxEa0ZVVWotaVJrTUFNZkFhbmVvZmpDTndzOHJXYXFtZ0ZPNTdDeHRWdWt1dmJIRlNhZXN2RW44VS02cnVLZ2xBRHliTXVNY1ZHZ1pKMWNwWTh4UXV6YVJmVjEyYU0zQllkdzlGR3BFYVkxT0c2RE04aF9pWjFIX2xsYlZhLTRtR1dTeXprUHlqNWRrWVJ4ZnFYV2Q5TUw5bEk?oc=5"
-  },
-  {
-   "ts": "2026-11-28T10:46:03.872744+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>British Pound rises as BoE hawkishness counters Fed rate hike bets | FXStreet</b>\n📰 شبكة تواصل الإخبارية · Ven 27/11 16:45\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KZlZmTXVfVkgxQmVVb2IxT1JBejVac0xtR2JqSjVNSDFNSUVPa3p6eDkyZ3JhM2dacUNrRENtYmR2MzlTcVJaRnZuTUh2NHFhM3M0?oc=5"
   }
  ],
  "daily_forecast": {
