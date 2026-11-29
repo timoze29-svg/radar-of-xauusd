@@ -957,13 +957,6 @@
   }
  },
  "seen_news": [
-  "1fc9c25b2a31",
-  "4be4e241dbb4",
-  "f0fc888c9195",
-  "e7d6b198da62",
-  "85b55df5408f",
-  "b8fa323fe9e1",
-  "e2be9f3e72db",
   "19bb17e7f754",
   "1f98c6447d7b",
   "52348a605694",
@@ -3956,7 +3949,14 @@
   "469e919a43f8",
   "fe1bcd8dacb8",
   "92f6ebe9ac3e",
-  "fd15be322169"
+  "fd15be322169",
+  "09becc1fda0e",
+  "f353eb9fbb34",
+  "db1282c852b8",
+  "f43951d10ea2",
+  "2894f04fbd55",
+  "3d1091f3ab5f",
+  "9345ff06312a"
  ],
  "news": [
   {
@@ -4206,6 +4206,18 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdng2WUN4VWlENDUycHcxeVhWeDlqbFZVSHNPU09kRy1YNHQwWHRhLTNkWDZZV2NCZF9tRDRQSmlXaXI2d3I5REVWZC05R2Z4SWlYNFBmZmRNWVlrc293WDNjNF96QU5BbUs1bmc1d1BjSVk1aFZ0Z1dxbzBYRU1FZG5EcngzUmY5cGZrQnlUZzM0RzBwVTlrWmg3VWp6UElrcHpzOXZSYWxFZlJWN3dGTDVhVnVreUx4RGdzWA?oc=5",
    "published": "2026-11-29T02:23:38+00:00",
    "id": "8921366ce444",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Live - Iran used Musk's Starlink to coordinate attacks on US forces, report says",
+   "source": "Iran International",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E?oc=5",
+   "published": "2026-11-29T02:10:20+00:00",
+   "id": "f353eb9fbb34",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6346,18 +6358,6 @@
    "cat": "commerce",
    "raison": "Guerre commerciale accrue, risque stagflationniste et soutien à la dédollarisation des banques centrales.",
    "method": "IA"
-  },
-  {
-   "title": "Iran war : US forces disable another ship that tried to breach blockade",
-   "source": "hayspost.com",
-   "theme": "Géopolitique",
-   "link": "https://hayspost.com/posts/43e525c3-f16c-4991-a60e-0fd854ccafcb",
-   "published": "2026-11-28T01:45:00+00:00",
-   "id": "9d676c110e64",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Affrontement naval actif entre États-Unis et Iran consolidant la prime de risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8235,7 +8235,8 @@
   "news|8ae290ecee13": 1795926694.74696,
   "news|12e4f7d35fb3": 1795926695.5858567,
   "news|1a013d669be8": 1795927564.6753294,
-  "news|97930eb4490b": 1795927565.4577532
+  "news|97930eb4490b": 1795927565.4577532,
+  "news|f353eb9fbb34": 1795929365.6699216
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8723,6 +8724,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T05:16:05.669991+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Iran used Musk's Starlink to coordinate attacks on US forces, report says</b>\n📰 Iran International · Dim 29/11 03:10\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E?oc=5"
+  },
+  {
    "ts": "2026-11-29T04:46:05.457862+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran Begins Launching Repeated Strikes on Commercial Ships in the Strait of Hormuz</b>\n📰 SFG Media · Sam 28/11 11:51\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxPVnVVclZIVm9GdGhsM2M1R0FlTWdDa0VERXF5cDQ0aFVNeDUxUU5hNUg2SnhpNzBuVlhtbmM5THFDOHhjOGE2M0dRTTBscExnWmpqR0xNdTRsOVZwS2M1UTRiSTBvYy1OdFAzVEtMRWE1OEotUkdvNE50QXdWVG9JanlUb1dtUQ?oc=5"
@@ -9016,11 +9022,6 @@
    "ts": "2026-11-28T10:46:03.872744+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>British Pound rises as BoE hawkishness counters Fed rate hike bets | FXStreet</b>\n📰 شبكة تواصل الإخبارية · Ven 27/11 16:45\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KZlZmTXVfVkgxQmVVb2IxT1JBejVac0xtR2JqSjVNSDFNSUVPa3p6eDkyZ3JhM2dacUNrRENtYmR2MzlTcVJaRnZuTUh2NHFhM3M0?oc=5"
-  },
-  {
-   "ts": "2026-11-28T10:31:41.606564+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran says attack on Kuwait 'suspicious', offers to cooperate</b>\n📰 The New Arab · Ven 27/11 13:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlc2TS0yeVh5SVROSkdPNndfZUxpTmhycVVhbl81Tmo3LVE1czhBVXc3Ymx2Y2VsUEt3LTZVckhLcmtsYkkxUUNpNFV0X05VU1pMb2MxclVDNTBLcFhtSnBWTnRnSUVRclBIdTlsdzBKSWd5blZ2VG9EdDlfcUFsMnIwMllDdU3SAYwBQVVfeXFMT1FqUDJ4eFVFQTU2UFc4ZVNzRnd3Mm1jM0d2U2tROWtOWEVfOFllV2lGLTBHcHNydUZCNTNJXzBHNWVGMHRhS3BaNkQ5QUc1NDZabFNmekcyajNLSFdjUnJvSGt0Q0dxVVkxOXZyRjlQNmxCVWpGZmdmMVJoQmhaVWdCaWFRbUJ0M0taa3M?oc=5"
   }
  ],
  "daily_forecast": {
