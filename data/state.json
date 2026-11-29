@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1795969869.5344214,
+   "ts": 1795992352.4537022,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -957,8 +957,6 @@
   }
  },
  "seen_news": [
-  "1034062bce43",
-  "d29005d8cc89",
   "7bf5e6457e3a",
   "1c9b4245db10",
   "305d71016e14",
@@ -3956,9 +3954,23 @@
   "21cad22294a6",
   "477e868d090a",
   "f647a0386e2b",
-  "b5774d815ab6"
+  "b5774d815ab6",
+  "1cfa49242842",
+  "e1b064502a10"
  ],
  "news": [
+  {
+   "title": "Italy’s Meloni warns Ukraine as Russia-Ukraine war escalates",
+   "source": "Fox News",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wckZuQUJESGxzZUhBZ1hQSVZ5aVRWck9oYy1ub2tLcS1URVpJakVDeWRmdUtzcFMyVVFZZ09qcGVLWnB0andRM0djZnVDXzlKQ2d6ZGNB?oc=5",
+   "published": "2026-11-29T22:05:37+00:00",
+   "id": "e1b064502a10",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump says Iranian use of Starlink in attacks on US forces was 'possible'",
    "source": "The Jerusalem Post",
@@ -6346,22 +6358,9 @@
    "cat": "géopolitique",
    "raison": "Tensions USA-Iran renforcées, stimulant les achats défensifs sur le cours de l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Iran reportedly used Musk’s Starlink system in attacks on US forces",
-   "source": "The Times of Israel",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakhJWWx4ZlJwZU5rcmxhUGpuZERPOUg0ZC02QzVqYWgwMFBENWpfc3dlaGRKUFFNU1FaTnJaNjZTUDJ0R01QNUxNa05nVXNEbkZlWkc2X2ZBVmhMRFNUcWNQd1ptRXJsRHZkR09uSzJXRF9aN3ZZa1RQSFRPdExRUktZcVFEZHdLSWNtTGNHS1FrOFlkcHNGQXRnYUFuc0JrM0RiRzdCanV4VW5VYzdsQlZR?oc=5",
-   "published": "2026-11-28T22:40:56+00:00",
-   "id": "f0d30c02ba56",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|1d8d64f3de54": 1794177087.4214885,
   "news|502eb56eb23e": 1794181567.468007,
   "brk|BTC|pwh|dn|2026-11-09/2026-11-15": 1794182496.0002818,
   "brk|BTC|h20|dn|2026-11-09/2026-11-15": 1794182497.0035238,
@@ -8243,7 +8242,8 @@
   "news|9fe3f280d0af": 1795986099.125479,
   "news|08651cbb51c1": 1795986103.020829,
   "news|bf0683ca7440": 1795990581.1809826,
-  "news|21cad22294a6": 1795990584.6583512
+  "news|21cad22294a6": 1795990584.6583512,
+  "news|e1b064502a10": 1795992371.032045
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8731,6 +8731,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T22:46:11.032136+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Italy’s Meloni warns Ukraine as Russia-Ukraine war escalates</b>\n📰 Fox News · Dim 29/11 23:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wckZuQUJESGxzZUhBZ1hQSVZ5aVRWck9oYy1ub2tLcS1URVpJakVDeWRmdUtzcFMyVVFZZ09qcGVLWnB0andRM0djZnVDXzlKQ2d6ZGNB?oc=5"
+  },
+  {
    "ts": "2026-11-29T22:16:24.658448+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Several U.S. trade partners promise retaliatory tariffs amid Trump accusations of unfair practices</b>\n📰 FOX 13 Seattle · Dim 29/11 20:37\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Rb0doWUJHaG93Y2Z2d051cnpLR28zcFdYb1QzczdRdXlCMThIUE05dU1WV1hCWnpNY0V1czV0U0NobFh1dUF0MDJmdF84YXlDajdfVUMyWVZxY2ItQmNvbVJ1OWpOQdIBa0FVX3lxTE1Eb1U4TjFwUFoyaGFaQ21Zdlc5TlpfX3loV3dSUU1TUUZCYlZFMUo5OHVGQVF4b2VZVXVGR1ozN0lodlVWOFNhcW9JV29HRkR5N2N2N3BrcjMzaFZ0RGlaNkRmSWxVMUs1X2ow?oc=5"
@@ -9024,11 +9029,6 @@
    "ts": "2026-11-29T08:04:38.128688+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Reports : Iran reportedly leveraged Elon Musk Starlink in attacks on the US - Jowhar News Leader</b>\n📰 jowhar.com · Dim 29/11 08:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://jowhar.com/reports-iran-reportedly-leveraged-elon-musks-starlink-in-attacks-on-the-us/"
-  },
-  {
-   "ts": "2026-11-29T07:31:44.772796+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>‘Israel’ on high alert over potential surprise Iranian attack</b>\n📰 Roya News English · Sam 28/11 14:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQUTZ3ajN2TlZpbmJUSkx3cXh5U2J1OGttM0hJS0N2Z0tCZXFwaElNcFhzZHdBaTUyQlBCbHRtdXA5YkNXdVVVUEQ3bGJvWHFRTDlBbm15ckItMUJYYnNCa1NYU3l5TXpxdF9XdGRRQkxoOG9LdktwQmVwN29zdUxVU0tHVzIzbDBMZURudjNFNWJzZFBvVzBNYmN2VlVEZzFhdG1IMm83NVQ5SktJZjhmag?oc=5"
   }
  ],
  "daily_forecast": {
