@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "0f105d0ebb23",
-  "562f922e361d",
-  "85d2f498f343",
   "9c46949a0333",
   "6bb07445dc1b",
   "1034062bce43",
@@ -3956,9 +3953,24 @@
   "5780e465ce51",
   "20f37fe10fc5",
   "b9b762a03be0",
-  "c94e1ffcf65b"
+  "c94e1ffcf65b",
+  "bf0683ca7440",
+  "21cad22294a6",
+  "477e868d090a"
  ],
  "news": [
+  {
+   "title": "Trump says Iranian use of Starlink in attacks on US forces was 'possible'",
+   "source": "The Jerusalem Post",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wY0lCS1Y0TjA4dUZLQXVsWmdfY05JSUVKXzBKVHR2Uy1XdnNKYmhjbTZjVXhjRTR0OEF6dHByVElXQTNkeE1YbVh0QlJlejdFYms3UWZQOXJDZGJmRmhj?oc=5",
+   "published": "2026-11-29T21:54:28+00:00",
+   "id": "bf0683ca7440",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Taiwan votes to end its 'nuclear-free' status in election where anti-China party makes huge gains",
    "source": "New York Post",
@@ -3993,6 +4005,18 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Several U.S. trade partners promise retaliatory tariffs amid Trump accusations of unfair practices",
+   "source": "FOX 13 Seattle",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Rb0doWUJHaG93Y2Z2d051cnpLR28zcFdYb1QzczdRdXlCMThIUE05dU1WV1hCWnpNY0V1czV0U0NobFh1dUF0MDJmdF84YXlDajdfVUMyWVZxY2ItQmNvbVJ1OWpOQdIBa0FVX3lxTE1Eb1U4TjFwUFoyaGFaQ21Zdlc5TlpfX3loV3dSUU1TUUZCYlZFMUo5OHVGQVF4b2VZVXVGR1ozN0lodlVWOFNhcW9JV29HRkR5N2N2N3BrcjMzaFZ0RGlaNkRmSWxVMUs1X2ow?oc=5",
+   "published": "2026-11-29T19:37:32+00:00",
+   "id": "21cad22294a6",
+   "impact": 10,
+   "cat": "commerce",
+   "raison": "haussier or (commerce, géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6334,44 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Saudi Arabia intercepts missiles from Houthis",
-   "source": "merimbulanewsweekly.com.au",
-   "theme": "Géopolitique",
-   "link": "https://www.merimbulanewsweekly.com.au/story/9399928/saudi-arabia-intercepts-missiles-from-houthis/",
-   "published": "2026-11-28T22:30:00+00:00",
-   "id": "ef9e1ba33f1e",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Interception réussie de missiles houthis, rappelant le risque régional sans panique.",
-   "method": "IA"
-  },
-  {
-   "title": "Iran reportedly used Musk Starlink to support attacks on US forces",
-   "source": "jpost.com",
-   "theme": "Géopolitique",
-   "link": "http://www.jpost.com/middle-east/iran-news/article-916402",
-   "published": "2026-11-28T22:30:00+00:00",
-   "id": "d338ea946206",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Risque d'escalade directe USA-Iran persistant, favorable aux actifs refuges comme l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|752f1f07cba2": 1794171755.697486,
-  "news|982fdcf0e07e": 1794171756.6122642,
-  "news|79aaf13cf85d": 1794171757.578561,
-  "news|0a2081b9e444": 1794172578.3822227,
-  "news|b9baa4dc7ee5": 1794172579.3939424,
-  "news|54848bae6e65": 1794174517.8615305,
-  "news|28400dc902dd": 1794174518.863635,
-  "news|9c6fcad163aa": 1794174519.803626,
-  "news|ac5c533906ce": 1794174520.7100406,
-  "news|e558000d752f": 1794174521.6705477,
-  "news|673acd938816": 1794176164.019626,
   "news|1d8d64f3de54": 1794177087.4214885,
   "news|502eb56eb23e": 1794181567.468007,
   "brk|BTC|pwh|dn|2026-11-09/2026-11-15": 1794182496.0002818,
@@ -8252,7 +8241,9 @@
   "news|fc1935d1037f": 1795981564.8828382,
   "news|2841ec09cc86": 1795981568.9111528,
   "news|9fe3f280d0af": 1795986099.125479,
-  "news|08651cbb51c1": 1795986103.020829
+  "news|08651cbb51c1": 1795986103.020829,
+  "news|bf0683ca7440": 1795990581.1809826,
+  "news|21cad22294a6": 1795990584.6583512
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8740,6 +8731,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T22:16:24.658448+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Several U.S. trade partners promise retaliatory tariffs amid Trump accusations of unfair practices</b>\n📰 FOX 13 Seattle · Dim 29/11 20:37\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Rb0doWUJHaG93Y2Z2d051cnpLR28zcFdYb1QzczdRdXlCMThIUE05dU1WV1hCWnpNY0V1czV0U0NobFh1dUF0MDJmdF84YXlDajdfVUMyWVZxY2ItQmNvbVJ1OWpOQdIBa0FVX3lxTE1Eb1U4TjFwUFoyaGFaQ21Zdlc5TlpfX3loV3dSUU1TUUZCYlZFMUo5OHVGQVF4b2VZVXVGR1ozN0lodlVWOFNhcW9JV29HRkR5N2N2N3BrcjMzaFZ0RGlaNkRmSWxVMUs1X2ow?oc=5"
+  },
+  {
+   "ts": "2026-11-29T22:16:21.181072+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says Iranian use of Starlink in attacks on US forces was 'possible'</b>\n📰 The Jerusalem Post · Dim 29/11 22:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wY0lCS1Y0TjA4dUZLQXVsWmdfY05JSUVKXzBKVHR2Uy1XdnNKYmhjbTZjVXhjRTR0OEF6dHByVElXQTNkeE1YbVh0QlJlejdFYms3UWZQOXJDZGJmRmhj?oc=5"
+  },
+  {
    "ts": "2026-11-29T21:01:43.020947+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran claims US setting up new military bases in Kenya, Horn of Africa as Middle East installations face attacks</b>\n📰 The Eastleigh Voice · Dim 29/11 20:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRl9ZTHBOSWNMTDdtMDJJcHJOcWpHbEJJSWFVV043dUdQakFZR3Znc0xGQ3JIWHBpaDdNallQQlE4XzZoN2FieDRJNFJYSTdlVmo1enZNQlZQa25EWEhHMzhoZ1IwZnhRLXlzWGtLbHFmVTdnN3dCZ2xCQUZzSnBFdEdtNlBST1Blb3FIQUhGQUlidWl6ZlM0MkwyZlBxTlBvak9VUDJTQlVmcmFVOHpieVpTcWh1SU5yQ3JiT2wycjgwVGRFTUFQUkNPOXY4aW5yVDlZeU1qc2NzQWlKbnk2RUdKdTBBZEluTEItMTRn?oc=5"
@@ -9028,16 +9029,6 @@
    "ts": "2026-11-29T07:31:44.772796+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>‘Israel’ on high alert over potential surprise Iranian attack</b>\n📰 Roya News English · Sam 28/11 14:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQUTZ3ajN2TlZpbmJUSkx3cXh5U2J1OGttM0hJS0N2Z0tCZXFwaElNcFhzZHdBaTUyQlBCbHRtdXA5YkNXdVVVUEQ3bGJvWHFRTDlBbm15ckItMUJYYnNCa1NYU3l5TXpxdF9XdGRRQkxoOG9LdktwQmVwN29zdUxVU0tHVzIzbDBMZURudjNFNWJzZFBvVzBNYmN2VlVEZzFhdG1IMm83NVQ5SktJZjhmag?oc=5"
-  },
-  {
-   "ts": "2026-11-29T07:31:43.905922+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Endurance swimmer Lewis Pugh completes 15km Strait of Hormuz swim to spotlight war ‑ driven environmental damage</b>\n📰 kenya-today.com · Dim 29/11 06:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://kenya-today.com/report-endurance-swimmer-lewis-pugh-completes-15km-strait-of-hormuz-swim-to-spotlight-wardriven-environmental-damage-35019/"
-  },
-  {
-   "ts": "2026-11-29T07:31:43.044344+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US - Iran war : Tehran reportedly used Starlink internet service to attack US forces ; Musk fumed over unauthorised use</b>\n📰 livemint.com · Dim 29/11 06:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.livemint.com/companies/news/usiran-war-tehran-reportedly-used-starlink-internet-service-to-attack-us-forces-musk-fumed-over-unauthorised-use-11795927102744.html"
   }
  ],
  "daily_forecast": {
