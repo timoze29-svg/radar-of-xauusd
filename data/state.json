@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "cac955ed6724",
-  "83664d62d628",
-  "2b2f71607cee",
-  "83bc7ec5b9ce",
-  "1a783647c772",
   "88267e080f1f",
   "2cd6ed911cd0",
   "825213afa7f7",
@@ -3956,9 +3951,26 @@
   "93d986840858",
   "80d6a74209ca",
   "dd92f8caf176",
-  "b7e3941d4ed9"
+  "b7e3941d4ed9",
+  "a8cb18bab030",
+  "366fd8af0b2c",
+  "6e164b79f698",
+  "63a883098e16",
+  "238e6b515d9e"
  ],
  "news": [
+  {
+   "title": "Iran Used Elon Musk’s Starlink to Attack US Forces: Report",
+   "source": "Newsweek",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXdZckoteFNRWXY5Q1lFY0FVQnc3Q0s0R0twdDgxMG5uYzlQNHZPWUstVVQ2Z0ZyTnB6Qk02OGdLbTl0VnZ6RDVUS3lJTTFsdG5xNlpxd2puMzVaV1J1U0d2dnM3OEhhcnhvX3JxbWt2SDdTeTdTaWZYMXhlOWktRk0zTnVPMlRoUzBkQ0lIZG5ZM0x6?oc=5",
+   "published": "2026-11-28T23:46:00+00:00",
+   "id": "366fd8af0b2c",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Russia Ukraine War Children",
    "source": "Columbia Missourian",
@@ -6346,27 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump says Iran war will end whenever he wants",
-   "source": "CBS News",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0NlV0RUVDloUnl0WkIzZzM0Z0dTQzdfYjR5YlB6ai1abTFPcVk5MXMzajViTEhxRl93T21reWRzSGtfd1Q5bmRfT3BpTXBlcllCMkhfZW1aTDZHWTYzVnhXNzBBWUc1Z0c5R214V3NwMDNWR1JtODRRNWtxOFJRZTBITWNscHc?oc=5",
-   "published": "2026-11-27T17:00:00+00:00",
-   "id": "f812ecc0deb5",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Rhétorique promettant un apaisement rapide, tempérant légèrement la prime refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|e72f5a6930e9": 1794096969.7979362,
-  "news|cea887997fe4": 1794096970.7798152,
-  "news|0a584d3c2492": 1794098822.9563684,
-  "news|be1d39e2df26": 1794098823.9861217,
-  "news|ea21e40603b8": 1794098824.8472772,
-  "news|a5d35225a142": 1794098825.7281067,
   "news|df2781f54cef": 1794099695.3046114,
   "news|996da829a7bf": 1794099696.2245903,
   "news|e0e59b9910f7": 1794101488.7461524,
@@ -8227,7 +8221,8 @@
   "news|96584542de5e": 1795904170.2275891,
   "news|04899b727459": 1795906897.0860806,
   "news|66435493310a": 1795909573.3678708,
-  "news|d338ea946206": 1795909577.2013748
+  "news|d338ea946206": 1795909577.2013748,
+  "news|366fd8af0b2c": 1795914094.9267917
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8715,6 +8710,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T01:01:34.926882+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Used Elon Musk’s Starlink to Attack US Forces: Report</b>\n📰 Newsweek · Dim 29/11 00:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXdZckoteFNRWXY5Q1lFY0FVQnc3Q0s0R0twdDgxMG5uYzlQNHZPWUstVVQ2Z0ZyTnB6Qk02OGdLbTl0VnZ6RDVUS3lJTTFsdG5xNlpxd2puMzVaV1J1U0d2dnM3OEhhcnhvX3JxbWt2SDdTeTdTaWZYMXhlOWktRk0zTnVPMlRoUzBkQ0lIZG5ZM0x6?oc=5"
+  },
+  {
    "ts": "2026-11-28T23:46:17.201489+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran reportedly used Musk Starlink to support attacks on US forces</b>\n📰 jpost.com · Sam 28/11 23:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 http://www.jpost.com/middle-east/iran-news/article-916402"
@@ -9008,11 +9008,6 @@
    "ts": "2026-11-28T04:16:09.249172+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel 'ready' to strike Iran without US backing</b>\n📰 chinadailyhk · Sam 28/11 05:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwZUpJTWNRRG9scklxcElfdGlFX1BfMTBsTzVkdHZBUXRMUXhWZDNzbUs1S0dYdzEtTl8wLXpUTVNxZXptQlRrQVpQWF9xWDFQT1RlVTBFU3Y?oc=5"
-  },
-  {
-   "ts": "2026-11-28T04:01:40.008081+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Ringgit Expected To Trade Around 4.13 As Fed Rate Hike Looms</b>\n📰 BusinessToday Malaysia · Sam 28/11 04:41\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFBSQWNtbHlqcTFWYzV6YVQ2R2Y3cnJIOUlfWmdNc1U5OGJWeGd6UmJEaVBsS1F1cXAyX0d2Sm8wT2dUZXdQTHQ4RlBsWGJRdG43VG02bGo4aDM3UmtaSWNRZHlVTHQ1cVAyRWY5NWg3Y1M2LTU2SHAtM1FOcWlVSXJzYWdwT2QzTWdBVF9tZ3NyanRyWFdOVTdqb1RJQ1VnRkRDQ2dtb3Y?oc=5"
   }
  ],
  "daily_forecast": {
