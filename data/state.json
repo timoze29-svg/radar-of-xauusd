@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "9a9290b8a72f",
-  "bf2414da84f7",
-  "258389c6e586",
-  "156bcfb0db76",
-  "60ffb4a1785c",
   "82df5a3e9b01",
   "bb72988e4ef3",
   "6deaaf57c2c5",
@@ -3956,9 +3951,26 @@
   "630c6eddab1e",
   "6a4367994d94",
   "a472dab748fc",
-  "3afe8612a213"
+  "3afe8612a213",
+  "1b3345d2283d",
+  "0978d822f108",
+  "59f96d41f6b2",
+  "e0e6ade69972",
+  "744e5bf5a6ba"
  ],
  "news": [
+  {
+   "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines",
+   "source": "Crypto Briefing",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5",
+   "published": "2026-11-29T14:05:27+00:00",
+   "id": "1b3345d2283d",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Mossad Director Roman Gofman not unequivocally pro-lone Israeli attack on Iran",
    "source": "The Jerusalem Post",
@@ -6346,22 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Iran war live: Trump reiterates hope of a ‘permanent’ deal with Iran",
-   "source": "Arabian Business",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
-   "published": "2026-11-28T13:39:56+00:00",
-   "id": "20205cf6a615",
-   "impact": -3,
-   "cat": "géopolitique",
-   "raison": "L'espoir d'un accord durable avec l'Iran érode la prime de risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|baf8f5a60387": 1794147366.6131432,
   "news|113fe156ac2e": 1794149346.2841368,
   "news|07fffb888104": 1794150277.9068642,
   "news|579943a8ce7e": 1794150278.9084702,
@@ -8257,7 +8256,8 @@
   "news|2eb5349bb3c6": 1795960166.4680395,
   "news|2f18ef0496c1": 1795960896.3303468,
   "news|630c6eddab1e": 1795960897.344952,
-  "news|a472dab748fc": 1795960898.1821918
+  "news|a472dab748fc": 1795960898.1821918,
+  "news|1b3345d2283d": 1795961952.5189598
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8745,6 +8745,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T14:19:12.519080+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed rate hike uncertainty weighs on S&amp;P 500, NASDAQ amid market declines</b>\n📰 Crypto Briefing · Dim 29/11 15:05\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5"
+  },
+  {
    "ts": "2026-11-29T14:01:38.182298+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Saudi-led coalition urges civilians to evacuate Yemen’s Ras Isa port</b>\n📰 Arabian Business · Dim 29/11 10:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
@@ -9038,11 +9043,6 @@
    "ts": "2026-11-29T02:31:28.996302+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's Iran War Hits 9 Months as Adam Schiff Demands Congress Step In: 'Bring This War to an End'</b>\n📰 Benzinga · Dim 29/11 03:23\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdng2WUN4VWlENDUycHcxeVhWeDlqbFZVSHNPU09kRy1YNHQwWHRhLTNkWDZZV2NCZF9tRDRQSmlXaXI2d3I5REVWZC05R2Z4SWlYNFBmZmRNWVlrc293WDNjNF96QU5BbUs1bmc1d1BjSVk1aFZ0Z1dxbzBYRU1FZG5EcngzUmY5cGZrQnlUZzM0RzBwVTlrWmg3VWp6UElrcHpzOXZSYWxFZlJWN3dGTDVhVnVreUx4RGdzWA?oc=5"
-  },
-  {
-   "ts": "2026-11-29T02:01:45.076163+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Musk Starlink allegedly helped Iran coordinate drone attacks on US forces : Report</b>\n📰 timesofindia.indiatimes.com · Dim 29/11 02:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://timesofindia.indiatimes.com/world/middle-east/musks-starlink-allegedly-helped-iran-coordinate-drone-attacks-on-us-forces-report/articleshow/136258102.cms"
   }
  ],
  "daily_forecast": {
