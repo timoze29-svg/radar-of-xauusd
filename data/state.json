@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "379e5188ffbd",
-  "8028c0c2dc6f",
-  "f4f87959856c",
   "ae68c1fad2d8",
   "0c41a78eaa3e",
   "b1eb0bc85d06",
@@ -3956,9 +3953,24 @@
   "88cd864961a0",
   "ecd057853fdd",
   "dd226db902b2",
-  "667a959812ca"
+  "667a959812ca",
+  "901d5041cd67",
+  "d37ebfe89802",
+  "1e0f4fcde4bf"
  ],
  "news": [
+  {
+   "title": "Iowa Democrat who flipped Trump district opposes shutting down government over Iran war",
+   "source": "CNN",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMHZreXN3MkJyOFJKQi05cmZYRl94MlB4djJTTUQ1X2RSajJnamRXRHJTQkd1MUl4OTBfTG1xdFdjSGN6X3M2b2QwZ28wb0taVWFmR1FCTjVmdk1rYW5qdndhVXBTMWlDcFFkaU0tY3lvZWRBMGl3UkhBa0I4Z2JEQ0RBTTIxQk1WeUNCUGJYeXBGcURRa09lakdKam9RQkUzUlNMZ1dtYW1aNWNZaUc5cEEza3VGSjJxcnRBRUJSZ19PN2RZ?oc=5",
+   "published": "2026-11-29T14:09:07+00:00",
+   "id": "901d5041cd67",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines",
    "source": "Crypto Briefing",
@@ -6346,22 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine Used Israeli HiSKY Satellite Tech on Drones in Crimean Bridge Strike",
-   "source": "kyivpost.com",
-   "theme": "Géopolitique",
-   "link": "https://www.kyivpost.com/post/91499",
-   "published": "2026-11-28T14:15:00+00:00",
-   "id": "8646b0439f15",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|113fe156ac2e": 1794149346.2841368,
   "news|07fffb888104": 1794150277.9068642,
   "news|579943a8ce7e": 1794150278.9084702,
   "news|4f5a5244371a": 1794151884.3837407,
@@ -8260,7 +8259,8 @@
   "news|1b3345d2283d": 1795961952.5189598,
   "news|9bd153db2695": 1795962690.804864,
   "news|3c7ac1168337": 1795962694.5601277,
-  "news|774b641a2ad9": 1795962695.498138
+  "news|774b641a2ad9": 1795962695.498138,
+  "news|901d5041cd67": 1795963748.0518653
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8748,6 +8748,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T14:49:08.052008+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iowa Democrat who flipped Trump district opposes shutting down government over Iran war</b>\n📰 CNN · Dim 29/11 15:09\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxQMHZreXN3MkJyOFJKQi05cmZYRl94MlB4djJTTUQ1X2RSajJnamRXRHJTQkd1MUl4OTBfTG1xdFdjSGN6X3M2b2QwZ28wb0taVWFmR1FCTjVmdk1rYW5qdndhVXBTMWlDcFFkaU0tY3lvZWRBMGl3UkhBa0I4Z2JEQ0RBTTIxQk1WeUNCUGJYeXBGcURRa09lakdKam9RQkUzUlNMZ1dtYW1aNWNZaUc5cEEza3VGSjJxcnRBRUJSZ19PN2RZ?oc=5"
+  },
+  {
    "ts": "2026-11-29T14:31:35.498242+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli Developers Threaten to Abandon Iran War Reconstruction Projects</b>\n📰 Haaretz · Dim 29/11 14:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAJBVV95cUxQSVRuVWx3NGxmd1ZndVc3TE5aQXRvZ1cwdzNVeGdpSGk5dURlWFczSzNLc1ZRQmw0QnVMWFY5M01UVXZRbl9lUnI3dWh1Rl9YQjlmQ0E1U1ZpT1dPdDhSQmdJb1QzSnJSY2V6bzBTYk5Qa3dxOW9KWGIyUGpMM1dlbktQckhuYzA0UjZ3OWpPZEkybmN3NDB6a1FhY0lZc1NqVXZkbU9LQmx1OTl1X1dPejJBcHVIRkRTZkRrV1dTY0tHQXJMUWFFT2JiY25sVDRxLUMwenVzeW16a1BYWHpKNlNVTXBvallDcGFBRDh1OFZUanpqdDFJcnZqNGVqZmVwT3p6VXBWek9nekRkWXk4NEFuUkhwaGFaOGZaSQ?oc=5"
@@ -9041,11 +9046,6 @@
    "ts": "2026-11-29T03:01:41.564021+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran used SpaceX Starlink to command its forces and oversee drone attacks , report says</b>\n📰 fortune.com · Dim 29/11 03:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/"
-  },
-  {
-   "ts": "2026-11-29T03:01:40.636302+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran used Musk Starlink system in attacks on US forces , report says</b>\n📰 middleeasteye.net · Dim 29/11 03:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.middleeasteye.net/live-blog/live-blog-update/iran-used-musks-starlink-system-attacks-us-forces-report-says"
   }
  ],
  "daily_forecast": {
