@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "0f703efd553a",
-  "338592d36b24",
-  "82dd1556517d",
   "f5c52fb7504b",
   "b68882ace9a5",
   "ef58cf7b202e",
@@ -3956,7 +3953,10 @@
   "5da307198edf",
   "cc2293e011ea",
   "9748b8612ce7",
-  "16615d745105"
+  "16615d745105",
+  "eb142631859a",
+  "849f2085b0bc",
+  "2fd078e7710a"
  ],
  "news": [
   {
@@ -4257,6 +4257,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran war live: Iranian currency plunges to record low as inflation and sanctions intensify",
+   "source": "Arabian Business",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+   "published": "2026-11-29T00:46:47+00:00",
+   "id": "eb142631859a",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6346,18 +6358,6 @@
    "cat": "géopolitique",
    "raison": "Prévision d'escalade régionale au Moyen-Orient entretenant la demande pour les valeurs refuges.",
    "method": "IA"
-  },
-  {
-   "title": "Oil Hits 3-Week High on Middle East Supply Concerns Amid War Impasse",
-   "source": "EnergyNow.com",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYTFXbkM2MEJYQ09JbnhqREVzSlR1WEZ1M2pEYmxQWUprU2xSdm1ONXFOY1pYV3gzOU9pRk9URm1UOW9URTdHOHhGTEU4UVY4WGdKeGNzc1N6Z21LRkx2WU1DT0pDUkhIZ2xGUS13X3ZDb2xhZXlNT292TDBwbFY5OWlkek9lUHo2NG1mN1AwSnl1T1dHOE9tbUpKc2Fvakhj?oc=5",
-   "published": "2026-11-27T21:40:16+00:00",
-   "id": "377ccfc0168e",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8227,7 +8227,8 @@
   "news|9850ad3533de": 1795921301.5639155,
   "news|857b83162c0d": 1795921302.492169,
   "news|30ff7ea757a0": 1795921303.418415,
-  "news|7ae9c555bfa5": 1795922169.435129
+  "news|7ae9c555bfa5": 1795922169.435129,
+  "news|eb142631859a": 1795923965.399126
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8715,6 +8716,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T03:46:05.399213+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran war live: Iranian currency plunges to record low as inflation and sanctions intensify</b>\n📰 Arabian Business · Dim 29/11 01:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
+  },
+  {
    "ts": "2026-11-29T03:16:09.435217+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump’s Low-Key Pivot Leaves Hormuz Oil in Limbo</b>\n📰 EnergyNow.com · Sam 28/11 13:53\n🧠 haussier or (fed, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxPakp4MzNtWHhfaXhXcF9YVDZCQWZMT2tNNGJReGJYbmJiUTR6N2QwNE91MjdHS2JkV3VBWVBzUWdsTWoxRVpEaEpzT194LVB6YVc4clUxN0FOaGZlaXhkd2I3cW0za0RKRDFnOTdLQ3RJVVo1NElDcWxrWENKaWJmMmE3UmQ?oc=5"
@@ -9008,11 +9014,6 @@
    "ts": "2026-11-28T09:21:52.213095+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>The Iran war is spreading beyond Israel. The Gulf is becoming a global front</b>\n📰 Ynetnews · Ven 27/11 19:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMibkFVX3lxTE03dXpma1ptMmNGYVhwcGpSRVZ3eE4tc3pwYS1WTFl1SEE4RlZVdmZ0SGRYRGxiS0VZNnU3UXZrVkJRQW84U3dxNjVyeWxvRTZXTDRUdElodlBRLUQzUzFGbUc4OW1sb09MX0Z0cEJ3?oc=5"
-  },
-  {
-   "ts": "2026-11-28T09:21:47.727653+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Gold's 2027 Rebound Hinges on Fed Pivot as MCX Futures Climb Back Above ₹1.25 Lakh</b>\n📰 BigGo Finance · Sam 28/11 09:05\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE4zSGpNbENvTFdBN3oyY1IydW5Zb3JNRlYxQ0J5RlhqRnM4ay11c1oxcHIxUVAtbzNYQmYwNmgtd0dvM1hzdjRvWVJRQUloY2czX29lRlhfSlA0NWp6TGx6QndLZmMwQmRhWk5YdTdXYmk4eDdOZnc?oc=5"
   }
  ],
  "daily_forecast": {
