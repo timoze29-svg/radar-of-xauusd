@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "52bbbdd71f5c",
-  "6dbcb43f262c",
-  "be5a2c1beb04",
-  "66bd14053f08",
-  "602b5cab889f",
   "3133fa4287ec",
   "238866c0a3e5",
   "ec47b722a779",
@@ -3956,7 +3951,12 @@
   "6a92723ea8e1",
   "5181d724a637",
   "aaeebf7745b3",
-  "8c3eb047ca8f"
+  "8c3eb047ca8f",
+  "92eeadeadaa2",
+  "c5799ce1717e",
+  "e75c93fbb966",
+  "37334df80bfb",
+  "90b8f41c6078"
  ],
  "news": [
   {
@@ -4087,6 +4087,18 @@
    "published": "2026-11-29T14:56:30+00:00",
    "id": "e613427c07d3",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike",
+   "source": "Just Security",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmlWRi14cnJCRXVqM1I3a1ZVM09fb2dfMzFRU2dhRjZuaWxob0FrdlN2ZFowZHRzWHNJMTB0N3JWTGV4bjZ4YlJjSGR1bGpMY043QTZSS3FQQWRqUDN1OE15SEdKejhwaFhyNXVua181T1B6eW5lQXFqalJST2Uxc3BoNjY?oc=5",
+   "published": "2026-11-29T14:54:13+00:00",
+   "id": "e75c93fbb966",
+   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -4279,6 +4291,18 @@
    "published": "2026-11-29T13:45:00+00:00",
    "id": "dd226db902b2",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Live Updates: War returns to Iran with Israel, US strikes",
+   "source": "Dawn",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XaTZ4TXExN3NWR19XbmZUOHV4Y0NlZXpzdXZZWFQ1ZWRmQkhLcFlKSTVjcHh0TDNSTHJvc3Bqd2owaWh4V3JxX0hMcHlkcXlMMktnVjZ0VQ?oc=5",
+   "published": "2026-11-29T13:37:21+00:00",
+   "id": "c5799ce1717e",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6334,34 +6358,9 @@
    "cat": "géopolitique",
    "raison": "Rhétorique d'opposition soulignant le risque persistant d'embrasement avec l'Iran.",
    "method": "IA"
-  },
-  {
-   "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
-   "source": "Reuters",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
-   "published": "2026-11-28T17:02:37+00:00",
-   "id": "0fae9ad1390e",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Tragédie humanitaire au Proche-Orient maintenant un plancher de précaution.",
-   "method": "IA"
-  },
-  {
-   "title": "Russia accuses EU state of facilitating Ukrainian terrorist attacks",
-   "source": "russiaherald.com",
-   "theme": "Géopolitique",
-   "link": "http://www.russiaherald.com/news/279470846/russia-accuses-eu-state-of-facilitating-ukrainian-terrorist-attacks",
-   "published": "2026-11-28T15:45:00+00:00",
-   "id": "6acf6f06156b",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Accusations russes contre l'UE ravivant les craintes d'escalade directe.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|6a8d6c39f7f8": 1794156369.379405,
   "news|12fa039512e9": 1794158167.648493,
   "news|4cc9e4ee87cd": 1794158168.6402621,
   "news|220940b32f26": 1794159269.1393254,
@@ -8260,7 +8259,8 @@
   "news|108c577ece30": 1795967179.14996,
   "news|6abbfd815e06": 1795968104.6160924,
   "news|07b466286cb7": 1795968968.2177398,
-  "news|aaeebf7745b3": 1795969890.8079472
+  "news|aaeebf7745b3": 1795969890.8079472,
+  "news|c5799ce1717e": 1795970772.6901734
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8748,6 +8748,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T16:46:12.690273+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live Updates: War returns to Iran with Israel, US strikes</b>\n📰 Dawn · Dim 29/11 14:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XaTZ4TXExN3NWR19XbmZUOHV4Y0NlZXpzdXZZWFQ1ZWRmQkhLcFlKSTVjcHh0TDNSTHJvc3Bqd2owaWh4V3JxX0hMcHlkcXlMMktnVjZ0VQ?oc=5"
+  },
+  {
    "ts": "2026-11-29T16:31:30.808044+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump tries and fails to break through the Ukraine war deadlock</b>\n📰 The Seattle Times · Dim 29/11 17:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDlUYlk4WUxOZjR5VzhSaVRTTXZ2VlFmdG05VWlDa2hwRUtJUXFES19CNThBejAzbUtMSkdUVjFidm5XcEw3Y2Z5eWltRkpDTDQ2NENObXpzcUh4ZEdDa0JrTlRLanhpVWZodjNIWTdfSnVhQm9OVmF4MEtSR2p6bXpUaGhPVE54dUZnRU1uQ0NLZVFaREt1VGlYVVJxQ3Q2U1A0?oc=5"
@@ -9041,11 +9046,6 @@
    "ts": "2026-11-29T05:46:16.206536+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Saudi Arabia intercepts missiles as Houthi attacks escalate</b>\n📰 Gulf Business · Dim 29/11 06:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjFIeDlFZVdQdjREcWJIdl9zdm1qT0gtb2F3TllKTjJnV2lmakR6TDU3SWp5TDB6cDJKWG5ibjBkeHVaUFotNU53OUZWcEdiRjlOYjRHcVQ3bXlIN255WEc3Nk1YMVpWTi1MUUI4QV9pMTFPX1F3eWJXUmR2MDhCZVZZYllPTTktVlBIT3lPaTVxUHhUdDlkWG1HSy1aSnVuV1pxMQ?oc=5"
-  },
-  {
-   "ts": "2026-11-29T05:16:05.669991+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Iran used Musk's Starlink to coordinate attacks on US forces, report says</b>\n📰 Iran International · Dim 29/11 03:10\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E?oc=5"
   }
  ],
  "daily_forecast": {
