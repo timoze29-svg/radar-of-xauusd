@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "4b2bdb261c2d",
-  "a21eb46fc0cb",
-  "5d85ead2e0a2",
-  "fd8401f25a71",
-  "9b8fd15779ee",
   "8334c46a89e4",
   "1d8ff82312d4",
   "404c5c332b38",
@@ -3956,9 +3951,26 @@
   "381bfe0a7515",
   "3a61c6b5474e",
   "383dd512e74b",
-  "b016e1e062e2"
+  "b016e1e062e2",
+  "e8a814789b0c",
+  "8921366ce444",
+  "540521a14964",
+  "d22477124d96",
+  "f3153bfefcfb"
  ],
  "news": [
+  {
+   "title": "Trump's Iran War Hits 9 Months as Adam Schiff Demands Congress Step In: 'Bring This War to an End'",
+   "source": "Benzinga",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdng2WUN4VWlENDUycHcxeVhWeDlqbFZVSHNPU09kRy1YNHQwWHRhLTNkWDZZV2NCZF9tRDRQSmlXaXI2d3I5REVWZC05R2Z4SWlYNFBmZmRNWVlrc293WDNjNF96QU5BbUs1bmc1d1BjSVk1aFZ0Z1dxbzBYRU1FZG5EcngzUmY5cGZrQnlUZzM0RzBwVTlrWmg3VWp6UElrcHpzOXZSYWxFZlJWN3dGTDVhVnVreUx4RGdzWA?oc=5",
+   "published": "2026-11-29T02:23:38+00:00",
+   "id": "8921366ce444",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes",
    "source": "The Guardian",
@@ -6346,22 +6358,9 @@
    "cat": "fed",
    "raison": "baissier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Israel strikes south Lebanon after stepping back from Beirut attack",
-   "source": "DD News",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDR3X1JKNEtYNUVDVEQyaTduYkZvekZILTN2VEFpWkoyeVc3QW5ZUHM0ajBRNl9rMUd3eFM2cnRIbTJLUEtUa2NUV3hCdmM1RzJPZ3JHZE1YME9WUUhQc0hLR2tMVUJrWElRTDM1RWhmRmI5VGtOLVgzLVpOUWZSRGk2QXVjWThOYzFJdFFaVnpYN3I4Q3o1eA?oc=5",
-   "published": "2026-11-27T19:07:07+00:00",
-   "id": "ac0a25b6227e",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Frappes limitées au Sud-Liban tempérées par l'évitement d'une offensive sur Beyrouth.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|56cedd84d11c": 1794103659.962014,
   "news|a5425ac80708": 1794107767.898967,
   "news|2b2dbb4c0c5c": 1794118561.008807,
   "news|01bc7f6b0b4a": 1794132691.3553925,
@@ -8221,7 +8220,8 @@
   "news|366fd8af0b2c": 1795914094.9267917,
   "news|962e1d8d64da": 1795916767.954443,
   "news|49a3ed728812": 1795916771.7031045,
-  "news|c7edab0791f8": 1795917705.0760486
+  "news|c7edab0791f8": 1795917705.0760486,
+  "news|8921366ce444": 1795919488.9962225
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8709,6 +8709,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T02:31:28.996302+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's Iran War Hits 9 Months as Adam Schiff Demands Congress Step In: 'Bring This War to an End'</b>\n📰 Benzinga · Dim 29/11 03:23\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdng2WUN4VWlENDUycHcxeVhWeDlqbFZVSHNPU09kRy1YNHQwWHRhLTNkWDZZV2NCZF9tRDRQSmlXaXI2d3I5REVWZC05R2Z4SWlYNFBmZmRNWVlrc293WDNjNF96QU5BbUs1bmc1d1BjSVk1aFZ0Z1dxbzBYRU1FZG5EcngzUmY5cGZrQnlUZzM0RzBwVTlrWmg3VWp6UElrcHpzOXZSYWxFZlJWN3dGTDVhVnVreUx4RGdzWA?oc=5"
+  },
+  {
    "ts": "2026-11-29T02:01:45.076163+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Musk Starlink allegedly helped Iran coordinate drone attacks on US forces : Report</b>\n📰 timesofindia.indiatimes.com · Dim 29/11 02:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://timesofindia.indiatimes.com/world/middle-east/musks-starlink-allegedly-helped-iran-coordinate-drone-attacks-on-us-forces-report/articleshow/136258102.cms"
@@ -9002,11 +9007,6 @@
    "ts": "2026-11-28T05:31:43.551493+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump named the Iranian nuclear facility that the United States will strike if hostilities resume</b>\n📰 Українські Національні Новини (УНН) · Sam 28/11 05:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVo1aUdUaVFDN0JKUUxDSWZ4WEpVVUhaRkFyTlZDOE8xSzZiS2I4WVV1QWlhMERNSFNQZUNndVVCUVNjZlJZdTNrMC1udmhHUnA5U1FaYzI1VHhaZ1JlMlBHcEptRlhtNEFqZGVXY0tiYnBuWVNjZjZtZWFxQkZHamFTa0ItVnVxeXRRb2ROTVQyX0w0VTlOdm5ueldXa25yazFlcWNhc2dtWjJUUzlDTzNYdXc5dG9wc3dqV9IBuwFBVV95cUxON1djWXU0YzdNN1kxaUJyOGdmNjNSTk1RVVVCMURncngwQjNPd3BMT2w2d1ppMEl2YjZzNlhtbi0zRHB5bnR2eWFIZ2VTTWlRMGlNb3ZPa05fSkxnT0o2b2IzYVJBSzc0TEpVbWw2VlBaNFp3bTlHcDhUaU9hSENfek9BRUVGdFgzSmJEcnQ5d1Rsdjdfb1FsVndrdWZyT1JEa090cXFUVWE3LUFhbE5LTkx0czR5WWgwc2dj?oc=5"
-  },
-  {
-   "ts": "2026-11-28T05:16:17.887572+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump threatens to bomb Iran’s Pickaxe Mountain as Democrats further back off demands to cut war funding</b>\n📰 World Socialist Web Site · Sam 28/11 05:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiaEFVX3lxTE15WExhczBobFFGZ2lBZm93Y1pHODlQcnpiVTV0Y0JmM2s4dWpxNnRQRFBadXBHWXR3OEliZ1NIYlhZMDZ1TGpRNktCWVdaOGdZQzZFeHFlbWlwZFVIRVBEa3UweHN2cjlI?oc=5"
   }
  ],
  "daily_forecast": {
