@@ -957,10 +957,6 @@
   }
  },
  "seen_news": [
-  "24b3e367160c",
-  "d788a0b373d1",
-  "db56b2f0ae19",
-  "f2211346d37d",
   "95c687c4a054",
   "3da8ed7c23d8",
   "bb7d0a849016",
@@ -3956,7 +3952,11 @@
   "1927929a47ed",
   "7752b0e4927d",
   "6ac0eda76045",
-  "aefe3104ee3f"
+  "aefe3104ee3f",
+  "fccbccdd5a0b",
+  "e84cb4491673",
+  "b819a5a4dfa7",
+  "55339b625c08"
  ],
  "news": [
   {
@@ -3982,6 +3982,18 @@
    "cat": "or",
    "raison": "Achats sur repli soutenant les cours après une correction technique.",
    "method": "IA"
+  },
+  {
+   "title": "Watch Italy’s Meloni warns Ukraine as Russia-Ukraine war escalates - FNC",
+   "source": "FOX One",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWjFpOU44dmRNS21iY2Q5YTY0SGhoemhxYWZQNloxNXRNcUcxUDdpcElHUnB1eWZpSzl1aERZOFBRM2h2S3BrM1VJXzZxZGVXSXRJdzJHODNOazdOUkl2R0JFLW5FTjMzT1lJc242RkNIeElEU0Zsd2l2YkhFOXo1cDNIMWdlNVk0SWcyVms3Wmt6SGh5TGM3QVNudXdYbmdMY0oyQVIyS0Y?oc=5",
+   "published": "2026-11-29T22:24:32+00:00",
+   "id": "b819a5a4dfa7",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Italy’s Meloni warns Ukraine as Russia-Ukraine war escalates",
@@ -6346,18 +6358,6 @@
    "cat": "géopolitique",
    "raison": "Censure opérationnelle à Kiev confirmant l'intensité des frappes russes, soutien refuge modeste.",
    "method": "IA"
-  },
-  {
-   "title": "“No Exceptions, Even for Allies”: Trump Renews Tariff Offensive, Facing a Dilemma Between Fiscal Gains and Diplomatic Costs",
-   "source": "https://economy.ac/",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TYy1rczhtakRVdkpRSks2VlhxUHUwQ2xlVlhGaTEzRGRTYlR1dmRwZk04SXd6cl9Dbk16MFMxbVp6dDJwTHZHSGZNQk5jZlEtcjV6THR0UQ?oc=5",
-   "published": "2026-11-29T01:48:34+00:00",
-   "id": "82e69d81be6a",
-   "impact": 3,
-   "cat": "commerce",
-   "raison": "Protectionnisme agressif stimulant le risque stagflationniste et la recherche d'actifs tangibles.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8245,7 +8245,8 @@
   "news|e1b064502a10": 1795992371.032045,
   "brk|GOLD|pdh|up|2026-11-29": 1795995094.3010867,
   "news|1e06cbca364b": 1795996147.007659,
-  "brk|DXY|pdh|up|2026-11-29": 1795996148.1110585
+  "brk|DXY|pdh|up|2026-11-29": 1795996148.1110585,
+  "news|b819a5a4dfa7": 1795996567.0157332
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8733,6 +8734,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T23:56:07.015840+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Watch Italy’s Meloni warns Ukraine as Russia-Ukraine war escalates - FNC</b>\n📰 FOX One · Dim 29/11 23:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWjFpOU44dmRNS21iY2Q5YTY0SGhoemhxYWZQNloxNXRNcUcxUDdpcElHUnB1eWZpSzl1aERZOFBRM2h2S3BrM1VJXzZxZGVXSXRJdzJHODNOazdOUkl2R0JFLW5FTjMzT1lJc242RkNIeElEU0Zsd2l2YkhFOXo1cDNIMWdlNVk0SWcyVms3Wmt6SGh5TGM3QVNudXdYbmdMY0oyQVIyS0Y?oc=5"
+  },
+  {
    "ts": "2026-11-29T23:49:08.111127+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 104.06 → prix : <b>104.07</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.08 | 60j -0.09"
@@ -9026,11 +9032,6 @@
    "ts": "2026-11-29T08:47:45.842829+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Negotiations stalled, US and Iran face the risk of renewed war and escalating conflict.</b>\n📰 Vietnam.vn · Dim 29/11 04:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxOT25PZFVqb3BaUXFTdHdGTUlfRlRvVW5QWmt6WEo4QjdFV0FWN1Y2cVRha3FqZjd4YUFSUWZZQ1YtbXVqR2JaUjVPTVdoYXRNZFl0ZUQyS0tqNjZYRVdBczlFTzQ3VllFREoyU1BSYnMxX09sQnFBQ3YtOE5nZUN4ejh3dVRXY2lhOWhyQ3BiVGpvXzNJbTRDcXNsTm0?oc=5"
-  },
-  {
-   "ts": "2026-11-29T08:04:43.288857+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Reports Claim Iran Used Elon Musk Starlink During Attacks on US - Jowhar News Leader</b>\n📰 jowhar.com · Dim 29/11 08:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://jowhar.com/reports-claim-iran-used-elon-musks-starlink-during-attacks-on-us/"
   }
  ],
  "daily_forecast": {
