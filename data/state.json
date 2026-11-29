@@ -957,10 +957,6 @@
   }
  },
  "seen_news": [
-  "012e9f8506a5",
-  "003fdab96dbc",
-  "147265ba300d",
-  "03c86bdebd25",
   "53d5b446a971",
   "8742b1d927d4",
   "eec8172af89c",
@@ -3956,7 +3952,11 @@
   "e70ad741a768",
   "ec2ee0ffdcf8",
   "b460e87705e6",
-  "bd94e47da5d9"
+  "bd94e47da5d9",
+  "97930eb4490b",
+  "1a013d669be8",
+  "846ff5a400f7",
+  "bf1cf0162b29"
  ],
  "news": [
   {
@@ -5076,6 +5076,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Israel’s Walla news site: Tel Aviv is stepping up coordination with Washington to explore the possibility of a preventive strike on Iran",
+   "source": "MTV Lebanon",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfUGsweW10Ylc1Ul9OV0FXU01KTEZhcEx6bDFaVTVkVXkxbWlXUVZwRkhIWHZfdk00MmNDYlVaQWRsZWoxRk1RcWtIWGVvREU?oc=5",
+   "published": "2026-11-28T14:43:07+00:00",
+   "id": "1a013d669be8",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Mapped: The 21 countries dragged into the Russia Ukraine war",
    "source": "The Independent",
    "theme": "Russie/Ukraine",
@@ -5518,6 +5530,18 @@
    "cat": "banques centrales",
    "raison": "Analyse technique des réserves indiennes sans vente physique réelle de la RBI.",
    "method": "IA"
+  },
+  {
+   "title": "Iran Begins Launching Repeated Strikes on Commercial Ships in the Strait of Hormuz",
+   "source": "SFG Media",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVnVVclZIVm9GdGhsM2M1R0FlTWdDa0VERXF5cDQ0aFVNeDUxUU5hNUg2SnhpNzBuVlhtbmM5THFDOHhjOGE2M0dRTTBscExnWmpqR0xNdTRsOVZwS2M1UTRiSTBvYy1OdFAzVEtMRWE1OEotUkdvNE50QXdWVG9JanlUb1dtUQ?oc=5",
+   "published": "2026-11-28T10:51:21+00:00",
+   "id": "97930eb4490b",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Republicans consider changing tariff stance | The Arkansas Democrat - Gazette",
@@ -6334,30 +6358,6 @@
    "cat": "commerce",
    "raison": "Guerre économique USA-Chine stimulant la demande d'or comme actif de diversification souverain.",
    "method": "IA"
-  },
-  {
-   "title": "Fed Rate Hike Odds Rise To Almost 100%: Can AI Selloff Force A Rethink? - TalkMarkets",
-   "source": "Howl.Link",
-   "theme": "Inflation US",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBlN2U0RWhCaXNiaWVYeVdLSUxGTGt1R2taQ1hMckRpVWNJUS1MRDVPMkpIclNnSmV1aWtV?oc=5",
-   "published": "2026-11-28T01:10:00+00:00",
-   "id": "3c99d1891f89",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Follow the Credit: Big Tech's Default Risk Still Rising",
-   "source": "Financial Sense",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjNRVGNsLVlLeXJWTTQyWFZ2SDVlVC1sZkozdHBiWkhrb2UweVJNZDlzN2JqWUJmMnlVQ2RlallwYzZfVUxRMDlQSUw2LUUtU2Y5U2NobDk1VTVmMFptMTlOOUNXQ0tjeV9wWkowelBkdEZ2ZnM1cTVnUTJTS29PcFBBcDQ5ZlA5SzBobTJ3MmZ5cEw4ZThCZnVR?oc=5",
-   "published": "2026-11-28T00:47:00+00:00",
-   "id": "fdc991d68c84",
-   "impact": 4,
-   "cat": "politique US",
-   "raison": "haussier or (politique US)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8233,7 +8233,9 @@
   "news|53a500534c01": 1795926693.0652323,
   "news|48f2290491ce": 1795926693.904156,
   "news|8ae290ecee13": 1795926694.74696,
-  "news|12e4f7d35fb3": 1795926695.5858567
+  "news|12e4f7d35fb3": 1795926695.5858567,
+  "news|1a013d669be8": 1795927564.6753294,
+  "news|97930eb4490b": 1795927565.4577532
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8721,6 +8723,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-29T04:46:05.457862+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran Begins Launching Repeated Strikes on Commercial Ships in the Strait of Hormuz</b>\n📰 SFG Media · Sam 28/11 11:51\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxPVnVVclZIVm9GdGhsM2M1R0FlTWdDa0VERXF5cDQ0aFVNeDUxUU5hNUg2SnhpNzBuVlhtbmM5THFDOHhjOGE2M0dRTTBscExnWmpqR0xNdTRsOVZwS2M1UTRiSTBvYy1OdFAzVEtMRWE1OEotUkdvNE50QXdWVG9JanlUb1dtUQ?oc=5"
+  },
+  {
+   "ts": "2026-11-29T04:46:04.675412+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel’s Walla news site: Tel Aviv is stepping up coordination with Washington to explore the possibility of a preventive strike on Iran</b>\n📰 MTV Lebanon · Sam 28/11 15:43\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfUGsweW10Ylc1Ul9OV0FXU01KTEZhcEx6bDFaVTVkVXkxbWlXUVZwRkhIWHZfdk00MmNDYlVaQWRsZWoxRk1RcWtIWGVvREU?oc=5"
+  },
+  {
    "ts": "2026-11-29T04:31:35.585972+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’</b>\n📰 Al Jazeera · Dim 29/11 04:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxPelB1cFlMeXFFdlluWmZKX0tFUG9BMDdCczFyUXVZREhISE5PYUFrYlc3S1lxa0NaUDVKUXgtdmc2WlVLWmJSc3QtQmw3TUI4S1dkR3g0cE1GWHpHYVhuX2FBdk93bGRHXzJYcnozUHU2eGRqRjVyQ2VfbldaTXZjLVM3cE9lZ1hiWlU4b0tKNGU0bHhrbG5lMVJGLVdqc0l6ZWJpS1VWWm9wSXdk0gGyAUFVX3lxTE5UeEcxU3JydVVFZXdvR1NZMGJVa1NPUGx5YTJmSzIzU1pQVlJmQzBXOUZ0SnJEM2ZzMnRKZGw4VV96RzNpS1hfcmFrYWZOUEFYRGRmNE5DSV9MQnVvbVRjUUlUUjVoZnF1aFp0dG1jU2NQcGdJaUJmaUs5Q3FiQmhHX2I2cFUycmM1aFQxT19NbmNfMnloakVMQlM2ckNVZnA4RWJabWlDbFRwQUwta0F4WlE?oc=5"
@@ -9009,16 +9021,6 @@
    "ts": "2026-11-28T10:31:41.606564+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran says attack on Kuwait 'suspicious', offers to cooperate</b>\n📰 The New Arab · Ven 27/11 13:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlc2TS0yeVh5SVROSkdPNndfZUxpTmhycVVhbl81Tmo3LVE1czhBVXc3Ymx2Y2VsUEt3LTZVckhLcmtsYkkxUUNpNFV0X05VU1pMb2MxclVDNTBLcFhtSnBWTnRnSUVRclBIdTlsdzBKSWd5blZ2VG9EdDlfcUFsMnIwMllDdU3SAYwBQVVfeXFMT1FqUDJ4eFVFQTU2UFc4ZVNzRnd3Mm1jM0d2U2tROWtOWEVfOFllV2lGLTBHcHNydUZCNTNJXzBHNWVGMHRhS3BaNkQ5QUc1NDZabFNmekcyajNLSFdjUnJvSGt0Q0dxVVkxOXZyRjlQNmxCVWpGZmdmMVJoQmhaVWdCaWFRbUJ0M0taa3M?oc=5"
-  },
-  {
-   "ts": "2026-11-28T10:16:10.304446+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran restores three war - damaged gas lines at South Pars field</b>\n📰 news.az · Sam 28/11 10:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.az/news/iran-restores-three-war-damaged-gas-lines-at-south-pars-field"
-  },
-  {
-   "ts": "2026-11-28T10:16:09.517585+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>EU Demands Action on Iran After Two Italians Killed in Kuwait Drone Strike</b>\n📰 latintimes.com · Sam 28/11 10:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.latintimes.com/italian-technicians-killed-kuwait-iranian-drone-debris-601925"
   }
  ],
  "daily_forecast": {
