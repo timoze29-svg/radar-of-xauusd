@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796067068.197726,
+   "ts": 1796070677.36179,
    "data": [
     {
      "title": "German Prelim CPI m/m",
@@ -641,7 +641,7 @@
      "country": "USD",
      "impact": "Medium",
      "date": "2026-12-01T10:00:00-05:00",
-     "forecast": "55.2",
+     "forecast": "55.0",
      "previous": "55.5",
      "actual": "",
      "gold_label": "Activité (ISM/PMI)",
@@ -652,7 +652,7 @@
      "country": "USD",
      "impact": "Medium",
      "date": "2026-12-01T10:00:00-05:00",
-     "forecast": "7.49M",
+     "forecast": "7.44M",
      "previous": "7.52M",
      "actual": "",
      "gold_label": "Emploi (indicateur avancé)",
@@ -674,7 +674,7 @@
      "country": "CHF",
      "impact": "High",
      "date": "2026-12-02T02:30:00-05:00",
-     "forecast": "-0.3%",
+     "forecast": "-0.2%",
      "previous": "0.2%",
      "actual": "",
      "gold_label": "Inflation (CPI) — gros impact via la Fed",
@@ -760,7 +760,7 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1795998701.008161,
+   "ts": 1796070788.0555801,
    "data": {
     "gold_hours": {
      "0": {
@@ -768,7 +768,7 @@
       "high": [
        [
         0,
-        15.7
+        14.8
        ],
        [
         15,
@@ -795,42 +795,42 @@
       ]
      },
      "1": {
-      "n": 123,
+      "n": 121,
       "high": [
        [
         22,
-        12.2
+        12.4
        ],
        [
         2,
-        9.8
+        9.9
        ],
        [
-        14,
-        8.9
+        0,
+        9.1
        ]
       ],
       "low": [
        [
         0,
-        11.4
+        11.6
        ],
        [
         16,
-        10.6
+        10.7
        ],
        [
         2,
-        8.9
+        8.3
        ]
       ]
      },
      "2": {
-      "n": 122,
+      "n": 121,
       "high": [
        [
         16,
-        11.5
+        11.6
        ],
        [
         2,
@@ -844,7 +844,7 @@
       "low": [
        [
         0,
-        13.1
+        13.2
        ],
        [
         14,
@@ -896,7 +896,7 @@
        ],
        [
         0,
-        12.0
+        12.8
        ],
        [
         17,
@@ -910,24 +910,24 @@
        ],
        [
         15,
-        7.7
+        8.5
        ],
        [
-        16,
-        7.7
+        2,
+        6.8
        ]
       ]
      }
     },
     "dollar": {
-     "n_hours": 5970,
+     "n_hours": 5944,
      "horizon_h": 2,
-     "base_gold_up": 52.8,
-     "base_dxy_down": 47.8,
+     "base_gold_up": 52.9,
+     "base_dxy_down": 47.9,
      "down": {
       "3": {
-       "n": 246,
-       "p_dxy": 51.2,
+       "n": 244,
+       "p_dxy": 51.6,
        "p_gold": 55.3,
        "gold_avg": 1.3
       },
@@ -940,15 +940,15 @@
      },
      "up": {
       "3": {
-       "n": 271,
+       "n": 269,
        "p_dxy": 55.4,
        "p_gold": 48.7,
        "gold_avg": -0.8
       },
       "4": {
-       "n": 76,
-       "p_dxy": 57.9,
-       "p_gold": 51.3,
+       "n": 75,
+       "p_dxy": 57.3,
+       "p_gold": 50.7,
        "gold_avg": 0.1
       }
      }
