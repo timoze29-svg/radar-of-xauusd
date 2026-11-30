@@ -957,12 +957,6 @@
   }
  },
  "seen_news": [
-  "ad4f5e8b314d",
-  "8b512f6c9f9e",
-  "9d3065e7329b",
-  "4aef59e63348",
-  "67015116ae63",
-  "3f84cced89a6",
   "a99a9f2ac679",
   "7f8fc6eceefd",
   "0d74304c2352",
@@ -3956,7 +3950,13 @@
   "98e5c8b3c49a",
   "e8563a4c7c70",
   "a565992a9fb7",
-  "9f3b52b3466e"
+  "9f3b52b3466e",
+  "11fa4e8bb65a",
+  "615daf984f82",
+  "6f29b5ee8795",
+  "fe3c2b7cb7a8",
+  "f961eabc74fb",
+  "3a5398bb35c0"
  ],
  "news": [
   {
@@ -3981,6 +3981,18 @@
    "impact": -4,
    "cat": "géopolitique",
    "raison": "désescalade (attaque écartée / reportée) → baissier or",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say",
+   "source": "CNN",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVlkNGhPQ0VqdXRSNk1CNlRTVmtOY1FWb3RWMVh1aXBuNmVlZEFlRUVOSzJNSXMtVDBETjY5RzdhNHhTTWU5UXBzNmR5eG5vMFgtc0R3Q1ltRzZfZkhiSE9iTVJBekxNN3A3cFlqQzR1QW1oNndROWRTMEdzRHVkeVRCTzFFOXdBUjhKSUF3?oc=5",
+   "published": "2026-11-30T13:29:44+00:00",
+   "id": "615daf984f82",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6346,22 +6358,9 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Republican Lawmakers Rebel Against Trump's Tariffs",
-   "source": "조선일보",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3JFLURPY2VxVFk1UGMwTWwyZTU2Q1ZPQ0IxUzlnS2FaaHF1eUpkOVY1NDVobWpueWxkcjlKSG5oWExsX2xUcjg5eFhUa2VsTnktMVd6eXk0OWZrV3FqZlJuU0cxN2RGcWZuMExwMllxb08tVUxSQ0JhLUE2SkRLWjFONHE?oc=5",
-   "published": "2026-11-29T15:41:24+00:00",
-   "id": "9f4f6f64239d",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|7c55ea845d07": 1794232900.5943112,
   "post|2026-11-09T08:40:00-05:00": 1794233772.101608,
   "news|93f9ffcb6641": 1794234687.5303252,
   "brk|OIL|pwh|dn|2026-11-09/2026-11-15": 1794234688.7743354,
@@ -8255,7 +8254,9 @@
   "news|b40d23269eac": 1796043707.4770517,
   "rep|update|2026-11-30": 1796043715.1543968,
   "news|3b6b4206c142": 1796046371.8067484,
-  "news|448d167dab1d": 1796046375.7483106
+  "news|448d167dab1d": 1796046375.7483106,
+  "news|615daf984f82": 1796048168.2612174,
+  "brk|US10Y|pdh|up|2026-11-30": 1796048169.41531
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8743,6 +8744,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-30T14:16:09.415362+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Taux US 10 ans</b> casse le plus haut de la VEILLE\nNiveau : 4.939 → prix : <b>4.941</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.09 | 60j 0.03"
+  },
+  {
+   "ts": "2026-11-30T14:16:08.261287+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say</b>\n📰 CNN · Lun 30/11 14:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVlkNGhPQ0VqdXRSNk1CNlRTVmtOY1FWb3RWMVh1aXBuNmVlZEFlRUVOSzJNSXMtVDBETjY5RzdhNHhTTWU5UXBzNmR5eG5vMFgtc0R3Q1ltRzZfZkhiSE9iTVJBekxNN3A3cFlqQzR1QW1oNndROWRTMEdzRHVkeVRCTzFFOXdBUjhKSUF3?oc=5"
+  },
+  {
    "ts": "2026-11-30T13:46:16.896229+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -22)\nMoteurs principaux : Momentum or (vs MM50) (-15), Sentiment news 24h (+14), Fed (2 ans vs taux Fed) (-9)"
@@ -9031,16 +9042,6 @@
    "ts": "2026-11-30T05:01:39.038961+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold Gains As Trump Opens Door To Iran Diplomacy Despite Fed Rate Hike Concerns By Kedia Advisory</b>\n📰 Investing.com India · Lun 30/11 04:47\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxNd2UyTHc0SXlkUmdOYUNMc05DNldIMlNIR2xQS01MZmk3eUVHdDF5Zzl1X0lwTTEwMXh4N1VtaHBELUg0dzV1MjR0OE1LdVZ3cGYtX0M2R2l3aHJkaUhUNGRad0Z1Y3RfNGRiNzZHZHdrc2k0dDZHT3RmWXJ4el90MmphLXFtYjBiSmlNWVFqMEVzUWFmNXNJSlJseUwtTXRCNlRyU254QWJkT0ZSWTN0S1QwemlDRGw5ekxCdWtMUWJYcnZOaktPdDZzVFdCNmc?oc=5"
-  },
-  {
-   "ts": "2026-11-30T04:31:29.434192+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>US forces strike Iranian drone attempting to drop sea mines in Strait of Hormuz</b>\n📰 The Times of Israel · Lun 30/11 04:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVhXQ0QwY1VsVzlodm1PTEtXQWljbjg0ZlNlQUo5V21zanpFQ0YzcGhSX00wTWdnWGJPREdVOVNuTkNPdmZvTWpZdWhoeFRtRy0zaGNWMTdxdk5SMUk1M0x0azhrdVAyWDBZWV9nQlNXM0JWSjRES1JiY3cxVjlwMXdvYzZYVDkzOFBqMWozYzlEZ2NHZjVrRjBZMDRieHc0SWY2MEZteFAyNjM2MUVLaG5xZEoyaGdKNkYzSndTclp0MTQ?oc=5"
-  },
-  {
-   "ts": "2026-11-30T04:16:21.802012+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Two oil tankers catch fire after hitting naval mines in Strait of Hormuz : Iran IRGC</b>\n📰 orissapost.com · Lun 30/11 04:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.orissapost.com/two-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz-iran-irgc/"
   }
  ],
  "daily_forecast": {
