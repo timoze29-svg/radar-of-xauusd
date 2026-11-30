@@ -957,7 +957,6 @@
   }
  },
  "seen_news": [
-  "a99a9f2ac679",
   "7f8fc6eceefd",
   "0d74304c2352",
   "a97112196f9a",
@@ -3956,9 +3955,22 @@
   "6f29b5ee8795",
   "fe3c2b7cb7a8",
   "f961eabc74fb",
-  "3a5398bb35c0"
+  "3a5398bb35c0",
+  "a2d516c72671"
  ],
  "news": [
+  {
+   "title": "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
+   "source": "FXStreet",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZURQZ0ZPUzBkQVk3cnFRbkNjdU9lNUlMVVR2SWZINzg1RTZiOE5nektWNmxCTVlEbUd6NWVhQVdxV2VsdS1YTHpkempnMDZWenpHdXIxZDZyNkdqLVEzUHp6TUF1dzFNYjFWamxCSS1VbGkxMmYyUHdKekcwZl81a0l6X1drUFBHQ0FwVW9kVnBwdkRBZHNfUURVQXA5dlF5U0JRekhnWFFobjJIbXlvWExXbVA?oc=5",
+   "published": "2026-11-30T13:54:07+00:00",
+   "id": "a2d516c72671",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Gold Rebound Tests Resistance as Dollar and Treasury Yields Rise",
    "source": "SuaraGarut.ID",
@@ -6346,25 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Notes from Central Taiwan: US tariff uncertainty could push Taiwanese firms to diversify production",
-   "source": "Taipei Times",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16bmF3RzN1N29pZ3NmdkdCYTVoNTZ5b3BuajJJRXZvTHBIazVna1NIVW5MNEQ5VTZ5a2dJZDdUNWFoZjFLQ1dJMWd6eE1hTHE3RmtVZVkySmVwaHk2LVZCWXVqazMybGxPaC1vVXgyYVhRc2ZrSDY0?oc=5",
-   "published": "2026-11-29T16:00:00+00:00",
-   "id": "f2a3444d77ef",
-   "impact": 4,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "post|2026-11-09T08:40:00-05:00": 1794233772.101608,
-  "news|93f9ffcb6641": 1794234687.5303252,
-  "brk|OIL|pwh|dn|2026-11-09/2026-11-15": 1794234688.7743354,
-  "brk|OIL|h20|dn|2026-11-09/2026-11-15": 1794234689.7204437,
   "pre15m|2026-11-09T10:00:00-05:00": 1794235568.438796,
   "news|82fd523a8826": 1794237581.0896463,
   "news|beeefcc90cae": 1794238311.8401277,
@@ -8256,7 +8252,9 @@
   "news|3b6b4206c142": 1796046371.8067484,
   "news|448d167dab1d": 1796046375.7483106,
   "news|615daf984f82": 1796048168.2612174,
-  "brk|US10Y|pdh|up|2026-11-30": 1796048169.41531
+  "brk|US10Y|pdh|up|2026-11-30": 1796048169.41531,
+  "news|a2d516c72671": 1796049089.407805,
+  "brk|SPX|pwh|up|2026-11-30/2026-12-06": 1796049093.2553008
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8744,6 +8742,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-30T14:31:33.255383+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>S&amp;P 500</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 7 304.1 → prix : <b>7 347.5</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.57 | 60j 0.56"
+  },
+  {
+   "ts": "2026-11-30T14:31:29.407915+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus</b>\n📰 FXStreet · Lun 30/11 14:54\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQZURQZ0ZPUzBkQVk3cnFRbkNjdU9lNUlMVVR2SWZINzg1RTZiOE5nektWNmxCTVlEbUd6NWVhQVdxV2VsdS1YTHpkempnMDZWenpHdXIxZDZyNkdqLVEzUHp6TUF1dzFNYjFWamxCSS1VbGkxMmYyUHdKekcwZl81a0l6X1drUFBHQ0FwVW9kVnBwdkRBZHNfUURVQXA5dlF5U0JRekhnWFFobjJIbXlvWExXbVA?oc=5"
+  },
+  {
    "ts": "2026-11-30T14:16:09.415362+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Taux US 10 ans</b> casse le plus haut de la VEILLE\nNiveau : 4.939 → prix : <b>4.941</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.09 | 60j 0.03"
@@ -9032,16 +9040,6 @@
    "ts": "2026-11-30T05:16:08.499159+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>UPDATES: US War on Iran, Day 276 — Strike on Kuwait Kills 2 Italians</b>\n📰 EA WorldView · Dim 29/11 20:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE9kMm9xY2xlR1F4aTRmNVE2V0FBX2hvbVVHVWxUazkzcVN3NXF4dEtiWXJsajhMYTF1X2d2OXFqSjM0VFAwYV9xQjlfYUpES3ktVmRpZGg0cml4WThDZWVJYWlyMkxuS1l2V3JiS1N3NHFEWWRUREYzaWpB?oc=5"
-  },
-  {
-   "ts": "2026-11-30T05:01:43.185365+00:00",
-   "kind": "breakout",
-   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 104.10 → prix : <b>104.12</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.03 | 60j -0.12"
-  },
-  {
-   "ts": "2026-11-30T05:01:39.038961+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold Gains As Trump Opens Door To Iran Diplomacy Despite Fed Rate Hike Concerns By Kedia Advisory</b>\n📰 Investing.com India · Lun 30/11 04:47\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxNd2UyTHc0SXlkUmdOYUNMc05DNldIMlNIR2xQS01MZmk3eUVHdDF5Zzl1X0lwTTEwMXh4N1VtaHBELUg0dzV1MjR0OE1LdVZ3cGYtX0M2R2l3aHJkaUhUNGRad0Z1Y3RfNGRiNzZHZHdrc2k0dDZHT3RmWXJ4el90MmphLXFtYjBiSmlNWVFqMEVzUWFmNXNJSlJseUwtTXRCNlRyU254QWJkT0ZSWTN0S1QwemlDRGw5ekxCdWtMUWJYcnZOaktPdDZzVFdCNmc?oc=5"
   }
  ],
  "daily_forecast": {
