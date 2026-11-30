@@ -957,14 +957,6 @@
   }
  },
  "seen_news": [
-  "0a4ba50e7fd2",
-  "e376c3824bc0",
-  "d363c4d6dcd9",
-  "bf664cddd6c2",
-  "37dfd484f2bc",
-  "0078406236d1",
-  "df7211ce3fc0",
-  "08f1bbdcad36",
   "e394dbbc7391",
   "a1b447875393",
   "348889735de9",
@@ -3956,9 +3948,29 @@
   "5b1e08773e62",
   "74ba849845e6",
   "066ec977bbfe",
-  "d66c8882124d"
+  "d66c8882124d",
+  "257507b841df",
+  "005a2254f17b",
+  "a279afeb31fd",
+  "a83b7974dbca",
+  "b30e35f85853",
+  "8b91f40a2fd0",
+  "80e9223fcad9",
+  "a93a7e593037"
  ],
  "news": [
+  {
+   "title": "China and other US trading partners hit back at Trump's new tariff plans",
+   "source": "New Castle News",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUk5BMjF6WERUbDd2Mi1NYV93OGV6c1RqRWdKZHRnTjV0Zm5tcVRiblZiczBQSmFEcUY0enBpdTR0REFqSElYc3N0UnhmV05lR3dPTEh2dXlsN2FiWG1fVE1xdHFMdml0bEtkX3pxVUFENnNUTWpZRUV3TkphRXRIc3BKNHVnMjgzNWhDRnZBeXNkWkZyVWlfYjI0SDYtTVFCV185UFQ5U05nVGFtR3ZrS25XMW9oV2Y5cmdsOXYxLTVyZ0dEcGE5VTVSOWs0MFQ3VE1UQktPRllpaTZWbEgwNGZubUxyRmh1YmtVcS1wZUdfZDZDX3ZV?oc=5",
+   "published": "2026-11-30T08:03:14+00:00",
+   "id": "005a2254f17b",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
   {
    "title": "The Global Escalation of Agentic Cyberattack Activity",
    "source": "Telecom Review Asia",
@@ -4771,6 +4783,18 @@
    "published": "2026-11-30T00:26:56+00:00",
    "id": "3baf50bb6935",
    "impact": -6,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "November Payrolls Seen Near 90,000 as Fed Weighs December Rate Hike",
+   "source": "BigGo Finance",
+   "theme": "Emploi US",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6TmRsNEtoVnJsOS03S1BLWGxIUG14RndydktMbFpKbVZ0cmtHRzRHRXI5VTMwNy1WeUV0YmFaMTV5VFZFZk1IOVB2TVBoazR0ZWRfVG9BSUc5WDBRX3JwS2lPV1pncm12NmFqNFgtRG5oNkIxdmc?oc=5",
+   "published": "2026-11-30T00:26:00+00:00",
+   "id": "8b91f40a2fd0",
+   "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
    "method": "mots-clés"
@@ -6334,34 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-   "source": "kdhnews.com",
-   "theme": "Géopolitique",
-   "link": "https://kdhnews.com/news/world/pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/article_3538bced-277a-5591-bf5d-f73718fadafd.html",
-   "published": "2026-11-29T10:15:00+00:00",
-   "id": "37283315de45",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks raise security concerns",
-   "source": "moneycontrol.com",
-   "theme": "Géopolitique",
-   "link": "https://www.moneycontrol.com/world/pakistan-sends-troops-to-saudi-arabia-as-houthi-attacks-raise-security-concerns-article-14091191.html",
-   "published": "2026-11-29T10:15:00+00:00",
-   "id": "f74ad28b8133",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|5e7b1b997e2f": 1794213461.6052294,
   "news|cb1ede43fbc0": 1794215093.7005181,
   "news|03ced6b85e99": 1794215094.7214787,
   "news|fde4b5d9a25c": 1794215095.5732772,
@@ -8246,7 +8245,8 @@
   "news|248f4c4fa768": 1796024769.368774,
   "news|4018d7174dc4": 1796026581.7647893,
   "news|1e528225346a": 1796026585.4210658,
-  "news|1ef4485f0d4b": 1796026586.264276
+  "news|1ef4485f0d4b": 1796026586.264276,
+  "news|8b91f40a2fd0": 1796028610.8775783
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8734,6 +8734,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-30T08:50:10.877686+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>November Payrolls Seen Near 90,000 as Fed Weighs December Rate Hike</b>\n📰 BigGo Finance · Lun 30/11 01:26\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTFB6TmRsNEtoVnJsOS03S1BLWGxIUG14RndydktMbFpKbVZ0cmtHRzRHRXI5VTMwNy1WeUV0YmFaMTV5VFZFZk1IOVB2TVBoazR0ZWRfVG9BSUc5WDBRX3JwS2lPV1pncm12NmFqNFgtRG5oNkIxdmc?oc=5"
+  },
+  {
    "ts": "2026-11-30T08:16:26.264379+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold , silver rates today : 50 bps or 25 bps how may US Fed rate hike impact MCX gold , silver prices in India ? Explained</b>\n📰 livemint.com · Lun 30/11 07:45\n🧠 baissier or (fed) [mots-clés]\n🔗 https://www.livemint.com/market/commodities/gold-silver-rates-today-50-bps-or-25-bps-how-may-us-fed-rate-hike-impact-mcx-gold-silver-prices-in-india-explained-11796009288967.html"
@@ -9027,11 +9032,6 @@
    "ts": "2026-11-29T16:31:30.808044+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump tries and fails to break through the Ukraine war deadlock</b>\n📰 The Seattle Times · Dim 29/11 17:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDlUYlk4WUxOZjR5VzhSaVRTTXZ2VlFmdG05VWlDa2hwRUtJUXFES19CNThBejAzbUtMSkdUVjFidm5XcEw3Y2Z5eWltRkpDTDQ2NENObXpzcUh4ZEdDa0JrTlRLanhpVWZodjNIWTdfSnVhQm9OVmF4MEtSR2p6bXpUaGhPVE54dUZnRU1uQ0NLZVFaREt1VGlYVVJxQ3Q2U1A0?oc=5"
-  },
-  {
-   "ts": "2026-11-29T16:16:08.217821+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Escalates 'SI' Fight</b>\n📰 Newser · Dim 29/11 16:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BPaUNyeVZJdzR0bWMtczVieUJkREtBNlFDc0ZUYkktdHhRcVRjSmoxRXdtUVZaX1VNcTVyemVROFVXeF9uYi1Mc0lhODY3NUZKT0E3bFptdzRwa3VmY0FDejA0dy1QeDhvSmRJYndEQVRieXA0Zzk5SHhfRV82RFNGc1FGWkdxc2VGS05R?oc=5"
   }
  ],
  "daily_forecast": {
