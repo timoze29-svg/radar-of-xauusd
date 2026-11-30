@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796050882.03312,
+   "ts": 1796055352.0434985,
    "data": [
     {
      "title": "German Prelim CPI m/m",
@@ -957,17 +957,6 @@
   }
  },
  "seen_news": [
-  "c77ff188269d",
-  "5219a1e61c36",
-  "c0a9f5438258",
-  "ed2f043910cc",
-  "16d2b77ac383",
-  "47e9872a0a7e",
-  "8413ae234a81",
-  "18777ce018fd",
-  "54f361287ea7",
-  "87e748eb410d",
-  "d7b93e159e0d",
   "97c77e24377c",
   "5cdbfe5f9ffa",
   "ed3c46c634ac",
@@ -3956,7 +3945,18 @@
   "e83d1f807b6f",
   "d0138a87fd2a",
   "08b66090854b",
-  "520bfb1a077b"
+  "520bfb1a077b",
+  "c261174d77a3",
+  "bdaee9bae00a",
+  "c8a2bc5295f3",
+  "7fc1316fd504",
+  "9bbaa9493f52",
+  "e4af7ef11705",
+  "9a9d7aa322fb",
+  "db5b156336c6",
+  "ca3dce7fe379",
+  "ed6a341a3d84",
+  "df507a0e5e7b"
  ],
  "news": [
   {
@@ -4075,6 +4075,18 @@
    "published": "2026-11-30T14:44:00+00:00",
    "id": "e0105b5e5fbb",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Pakistan Sends Troops to Saudi Arabia as Houthi Attacks Escalate",
+   "source": "The Defense Post",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wSFlfTU84TWtleVdIXzRUSllBQ01DSjgwYlZKM1ZZVGxwa3ctQlpuYU84Z29TVTZNaTVlRkZ3ZjZ1azdpUVRnbVZLX1VEeHNoV0FxWVJ4VHo0dUFHdHozRGFrWXR1dVVSRGNZWW9tSHlaZkdrUUHSAXtBVV95cUxQSkFoSy1RYVRTUGszeU1ZaEhaUDduZldWOEJESW5GeUR0OUNLc3J1SUxsOXdhV1RnRGhWem42NHI4enRKUDc5Z0dEYnlLblkxb0hTMFZtSER5eWtEbkRScUhkbUtTWDhYWThzaDRiLWdXWGVZd1dDcTVXT3c?oc=5",
+   "published": "2026-11-30T14:40:47+00:00",
+   "id": "c8a2bc5295f3",
+   "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6346,23 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine war latest: Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
-   "source": "The Kyiv Independent",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEI2TXZ1eDIyU1FNZTVKTlJCa1RKSXJIOXZpNkJMYzRHbTJJWndzZzRoaDdLLXpsaGFGLWVBeHBuM0RkQzBTR2NMRGNIUHVpMlZKVEJXanUxeGlNQWg0cEtzMkFvUmhsSDVXWU9INmlRZVAxZEhXVzV6alZmVE85bXYxUXRGaU5HZ3ZhdDlMT1hwTWYxdkExT3NnY2M1TDMxeUROTXY0eXRXNTZ4RDZranppZ0JCRHJUU3Ewd0N4bC1jV3p3cDhJM1dB?oc=5",
-   "published": "2026-11-29T17:56:34+00:00",
-   "id": "69846cf932d5",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "big|SPX|2026-11-09": 1794240099.810202,
-  "pre1h|2026-11-09T12:15:00-05:00": 1794240100.9581232,
   "big|VIX|2026-11-09": 1794240981.211762,
   "pre15m|2026-11-09T12:15:00-05:00": 1794243701.0109115,
   "news|65de411ff35d": 1794244577.149409,
@@ -8257,7 +8255,8 @@
   "brk|US05Y|pwh|up|2026-11-30/2026-12-06": 1796051792.454654,
   "news|5a178d5819af": 1796052687.5833812,
   "news|9e9fd23f757e": 1796054493.504583,
-  "news|5ce3147e2879": 1796054496.7145317
+  "news|5ce3147e2879": 1796054496.7145317,
+  "news|c8a2bc5295f3": 1796055373.3819408
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8745,6 +8744,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-30T16:16:13.382014+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Pakistan Sends Troops to Saudi Arabia as Houthi Attacks Escalate</b>\n📰 The Defense Post · Lun 30/11 15:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE9wSFlfTU84TWtleVdIXzRUSllBQ01DSjgwYlZKM1ZZVGxwa3ctQlpuYU84Z29TVTZNaTVlRkZ3ZjZ1azdpUVRnbVZLX1VEeHNoV0FxWVJ4VHo0dUFHdHozRGFrWXR1dVVSRGNZWW9tSHlaZkdrUUHSAXtBVV95cUxQSkFoSy1RYVRTUGszeU1ZaEhaUDduZldWOEJESW5GeUR0OUNLc3J1SUxsOXdhV1RnRGhWem42NHI4enRKUDc5Z0dEYnlLblkxb0hTMFZtSER5eWtEbkRScUhkbUtTWDhYWThzaDRiLWdXWGVZd1dDcTVXT3c?oc=5"
+  },
+  {
    "ts": "2026-11-30T16:01:36.714641+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>BLOG: Recession risks rise as Trump restarts tariff war and AI bubble deflates</b>\n📰 ICIS · Lun 30/11 10:29\n🧠 haussier or (commerce, emploi, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLS1wQ3BEdWp4c2lGd1E0d1YtdWxjUlZTSTdNMERfQXdYX1pmYWxDNDFtWUNrTjhlRE44LUxxclJMUlA0MGdMTVFTZk5LRkhkbjItVW51SEd6QlBBZG1xT0U4Wk9LYy1ZclUyU0otV0pybXNiUm1DUzJvd1p2M3YtT3EwSkNzY0RTMnBZTjBWRm1GOEVZbVFDMGluaFpZZHJpbkxhRnhaR2M3by1VX2RVMC0tLXdBTGV6d3N5NFlsTlZHQ3dKb3JXRUxmQ3FTWW56Z1FYS3h0aGI?oc=5"
@@ -9038,11 +9042,6 @@
    "ts": "2026-11-30T05:46:15.216325+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran  two - day proposal  to open Strait of Hormuz on table , Araghchi says - Grenada Chronicle – Daily Grenada And Caribbean News</b>\n📰 grenadachronicle.com · Lun 30/11 06:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://grenadachronicle.com/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says/"
-  },
-  {
-   "ts": "2026-11-30T05:46:14.413316+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Bessent targets Iranian regime over  economic war ; vows to keep cutting Iran financial lifelines</b>\n📰 news.webindia123.com · Lun 30/11 06:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.webindia123.com/news/Articles/World/20261130/4526235.html"
   }
  ],
  "daily_forecast": {
