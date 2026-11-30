@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796070677.36179,
+   "ts": 1796075149.3845992,
    "data": [
     {
      "title": "German Prelim CPI m/m",
@@ -718,7 +718,7 @@
      "country": "USD",
      "impact": "High",
      "date": "2026-12-04T08:30:00-05:00",
-     "forecast": "92K",
+     "forecast": "94K",
      "previous": "165K",
      "actual": "",
      "gold_label": "Emploi US (NFP) — LE gros mouvement de l'or",
@@ -740,7 +740,7 @@
      "country": "USD",
      "impact": "Medium",
      "date": "2026-12-04T10:00:00-05:00",
-     "forecast": "53.1",
+     "forecast": "53.4",
      "previous": "51.0",
      "actual": "",
      "gold_label": "Anticipations d'inflation (Michigan)",
@@ -957,12 +957,6 @@
   }
  },
  "seen_news": [
-  "56bf7c5cfd68",
-  "7c70263cf545",
-  "65b30dee9453",
-  "fa4f00dbb59d",
-  "9201cdb006dc",
-  "76909a11428f",
   "b835a9309df0",
   "2b91b27089d4",
   "4c4dd0307760",
@@ -3956,7 +3950,13 @@
   "deb219054373",
   "e8406d255f8f",
   "74f104afea25",
-  "8a98e1c69f99"
+  "8a98e1c69f99",
+  "90387a615e4a",
+  "d8b2db23c0a8",
+  "118a012c01d4",
+  "c55588e6003d",
+  "ce46e6f8c298",
+  "f707e3f85c88"
  ],
  "news": [
   {
@@ -3993,6 +3993,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "US government proposes new 2025 level tariffs",
+   "source": "Escape Collective",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaG9PMlBHZVVlM3dxcVhRXzYzSlFpMENfUkM5NTVXaEU3akVOU2VxaVZsZV9ZZHhTNEtQZkkyNXVfeXEyS0RwOHNYdUpDcElWMUhBSjVwZnR0eXJLb0lIU2JSUkhjUXN1SXc2V3JWZkJYalEyV3FjdUFVRExpMVVfZQ?oc=5",
+   "published": "2026-11-30T20:50:22+00:00",
+   "id": "c55588e6003d",
+   "impact": 4,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
    "method": "mots-clés"
   },
   {
@@ -4053,6 +4065,18 @@
    "impact": -5,
    "cat": "taux",
    "raison": "baissier or (taux)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Bringing Ukraine war to Mediterranean would be ‘ mistake,’ Italian premier says",
+   "source": "Anadolu Ajansı",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQUNyZ0N6UjRwQl9VVXAtcFpEaV9UdC1XZWNNMXNkczFySXBOM0FmbkJDckZzZ1ZQdVJuZ25jell6Tl8zeldCbUJzSVJ5U3ZvTXVjY2ozVGFNWTdYaWtCUEFKc3JwT2xVODhrZGxCZVhPR2s0MDREbVY0SjNzWHE1SFFZUXpPYTlsVzhkcVAxLV9senVESWJCQ2JfVkozbVRXT1lLNWdWc1A2am9FSktWUWZrNFlkQQ?oc=5",
+   "published": "2026-11-30T19:06:04+00:00",
+   "id": "f707e3f85c88",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6333,30 +6357,6 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Houthis , Saudi - led coalition trade cross - border attacks as Yemen government forces acknowledge setbacks",
-   "source": "calcuttanews.net",
-   "theme": "Géopolitique",
-   "link": "http://www.calcuttanews.net/news/279473813/houthis-saudi-led-coalition-trade-cross-border-attacks-as-yemen-government-forces-acknowledge-setbacks",
-   "published": "2026-11-30T00:45:00+00:00",
-   "id": "7a78f4730f98",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify",
-   "source": "Radio Free Europe/Radio Liberty",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcndfbzdIeVVSSE14QnItRnpDZHJURUdWZzBpVVp5SUc1UlVYb1BWQU44VTVPak1sM0VheGhiLTlhcXEzemdNajFCWlB5TkN1Q3BXRmlCRFBxdnJFMkE1Q1RaRUJLMzdjQUxkQzdteHRDT3B1TGtnQ2FNLTBuNm5hTlJ3ejBsTmhXekRoQjB6d9IBkgFBVV95cUxNZl9SZ2FMQS01dkhrNzBnMk83N0pXTnFhWEt0Y2xxdTNBNUdqUTdqanhnSFNTaldDRUxuNmJJX1pKbmlKWl92aEdrd2VkUEJNVnlMSVJuNlNJVFZ6cG9rYWdiQ19qUTgxTThZcEplemdta2JYUjNVMWtsSXhQUms2cXVfUF9mRUQzWkdobVdYWXRPQQ?oc=5",
-   "published": "2026-11-30T00:27:17+00:00",
-   "id": "6704fe917d4c",
-   "impact": -6,
-   "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
    "method": "mots-clés"
   }
  ],
