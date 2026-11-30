@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1796059869.043624,
+   "ts": 1796082356.467406,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.73,
-     "date": "2026-11-25",
-     "chg5": -0.15,
-     "chg20": 0.09,
+     "last": 2.79,
+     "date": "2026-11-27",
+     "chg5": -0.09,
+     "chg20": 0.12,
      "hist": [
-      2.11,
       2.19,
       2.21,
       2.2,
@@ -129,18 +128,18 @@
       2.77,
       2.79,
       2.79,
-      2.73
+      2.73,
+      2.79
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
      "last": 2.15,
-     "date": "2026-11-27",
-     "chg5": -0.01,
-     "chg20": -0.23,
+     "date": "2026-11-30",
+     "chg5": 0.0,
+     "chg20": -0.2,
      "hist": [
-      2.36,
       2.35,
       2.33,
       2.34,
@@ -259,18 +258,18 @@
       2.13,
       2.12,
       2.12,
+      2.15,
       2.15
      ],
      "gold_rel": 1
     },
     "US2Y": {
      "name": "Taux US 2 ans",
-     "last": 4.61,
-     "date": "2026-11-25",
-     "chg5": -0.19,
-     "chg20": -0.09,
+     "last": 4.69,
+     "date": "2026-11-27",
+     "chg5": -0.07,
+     "chg20": 0.02,
      "hist": [
-      4.05,
       4.17,
       4.15,
       4.13,
@@ -389,14 +388,15 @@
       4.63,
       4.63,
       4.63,
-      4.61
+      4.61,
+      4.69
      ],
      "gold_rel": -1
     },
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 3.88,
-     "date": "2026-11-26",
+     "date": "2026-11-27",
      "chg5": 0.0,
      "chg20": 0.0,
      "hist": [
@@ -448,7 +448,7 @@
       3.63,
       3.63,
       3.63,
-      3.63,
+      3.88,
       3.88,
       3.88,
       3.88,
@@ -957,10 +957,6 @@
   }
  },
  "seen_news": [
-  "332ff3d56dc7",
-  "4837e0710dc5",
-  "058e0eb3eb06",
-  "8017e0a49355",
   "6e8fa031f664",
   "ed1f8af366d0",
   "2a1582ebeabf",
@@ -3956,7 +3952,11 @@
   "296cfaf6c2a3",
   "7f2070ec562c",
   "7a69483bff49",
-  "6e6674a3ae4e"
+  "6e6674a3ae4e",
+  "6b8502f4fcd0",
+  "f7e7da6281f1",
+  "97a6adfca6f0",
+  "7a1ecf88db5c"
  ],
  "news": [
   {
@@ -3969,6 +3969,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook",
+   "source": "www.equiti.com",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanlMR0Q0LVdrcEdQLXNZMENRakU1STZrZTlzOTJmV2VnSVdzd1V1YURUSnhNUkhKMXF5ZlFLejVfa194NEQ3M3FHai11V2JzYnpfQXg3UE5iWnJMT3ltLTZJSlJaVllsSWZ1VzViYU4tbklOVGNFZ3F5UXV3blZYSEw3eEl2aXdRbGZZMy1sVkUxM3dybTFpZEIwSkZBZVBfa0E?oc=5",
+   "published": "2026-11-30T22:08:36+00:00",
+   "id": "7a1ecf88db5c",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6228,6 +6240,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "The countries fighting back against Trump's tariff tirade",
+   "source": "DW.com",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTzBfZjVLY0RlUEllUTVEcUYyVXo2bktodGN5Y1BkX2c0blBxck44M3Y1c0g0YXJMd1JZUkM0SXYzNTR4MDY3a1VaRE9jQ2ZiM2Fsc2FlOHF5Q0xzblJDSUVHNG0yOE1QcFFMZ0V6UGphMmxRNHBYcmRZZVkxWjdqSkc0V0RCbV9kT0tyVm9YRzBRQ1YtRWdTZA?oc=5",
+   "published": "2026-11-30T02:59:48+00:00",
+   "id": "97a6adfca6f0",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
    "title": "SpaceX denies report that Iran used Starlink in attacks against U.S.",
    "source": "CBS News",
    "theme": "Iran / Israël",
@@ -6334,39 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "From factory floors to toy aisles, Ballard Partners finds opportunities for tariff relief",
-   "source": "Florida Politics",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa2dnYWdaNmtnaW9Mb2RmcktGZ1FVQWNMVzRGSk5kSTd0SldrTFlETk5wQ29aYzN5ZVZ3VDJHNjhkVERRbFlqVmZLSUdWbTRWbk5fcDFFdlQtcnJPNV81UnhYcDVFelVJVUVySXo3TkNqY2M3dWhoYS1ncjJxeERQQnd6aVRLVFJSMm9qU0Jra3kyMDNnRXYzU0N2cE9kbFNvckNFVGs2bXJLd012TVFqVURqN3Q5NkVVcjZKa2xnVkh2Q1h3eExEYXlVamhldw?oc=5",
-   "published": "2026-11-30T01:02:40+00:00",
-   "id": "e28e0448a1f0",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Ukrainian children: As many as 38,000 children taken from Ukraine to Russia during war, report finds",
-   "source": "CNN",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV2RKZVFDd1EzRjNRS3lSMnBYWVp0eFBsbjNnNExucmlYdkxCWnB6R0RpTVlaUl9qb3dhU1JkRU14ejRzRjRXczlHdHR3NVlwdDBuWFZUUEh1YVB2RzcwNFR5eENvTWxKLXpUSXc2S3BOQV96aVBtclFsNHBlT2VUUw?oc=5",
-   "published": "2026-11-30T01:01:00+00:00",
-   "id": "4f560cc81bbd",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|f4ff97434256": 1794264376.9272559,
-  "news|af6b1644bbd4": 1794264377.7615893,
-  "news|1c54c6cc2c50": 1794265300.2908561,
-  "news|992ad4db825f": 1794266164.4424186,
-  "news|615fc033c8d4": 1794266165.4362411,
-  "news|dd04e4f9a742": 1794267205.6386492,
   "news|b9762e45eab1": 1794268896.9103663,
   "news|c4ef7ede2b38": 1794269771.528343,
   "news|4ea7cb64176d": 1794270979.853687,
@@ -8251,7 +8245,8 @@
   "news|e8406d255f8f": 1796074293.2140806,
   "news|8a98e1c69f99": 1796074294.1780553,
   "news|74f104afea25": 1796074295.1921139,
-  "news|230396889f3e": 1796078765.407609
+  "news|230396889f3e": 1796078765.407609,
+  "news|7a1ecf88db5c": 1796082374.9360309
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8739,6 +8734,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-30T23:46:14.936104+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook</b>\n📰 www.equiti.com · Lun 30/11 23:08\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxQanlMR0Q0LVdrcEdQLXNZMENRakU1STZrZTlzOTJmV2VnSVdzd1V1YURUSnhNUkhKMXF5ZlFLejVfa194NEQ3M3FHai11V2JzYnpfQXg3UE5iWnJMT3ltLTZJSlJaVllsSWZ1VzViYU4tbklOVGNFZ3F5UXV3blZYSEw3eEl2aXdRbGZZMy1sVkUxM3dybTFpZEIwSkZBZVBfa0E?oc=5"
+  },
+  {
    "ts": "2026-11-30T22:46:05.407691+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Iran threatens US ‘economic lifelines’ in region if attacked</b>\n📰 Iran International · Lun 30/11 22:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E?oc=5"
@@ -9032,11 +9032,6 @@
    "ts": "2026-11-30T11:17:46.465684+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump: Israel shouldn't attack Iran before forming govt</b>\n📰 Breakingthenews.net · Lun 30/11 11:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHRub1BvOTBLV3R0RjZJZ3d0c3d3NFBZVTZ3aU1zOWNfQ0gtUWNyLXZpUWFBaHIwOXlWOFBpVl8ybFBob2xDei1USmZZa2lFZ1RCZXpjamx0QV9GS0ZGSjdjbm1qVlBSbHpXdlZNZE9wVHB4YlJ3UXlvMElLVUxTeWJ1ZHUtU05PeXF3dlExcm5NOEdjVFgxRVpPQjN2OWNJTVE?oc=5"
-  },
-  {
-   "ts": "2026-11-30T11:17:45.601824+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Donald Trump opposes renewed strikes on Iran before Israel forms stable government</b>\n📰 The Jerusalem Post · Lun 30/11 12:03\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiakFVX3lxTE1QRXZPek5YYUNFSHZyY1RNbnhIREhYMjJEUmdUa0gtZXR3aFRKN0V0MGZLZG9wODdpQ1lzNnhkb3ZEYlQ3RTBsdU52clplNEZuNzREekUxWUFja19FSE1fUzlMTkNFbjgtWXc?oc=5"
   }
  ],
  "daily_forecast": {
