@@ -957,12 +957,6 @@
   }
  },
  "seen_news": [
-  "180eb34dfb65",
-  "14a29388d86d",
-  "a719a7629d1e",
-  "3fc5fbef0f05",
-  "837884a5c1a9",
-  "cedea3a033f7",
   "040ee96fb4d7",
   "c9bca07de6dd",
   "5a2ac6dc97da",
@@ -3956,7 +3950,13 @@
   "ecd650fcd48b",
   "d1a4eb52b198",
   "e39025893978",
-  "19510a1b6a9c"
+  "19510a1b6a9c",
+  "230396889f3e",
+  "971069cc623f",
+  "d6f7d3151b4b",
+  "dd7da4b67852",
+  "223bad2aeff2",
+  "f44eeebeb2f0"
  ],
  "news": [
   {
@@ -3969,6 +3969,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+   "source": "France 24",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2c5V2k4RDdsRWVaREt6dEp1Z2NJQ0R6eFRSVnRlV0VhSHFQcnlYX2dha2dXYXBxXzJnb2NRVDdxOXdJaHlUN3UzREVVVzVIZ0tzc1hUSUVBd2ttQmk2aWczWTlpaXlnYWhuUHhQM3p1Ml9odVZ2WHU0UUR4ZGg4cDhsYnFuOTFtVjVBalN6Vl9Id2JZdDItZi1RQUVOb3pFR0FjZDY0WTFtWkQ3WHh6OTM4dE5DYW5jdkE?oc=5",
+   "published": "2026-11-30T21:39:44+00:00",
+   "id": "f44eeebeb2f0",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -4003,6 +4015,18 @@
    "published": "2026-11-30T21:15:58+00:00",
    "id": "8a98e1c69f99",
    "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Live - Iran threatens US ‘economic lifelines’ in region if attacked",
+   "source": "Iran International",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E?oc=5",
+   "published": "2026-11-30T21:06:41+00:00",
+   "id": "230396889f3e",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6334,39 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Iran War Day 275 : Starlink Denies Iranian Use for Strikes",
-   "source": "theamericanconservative.com",
-   "theme": "Géopolitique",
-   "link": "https://www.theamericanconservative.com/iran-war-day-275-starlink-denies-iranian-use-for-strikes/",
-   "published": "2026-11-30T00:45:00+00:00",
-   "id": "c290c1c8d753",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Ghalibaf claims Iran ready for another war , was victorious over Israel , US",
-   "source": "jpost.com",
-   "theme": "Géopolitique",
-   "link": "http://www.jpost.com/middle-east/iran-news/article-916530",
-   "published": "2026-11-30T00:45:00+00:00",
-   "id": "af18d8546390",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|5233c1b51e2c": 1794259972.1938882,
-  "news|1e4f03371bd0": 1794260766.5591972,
-  "news|3196ee8eac88": 1794260767.5665698,
-  "news|e18c4d595818": 1794262569.2207425,
-  "news|68fe7959744f": 1794262570.1474333,
-  "news|978eda843fee": 1794263493.0959256,
   "news|f4ff97434256": 1794264376.9272559,
   "news|af6b1644bbd4": 1794264377.7615893,
   "news|1c54c6cc2c50": 1794265300.2908561,
@@ -8256,7 +8250,8 @@
   "news|211a77060319": 1796072914.5025294,
   "news|e8406d255f8f": 1796074293.2140806,
   "news|8a98e1c69f99": 1796074294.1780553,
-  "news|74f104afea25": 1796074295.1921139
+  "news|74f104afea25": 1796074295.1921139,
+  "news|230396889f3e": 1796078765.407609
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8744,6 +8739,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-30T22:46:05.407691+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Iran threatens US ‘economic lifelines’ in region if attacked</b>\n📰 Iran International · Lun 30/11 22:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E?oc=5"
+  },
+  {
    "ts": "2026-11-30T21:31:35.192257+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says \"it's possible\" that Iran used Starlink during the war</b>\n📰 CBS News · Lun 30/11 17:17\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFRvNkRCUmRTUVI1ZmpJSWRBSF94UldHVjNxZTJqS18wM3Bwa1VSeDNYcEpBVFFGS19lM3M3b3hTUEYweE5qcDZYZWJ0YmZGdVFENjF5X0FfdGU4ZHpib3V5aEx5Z0gxLWFIeGsxX2NFOXkzaDFCd205WHM5RUhZYWhobHNtcTBWNE5lR20zUVVHZUlfRlFJaA?oc=5"
@@ -9037,11 +9037,6 @@
    "ts": "2026-11-30T11:17:45.601824+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Donald Trump opposes renewed strikes on Iran before Israel forms stable government</b>\n📰 The Jerusalem Post · Lun 30/11 12:03\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiakFVX3lxTE1QRXZPek5YYUNFSHZyY1RNbnhIREhYMjJEUmdUa0gtZXR3aFRKN0V0MGZLZG9wODdpQ1lzNnhkb3ZEYlQ3RTBsdU52clplNEZuNzREekUxWUFja19FSE1fUzlMTkNFbjgtWXc?oc=5"
-  },
-  {
-   "ts": "2026-11-30T11:17:44.739213+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says he doesn’t back an Israeli strike on Iran until a new government is in place</b>\n📰 The Times of Israel · Lun 30/11 12:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxOM1EyaWZUcFd3dTlWVTlxa0tvVjF4MmZUVHhBZ0xyVWVhLW05c3U5RjNkcDNGTmljWm5ZbEh2U2V3dE9rZUptQmZMR0lFVHRMNjVGUTlDU1RNbHRMcENpTUZyWExkelczRDhiaXR6TXJQX1dYRTV2WTB5Z1pua2N0U3lZUGdMUGV3bXU0bFNEOUdwb2p3bllrdnRBQklBZ1VZXzFuN3RtSml3Vmdxb3dEU3RqTlhkc0JPaDhYQkNlWUw5QWtORDlxeC1CYXQ?oc=5"
   }
  ],
  "daily_forecast": {
