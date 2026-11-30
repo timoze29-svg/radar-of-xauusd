@@ -957,10 +957,6 @@
   }
  },
  "seen_news": [
-  "a3b1d928bfcf",
-  "ff9d1103f3f8",
-  "e693413092d2",
-  "c520c598ad4d",
   "9d69f76853bb",
   "ccea4e98a193",
   "f686248e5c01",
@@ -3956,9 +3952,25 @@
   "1f29c510c0bb",
   "9d7f6cb608ef",
   "a2229e1981a1",
-  "bbe1203e3827"
+  "bbe1203e3827",
+  "f416876a9df2",
+  "4a238bcbd7f4",
+  "693c34587b8c",
+  "eb1607f66d9a"
  ],
  "news": [
+  {
+   "title": "TV tonight: how Trump’s Iran attack affected British armed forces",
+   "source": "The Guardian",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdV9nYkJCaFVfRi01eWlVejZEeGJtdThXWnJ6SGhLUGI2MnJUcHcxRTltMHBDOEl3YmZvTTN2a2RyVDl6YlMwYW9MRDhpYmplWWZVSjQtUmlhZ3IxemR3bDdzTGlWSGFYZncza21ybFNlWjVqVUNTWGVlczZqc2ZYS25UY0I3U08xUFRNLUJEZVpKT2xuX0Y4aTJ0U3FpMG5yV0IzZjFjSExpcDFiYjVyTm42cG9HTHc?oc=5",
+   "published": "2026-11-30T06:20:00+00:00",
+   "id": "4a238bcbd7f4",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Should we just buy it ?: Design power couple  Marshmallow House  heads to auction , All things property , under OneRoof",
    "source": "oneroof.co.nz",
@@ -6346,25 +6358,9 @@
    "cat": "géopolitique",
    "raison": "Ouverture à un cessez-le-feu, réduisant significativement la prime de risque géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "Iran reportedly used Starlink in attacks on US forces",
-   "source": "news.az",
-   "theme": "Géopolitique",
-   "link": "https://news.az/news/iran-reportedly-used-starlink-in-attacks-on-us-forces",
-   "published": "2026-11-29T08:30:00+00:00",
-   "id": "2a8803a038e4",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Accusation directe contre l'Iran, haussant le risque de représailles militaires américaines.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|56d3f43a92bb": 1794205154.3147311,
-  "news|489184c23a23": 1794205155.4772284,
-  "news|f71343990d3b": 1794205883.539429,
-  "news|c79b33eb2a0b": 1794205884.5095065,
   "news|e35157e386c2": 1794206943.1315565,
   "news|70c64727bcd3": 1794207713.8862054,
   "news|a4462591fdce": 1794207714.9014807,
@@ -8248,7 +8244,8 @@
   "rep|daily|2026-11-30": 1796018501.0179622,
   "news|482852308c85": 1796019375.7908163,
   "news|b78f851f532e": 1796019379.3774307,
-  "news|88f07d0bac75": 1796019380.2563665
+  "news|88f07d0bac75": 1796019380.2563665,
+  "news|4a238bcbd7f4": 1796020290.4195907
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8736,6 +8733,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-30T06:31:30.419717+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>TV tonight: how Trump’s Iran attack affected British armed forces</b>\n📰 The Guardian · Lun 30/11 07:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxNdV9nYkJCaFVfRi01eWlVejZEeGJtdThXWnJ6SGhLUGI2MnJUcHcxRTltMHBDOEl3YmZvTTN2a2RyVDl6YlMwYW9MRDhpYmplWWZVSjQtUmlhZ3IxemR3bDdzTGlWSGFYZncza21ybFNlWjVqVUNTWGVlczZqc2ZYS25UY0I3U08xUFRNLUJEZVpKT2xuX0Y4aTJ0U3FpMG5yV0IzZjFjSExpcDFiYjVyTm42cG9HTHc?oc=5"
+  },
+  {
    "ts": "2026-11-30T06:16:20.256500+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran’s top security official threatens ‘greatest economic crisis’ if Trump restarts war</b>\n📰 Mezha.net · Lun 30/11 06:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxOWV9SdklYazVJbllCYWw4dEVlMTJSUW8tT3k5V3cxRllhNjJOTld6Z2JMaDFSQm9zQWxQLUtFczVsX1BiUUU2ZlY1UmlCX2R1ejlsbVJqMHdiSk5CNklGMWdGNmlHVjZiVHdEZHlmLUszQU1yOXZRWmk0aE9FZF9WUVRXdmc?oc=5"
@@ -9029,11 +9031,6 @@
    "ts": "2026-11-29T15:01:53.037039+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran War, Housing Affordability, Congressional Stock Trading and Trump's OPEC Push: This Week in Politics</b>\n📰 TradingView · Dim 29/11 11:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQTc4YmtjSG1ZUC1BUkpUSk9HZUhNVkZ4UjJTTlFsREdPV3Z2TGdmVkxRek5CUnpaZXJnRkVOT3hJSlZ0bjNpWWxsbG1JdDFRRXhsMlA1cnFZcXJBRFRyS3E3MGpUMnVkVm85VUt4a1Y5NFJmaHV3WkdYbVg2dU0xVzUzVzhFVHJQVkdHQkE3WjlWR2taRGtYM05ZYm9jVWdqMEZURHdVNkVpcGNUSEd1Z1pSMWVuNDAzdl9lNG1fRTdreVk5VWRhTjdlbEhkQ2tfQ01RUU1RWVZWUDJnS2d2cWRveFZXWnVBUmVHbnoxM3ZjY1E?oc=5"
-  },
-  {
-   "ts": "2026-11-29T15:01:52.049170+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Recession risks rise as Trump restarts tariff war and AI bubble deflates - Chemicals and the Economy</b>\n📰 ICIS · Dim 29/11 11:57\n🧠 haussier or (commerce, emploi, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPcXFtaDd6QkRZT0tKS3poRGRPMHVkTkozYlduZmFqeHJkTkVlbWhBRUFaV0FBaG1KVVdnQkdlQmUzTGI3Z2hHOUxXRnM0MmFuVUc3VW52aS02T21SRHRVeVFDcjlFVV9tNE9BWFl3TWdRaHdWNWlxTFk2NXdtZDg2SHhDcEhuX0xoeTNpa3lXUnBzLUxfTFNZaFJraVV3M3V2azJfOVhSV1pzaGc1TThLZU5HS3NVNmp3XzhDZmd5MzRDNjM5bjkw?oc=5"
   }
  ],
  "daily_forecast": {
