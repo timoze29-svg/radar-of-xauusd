@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "047fa1d322cc",
-  "f9669c026485",
-  "17f9385553f6",
-  "165d7143dbd4",
-  "7ce1f765b18f",
   "514e6b45129e",
   "6f61c5ec61d0",
   "9a3424ddd7da",
@@ -3956,7 +3951,12 @@
   "7fa16aa71ec4",
   "1d7e96186816",
   "457c5a78209c",
-  "f68e34022857"
+  "f68e34022857",
+  "bc5fdd2ddcb9",
+  "25441d5922c1",
+  "6306e0f3cad4",
+  "601553cb62e7",
+  "d44acc769170"
  ],
  "news": [
   {
@@ -4065,6 +4065,18 @@
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "US forces strike Iranian drone attempting to drop sea mines in Strait of Hormuz",
+   "source": "The Times of Israel",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVhXQ0QwY1VsVzlodm1PTEtXQWljbjg0ZlNlQUo5V21zanpFQ0YzcGhSX00wTWdnWGJPREdVOVNuTkNPdmZvTWpZdWhoeFRtRy0zaGNWMTdxdk5SMUk1M0x0azhrdVAyWDBZWV9nQlNXM0JWSjRES1JiY3cxVjlwMXdvYzZYVDkzOFBqMWozYzlEZ2NHZjVrRjBZMDRieHc0SWY2MEZteFAyNjM2MUVLaG5xZEoyaGdKNkYzSndTclp0MTQ?oc=5",
+   "published": "2026-11-30T03:01:07+00:00",
+   "id": "601553cb62e7",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -4341,6 +4353,18 @@
    "impact": 4,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Ukraine's farmers struggle to sell harvest amid war, drought",
+   "source": "DW.com",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORHhTb1g1R2RIRzUybW9xc0dNb1RrSXdIaG5IV0Z2MlFfVFJVejdNX0dzR01ZbldSekw2eXdzaWNWcERvbF9DTjgwUGNWYjVKY0poQWlEeXduSUNkVGMydVNZQzdpZXpQUFVDLTdOY25jLVFVTFdtalBPMVQ4U0UxbHR0N1BFYV93V2p5a25Wc1MwRk9wVlHSAZYBQVVfeXFMUFRKWkxxcW5ua0xhTTBOLWt4S3dqdTZUUTIzbGJFT1RoLTUycDAwVG5uZ21SdFdVNlhkbC02azZOZ20wbkdvczE4UlpITDcwbGJ0dUllaVhXdDJISk9sb3JRTTZSTlduYkw3QUdYMHRvWTJnSjlTYVNuM0VaaHlhXzJyLUF1RWFKMTRHdG1jSXlERVZRMnZn?oc=5",
+   "published": "2026-11-29T22:41:02+00:00",
+   "id": "d44acc769170",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6334,30 +6358,6 @@
    "cat": "géopolitique",
    "raison": "Crainte d'une frappe surprise iranienne sur Israël, forte prime d'incertitude.",
    "method": "IA"
-  },
-  {
-   "title": "Russia gains an edge ? How Elon Musk Starlink is complicating Ukraine drone war",
-   "source": "timesofindia.indiatimes.com",
-   "theme": "Géopolitique",
-   "link": "https://timesofindia.indiatimes.com/world/europe/russia-gains-an-edge-how-elon-musks-starlinks-is-complicating-ukraines-drone-war/articleshow/136259607.cms",
-   "published": "2026-11-29T05:15:00+00:00",
-   "id": "59b7a01cad41",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Évolution tactique du conflit en Ukraine, effet très limité sur les cours.",
-   "method": "IA"
-  },
-  {
-   "title": "The Italian technicians killed in Kuwait by drones : who is behind the attack , the role of Iran and Ukraine , the safety issue for civilian workers",
-   "source": "thevermilion.com",
-   "theme": "Géopolitique",
-   "link": "https://www.thevermilion.com/the-italian-technicians-killed-in-kuwait-by-drones-who-is-behind-the-attack-the-role-of-iran-and-ukraine-the-safety-issue-for-civilian-workers/article_23361/",
-   "published": "2026-11-29T05:15:00+00:00",
-   "id": "41843ca255d7",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Frappe de drones meurtrière au Koweït impliquant potentiellement l'Iran, climat anxiogène.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8240,7 +8240,8 @@
   "news|6ad280c05168": 1796012175.266399,
   "news|5049d47736b3": 1796012179.908219,
   "news|6abfe81ddd4f": 1796012180.8547614,
-  "news|f68e34022857": 1796012181.8018627
+  "news|f68e34022857": 1796012181.8018627,
+  "news|601553cb62e7": 1796013089.4341002
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8728,6 +8729,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-11-30T04:31:29.434192+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>US forces strike Iranian drone attempting to drop sea mines in Strait of Hormuz</b>\n📰 The Times of Israel · Lun 30/11 04:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVhXQ0QwY1VsVzlodm1PTEtXQWljbjg0ZlNlQUo5V21zanpFQ0YzcGhSX00wTWdnWGJPREdVOVNuTkNPdmZvTWpZdWhoeFRtRy0zaGNWMTdxdk5SMUk1M0x0azhrdVAyWDBZWV9nQlNXM0JWSjRES1JiY3cxVjlwMXdvYzZYVDkzOFBqMWozYzlEZ2NHZjVrRjBZMDRieHc0SWY2MEZteFAyNjM2MUVLaG5xZEoyaGdKNkYzSndTclp0MTQ?oc=5"
+  },
+  {
    "ts": "2026-11-30T04:16:21.802012+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Two oil tankers catch fire after hitting naval mines in Strait of Hormuz : Iran IRGC</b>\n📰 orissapost.com · Lun 30/11 04:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.orissapost.com/two-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz-iran-irgc/"
@@ -9021,11 +9027,6 @@
    "ts": "2026-11-29T11:34:48.832131+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>LIVE : Iran says US drone struck boat ; fighting rages in Yemen | US - Israel war on Iran News</b>\n📰 aljazeera.com · Dim 29/11 11:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?update=5195677"
-  },
-  {
-   "ts": "2026-11-29T11:34:47.990102+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Saudi coalition strikes Yemen Ras Isa port , Houthis threaten retaliation</b>\n📰 jpost.com · Dim 29/11 11:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.jpost.com/middle-east/article-916452"
   }
  ],
  "daily_forecast": {
