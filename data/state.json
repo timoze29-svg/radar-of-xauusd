@@ -957,10 +957,6 @@
   }
  },
  "seen_news": [
-  "4c1334557337",
-  "a794f84f3b52",
-  "1c623a3dbc6a",
-  "2ec67e0c2659",
   "3eb8f001056e",
   "08ea88855250",
   "e798c0de8057",
@@ -3956,9 +3952,25 @@
   "80c5d7c1d587",
   "1dd5f4cb32bd",
   "a7d96d53544d",
-  "1fb0b84563cf"
+  "1fb0b84563cf",
+  "755d5376f882",
+  "f4a5282f3921",
+  "d89c229932f8",
+  "97cf282cff0a"
  ],
  "news": [
+  {
+   "title": "Trump: Israel shouldn't attack Iran before new govt formed",
+   "source": "chinadailyhk",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51M3FKUVZkY0NTbVB2UDVvRGJKaXBrbzV3OFpmbGtJbE52Vi1ZZ2xfQVNyeEc5bVp6SVJaTGlBR0NZOENvdDBYdlVadENCbC11TmZ6RjFab3Q?oc=5",
+   "published": "2026-12-01T03:40:57+00:00",
+   "id": "f4a5282f3921",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "CONTE: Republicans Must Reclaim Congress’s Tariff Authority",
    "source": "NH Journal",
@@ -6346,22 +6358,9 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "SpaceX says report Iran used Starlink to attack US forces is  patently false",
-   "source": "lufkindailynews.com",
-   "theme": "Géopolitique",
-   "link": "https://lufkindailynews.com/news_reuters/top_news/spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false/article_0d428601-3348-5f03-ae41-1b440794fa50.html",
-   "published": "2026-11-30T03:30:00+00:00",
-   "id": "6ad280c05168",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|50871be290b8": 1794281484.2533798,
   "news|2be2e0d647aa": 1794282396.0108674,
   "news|aeb2eaa104db": 1794283300.1379092,
   "news|0f57e9e5ec4f": 1794283300.9469972,
@@ -8236,7 +8235,8 @@
   "news|230396889f3e": 1796078765.407609,
   "news|7a1ecf88db5c": 1796082374.9360309,
   "news|b1aa6e3ed8b9": 1796094969.666189,
-  "news|7deb9e3b48f1": 1796094973.3587134
+  "news|7deb9e3b48f1": 1796094973.3587134,
+  "news|f4a5282f3921": 1796096769.2556748
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8724,6 +8724,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-01T03:46:09.255740+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump: Israel shouldn't attack Iran before new govt formed</b>\n📰 chinadailyhk · Mar 01/12 04:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE51M3FKUVZkY0NTbVB2UDVvRGJKaXBrbzV3OFpmbGtJbE52Vi1ZZ2xfQVNyeEc5bVp6SVJaTGlBR0NZOENvdDBYdlVadENCbC11TmZ6RjFab3Q?oc=5"
+  },
+  {
    "ts": "2026-12-01T03:16:13.358832+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>THE WORLD BRACES as Trump’s Canada Tariff Stand-Off Escalates: McGeever</b>\n📰 EnergyNow.com · Lun 30/11 23:51\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWpzaEpnek5fcFpta0gwTlVaUVVqVW9NQmdKMHhIYXp4dkc3NUt6NEw0bUxaUXhQSjBvWFhiMVR5QTRzWEREYzc5ek4xR2FMZEYzeUpDTlkxQkZJVVVlTTlDa0J3bWtxYktqZ2xjT05ZNEU4dU9mUmFHWFdEakZqcHV6R1dBUDhZdFluSUFVTEd6MGRpTkxjQnU0a3AzUFpXU0E?oc=5"
@@ -9017,11 +9022,6 @@
    "ts": "2026-11-30T11:17:49.236242+00:00",
    "kind": "news_burst",
    "text": "🔥 <b>NEWS EN RAFALE : ISRAËL</b>\n6 articles en 45 min (normale ≈ 0.5) → un sujet s'emballe\n\n🥇 Impact moyen : +4.0/10 → 🟢 plutôt HAUSSIER pour l'or\n\n• (+8) Trump to Axios: Israel shouldn't attack Iran before new government is formed — <i>Axios</i>\n• (+8) Trump: Israel shouldn't attack Iran before forming govt — <i>Breakingthenews.net</i>\n• (+8) Donald Trump opposes renewed strikes on Iran before Israel forms stable government — <i>The Jerusalem Post</i>\n• (+8) Trump says he doesn’t back an Israeli strike on Iran until a new government is in place — <i>The Times of Israel</i>\n\n👀 Surveille le DXY et l'or : les gros mouvements suivent souvent ce genre de rafale."
-  },
-  {
-   "ts": "2026-11-30T11:17:48.364712+00:00",
-   "kind": "news_burst",
-   "text": "🔥 <b>NEWS EN RAFALE : IRAN</b>\n7 articles en 45 min (normale ≈ 2.1) → un sujet s'emballe\n\n🥇 Impact moyen : +4.3/10 → 🟢 plutôt HAUSSIER pour l'or\n\n• (+8) Trump to Axios: Israel shouldn't attack Iran before new government is formed — <i>Axios</i>\n• (+8) Trump: Israel shouldn't attack Iran before forming govt — <i>Breakingthenews.net</i>\n• (+8) Donald Trump opposes renewed strikes on Iran before Israel forms stable government — <i>The Jerusalem Post</i>\n• (+8) Trump says he doesn’t back an Israeli strike on Iran until a new government is in place — <i>The Times of Israel</i>\n\n👀 Surveille le DXY et l'or : les gros mouvements suivent souvent ce genre de rafale."
   }
  ],
  "daily_forecast": {
