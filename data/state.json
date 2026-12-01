@@ -957,7 +957,6 @@
   }
  },
  "seen_news": [
-  "3e7728d86d05",
   "cfe01b89bec4",
   "93d71bd182ad",
   "1d40e73ca798",
@@ -3956,7 +3955,8 @@
   "ae7d853923d3",
   "3338e528f7ce",
   "4ccbda7fcc59",
-  "d499a2894040"
+  "d499a2894040",
+  "9814f69b6787"
  ],
  "news": [
   {
@@ -4629,6 +4629,18 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Europe-Russia Call Expected Ahead of Next Round of Abu Dhabi Peace Talks",
+   "source": "UNITED24 Media",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXEwVkk3Rm1XZ0JQNlFUVzhYalBpdm9zbVlyVUxmdU41d0pjLW1yZENIZVZuNHloMnV3RmlWTzFrME1vdm9rRFBLVS11cTJwemY5cEFvVGhqeWY3YTE5eU5vcmM1bEhubms4NXlxbE9iZG1wMFAya25VMzJlZ0ZqTDlJcmlKcml3MlZfZkdXcFkwMzVUMGluUzI4UTZkM1NJdTM0WkEyQ29ZSmJvUW5z?oc=5",
+   "published": "2026-11-30T19:49:12+00:00",
+   "id": "9814f69b6787",
+   "impact": -5,
+   "cat": "géopolitique",
+   "raison": "baissier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6343,18 +6355,6 @@
    "published": "2026-11-30T05:45:00+00:00",
    "id": "38539b55ca9d",
    "impact": 5,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Incoming Democratic veterans urge end to Iran war",
-   "source": "article.wn.com",
-   "theme": "Géopolitique",
-   "link": "https://article.wn.com/view/2026/11/30/Incoming_Democratic_veterans_urge_end_to_Iran_war/",
-   "published": "2026-11-30T05:45:00+00:00",
-   "id": "482852308c85",
-   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -8237,7 +8237,7 @@
   "news|97992dfbef75": 1796107574.585464,
   "news|5bfa9c1cfa10": 1796109384.5650117
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-10-21": {
@@ -8723,6 +8723,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-01T07:46:09.673660+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-15), Sentiment news 24h (+13), Fed (2 ans vs taux Fed) (-9)"
+  },
+  {
    "ts": "2026-12-01T07:16:24.565100+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil futures: Crude higher as Iran, Houthi attacks continue</b>\n📰 Quantum Commodity Intelligence · Mar 01/12 08:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxNS0JlQXY1czFnZzRMV2dON0NBZTByRXhib3U4YlpIRFBQSnRuTkF4d1lTRjY1el9XemwwMXlvVVdnQ0FXaXN5X3lBMnVGSnJjcnJJSXVCN3ZBclFzeTFvdmpwOTlTdkF3MFNpWVFvTVJmTjRxUHAwZlJTVlk5NVFjZC1QNFgxRDdvS0tnM2NVNUNYcW1JWEcyNnB6bjlzNjBD?oc=5"
@@ -9016,11 +9021,6 @@
    "ts": "2026-11-30T12:31:37.611313+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu sought Eisenkot's backing for immediate Iran strike, but was rebuffed</b>\n📰 Ynetnews · Lun 30/11 11:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTE04cWJZUnRjSm05ajNmNm02NzFfM0VtT3R2dG1vSDYwajVfVW95V0UwMHJqdkZzODhkd2h1bEp2U0UydVl5WUFtMlpxUUE0SUJVLVJIMFJB?oc=5"
-  },
-  {
-   "ts": "2026-11-30T12:16:11.675164+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Backing Trump, Eisenkot's party says Iran strike shouldn't happen before government in place</b>\n📰 The Times of Israel · Lun 30/11 12:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd0tIYVpSd0JWQzA2dktSb2o3NWd6Z1dpcWVIcEdVZjhIY28xRkEwWjluOGVwNkdwLVVFelVoZVJGTXA1T0VSd1FWaGhNekRsMzJ4Y0ZGMF9GTlVNOU9pVjlUYUw5dndUOElWZW15UElzdFVlM0lsckNyMzl1YWxZY0JoUy1aU3lvYnVQOFhIZWE5b2RYWnRzVnlPTzRDb2ttSk1ydW9icmxsVWhiSTFQZVdRWE9FcjZ6ejZKbEFkSDIzRFRSVFRqZ2RCaS1yRXlz?oc=5"
   }
  ],
  "daily_forecast": {
