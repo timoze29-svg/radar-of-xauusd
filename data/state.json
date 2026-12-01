@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "ae129ceeb6cd",
-  "d842f4d8d260",
-  "f7c82d2f627a",
-  "b86040c601d4",
-  "1a9115b02682",
   "234905d56097",
   "774f3c6741ef",
   "b6770cbb48d8",
@@ -3956,7 +3951,12 @@
   "a6369da21784",
   "c7e18e16efc6",
   "2e72ae555ee2",
-  "1563e4d364d0"
+  "1563e4d364d0",
+  "691b84333284",
+  "94c4fd58e76f",
+  "e14325516c59",
+  "a80a06f920d1",
+  "3572a72b878d"
  ],
  "news": [
   {
@@ -4015,6 +4015,18 @@
    "published": "2026-12-01T21:30:00+00:00",
    "id": "1563e4d364d0",
    "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump Heads to China Seeking Diplomatic Gains amid Iran War Pressures",
+   "source": "Politics Today",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUVIWGR0WGM2YWtDNUJaWmpfUEVsaUpoSWhRam4tVno2cF9WZjZoQVNqQ0FYZW1ZREpVZFc0WHlIM0wydm8tREI5QXhNR01DdjZRc0RwMjFqY0xHU2tKZEhXQXl4dHpFTFdRMVp4WDJqc1c5YTRiNnRIOU0wbURHUmlIYkVrWmhnc2pFX0dQNnBuYTFmMlVTek4zQWpmQXh3SkE?oc=5",
+   "published": "2026-12-01T21:29:31+00:00",
+   "id": "94c4fd58e76f",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -4150,6 +4162,18 @@
    "cat": "taux",
    "raison": "Taux 10 ans à 5% et paris de resserrement Fed très baissiers pour l'or.",
    "method": "IA"
+  },
+  {
+   "title": "US job openings near 2-1/2-year high in October; layoffs drop further",
+   "source": "Reuters",
+   "theme": "Emploi US",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQnczQUh1ZUlJdkdkUXZjeEJBWEtzMFd6VGc2aDlCN3N3dHc1OVA3akoxNVNSOVVmVnNqMWFwZHJWaDg3MjRSejJxcXJQTGlMZEprb09vcWJlTERBVGxteUl1bFYwSi1PY1RqTF9RUUJwVEZZNG9IcWphV3ItMXluWThMZGJvNlhRSG03d1hSRlpoTDJwMmlOVnA4STRwRWo0V01j?oc=5",
+   "published": "2026-12-01T18:14:14+00:00",
+   "id": "e14325516c59",
+   "impact": 5,
+   "cat": "emploi",
+   "raison": "haussier or (emploi)",
+   "method": "mots-clés"
   },
   {
    "title": "Russian attacks kill six in Ukraine’s Kyiv region, one in Zaporizhia",
@@ -6334,30 +6358,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Opinion | Putin’s missiles hit Poland. Go shoot them down.",
-   "source": "The Washington Post",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa3EzMzJVZUR0WTNBaTBvMEpqcktBZmtpTzZRZWlBVDllSmFYR21pTy1yUS1RUzdsOHlUR1JvSDc1ay1iZ0EtU1dYY19QZThrcTVUQk56SXROemV6UmxmZXNjcDlGRkxJWFZWNGhzb0YxRjR6amUyWm1tUF94enZidVVMOVlZVVlzTDZqc2tOaU52VDFQbjBvNEpxV0gtVWMtNFNoTGQteHI0em12bFlFUXVoZw?oc=5",
-   "published": "2026-11-30T19:02:13+00:00",
-   "id": "824a62de6c37",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine's Zelenskiy warns of new Russian attacks",
-   "source": "Reuters",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVJ4VzZ4cjg3SHRoNklrbXROTl8yVk44SjQ2a1RrdDRSWUN4aHRQNFExcDBodTM5c2ZKcVNCMGZqTG94XzF0RV9BN3NvdElxVzJkWWpFVjN2U3lkdDBSQWxpcmN5MVFFQXBEeXF4U29ENTJadjlpMS05U2JaaldmM0R0RHl0Qi1nbC1tNE9PNA?oc=5",
-   "published": "2026-11-30T18:48:26+00:00",
-   "id": "69b4af7ef002",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8207,7 +8207,8 @@
   "news|e26859f13fc5": 1796157979.674824,
   "rep|recap|2026-12-01": 1796158917.4874756,
   "news|90f342d97149": 1796159775.044014,
-  "news|1563e4d364d0": 1796164302.752644
+  "news|1563e4d364d0": 1796164302.752644,
+  "news|94c4fd58e76f": 1796165180.1360412
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8695,6 +8696,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-01T22:46:20.136113+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Heads to China Seeking Diplomatic Gains amid Iran War Pressures</b>\n📰 Politics Today · Mar 01/12 22:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUVIWGR0WGM2YWtDNUJaWmpfUEVsaUpoSWhRam4tVno2cF9WZjZoQVNqQ0FYZW1ZREpVZFc0WHlIM0wydm8tREI5QXhNR01DdjZRc0RwMjFqY0xHU2tKZEhXQXl4dHpFTFdRMVp4WDJqc1c5YTRiNnRIOU0wbURHUmlIYkVrWmhnc2pFX0dQNnBuYTFmMlVTek4zQWpmQXh3SkE?oc=5"
+  },
+  {
    "ts": "2026-12-01T22:31:42.752715+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Sanctioned Russian cargo ship said to have sunk off the coast of Egypt after coming under attack</b>\n📰 rockymounttelegram.com · Mar 01/12 22:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 http://www.rockymounttelegram.com/news/world/sanctioned-russian-cargo-ship-said-to-have-sunk-off-the-coast-of-egypt-after-coming/article_617041e9-753e-52db-a606-c22fb85395ce.html"
@@ -8988,11 +8994,6 @@
    "ts": "2026-12-01T06:46:14.585585+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu reportedly tried to convince Eisenkot yesterday to agree to an immediate Iran strike; PM's office issues denial</b>\n📰 The Times of Israel · Mar 01/12 02:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeUxqTnRncFF4WmEyVWtoV0RqbkkwLXJYTXdnRTZtQlpaVXd5c2t6VnhuOGhBYWR1dkRDZ1hpcjlIbl9JUFliUXdwTDVBRk9MYlBYT28yQmV5aGRTRXk3RlVRMnJWRmFmZDRNYm5vTWpRaDhhN2ItWEJqTU44Y3U0ZE8yQklMdTFKVVZVMkdwbTZlcmNVamwzTWRIdlRtaUZ1RVNzdWlzSXZwb0Z0QTlSSF91QWlmeEhqakliOVp0Q2J0Z1Y1WWRPRk03TENRT3hfUFJiOVRCazZQZVM4dEwzZzR2TEtPTVBsMFhzM3hLRzFVblZiT0RwZA?oc=5"
-  },
-  {
-   "ts": "2026-12-01T06:31:29.094139+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed's bigger move, January rate hike real risk for gold: Naveen Mathur</b>\n📰 Business Standard · Mar 01/12 03:24\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaDNNX0d4eXdXYVJzOEN4ZnV2U2M5UVBFZGxKS3pTNElCLVlYMXBNaExFWldDWVN2YWt0bTNUbWh2RjNxaUNtWjlqTlBTT0hhZG5NTjkzRkhLajdwbkFNZUZKS1hTWFhIam15bGgxb1Q2RWp5QmdUdmo1Wkt1cTRlS2hHNmNpUW1NLXFvcjNGdFpYVzZaUGxNVmUxOUN1Y3dZUjNUZ0p6WUxZamhkeFVoTmhBN2ZEMEtTbDR6VDJ6YUJwZ0V2c2pzUy11eXY5WDZvZTlIV05FU2_SAd4BQVVfeXFMTXNaOEFoNHotakJPSUNSemwwbGN1MnZmcWlKTnlhR1AwTVdvUmo0LURDQmJ1dGt4Yzd1UmZzSjB0bng2eDVNOG9fY2c2djROdXlvRDZhc3lOYTliZzFRN0RwUFpBcVV4NmNQSzJ3ZFN5aHlNX2Y4QWdhbXRNNDZ6ODZlYm9LOGxxLVFRd0RWMy15S0hWaWh3Wm05RXZzS0JfTUlSZ2JaSXZZQlNPNnRBZy1ObHNfdGxad3lmVTFGZ0p0REYtRDRieFBySUtZdVpUUzF0LTVpaDBuZnRtOEVB?oc=5"
   }
  ],
  "daily_forecast": {
