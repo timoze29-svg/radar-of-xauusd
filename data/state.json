@@ -957,13 +957,6 @@
   }
  },
  "seen_news": [
-  "89a4ab814bf3",
-  "346e84a515d0",
-  "c50f7d6100e7",
-  "c226cce2b28b",
-  "483c766c893b",
-  "295a1451e96d",
-  "e2d4e5f7528d",
   "fb8af131d592",
   "41b315ccbfd7",
   "1f63c2b8dd90",
@@ -3956,7 +3949,14 @@
   "125eca00a2de",
   "8b0ebe689021",
   "ab5eaca02080",
-  "1713229c28ec"
+  "1713229c28ec",
+  "cc13b77b579c",
+  "f02295cfe820",
+  "6e0b5a709f7d",
+  "496a4b666de0",
+  "5d22e4901b50",
+  "85e5f7d2c78b",
+  "b37190d22240"
  ],
  "news": [
   {
@@ -3979,6 +3979,30 @@
    "published": "2026-12-01T14:58:00+00:00",
    "id": "df7ec25beb94",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "US 10-Year Yield Rises Past 5% as Risk Assets Recover, Oil Gains",
+   "source": "Bloomberg.com",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5",
+   "published": "2026-12-01T14:54:01+00:00",
+   "id": "b37190d22240",
+   "impact": -4,
+   "cat": "taux",
+   "raison": "baissier or (taux)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+   "source": "AP News",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmR6ekpaWEFNNndFRjRzdFdGSVJZM1lyT3E5TFVNekJubmcybU14Rm9vbTJKNHhTYy12MmJXb2k3a1A4U1NUZl9UYVpGcm5VMjNwSHBNUlRKZTh4bXRkcmlmd1Z5eUF3SVhldnpkcFhjSy1IN0tURTRpM3QzTDduWnBWeHk5VHBCTUlqdUllMTFlTEU1LVRtWFNUUm9xVFhxaGZ4M0JWNFh1dUNJdlV4UQ?oc=5",
+   "published": "2026-12-01T14:41:00+00:00",
+   "id": "85e5f7d2c78b",
+   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6334,30 +6358,6 @@
    "cat": "géopolitique",
    "raison": "désescalade (attaque écartée / reportée) → baissier or",
    "method": "mots-clés"
-  },
-  {
-   "title": "Blood, oil, and drones: The next Congress must ask who is profiting from the Iran war",
-   "source": "The Hill",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNFMxQWNXY1RGQVFQSVFnNS14WkJsM0Zzdm1QbkRHUmplUGxkZ19nYmNMa2lJaUwxS2JoRUtUTTRWeGdsRjI4WmZmV1hrYl9wcWx5bjdlTGdVbEZENXpLWmk5YTIxZFFpbGlOT2ZkUnlodFM1WUYyRkw2akxhSDNOS2tmajBrZ2ZzSkHSAY8BQVVfeXFMUGU5SGN1YnJKMEQxNGtpcFJDdzBhc3IwU0NaSC1XQkZtb3BlaVJHbFkxMUozM0U4NVJNZUJsNURMYUdOZmJUQkI2RHRvMkE1UnNIQWFlQWFvcnR3YkFJRWxxczcxUnBkYmlhdGVkMl9MSGxlRWdJaHpzc1pCa1NEMVBmMFFyM2ZMcm1xSmVPbjQ?oc=5",
-   "published": "2026-11-30T13:00:00+00:00",
-   "id": "3b6b4206c142",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Eisenkot's party endorses Trump's call for Israel to hold off Iran strike until govt formed",
-   "source": "Naharnet",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQU1wV2VkN19NbGxQTTNzTDBVOVdxZEoyTGE4ZGZuQ0doYTRFaDdlTV9INDRWSEQ4OEdXbkN5eVZCV0NPRXhtQmNYdE9pMjBBR3VIZVo5VHhYRWhEMTVfb1dUTktGM2syM3AtekZ6VlNtVDhpZlNIa0NMWk4zT3h2azlTYVRLT2RyZVdWT1A0dXdibWZfZHhnRGRza1BHbEhuODI1VVVRVlVIZjA4djZzdUlvS0tDZ0JsSU9CV2xPWXEtWXBkOGE0V25wT2VveVk?oc=5",
-   "published": "2026-11-30T12:59:00+00:00",
-   "id": "c0839c239523",
-   "impact": -4,
-   "cat": "géopolitique",
-   "raison": "désescalade (attaque écartée / reportée) → baissier or",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8215,7 +8215,8 @@
   "news|df7ec25beb94": 1796138174.979389,
   "news|ab5eaca02080": 1796138175.759053,
   "news|7ff0524c6db3": 1796138176.5419729,
-  "brk|DXY|pdh|up|2026-12-01": 1796138177.6277385
+  "brk|DXY|pdh|up|2026-12-01": 1796138177.6277385,
+  "post|2026-12-01T10:00:00-05:00": 1796139091.1462302
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8703,6 +8704,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-01T15:31:31.147315+00:00",
+   "kind": "post_event",
+   "text": "📊 <b>RÉCAP 31 MIN APRÈS L'ANNONCE</b>\n\n🇺🇸 <b>FOMC Member Bowman Speaks</b> : prév. — (chiffre réel : voir ton calendrier)\n\n<b>Réaction :</b>\nDXY +0.20%\nTaux 10 ans +3.4 pb\nOr -39.5$ (extrême -42.9$, range 42.9$)\n\n🦅 Marché qui lit l'annonce comme DURE (dollar + taux ↑) → pression baissière sur l'or\n✅ Le mouvement TIENT (garde l'essentiel de son extension)"
+  },
+  {
    "ts": "2026-12-01T15:16:17.627812+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 104.59 → prix : <b>104.59</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.03 | 60j -0.08"
@@ -8996,11 +9002,6 @@
    "ts": "2026-11-30T19:31:43.816283+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Warns Against New Escalation by US and Allies - Energy News, Top Headlines, Commentaries, Features &amp; Events</b>\n📰 EnergyNow.com · Lun 30/11 16:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnBpN2ZZTGptMW1Dd2xPcWNHSDJVbjhBZzhtR0tuTGlxWVE5ZWd3NjZoWGZHSER6UnJfbXREZW9DbWt5N1diRGVvODNqMHJxVTFGQXNaTmZTT2hnVUxXLWZYU0gwWm0zY1J6U01aUDlVazNUZW56UE9CanRvRjRTX3FCYTdEZ1ZX?oc=5"
-  },
-  {
-   "ts": "2026-11-30T19:31:41.878421+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>104.60: Further Fed tightening expectations drive US Dollar rally</b>\n📰 www.tmgm.com · Lun 30/11 19:27\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN2hENUxyak01UjBOUkhvaXZFdERMUWJEUXRsVDQxUjJpaFhMbE9Ca0V3NmNjSUQ1bmNpaDZubDVULTlhVkZaejNsa1pxTndlX3hFekg2bVFpdHUzbzNQYUlObm1vaFVQYWFqUXhkcHIwQVRQVVJmc056ZVFjTHFOWHRWRGc4aVhlSDE1alE1MGM4SE1IbmlPaW11RUVJWEFaU3p6QVJEQ1lWOFBKNmVzZ3hUSlFWSkFIcTRhSk9jTmlqTEZLakxYanU2VkwycndaalM5V2VB?oc=5"
   }
  ],
  "daily_forecast": {
