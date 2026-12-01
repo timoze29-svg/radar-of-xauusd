@@ -957,12 +957,6 @@
   }
  },
  "seen_news": [
-  "9d4bf38f71cb",
-  "84d761fbc77f",
-  "34bc88997496",
-  "84737717855f",
-  "b51adea0c9da",
-  "36ad236f1569",
   "c20fbe33ab28",
   "57b5570d2d91",
   "3da51d50b0ca",
@@ -3956,9 +3950,27 @@
   "883549986529",
   "f2f3b94abd4e",
   "6b0944421103",
-  "702963c404eb"
+  "702963c404eb",
+  "5f8b26010bca",
+  "239df8af145f",
+  "e27d85b83af9",
+  "0d74304c2352",
+  "a47fb21a44e6",
+  "47be501fab32"
  ],
  "news": [
+  {
+   "title": "Russian attacks kill six in Ukraine’s Kyiv region, one in Zaporizhia",
+   "source": "Al Jazeera",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0pFek1BOHl1SGw4dFBHSU1DSlVqcFVwamhvQ19tRXdDS0tUWEc1Mnk1Y0FLd0g1Z1NlV3BsZE5PV1FTdUwzLVJkWUJXU01ld2FsbXRoVUFjcnBaNkdkTEZSTFFhcWJ2S1BHVGZraGRrRVg1c3ViNy1JRlVpdlB5V0kzWjhyckpuMWhTMDZneTBXcE9wOFVHdUtGU1hCMkxBRGJ3MnpkYk84Z9IBrwFBVV95cUxQZ3VGbWI1R1dsQU9EMWJiMFlLSUtkeHM4dDFJZDRjcUZIc2VqSllGS0llVm11MFRMTHNKYUw1WTMxaXdyVXdiTFphSTZGZHdHXzVRT0k3SGs1MU9VejhuMmMtS0RMNTNOenNCNG9IMGxWYUlhUi1kaXIzblc1RjRhR3V2U2duQ0M5NFdIazZRMzhsV1phcVVqbzVrV2lsNUkwcXowa1E4Z1hsemJPM2tV?oc=5",
+   "published": "2026-12-01T18:00:00+00:00",
+   "id": "47be501fab32",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Egypt’s FM discusses Middle East de-escalation with Pakistan, Iran, Nile Basin cooperation with Tanzania",
    "source": "Dailynewsegypt",
@@ -3993,6 +4005,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "US Job Openings Rise to 7.74 Million as Layoffs Fall 17% Year on Year",
+   "source": "CEO Magazyn",
+   "theme": "Emploi US",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZWdHc3dIb01pTGlqVmtCVmF5M2V3Z1EwOVVCLWp0TUNTbzZDdWprN25yNHNXWnRDOE9YaURyblZ1THdQNEVaUllGekZYZ0p4QWdSR2Zyb3FweW8xNklCd3k0Q0hsR2VNcmpUYVJNSmJJUVRuYjh6MmZnT3FDOUQ4SA?oc=5",
+   "published": "2026-12-01T17:20:57+00:00",
+   "id": "a47fb21a44e6",
+   "impact": 5,
+   "cat": "emploi",
+   "raison": "haussier or (emploi)",
    "method": "mots-clés"
   },
   {
@@ -5059,6 +5083,18 @@
    "published": "2026-12-01T09:21:00+00:00",
    "id": "421c07d5564e",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Sharp escalation in US-Iran Conflict, Oil Markets and Shipping under pressure",
+   "source": "DD News",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU0ttMmVGVi14SEVSVVZHNzZLOHR2TzVFWWNnQms5cWhueVJVWkFPNGFDdmRmb3pSRWRxZUcybFVrTzhzdEluZ3hyYWtZalpkVlZTU3UxajZEclVJOHlPV19KV1NjRUpvOXhHV3hDLXNJa0s2eUNVWllQYV9FMXQwek45TzdId084a3NTeDFkbUdVYXZsbF9ZSS1hVmo3RWpXYW41Wg?oc=5",
+   "published": "2026-12-01T09:08:50+00:00",
+   "id": "0d74304c2352",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6321,42 +6357,6 @@
    "impact": -4,
    "cat": "géopolitique",
    "raison": "désescalade (attaque écartée / reportée) → baissier or",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Trump turns on struggling Netanyahu by urging Israel not to strike Iran until they have a government",
-   "source": "The Independent",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3JTdHlBVHlrc2ROTWlvWFFWVHBpaEc4UGZGMXJZcWhGQTN4ODRzYVB6UXZXRFpkYVpPTDlXS2ZSRGk4Ujg4ZUR4cnUwS0FOYjFYQXl3MmtxTjI4QXVnNUZxSTZHZXU4S0hnbjBkc09Xa1BvT2Q0dmVVSGVtbldibFZoZEVrY0hURmxoOTYwYUFrUkc0TWcxWTNFeVpXSXQzN3NZeGdzdXU?oc=5",
-   "published": "2026-11-30T15:57:00+00:00",
-   "id": "206f830591d6",
-   "impact": -4,
-   "cat": "géopolitique",
-   "raison": "désescalade (attaque écartée / reportée) → baissier or",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Iran Warns Against New Escalation by US and Allies - Energy News, Top Headlines, Commentaries, Features & Events",
-   "source": "EnergyNow.com",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnBpN2ZZTGptMW1Dd2xPcWNHSDJVbjhBZzhtR0tuTGlxWVE5ZWd3NjZoWGZHSER6UnJfbXREZW9DbWt5N1diRGVvODNqMHJxVTFGQXNaTmZTT2hnVUxXLWZYU0gwWm0zY1J6U01aUDlVazNUZW56UE9CanRvRjRTX3FCYTdEZ1ZX?oc=5",
-   "published": "2026-11-30T15:55:57+00:00",
-   "id": "c65b71e3a886",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Trump says Israel shouldn’t strike Iran until new government forms",
-   "source": "NewsNation",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTHJmTlBQdkVMekJTSTZvcTd4SFhwdlBGZUVfdlc3VS1LNkhTbE1HaFRLYmJsNzNnbWdkdDV3MFNnZC03Vk9XXzBLU1duUUx0UElBdy00U2h5WlVRNmYxRlBNUVlPVVl1TFFzVlNFbktKSnVjZ1FNRkJTWkpFdGN3bXdn0gGHAUFVX3lxTE1leTBkZ1B0cEFoZ1hBWkpPOWVHeGNQQzdZbjB1Y3U4VC1Ua1dpb0ZpRUJRdThOV0V1ZUZwUTltNXBlUFprUzYtZnZ6SmxzQnRpTy1PcmRKMDE1ZjFIa1p3T29lY0xpZVctZTJVTDdGLTJteHBsN0RiQ25fd1YtUnVGRnpGZWZCVQ?oc=5",
-   "published": "2026-11-30T15:43:42+00:00",
-   "id": "9e9fd23f757e",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   }
  ],
