@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796139952.6408389,
+   "ts": 1796143552.912892,
    "data": [
     {
      "title": "German Prelim CPI m/m",
@@ -760,19 +760,19 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1796070788.0555801,
+   "ts": 1796143580.777183,
    "data": {
     "gold_hours": {
      "0": {
-      "n": 115,
+      "n": 116,
       "high": [
        [
         0,
-        14.8
+        15.5
        ],
        [
         15,
-        10.4
+        10.3
        ],
        [
         22,
@@ -782,46 +782,46 @@
       "low": [
        [
         0,
-        20.0
+        19.8
        ],
        [
         2,
-        11.3
+        11.2
        ],
        [
         16,
-        10.4
+        10.3
        ]
       ]
      },
      "1": {
-      "n": 121,
+      "n": 123,
       "high": [
        [
         22,
-        12.4
+        12.2
        ],
        [
         2,
-        9.9
+        9.8
        ],
        [
-        0,
-        9.1
+        14,
+        8.9
        ]
       ],
       "low": [
        [
         0,
-        11.6
+        11.4
        ],
        [
         16,
-        10.7
+        10.6
        ],
        [
         2,
-        8.3
+        8.9
        ]
       ]
      },
@@ -875,14 +875,14 @@
       "low": [
        [
         0,
-        15.1
+        14.3
        ],
        [
         16,
         10.9
        ],
        [
-        15,
+        14,
         10.1
        ]
       ]
@@ -896,7 +896,7 @@
        ],
        [
         0,
-        12.8
+        12.0
        ],
        [
         17,
@@ -910,26 +910,26 @@
        ],
        [
         15,
-        8.5
+        7.7
        ],
        [
-        2,
-        6.8
+        16,
+        7.7
        ]
       ]
      }
     },
     "dollar": {
-     "n_hours": 5944,
+     "n_hours": 5964,
      "horizon_h": 2,
-     "base_gold_up": 52.9,
-     "base_dxy_down": 47.9,
+     "base_gold_up": 52.8,
+     "base_dxy_down": 47.7,
      "down": {
       "3": {
-       "n": 244,
-       "p_dxy": 51.6,
-       "p_gold": 55.3,
-       "gold_avg": 1.3
+       "n": 245,
+       "p_dxy": 51.4,
+       "p_gold": 55.1,
+       "gold_avg": 1.2
       },
       "4": {
        "n": 57,
@@ -940,15 +940,15 @@
      },
      "up": {
       "3": {
-       "n": 269,
-       "p_dxy": 55.4,
-       "p_gold": 48.7,
-       "gold_avg": -0.8
+       "n": 272,
+       "p_dxy": 55.5,
+       "p_gold": 48.5,
+       "gold_avg": -0.7
       },
       "4": {
-       "n": 75,
-       "p_dxy": 57.3,
-       "p_gold": 50.7,
+       "n": 76,
+       "p_dxy": 57.9,
+       "p_gold": 51.3,
        "gold_avg": 0.1
       }
      }
@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "227888178a29",
-  "91dada6cf832",
-  "8ad2517dc9c7",
-  "3a0b3456eca2",
-  "b2b42835de1d",
   "6dc765d67516",
   "3e688178579d",
   "e2d3a33fa44f",
@@ -3956,7 +3951,12 @@
   "66af51abd623",
   "223258bc34d8",
   "7965bb80480b",
-  "1ba907b86986"
+  "1ba907b86986",
+  "f5d6ddbaf7e9",
+  "784fc990c07b",
+  "e08de6880609",
+  "bc7bf79254be",
+  "90616370f462"
  ],
  "news": [
   {
@@ -4003,6 +4003,18 @@
    "published": "2026-12-01T15:44:40+00:00",
    "id": "4e15d9f7d347",
    "impact": 4,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Canada wants 50% tariffs lifted in any trade deal with U.S., Carney says",
+   "source": "Global News",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4dFpaQk90RUJKbnU2ODNVVmNoR25BZ1kycjdob1JPcjZ0ZFY5M1Z5d2dLbk8tajQyYVNlUmxYOHoxNDFnWktBaEJGQVpweUVKTWs5N0gtMmNwLWVKVnlXWVZnc1VvZw?oc=5",
+   "published": "2026-12-01T15:44:20+00:00",
+   "id": "784fc990c07b",
+   "impact": 1,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
@@ -5400,6 +5412,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Ringgit opens flat against US dollar amid hawkish Fed expectations",
+   "source": "KLSE Screener",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUFReTI4NHVJajJCM0lPWGNIMzVDWVlKOTZaTlBIVU9fX1kwOHdkVDRkRGl5RFRyVHNRVlZva3c5NGlZY0dSV3FkUUJOYkY1X2NILVZXOVZsOWVwYkhmMDRmN2hlaVJldW14UFM0X09oTDM1U0FObGR1eks4dTh2ek9MOG5jM092RGl5YldHeDlkZDVNcm5oeHRjbkZOVkRMV0Z6SE9BT2M4RkJ0UkVNdVJFeWg0aVU?oc=5",
+   "published": "2026-12-01T01:20:35+00:00",
+   "id": "bc7bf79254be",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Companies Are Getting About $166 Billion Back From Trump’s Struck-Down Tariffs. I’m a CPA — You Paid Them, but Don’t Expect a Dime",
    "source": "Money Talks News",
    "theme": "Tarifs",
@@ -6334,35 +6358,9 @@
    "cat": "fed",
    "raison": "baissier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "US readies tariffs over manufacturing capacity, production concerns",
-   "source": "MedTech Dive",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSk96SmFEXzM0WjRMZzdnYldBTmlNREZsakdpcEhFWGs5NVRKV0dpU2hLckd2RVZEWGRieVQ0dnhteUFVNU5ULVplRHJtZTJ6bjlNd2xnYmhMUVVYbmd2Ykp2X2xMQzd1WFY0eGJVaDA1b2ZhMVBfWjJtZUNnY2dWbGN0Nzk3a1o2cVBOSm5FTzkwVU1mSzYyYUktaUg5UUdzZWdjQVdKN2ZXeHc?oc=5",
-   "published": "2026-11-30T14:53:07+00:00",
-   "id": "dd7ac3a3f246",
-   "impact": 4,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Opinion | Should Democrats end Trump’s tariffs? It’s an easy decision.",
-   "source": "The Washington Post",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSDJ5bkNUdUt2bXQ1WUVMWGlpS0c4RllQTE9Rb0JCX1lWLUZvbHZjcVdNSnJaNl9KQ0d4ZU9TNzRZaWVtOVJCUWFRbXB3aGdhMjJhYmY4aVo0Y1NoVkRkZ0dvWEQ0YVAxZ0ZDNTlTdmhoN1dZRWdscmZiSWlORlFJZFJ0TTNvX3J5dllPUXdCRWZmUlhnSVh3?oc=5",
-   "published": "2026-11-30T14:47:24+00:00",
-   "id": "bb22b1a22d6a",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|ed526cc3299c": 1794329166.217867,
-  "brk|DXY|pwh|up|2026-11-09/2026-11-15": 1794329168.698135,
   "news|d7d085334e0f": 1794330099.6630847,
   "pre1h|2026-11-10T13:30:00-05:00": 1794330971.4168887,
   "news|c9ada44d1b30": 1794331890.1871443,
@@ -8218,7 +8216,9 @@
   "brk|USDJPY|h20|up|2026-11-30/2026-12-06": 1796139979.088674,
   "brk|GOLD|pdh|dn|2026-12-01": 1796140898.6660182,
   "news|4bf896a8057c": 1796141784.0964308,
-  "big|US10Y|2026-12-01": 1796141788.0832632
+  "big|US10Y|2026-12-01": 1796141788.0832632,
+  "news|bc7bf79254be": 1796143578.1034698,
+  "brk|OIL|pwh|up|2026-11-30/2026-12-06": 1796143580.7953916
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8706,6 +8706,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-01T16:46:20.795454+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Pétrole WTI</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 86.60 → prix : <b>86.98</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j -0.49 | 60j -0.37"
+  },
+  {
+   "ts": "2026-12-01T16:46:18.103546+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Ringgit opens flat against US dollar amid hawkish Fed expectations</b>\n📰 KLSE Screener · Mar 01/12 02:20\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUFReTI4NHVJajJCM0lPWGNIMzVDWVlKOTZaTlBIVU9fX1kwOHdkVDRkRGl5RFRyVHNRVlZva3c5NGlZY0dSV3FkUUJOYkY1X2NILVZXOVZsOWVwYkhmMDRmN2hlaVJldW14UFM0X09oTDM1U0FObGR1eks4dTh2ek9MOG5jM092RGl5YldHeDlkZDVNcm5oeHRjbkZOVkRMV0Z6SE9BT2M4RkJ0UkVNdVJFeWg0aVU?oc=5"
+  },
+  {
    "ts": "2026-12-01T16:16:28.083329+00:00",
    "kind": "big_move",
    "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Taux US 10 ans\n+0.125 aujourd'hui = 1.6× l'ATR\n🥇 🔴 baissier pour l'or"
@@ -8994,16 +9004,6 @@
    "ts": "2026-11-30T23:46:14.936104+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook</b>\n📰 www.equiti.com · Lun 30/11 23:08\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxQanlMR0Q0LVdrcEdQLXNZMENRakU1STZrZTlzOTJmV2VnSVdzd1V1YURUSnhNUkhKMXF5ZlFLejVfa194NEQ3M3FHai11V2JzYnpfQXg3UE5iWnJMT3ltLTZJSlJaVllsSWZ1VzViYU4tbklOVGNFZ3F5UXV3blZYSEw3eEl2aXdRbGZZMy1sVkUxM3dybTFpZEIwSkZBZVBfa0E?oc=5"
-  },
-  {
-   "ts": "2026-11-30T22:46:05.407691+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Iran threatens US ‘economic lifelines’ in region if attacked</b>\n📰 Iran International · Lun 30/11 22:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E?oc=5"
-  },
-  {
-   "ts": "2026-11-30T21:31:35.192257+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says \"it's possible\" that Iran used Starlink during the war</b>\n📰 CBS News · Lun 30/11 17:17\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFRvNkRCUmRTUVI1ZmpJSWRBSF94UldHVjNxZTJqS18wM3Bwa1VSeDNYcEpBVFFGS19lM3M3b3hTUEYweE5qcDZYZWJ0YmZGdVFENjF5X0FfdGU4ZHpib3V5aEx5Z0gxLWFIeGsxX2NFOXkzaDFCd205WHM5RUhZYWhobHNtcTBWNE5lR20zUVVHZUlfRlFJaA?oc=5"
   }
  ],
  "daily_forecast": {
