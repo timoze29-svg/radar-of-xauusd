@@ -957,7 +957,6 @@
   }
  },
  "seen_news": [
-  "6de1464659e1",
   "ebaf535b351a",
   "c188014a6b2c",
   "8ef449aabd0c",
@@ -3956,7 +3955,8 @@
   "fea3209b4ac2",
   "bffa82d2540c",
   "6b8dcd957775",
-  "ad8ae880d609"
+  "ad8ae880d609",
+  "d04ceb20979b"
  ],
  "news": [
   {
@@ -4050,6 +4050,18 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRnBTdkxKOWNJSWNpeUtXdFJfWnJMZzU2Um1nUUZYajJrZGQ2OXJLMURScUt5WVNTQnhFWFRTYUtpenFHQ1ZoQkJqSHFMQkZwZFZXcEJvcjlGRGdVYXk1bnBFTzVvT3FTOWpnYjUwTmJxeFdjNGNTTjYxYXVMWExPdDBZWjc5SnlSdlJET0RPTWdIeXRRNmc?oc=5",
    "published": "2026-12-01T14:49:00+00:00",
    "id": "bffa82d2540c",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says",
+   "source": "Reuters",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWRJNEpUUG0wbU9mRGJnblFIR0dMQnNCWW1ycS1WcGVab1BWVmRxNDFVNDc0NjVnaVgtUF9jcXNSYXllclhKYkJ4SHV2UGdpTFhOZVpZM3oxdlF0YWVtcEM4b0IzU0Q1ZGdTQW5JYmhVU2RqUGd5M0RWVWVtbHNIWXBIOHlJNDdLTXR5WHJBYVBOSzN1RGZlUGV4TVdia0trSFpLek9PYncxalloUEE?oc=5",
+   "published": "2026-12-01T14:45:01+00:00",
+   "id": "d04ceb20979b",
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6346,18 +6358,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Even the “Good Guys” Do Not Always Get Everything Right: An International Law Assessment of the Ukrainian Attacks on Russian Ships in Libya",
-   "source": "EJIL: Talk!",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUTlHOWlZVDhZa2lYOFQwRlhlVTZWbk5GbjFHb2JfRVJaRk1tb3ZodmhqZDA1V2lnc3huU2lqZG82UkRpTVo2NnlGSV9LMGI2SGRnb245SGoyQ1JDNS04dWtqWmEwWjRkaFdWZS1MNkppNDg0WjZvY3JGV25OOVJsQmxmcnBqRXA3TE90T0djY181TGQxNkVyUExkNDU4S05YNXRGM3lDN0lLZjE5TGRpSFkzMktIREstMS0yd24zTUpBa3VqaVUwMnNvSXpYOTRVWFYwdFVZY2VEMUQxWWlJZFU0MnBEZ3lOaHQ0VXFzVmFYaG9F?oc=5",
-   "published": "2026-11-30T14:08:29+00:00",
-   "id": "bc773312be87",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8220,7 +8220,8 @@
   "news|808deea4e816": 1796139973.9783278,
   "news|c106e0f345e9": 1796139974.7521596,
   "news|fea3209b4ac2": 1796139977.977467,
-  "brk|USDJPY|h20|up|2026-11-30/2026-12-06": 1796139979.088674
+  "brk|USDJPY|h20|up|2026-11-30/2026-12-06": 1796139979.088674,
+  "brk|GOLD|pdh|dn|2026-12-01": 1796140898.6660182
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8708,6 +8709,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-01T16:01:38.666073+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Or (XAUUSD)</b> casse le plus bas de la VEILLE\nNiveau : 3 634.60 → prix : <b>3 632.60</b>\nATR jour : 123.5$ | Pivot hebdo : 3585.3\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE en dessous dans <b>46%</b> des cas (extension médiane 12$, 683 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
+  },
+  {
    "ts": "2026-12-01T15:46:19.088746+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>USD/JPY</b> casse le plus haut sur 20 JOURS\nNiveau : 160.176 → prix : <b>160.230</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.16 | 60j 0.11"
@@ -9001,11 +9007,6 @@
    "ts": "2026-11-30T21:31:33.214198+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US official warns unilateral Iran strike would ‘end’ Netanyahu-Trump relationship – report</b>\n📰 The Times of Israel · Lun 30/11 22:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc3BrMVBvU0VwdnJrdWZFX0lYMXJ6Smtnei1Xano5SXliaXM2UHVxSng4bU1DWWdXbHZNTWR3NHFRdjZvMnhwMlZJUXVIMkJlWGxyNE1UeC10QVl2Q1djWDBfWHM0NXVuTjBrb1FTSVU5Q3NtNjJ1c3p1cTRJbWRJZWhOZ1djME5jQVVyOVFTcXRFaTVXekx0S1hNQVFRaklwTTN5bnBwWDB3cm94RXlydWY4Szd4Ym9q0gG-AUFVX3lxTE51MkN2YkZ3VWFpOW0tZWFMaXBPMmJ5UnRhS2lhY2dZNms1X0JvQU4tRG9DaV9hUFU5UFlSZk5WRHM5N0RFb2p4LVIyclhLdlVkWWRhdjN3bllUbDZaV0tFWjFscUJsRHE5Rk9yUkFjY1FmYTFYY2FIdWt3eUlmbUVUUl83dnY0M3YzMmFGbzU2ZnEyTHd0ZkpBeUwxQTVReFFLVEV2eTlBS2JlVVJEbVkxNmtaeXFjZFBjZmJ3LVE?oc=5"
-  },
-  {
-   "ts": "2026-11-30T21:08:34.502619+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Renews War on Federal Data With Rant on ‘Fake Economic Numbers’</b>\n📰 Talking Points Memo · Lun 30/11 21:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxNelhJM0J3VlJoMi1abGhtWkdSaXpoY2kzaUgta2tYT0NRRGZnYkVCZFY5OGRfSy15NngtektqZGczN2RHY0NkdUNuVzk4ZlF0TmZpT0R4bWUtNEt6a2Exd2ZfcW82OE15UlpodzVFYTBwaWxxWW5XYXZydTZOMENLVkp4eG82bDBmb1hKckx6NHg?oc=5"
   }
  ],
  "daily_forecast": {
