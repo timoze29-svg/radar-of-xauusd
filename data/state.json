@@ -957,10 +957,6 @@
   }
  },
  "seen_news": [
-  "7b7cc409bf78",
-  "3df814815455",
-  "9dc2da03e710",
-  "663779f203ab",
   "8d056eec9937",
   "17876ac8853f",
   "f6f8b91dc0d7",
@@ -3956,7 +3952,11 @@
   "69039b077199",
   "8abf0381d70b",
   "13410fbe3bfa",
-  "5f4aafdcfba5"
+  "5f4aafdcfba5",
+  "1eb78b2a3c5d",
+  "a01e5cc82654",
+  "3c31b70ee74e",
+  "bd6dd2df8876"
  ],
  "news": [
   {
@@ -4041,6 +4041,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump urges Israel to not strike Iran until new government formed",
+   "source": "Santa Clarita Valley Signal",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV1dzVDRGRUpYMEVNb3dndXBjbS1EOHI0UTdCRnhPV0ZCWXpVT1oxWGZuUUlJWDZ3eGRCRXFsaHF1NG9YN21aZGU1cVJiUUxEQ2Y1UmZKTEhzd2VvOTJQcWtoYlRKRUV3R2RfSU9GZ0hhZWl2Q3hCMmtQaHprWDYtaW9CcUMwbVlIcUpKbW42enI1MjFWREowRVdCN3g?oc=5",
+   "published": "2026-12-01T00:54:58+00:00",
+   "id": "3c31b70ee74e",
+   "impact": -4,
+   "cat": "géopolitique",
+   "raison": "désescalade (attaque écartée / reportée) → baissier or",
    "method": "mots-clés"
   },
   {
@@ -4197,6 +4209,18 @@
    "impact": -4,
    "cat": "géopolitique",
    "raison": "désescalade (attaque écartée / reportée) → baissier or",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump to Israel: Wait on Iran Strikes Until New Government Is Set",
+   "source": "Briefs Finance",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbC1PRURXYWVzZ0VBZk9DR2hic3cteVJfT2hQX0FtSVBEUTRCd1NpSHNPYk44azY0SnQzOU5YeTFvNkhnRlpkWUpZeDZPOFFUbmdtZnRad0JPNWZjQXN6eDdXb3Rna20zUUtlbU1CbTduWlNGMEtuemhQd2pFd1N0UmRKaUNEZDV2a1hrRzJLYUhRZw?oc=5",
+   "published": "2026-11-30T21:40:00+00:00",
+   "id": "bd6dd2df8876",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6334,37 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Gold Gains As Trump Opens Door To Iran Diplomacy Despite Fed Rate Hike Concerns By Kedia Advisory",
-   "source": "Investing.com India",
-   "theme": "Banques centr.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd2UyTHc0SXlkUmdOYUNMc05DNldIMlNIR2xQS01MZmk3eUVHdDF5Zzl1X0lwTTEwMXh4N1VtaHBELUg0dzV1MjR0OE1LdVZ3cGYtX0M2R2l3aHJkaUhUNGRad0Z1Y3RfNGRiNzZHZHdrc2k0dDZHT3RmWXJ4el90MmphLXFtYjBiSmlNWVFqMEVzUWFmNXNJSlJseUwtTXRCNlRyU254QWJkT0ZSWTN0S1QwemlDRGw5ekxCdWtMUWJYcnZOaktPdDZzVFdCNmc?oc=5",
-   "published": "2026-11-30T03:47:23+00:00",
-   "id": "8f1422d419f0",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Im a big Modi fan : Donald Trump praises PM Modi amid fresh tariff tensions between India , US",
-   "source": "economictimes.indiatimes.com",
-   "theme": "Géopolitique",
-   "link": "https://economictimes.indiatimes.com/news/international/world-news/im-a-big-modi-fan-donald-trump-praises-pm-modi-calls-him-a-great-leader/articleshow/136278645.cms",
-   "published": "2026-11-30T03:30:00+00:00",
-   "id": "e48f87e21004",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|2be2e0d647aa": 1794282396.0108674,
-  "news|aeb2eaa104db": 1794283300.1379092,
-  "news|0f57e9e5ec4f": 1794283300.9469972,
-  "news|ad9d5e6ea99f": 1794284175.948866,
   "news|d126e658681e": 1794286897.3573027,
   "news|6320abd8dbf1": 1794287773.7548883,
   "news|140b2831dd55": 1794288687.4457493,
@@ -8236,7 +8232,8 @@
   "news|7a1ecf88db5c": 1796082374.9360309,
   "news|b1aa6e3ed8b9": 1796094969.666189,
   "news|7deb9e3b48f1": 1796094973.3587134,
-  "news|f4a5282f3921": 1796096769.2556748
+  "news|f4a5282f3921": 1796096769.2556748,
+  "news|bd6dd2df8876": 1796099491.9976623
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8724,6 +8721,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-01T04:31:31.997749+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump to Israel: Wait on Iran Strikes Until New Government Is Set</b>\n📰 Briefs Finance · Lun 30/11 22:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNbC1PRURXYWVzZ0VBZk9DR2hic3cteVJfT2hQX0FtSVBEUTRCd1NpSHNPYk44azY0SnQzOU5YeTFvNkhnRlpkWUpZeDZPOFFUbmdtZnRad0JPNWZjQXN6eDdXb3Rna20zUUtlbU1CbTduWlNGMEtuemhQd2pFd1N0UmRKaUNEZDV2a1hrRzJLYUhRZw?oc=5"
+  },
+  {
    "ts": "2026-12-01T03:46:09.255740+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump: Israel shouldn't attack Iran before new govt formed</b>\n📰 chinadailyhk · Mar 01/12 04:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE51M3FKUVZkY0NTbVB2UDVvRGJKaXBrbzV3OFpmbGtJbE52Vi1ZZ2xfQVNyeEc5bVp6SVJaTGlBR0NZOENvdDBYdlVadENCbC11TmZ6RjFab3Q?oc=5"
@@ -9017,11 +9019,6 @@
    "ts": "2026-11-30T11:31:37.089055+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's message to Israel: Government first, then a strike on Iran</b>\n📰 Israel National News · Lun 30/11 12:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmYzdpQ0dIUXltd1NLUVRFakFrQ3RkYlV3SHFhaGNDSlgzMGJjUFVhR29YTmlka3RTZTVORXk4dV8teUJKdk83VnB0djhYTzJudlV3MXM5bzVkZw?oc=5"
-  },
-  {
-   "ts": "2026-11-30T11:17:49.236242+00:00",
-   "kind": "news_burst",
-   "text": "🔥 <b>NEWS EN RAFALE : ISRAËL</b>\n6 articles en 45 min (normale ≈ 0.5) → un sujet s'emballe\n\n🥇 Impact moyen : +4.0/10 → 🟢 plutôt HAUSSIER pour l'or\n\n• (+8) Trump to Axios: Israel shouldn't attack Iran before new government is formed — <i>Axios</i>\n• (+8) Trump: Israel shouldn't attack Iran before forming govt — <i>Breakingthenews.net</i>\n• (+8) Donald Trump opposes renewed strikes on Iran before Israel forms stable government — <i>The Jerusalem Post</i>\n• (+8) Trump says he doesn’t back an Israeli strike on Iran until a new government is in place — <i>The Times of Israel</i>\n\n👀 Surveille le DXY et l'or : les gros mouvements suivent souvent ce genre de rafale."
   }
  ],
  "daily_forecast": {
