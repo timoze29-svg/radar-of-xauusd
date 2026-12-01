@@ -957,14 +957,6 @@
   }
  },
  "seen_news": [
-  "6234200a5a77",
-  "d4baf68f0de1",
-  "7738aabe3476",
-  "3f7d80cd2124",
-  "1579874e2fd3",
-  "0c0870821c46",
-  "95be2b80f793",
-  "35668ac491ad",
   "ca7e6fa80b76",
   "3159c6ac14fb",
   "a0eacc808c0c",
@@ -3956,7 +3948,15 @@
   "7e7b59181cbd",
   "d606304a9cc9",
   "bc26e0fbe254",
-  "b6bda71c6c51"
+  "b6bda71c6c51",
+  "ad5250d27c22",
+  "cf7f76f2f281",
+  "0a68ec3ef5bd",
+  "64add071ba82",
+  "01eb45ba37d2",
+  "98ef18568b94",
+  "fd28ef22fab1",
+  "7bbfd7cf891d"
  ],
  "news": [
   {
@@ -4029,6 +4029,18 @@
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "NYT: Netanyahu prepared air force for Iran strike, urged Eisenkot to join him in telling Trump of urgent need",
+   "source": "The Times of Israel",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZUR1T2lHVXdlODRqQ0xIZ0hGRFZHWWFEeXh6b2ZOY3daVm9kZGU4ZHRiUTE2RWFBemN0a25yMWlxZ1ZYV1hjT2JPX1o1NnBPZjEzVlE5ZUJwNFZIRXhwQ1dmWURjU3hYTjB5eW1VdnczZk5DZkV2QkdYUWZUSFUwSHZhRTlZdnlxdDQ4VG9peEZkTFZXcVFSaHh6b3B0RVFRU3ZPZWc0bXZBOU1uWDV6M0gzRDNMcEJnUHN0aEhDTmpCWmRxN2NGYlJ6QjJzNWM0VkJvNmFvMTAwa3p1MzFrT29LdmRsZ3Uz?oc=5",
+   "published": "2026-12-01T15:36:23+00:00",
+   "id": "64add071ba82",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6346,23 +6358,9 @@
    "cat": "dollar",
    "raison": "baissier or (dollar)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Latest tariffs reflect Trump’s legal scars",
-   "source": "Politico",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2p5ME8xZG1vTTJMc2VHN0EwWkxlYlY5bG1JMW9qTXlzWW0tSzNMOFN4TlNZbTN4MW5BVWg2ZXlrX2lUWUJrVENrTW1RRXlaZHRkOUhveFYzOGdUOU94R2l3LTk2VWVGUXJQVEhDa25ZMGptSXJIYnhTVTl5UDhHRURTd1BOLWF3Y0ZzbDZTVUZrLWluZjJjVjdYRG1fWlhuTzBLWWh1cXhkTXRNWV9Fdg?oc=5",
-   "published": "2026-11-30T15:00:00+00:00",
-   "id": "38b8f943a0e6",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|d7d085334e0f": 1794330099.6630847,
-  "pre1h|2026-11-10T13:30:00-05:00": 1794330971.4168887,
   "news|c9ada44d1b30": 1794331890.1871443,
   "news|fcb74fd3f774": 1794332353.2946203,
   "news|84df6b3c5d89": 1794332354.1451216,
@@ -8218,7 +8216,8 @@
   "news|4bf896a8057c": 1796141784.0964308,
   "big|US10Y|2026-12-01": 1796141788.0832632,
   "news|bc7bf79254be": 1796143578.1034698,
-  "brk|OIL|pwh|up|2026-11-30/2026-12-06": 1796143580.7953916
+  "brk|OIL|pwh|up|2026-11-30/2026-12-06": 1796143580.7953916,
+  "news|64add071ba82": 1796145374.2161143
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8706,6 +8705,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-01T17:16:14.216196+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>NYT: Netanyahu prepared air force for Iran strike, urged Eisenkot to join him in telling Trump of urgent need</b>\n📰 The Times of Israel · Mar 01/12 16:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZUR1T2lHVXdlODRqQ0xIZ0hGRFZHWWFEeXh6b2ZOY3daVm9kZGU4ZHRiUTE2RWFBemN0a25yMWlxZ1ZYV1hjT2JPX1o1NnBPZjEzVlE5ZUJwNFZIRXhwQ1dmWURjU3hYTjB5eW1VdnczZk5DZkV2QkdYUWZUSFUwSHZhRTlZdnlxdDQ4VG9peEZkTFZXcVFSaHh6b3B0RVFRU3ZPZWc0bXZBOU1uWDV6M0gzRDNMcEJnUHN0aEhDTmpCWmRxN2NGYlJ6QjJzNWM0VkJvNmFvMTAwa3p1MzFrT29LdmRsZ3Uz?oc=5"
+  },
+  {
    "ts": "2026-12-01T16:46:20.795454+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Pétrole WTI</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 86.60 → prix : <b>86.98</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j -0.49 | 60j -0.37"
@@ -8999,11 +9003,6 @@
    "ts": "2026-12-01T03:16:09.666287+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu pushes for renewed strikes on Iran despite Trump’s opposition: Report</b>\n📰 Anadolu Ajansı · Mar 01/12 03:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEg0RVJ0TWRXTWJUZU9ZNGU0UUJ3TFpTamp4RndTTU1rTlQ4WXFZaHlMX3AwX3VBUUlsamJMR1hHblZNUUpraGJneFp0XzRZcWZSRm5DSGdpUl8wU1RwMnowYVdaUTQ1M01scXNweGdFS3kwODNaal9mUm1jUWdUYWJxVUliSTdINnB3Z3NkTkZKRkd4ckZZVHBfY0FScTdaRDlLZ1AtajFXaG4ycFZFR2xmSU5VNk9OV2xSNmYydUY?oc=5"
-  },
-  {
-   "ts": "2026-11-30T23:46:14.936104+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook</b>\n📰 www.equiti.com · Lun 30/11 23:08\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxQanlMR0Q0LVdrcEdQLXNZMENRakU1STZrZTlzOTJmV2VnSVdzd1V1YURUSnhNUkhKMXF5ZlFLejVfa194NEQ3M3FHai11V2JzYnpfQXg3UE5iWnJMT3ltLTZJSlJaVllsSWZ1VzViYU4tbklOVGNFZ3F5UXV3blZYSEw3eEl2aXdRbGZZMy1sVkUxM3dybTFpZEIwSkZBZVBfa0E?oc=5"
   }
  ],
  "daily_forecast": {
