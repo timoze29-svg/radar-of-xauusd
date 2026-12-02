@@ -957,17 +957,6 @@
   }
  },
  "seen_news": [
-  "8b0ae6c84d13",
-  "0623a489fbd8",
-  "0ac0646fa1a3",
-  "ab0bdb13ccbb",
-  "ba94651bb379",
-  "0eb35d9ace0c",
-  "c2b5bb667055",
-  "0e35a1f4b81c",
-  "7207ce58b07e",
-  "5814ab2c4412",
-  "cc94488a369b",
   "dc943d24c439",
   "cb8a66d65d24",
   "844ea00466f7",
@@ -3956,9 +3945,32 @@
   "134269039a72",
   "e9cc4ec81ad5",
   "f6a224a044b2",
-  "c3434fe8456a"
+  "c3434fe8456a",
+  "5b91eeaa6962",
+  "1bd46376a3b9",
+  "ba3684260320",
+  "425ddc74d13d",
+  "b28c74447383",
+  "5d33efa7acb4",
+  "9a44be04d7e9",
+  "3067b38248ab",
+  "d311f456d342",
+  "3d47a4dfac10",
+  "0b2e9e565bea"
  ],
  "news": [
+  {
+   "title": "Ukraine War, Day 1,742: Zelensky — Russia “Trying to Break Us” With Attacks",
+   "source": "EA WorldView",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPckpWVjJRZldwUGxmZjMydEY1ekZqd3VOV0RoS1BMMUlLUXI3VG1LcE84T2xkcE85UFdKS0VrR0dIUUxUNTFwaWR6b3JsQzl0VW9MRTlPZlE5dVpTU1RFZGJBWDIwUEVuaVJHZFJMYWczZ21tV3NXV0hKRWRsTzVsbXdlTk1CUQ?oc=5",
+   "published": "2026-12-02T07:06:53+00:00",
+   "id": "3d47a4dfac10",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "October CPI Data Reinforces Case for December Rate Hike as Inflation Pressures Persist",
    "source": "Vocal",
@@ -6346,18 +6358,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Article : When the Missiles Came Home : Israel , Iran and the Gulf at War",
-   "source": "opednews.com",
-   "theme": "Géopolitique",
-   "link": "https://www.opednews.com/populum/page.php?f=When-the-Missiles-Came-Hom-Evidence_Iran-War_Israel_Missile-Launch-261130-205.html",
-   "published": "2026-12-01T04:30:00+00:00",
-   "id": "0746220406b4",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8203,7 +8203,7 @@
   "news|e6d69e088931": 1796184974.8553581,
   "rep|daily|2026-12-02": 1796191297.503126
  },
- "last_bias_label": "FORTEMENT BAISSIER",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-10-22": {
@@ -8689,6 +8689,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-02T07:16:18.265027+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-15), Dollar (DXY 5j) (-12), Sentiment news 24h (+11)"
+  },
+  {
    "ts": "2026-12-02T06:46:13.784962+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -40)\nMoteurs principaux : Momentum or (vs MM50) (-15), Dollar (DXY 5j) (-12), Sentiment news 24h (+11)"
@@ -8982,11 +8987,6 @@
    "ts": "2026-12-01T12:34:36.623758+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Kim Jong Un meets Xi Jinping in Beijing as nuclear talks , Trump message , and anti - Western alliance take center stage</b>\n📰 bankingnews.gr · Mar 01/12 12:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.bankingnews.gr/diethni/articles/914273/kim-jong-un-meets-xi-jinping-in-beijing-as-nuclear-talks-trump-message-and-anti-western-alliance-take-center-stage"
-  },
-  {
-   "ts": "2026-12-01T12:34:32.879474+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu sought US approval to strike Iran but was discouraged by Trump administration - report</b>\n📰 The Jerusalem Post · Mar 01/12 12:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXEFVX3lxTE05NGxyZV8yMXZ4dXNyNFdkNThpeGQ0Wk1pLU9lRVdjRzl4VXZDVEZsV2JPNzU4SkdoXzNKZEprYlptM3ZXV2M0RzllNEJBMnNBNjkxbXJlSVdncE1K?oc=5"
   }
  ],
  "daily_forecast": {
