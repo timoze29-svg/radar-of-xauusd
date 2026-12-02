@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "552e88807255",
-  "0a26b0845d88",
-  "8ad737854618",
   "fa92de4f059d",
   "f87c56496e30",
   "051d3d37fc72",
@@ -3956,7 +3953,10 @@
   "07317124e0db",
   "4f7377d8eec3",
   "27c88796b712",
-  "9c8719393ff1"
+  "9c8719393ff1",
+  "e0c6f908ae4e",
+  "79e267058614",
+  "c6f99eeba698"
  ],
  "news": [
   {
@@ -6361,8 +6361,6 @@
   }
  ],
  "fired": {
-  "news|9f5ded3b10be": 1794353661.3488579,
-  "news|68715549a728": 1794354375.1198492,
   "news|ff3dd0834564": 1794355647.2906039,
   "news|6c9c04a244d7": 1794355648.1464243,
   "post|2026-11-10T18:30:00-05:00": 1794355649.1912951,
@@ -8204,7 +8202,8 @@
   "news|1563e4d364d0": 1796164302.752644,
   "news|94c4fd58e76f": 1796165180.1360412,
   "news|5cbf1c7d9d89": 1796167886.9349875,
-  "news|fe0ccedcda06": 1796167890.6059942
+  "news|fe0ccedcda06": 1796167890.6059942,
+  "big|USDJPY|2026-12-02": 1796169705.416409
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8692,6 +8691,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-02T00:01:45.416488+00:00",
+   "kind": "big_move",
+   "text": "🌋 <b>MOUVEMENT ANORMAL</b> — USD/JPY\n+1.149 aujourd'hui = 1.5× l'ATR\n🥇 🔴 baissier pour l'or"
+  },
+  {
    "ts": "2026-12-01T23:31:30.606101+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>U . S . Dollar Advances As Fed Rate Hike Bets Continue To Increase</b>\n📰 rttnews.com · Mar 01/12 23:30\n🧠 baissier or (fed) [mots-clés]\n🔗 https://www.rttnews.com/3719630/u-s-dollar-advances-as-fed-rate-hike-bets-continue-to-increase.aspx"
@@ -8985,11 +8989,6 @@
    "ts": "2026-12-01T08:33:53.086924+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+9/10)\n\n<b>US missiles hit Iran as path towards de-escalation uncertain</b>\n📰 DD News · Lun 30/11 19:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijwFBVV95cUxQNGRmT0k1SlhBbmwzUS13RFlFQ0kyRHp4dmNJeEFYdTdTQ085MF9jWXFYNG55d0hObERwNlFCOXlBXzNCamJzOG5zT25RLVlSVm1ZbHN3TkR5dU9XdmxJeHVhb1R1RTJfOU5jOEt5Ql8wcFB4OVE0aTBVNW9NU0RDaDZLOXZRRHo5TWo0aUs4cw?oc=5"
-  },
-  {
-   "ts": "2026-12-01T07:46:09.673660+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-15), Sentiment news 24h (+13), Fed (2 ans vs taux Fed) (-9)"
   }
  ],
  "daily_forecast": {
