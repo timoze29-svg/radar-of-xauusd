@@ -957,13 +957,6 @@
   }
  },
  "seen_news": [
-  "a64edb96e57a",
-  "b8ed867b42fb",
-  "f8c17322741c",
-  "edaad6824c7a",
-  "770328339835",
-  "6040b98090be",
-  "188ae0b58a47",
   "f601be090827",
   "c66c9c4db9aa",
   "37b8c9542e47",
@@ -3956,9 +3949,28 @@
   "31eb72133660",
   "57ca7a06b933",
   "15f543c6beac",
-  "d16ec642514b"
+  "d16ec642514b",
+  "71e5639ffb9c",
+  "e12280d14942",
+  "8e331c5dbf07",
+  "b0e561aef485",
+  "2b32dc04a03b",
+  "91d55a9316ab",
+  "e4366c50af60"
  ],
  "news": [
+  {
+   "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook",
+   "source": "WSJ",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+   "published": "2026-12-02T07:30:00+00:00",
+   "id": "e4366c50af60",
+   "impact": -10,
+   "cat": "fed",
+   "raison": "baissier or (fed, taux)",
+   "method": "mots-clés"
+  },
   {
    "title": "Ukraine War, Day 1,742: Zelensky — Russia “Trying to Break Us” With Attacks",
    "source": "EA WorldView",
@@ -6346,25 +6358,9 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump says Iran may have used Musk's Starlink in war: Here's what we know",
-   "source": "CBS News",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkNhUG0xN2VVY21raXVyQlRtRnRFWHd3bmgwVEtwMk5jU2hNWlg3aUFVQ3NlcnhWS0RvVnRGb05BZ0M0ZDE3cjQ5c2t0aFVqS0JrUzhFczNSa1Nxbjl2cGZ6bEd5bHV3TVJfb0t6clNXamh2XzQ0RlI5NGdyemw2TXJDR3VyZ3RzWk1rUmt4djFrN1YyRVFhUU1MNHJpdlE?oc=5",
-   "published": "2026-12-01T04:51:00+00:00",
-   "id": "85eb3d1daf0b",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "rep|daily|2026-11-11": 1794376901.3105886,
-  "news|2318200b345c": 1794377771.3899503,
-  "news|209317bcbd1b": 1794377772.318117,
-  "news|cbaeb9083497": 1794381373.6767945,
   "news|128d3559c6ab": 1794384153.126069,
   "brk|DXY|pdh|up|2026-11-11": 1794386254.7783234,
   "brk|USDJPY|h20|up|2026-11-09/2026-11-15": 1794391301.3147554,
@@ -8201,9 +8197,10 @@
   "news|05ce6175a299": 1796182284.0896013,
   "news|b2f2b5d54a82": 1796183167.750056,
   "news|e6d69e088931": 1796184974.8553581,
-  "rep|daily|2026-12-02": 1796191297.503126
+  "rep|daily|2026-12-02": 1796191297.503126,
+  "news|e4366c50af60": 1796197563.9371583
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
  "forecasts": {
   "2026-10-22": {
@@ -8689,6 +8686,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-02T07:46:05.090618+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -40)\nMoteurs principaux : Momentum or (vs MM50) (-15), Dollar (DXY 5j) (-12), Sentiment news 24h (+10)"
+  },
+  {
+   "ts": "2026-12-02T07:46:03.937225+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook</b>\n📰 WSJ · Mer 02/12 08:30\n🧠 baissier or (fed, taux) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5"
+  },
+  {
    "ts": "2026-12-02T07:16:18.265027+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-15), Dollar (DXY 5j) (-12), Sentiment news 24h (+11)"
@@ -8977,16 +8984,6 @@
    "ts": "2026-12-01T12:46:12.451494+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says</b>\n📰 CNN · Mar 01/12 10:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmNWd3NCa0M2SFBvbDNpeFlPSjUyY0pqbHRPQjdmcW1FTUpvX2pRenpUOXZxUGFIUUpOM0UwekQyd1JGaE1Gek8wSy1VSmlwcU1VZTc3TmpwTE9DdXJHUnRReFhWYjhjLUVNTGFSejZ4MXBfYVowT0xXR2pBSDF4OG16Z2VEZXdXOUJjSlhLaWZNTlpkUmc?oc=5"
-  },
-  {
-   "ts": "2026-12-01T12:46:11.605139+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Palestinian Christian clergy slam Israeli occupier attacks on West Bank churches as ‘dangerous escalation’</b>\n📰 Anadolu Ajansı · Mar 01/12 13:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxON2p3alJQWUd3V2w0aEVaaU1ZQ0FkZzJRY0Vfbi1QdTdhZmdnbUdDcUE0WU9oS0ctZG9OcTB4aTU1dlFJM0ZISWtIWXI1Z2t2MjBZR1Bfa1lDNDdJRmRaakdYNGFxX3d0UEFEalRHb3Z0ZnVZY0JVNFFXQng4LVk1TVlIXzF3dUkxMk90T2k0bHFSZTNaOXhpcTJGNjFYNHNBS0xHYk1OUi1udGpnUzhlN1l6NmNQTHh3clJzTWM4Mmk3ZXQ5TE0zZ3BEUmNHMFlqX3NkMTNGYW11V051dTBUUGRnLTk?oc=5"
-  },
-  {
-   "ts": "2026-12-01T12:34:36.623758+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Kim Jong Un meets Xi Jinping in Beijing as nuclear talks , Trump message , and anti - Western alliance take center stage</b>\n📰 bankingnews.gr · Mar 01/12 12:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.bankingnews.gr/diethni/articles/914273/kim-jong-un-meets-xi-jinping-in-beijing-as-nuclear-talks-trump-message-and-anti-western-alliance-take-center-stage"
   }
  ],
  "daily_forecast": {
