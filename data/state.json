@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "19bb87efe397",
-  "fe067be8dad5",
-  "d7e9f931f3c9",
   "1adc44c4b6fb",
   "7305f79be7e7",
   "6573d21ec49f",
@@ -3956,9 +3953,24 @@
   "35a811438c6d",
   "165c4236ace4",
   "4deaefd40484",
-  "f01f5f2ea175"
+  "f01f5f2ea175",
+  "1810d721a739",
+  "378b440ea2ae",
+  "c759b89e3eaa"
  ],
  "news": [
+  {
+   "title": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears",
+   "source": "StoneX",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajg0OERUUy1HZTFRSFVqNVdIeTVFMnhUUkVsVS1HYm5DWEh6d0c1cFhTbnd4WWdJaDQyUE9keXhRaHdVS0JwSFlYUmJ3RGRzaFgtSUI2VlpCZ3VsbDJrYzQwblZmbGRHc2x0RWlpU0Z6VWJNSmkyeDNtaFVDUHRCM09MMzhPRmhKdEE0WG4yWjdhRDF2cHF2c051Qk9mN19xTzR3bzhGd2ZVU0tuRTAyTmJqR0NFU25Pd0VuT0d3?oc=5",
+   "published": "2026-12-02T23:31:07+00:00",
+   "id": "1810d721a739",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "President Trump, Warren Buffett disagreed on taxes, tariffs",
    "source": "KSNB",
@@ -3990,6 +4002,18 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg?oc=5",
    "published": "2026-12-02T22:23:32+00:00",
    "id": "baf1c6e3b470",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Pentagon undersecretary escalates Ukraine spat with UK defense secretary",
+   "source": "The Guardian",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclFQaEZnYlJxUWNQQzdqOVo1Z2V0SlNXdTJNbXBJemJQVVJfeWcyQ2haVElkRVFRa3MtdTJlSm1JWGpaZEQ1cS1VRy1vZHgtaWZWMUViWV96TkJlOE5qYjBFcTRaQU9SUW5FU09TYkdvTGJxZTlpSEQxWUhnM0l3Um0zZ2pzX0h6d3VV?oc=5",
+   "published": "2026-12-02T22:15:00+00:00",
+   "id": "378b440ea2ae",
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6334,30 +6358,6 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "US Job Openings Rise to 7.74 Million as Layoffs Fall 17% Year on Year",
-   "source": "CEO Magazyn",
-   "theme": "Emploi US",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZWdHc3dIb01pTGlqVmtCVmF5M2V3Z1EwOVVCLWp0TUNTbzZDdWprN25yNHNXWnRDOE9YaURyblZ1THdQNEVaUllGekZYZ0p4QWdSR2Zyb3FweW8xNklCd3k0Q0hsR2VNcmpUYVJNSmJJUVRuYjh6MmZnT3FDOUQ4SA?oc=5",
-   "published": "2026-12-01T17:20:57+00:00",
-   "id": "a47fb21a44e6",
-   "impact": -4,
-   "cat": "emploi",
-   "raison": "Marché de l'emploi résistant renforçant la posture restrictive de la Fed.",
-   "method": "IA"
-  },
-  {
-   "title": "Bitcoin Stalls Near $61K as Israel-Iran Strike Report Lifts Oil",
-   "source": "Bitbo",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyRlJQbjFIeHNHSWg1SGk3Q1c0QmIxeXBRYm5UaThza0hJQnU3LUNMSUVNRDVrQ3hvZ19jVmlqOEN6VXZiUjZxZUxYRTQzYUJyYVlpdUR3NlBSZw?oc=5",
-   "published": "2026-12-01T17:15:00+00:00",
-   "id": "56a982c650cf",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Risque imminent d'escalade armée et hausse du pétrole alimentant les flux refuges.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8178,7 +8178,8 @@
   "news|75402df10f78": 1796243488.7648416,
   "rep|recap|2026-12-02": 1796245303.554483,
   "news|dc213f5300b2": 1796246173.3959117,
-  "news|4deaefd40484": 1796254287.640473
+  "news|4deaefd40484": 1796254287.640473,
+  "news|1810d721a739": 1796255168.4917214
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8666,6 +8667,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-02T23:46:08.491823+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold Defies a Hawkish Fed as December’s Strongest Window Nears</b>\n📰 StoneX · Jeu 03/12 00:31\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQajg0OERUUy1HZTFRSFVqNVdIeTVFMnhUUkVsVS1HYm5DWEh6d0c1cFhTbnd4WWdJaDQyUE9keXhRaHdVS0JwSFlYUmJ3RGRzaFgtSUI2VlpCZ3VsbDJrYzQwblZmbGRHc2x0RWlpU0Z6VWJNSmkyeDNtaFVDUHRCM09MMzhPRmhKdEE0WG4yWjdhRDF2cHF2c051Qk9mN19xTzR3bzhGd2ZVU0tuRTAyTmJqR0NFU25Pd0VuT0d3?oc=5"
+  },
+  {
    "ts": "2026-12-02T23:31:27.640577+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel and US launch strikes on Iran</b>\n📰 DD News · Mer 02/12 12:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMib0FVX3lxTE1BcjU0T2QtVG9ORGZXc0lHRW5PN0Ixekw4TWp1eWVIUlBCeFh2ejF3TU0yMTR3OHRrT2lZTER6TXRvTWRTUk5qSF9ZYnAtam9mNUh5SF9IRks0dHRmdzJVeTJSLUVVZlRtOUxPM1NxWQ?oc=5"
@@ -8959,11 +8965,6 @@
    "ts": "2026-12-01T21:01:56.222011+00:00",
    "kind": "recap",
    "text": "🌙 <b>BILAN DU JOUR — MARDI 01/12</b>\nOr : <b>-10.8$</b> depuis minuit · plus haut 3704.2 (13h30) / plus bas 3613.1 (03h00) · range 91$\n\n<b>✅ PRÉVISION JUSTE</b>\nPrévu ce matin : 📉 BAISSIER (-16) à 3659.5 → maintenant 3642.2 (-17.3$)\nRange : 91$ réalisé vs ~115$ attendu (79%)\nNiveaux touchés : P, S1, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 69% de bonnes directions (24 ✅ / 11 ❌ / 2 ➖ sur 37 jours)\n20 derniers jours : 79%  ·  ✅✅✅✅✅❌✅❌✅✅\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +0.28% · Taux 10 ans +13.1 pb · Pétrole +4.61% · EUR/USD -0.25% · S&P 500 +0.91% · Argent +0.52%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Oil Markets Shrug Off Renewed Military Escalation in the Strait of Hormuz\n🟢 (+10) Palestinian Christian clergy slam Israeli occupier attacks on West Bank churches as ‘dangerous escalation’\n🟢 (+10) Commerce group head downplays threat of trade war from latest Trump tariffs\n🔴 (-8) US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount\n\n📅 <b>Demain (mercredi)</b>\n🔥 <b>14:15</b> 🇺🇸 ADP Non-Farm Employment Change (prév. 80K)"
-  },
-  {
-   "ts": "2026-12-01T20:46:19.674920+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed rate hike fears threaten S&amp;P 500 recovery</b>\n📰 Investorsobserver · Mar 01/12 14:42\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjBhNE9tdk54c3owMjg5MW9YRVFRTDJzN2dELURhNUR1VURwLWJ0aGkxcVUyTV9Gazl0cllPWDVheFItbk9CT0EtX2dqUjNWbkZlWW5iRVFmSE90NnRPbXlEdGppWkVsaTg1enBPMWdDVTFVeUN4ZGR3RWRXOXZLWU55YjRmT0Fh?oc=5"
   }
  ],
  "daily_forecast": {
