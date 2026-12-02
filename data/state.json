@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "435ab1be17e9",
-  "44609109a7b1",
-  "7775e55e8347",
   "fbc5ba328113",
   "d1ea00e7005b",
   "271258d6ea9a",
@@ -3956,7 +3953,10 @@
   "0cb837b96cee",
   "deccd370f10c",
   "afb73fdb487d",
-  "9ea69c883e22"
+  "9ea69c883e22",
+  "d92c2ad961a2",
+  "2b6b12146e11",
+  "bbcde15aed10"
  ],
  "news": [
   {
@@ -4089,6 +4089,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "UBS Group: Year-end gold price target lowered to $4,250; long-term outlook remains supported by central bank buying demand",
+   "source": "Moomoo",
+   "theme": "Banques centr.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSUtIeDFkem1XZDR2YXVsM05FQ2trSUM4SDVEX0wxWXE5VDU5b2ItTkQ5eHYwZ3NwTFVXSUZjTHJFbGl4OF9ZTll0QzF4bWhyeFd1NEZLdEZsb1dZaFpxOC1zNi1mRGJaMUY3MFRkczdlRWQ5cnhPamc5Z2VaLUZWNzRsRElaZUFMNUoxbzdQWTNKa1BlTVB3SGowZnM?oc=5",
+   "published": "2026-12-02T12:10:27+00:00",
+   "id": "bbcde15aed10",
+   "impact": 5,
+   "cat": "banques centrales",
+   "raison": "haussier or (banques centrales)",
    "method": "mots-clés"
   },
   {
@@ -6346,25 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Warning over  payment on hold  message after DWP cyber - attack",
-   "source": "getsurrey.co.uk",
-   "theme": "Géopolitique",
-   "link": "https://www.getsurrey.co.uk/news/uk-world-news/warning-over-payment-hold-message-34990173",
-   "published": "2026-12-01T11:30:00+00:00",
-   "id": "6c926d632d15",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "big|USDJPY|2026-11-11": 1794405696.2067244,
-  "brk|EURUSD|h20|dn|2026-11-09/2026-11-15": 1794405697.2359502,
-  "brk|EURUSD|h250|dn|2026-11-09/2026-11-15": 1794405698.141213,
-  "big|EURUSD|2026-11-11": 1794405699.093716,
   "news|d767ea658690": 1794407491.2796454,
   "news|e6ceeefed988": 1794407492.1915503,
   "news|3ab93f88d098": 1794408380.544041,
@@ -8206,7 +8202,8 @@
   "news|e48dfbb504a3": 1796218299.127411,
   "news|8a60df83322e": 1796218299.9727728,
   "news|6fd57a99d564": 1796219173.0572662,
-  "post|2026-12-02T08:15:00-05:00": 1796219177.301122
+  "post|2026-12-02T08:15:00-05:00": 1796219177.301122,
+  "brk|US10Y|pdh|up|2026-12-02": 1796220108.1519487
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8694,6 +8691,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-02T14:01:48.152018+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Taux US 10 ans</b> casse le plus haut de la VEILLE\nNiveau : 5.060 → prix : <b>5.066</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.09 | 60j 0.02"
+  },
+  {
    "ts": "2026-12-02T13:46:17.302255+00:00",
    "kind": "post_event",
    "text": "📊 <b>RÉCAP 31 MIN APRÈS L'ANNONCE</b>\n\n🇺🇸 <b>ADP Non-Farm Employment Change</b> : prév. 80K (chiffre réel : voir ton calendrier)\n\n<b>Réaction :</b>\nDXY +0.05%\nTaux 10 ans +0.6 pb\nOr +24.6$ (extrême +25.4$, range 25.5$)\n\n⚪ Réaction mitigée : pas de lecture claire du marché\n😴 Petite réaction (moins de 25% de l'ATR) : l'annonce n'a pas changé la donne"
@@ -8987,11 +8989,6 @@
    "ts": "2026-12-01T15:46:17.977590+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries</b>\n📰 TradingView · Mar 01/12 13:00\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkNncGNlR2lmSFNlbE4wcFlaNGFYMXhZMGdySU9SSEtYdE05QVpKQUxWZW0zS2hua0FPNmxib2htaUF5d3dzMjVsUl9XdkxxclQ5QlBRMmNONVhkeHR4TEN4QU5FcmhXRnNtcm1UeXdBbjBuc1Y3UWRuSUYtbkZhQXVmdGxsejdKT1RfbWtzNnV1Y0FaR2o2U2laT3VlZ2VfMkZMVjdFdklPSkFsUkFScGJ3?oc=5"
-  },
-  {
-   "ts": "2026-12-01T15:46:14.752282+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Oil Markets Shrug Off Renewed Military Escalation in the Strait of Hormuz</b>\n📰 Crude Oil Prices Today | OilPrice.com · Mar 01/12 16:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxNUFcyNkM2X0phbHJNX0lpczZVQ09xNUJtSzV2dGhCbW5LdEpDakxfN3VRa2thMkhnSEt1MU02dEtFMUhjWmgzX1Q5Z1M2VUNENGVQclAyMWw3RzRPVjNyMTVRVDVlM1hfRm9UTWtLVk5fM25mWGR0R1BRYWIySkV0MFZzZlYxVk1oeWpNZW1rSFFMUV9BdlJXOGNMR0t0ak9yVmlmVjRuYV9BVzhTZGJuQUlOOUhvMFlBbFpNLWxn0gHDAUFVX3lxTE05ek14Y0p0UGdlUF9IOEhJMzdVUVZOdTBQNGZ0NTlyTEZHZ2JORHl3Z3hRS0k3T0tvOUFSRVhxMVhLbHIxQU5kXzNYTkdRN1hxaUYzWVg3WnNfWGNXbDUzLVRqVTVCWXlTbmJYMlZ6dlpuMTFTbFU3cG9VbFFBZWs0X2YyZjA0Z1RvMWRrMTBZOTljSzZ3WXk0ZnI5cjRvS1RSOVlvYU1DNlVNbkFRSllMdl9BRWdhVVNaM2xTY01DVGV5SQ?oc=5"
   }
  ],
  "daily_forecast": {
