@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796202078.0342689,
+   "ts": 1796205679.3635883,
    "data": [
     {
      "title": "German Prelim CPI m/m",
@@ -957,10 +957,6 @@
   }
  },
  "seen_news": [
-  "fd3c783ac6df",
-  "d47098a3abca",
-  "f9c584d4b23f",
-  "7e08c2837664",
   "f9e5b6ef0188",
   "0886838d833e",
   "1b42d50b2935",
@@ -3956,7 +3952,11 @@
   "4e0e4f787447",
   "00a3b2a92d7c",
   "215a88040669",
-  "4c2794dfc8c6"
+  "4c2794dfc8c6",
+  "eb88aee84322",
+  "d3f1783fca6a",
+  "2ed281e12ac4",
+  "62355715b9df"
  ],
  "news": [
   {
@@ -8201,7 +8201,7 @@
   "news|6a22aba5da21": 1796200976.1616967,
   "news|88ca8e69e5c0": 1796202979.861138
  },
- "last_bias_label": "FORTEMENT BAISSIER",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-10-22": {
@@ -8687,6 +8687,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-02T10:04:49.001541+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-15), Dollar (DXY 5j) (-13), Sentiment news 24h (+11)"
+  },
+  {
    "ts": "2026-12-02T09:16:19.861207+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Chad Bown: The Trade War Won't End When Trump Leaves Office｜International｜2026-12-02｜web only</b>\n📰 天下雜誌 · Mer 02/12 10:03\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54M3pWeTVwS2t2UVowZUpKSDlST0JNLURGeWhGd1ZaamxHY2NwOTFYLTFGZXBxRExIcHdITTFtUmFVY0QzcnRaSnhHaFhHdW85MWlfRFhiNkNtUEV4SFFFRlNzZ1JJVXM?oc=5"
@@ -8980,11 +8985,6 @@
    "ts": "2026-12-01T13:46:18.385961+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump blocked Netanyahu's request to launch Israeli strike on Iran this week, AP reports</b>\n📰 The Jerusalem Post · Mar 01/12 13:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXEFVX3lxTE05NGxyZV8yMXZ4dXNyNFdkNThpeGQ0Wk1pLU9lRVdjRzl4VXZDVEZsV2JPNzU4SkdoXzNKZEprYlptM3ZXV2M0RzllNEJBMnNBNjkxbXJlSVdncE1K?oc=5"
-  },
-  {
-   "ts": "2026-12-01T13:46:14.945755+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold</b>\n📰 FXEmpire · Mar 01/12 14:33\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDJtU3IwRExDaWFIZ2NfckJWenBRQUl3TEJSVmVvaTAwQmhKMHdGb3p2Mjk2U0Z3VHJRS0o2a3lpeGRQeDE0eE5iNWxjU2dJQUIwQmpJd0hXRnlMbnZyUkhyWXdfc3hiNWEyZ2JFallDcHFET0xZZldmMTI3RklxX3Zta3NMVkpBZHlQOWVYalJ3WWRKaUttYS1Rdk9xaU1KLUdHRGtWU2gxRzJyVEFxTg?oc=5"
   }
  ],
  "daily_forecast": {
