@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "8a1e69a023fe",
-  "800ee7a03164",
-  "a967bd3d7f70",
-  "f0a9b16563bc",
-  "d89983fb3ee5",
   "1edfd0085a7e",
   "18fbfa087ec0",
   "076b55b65393",
@@ -3956,7 +3951,12 @@
   "d417013b4302",
   "4e9ce5ef6a85",
   "012a647d1c5e",
-  "ed5c45d7d1da"
+  "ed5c45d7d1da",
+  "177bb4279b1a",
+  "c21bb6700614",
+  "24295187755c",
+  "685bc7bd4ea2",
+  "baa964355d9b"
  ],
  "news": [
   {
@@ -3969,6 +3969,18 @@
    "impact": -5,
    "cat": "géopolitique",
    "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Türkiye warns Russia-Ukraine war’s spillover beyond Black Sea could threaten maritime security",
+   "source": "Ukrinform",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUDByOFY5MkJYeGxXb2hTcHpua2tDR1dEM3E4ZzlmQkNsenFpUVI0dUZMUVByTExHdkdReVczMEhqRFFENEFLd3Q0Z050NEJIRE1LUElUaDk2WGtzSUJmc1pYcWpGRnV1VF9uYS1OMmxtaG5EcVNJaWFNc2tSUmJZTEgwMEFiWHVqekZrX29HNWFwMmNHUTJIdTVWSVJXYjJZMlQ1RXNWSVZQVmRHeGFxVVRBbXNjQUdGLVk0Vk9wMHd6ay1LLTNobDhsMU5VRmNoUmN4OHFVNHJDd9IB3wFBVV95cUxOM2ZPOF84bWdTQjRfMU9Lck40ZXFJdW1zamkzWXNZQmxzZ0dMdUdQQ2dodjVUTE1mZVRCRHdkeThUS0RVeGxsWng0Q2ZWNzltalVKZl9TeFNlQnotMlltRFZ5YXpsOXJOQkZfX1I0UFVFel9ZMFRwMWtxaDVlTFM3MXdDZ25GLXVtcDU4TTFZSmtMTERlUzBQQUItVHBTWGhXa0d0cTJzekhJQVI5cnJRVmtUSjN3ZkpRRWxGTmtQMzVTcXo4bmRmQXJqV011OHF5NnlrZmJOakx6TERFYm9Z?oc=5",
+   "published": "2026-12-02T02:22:00+00:00",
+   "id": "baa964355d9b",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -5976,6 +5988,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Netanyahu pushes for new Iran strikes despite Trump’s opposition",
+   "source": "Yeni Safak English",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUtfQTEtVEdhY0dlZzVkaUZHcXZPLTd6eDdpUlp2MEJIeExjWWlYZDN2MGlncUZZcG1uR1hiLW1oRmR2aWpCZ295ZFY2V1RxeDhDbVdpTHR2UHk3ekhkVU5OLTJ2d0JlUjBKMGFJVnR0MkljMXFmd3FRX004MHNYMUpsVWpldVFRMEVXa19jLWtqaTFfZjcyMHE0MEViYVJ5ZUlIMQ?oc=5",
+   "published": "2026-12-01T06:14:42+00:00",
+   "id": "24295187755c",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Senate Democrats Push to Roll Back Trump Tariffs, but Levies Protecting Key Industries May Remain",
    "source": "bloomingbit",
    "theme": "Tarifs",
@@ -6333,30 +6357,6 @@
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "EU trade deal set to pass as conflict worries exporters",
-   "source": "redlandcitybulletin.com.au",
-   "theme": "Géopolitique",
-   "link": "https://www.redlandcitybulletin.com.au/story/9400960/eu-trade-deal-set-to-pass-as-conflict-worries-exporters/",
-   "published": "2026-12-01T00:30:00+00:00",
-   "id": "c8cd430678ef",
-   "impact": -3,
-   "cat": "commerce",
-   "raison": "baissier or (commerce)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Media : Ukraine has only a few interceptor missiles left for Patriot systems",
-   "source": "en.apa.az",
-   "theme": "Géopolitique",
-   "link": "https://en.apa.az/europe/media-ukraine-has-only-a-few-interceptor-missiles-left-for-patriot-systems-539415",
-   "published": "2026-12-01T00:30:00+00:00",
-   "id": "053bea05e58d",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   }
  ],
@@ -8198,7 +8198,8 @@
   "news|1bf2268302df": 1796175095.3970258,
   "news|1cd8f29a049d": 1796175099.4509404,
   "news|f4610aa7db68": 1796178688.4065175,
-  "news|04ed05f66875": 1796179567.6781013
+  "news|04ed05f66875": 1796179567.6781013,
+  "news|24295187755c": 1796181370.3809047
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8686,6 +8687,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-02T03:16:10.380986+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu pushes for new Iran strikes despite Trump’s opposition</b>\n📰 Yeni Safak English · Mar 01/12 07:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUtfQTEtVEdhY0dlZzVkaUZHcXZPLTd6eDdpUlp2MEJIeExjWWlYZDN2MGlncUZZcG1uR1hiLW1oRmR2aWpCZ295ZFY2V1RxeDhDbVdpTHR2UHk3ekhkVU5OLTJ2d0JlUjBKMGFJVnR0MkljMXFmd3FRX004MHNYMUpsVWpldVFRMEVXa19jLWtqaTFfZjcyMHE0MEViYVJ5ZUlIMQ?oc=5"
+  },
+  {
    "ts": "2026-12-02T02:46:07.678186+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu pushes for renewed strikes on Iran</b>\n📰 Muslim Network TV · Mar 01/12 20:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVElFclE5OUtrSXZKYnc3OGFXZUxWbHVGb1hDYmtMVy14VU1zUDRTTDh5dW8yWVNVQUhnQ0dYR1NreGZlelBuMDJhU2VtNXZYMDI0Q0Qxd1hYeHRCRjlneDQwWEhSdmZvemswUDVJUk5xU09zeklGMl8tbDhOT3M?oc=5"
@@ -8979,11 +8985,6 @@
    "ts": "2026-12-01T11:01:38.996972+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Commerce group head downplays threat of trade war from latest Trump tariffs</b>\n📰 StreetInsider · Mar 01/12 11:59\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxQc1pfalRTRGtLSTVlYzY4elBFZFV2TUFub2p6d1pqeUVxRVBqLTBpTUM1SF9zZURPM1ZEb1JYUzV1ZC1LNC04MWNPYWJiS2RObjlIMHpiRVdWZk1ZQmo5NUJEVkZqc2ZXRy1BeGtieDRpYi1raS15RHFRTzJpbkxtblFnRVh0MzJqSncyYjdTd1NiUzlvcTNDOFVKeWowLW9OT01KQm0tWXB6eGw5d3dGdEVHcDNodGhGVG5zZ0xzUU1PQ2JhWHc?oc=5"
-  },
-  {
-   "ts": "2026-12-01T10:36:56.152406+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Recent attacks in Strait of Hormuz threaten a return to all-out war</b>\n📰 ABC News &amp; Headlines – Australian Broadcasting Corporation · Mar 01/12 04:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmVXLUc1M3VuZFZIYnEzcW15RkNYV1FMMWpYNk1SYnRiNTVNV2ZCRTRqUDRwMDJDd3FYWUZNa2JTZll0d1RVa2hhaXFFUWZwdWxUUDlMWTFRckVlWXNTVzJHbVRLUU9MUUxoOVZsczZqcGRzZkZ5ZVBFS3ZiZHJkcF95UDIwZldTbURSc2xiTWVtU3l6dzJBemdUd3pxWlVTbVVwUnEzZHZtZHl6?oc=5"
   }
  ],
  "daily_forecast": {
