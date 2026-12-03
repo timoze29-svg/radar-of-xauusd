@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "cb5d2167d9aa",
-  "3bc96ec86248",
-  "fb7ebf0d9252",
   "538fc2544f92",
   "d4ba06c02f49",
   "ada23e2a69a4",
@@ -3956,9 +3953,24 @@
   "a273686498fc",
   "8fa1164cb8ae",
   "e3996e4ad42c",
-  "3d126984c99c"
+  "3d126984c99c",
+  "eb3b5ad30d00",
+  "c3cde99e8689",
+  "66e1a723c809"
  ],
  "news": [
+  {
+   "title": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
+   "source": "The Guardian",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5",
+   "published": "2026-12-03T03:07:00+00:00",
+   "id": "66e1a723c809",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Israeli Settlers Attack Palestinian Churches In The Occupied West Bank !",
    "source": "wrp.org.uk",
@@ -6346,24 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Day 278 | Iran warns US as Hormuz attacks intensify, 'Israel' weighs renewed strikes",
-   "source": "Roya News",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoMEpBTnIweUljUTdxQThoVDQ2UWE5djJud3FLTzJqT0RuaUFsaUNfZHdPckpTVmVqLWFNSGJoNTI0REdWZXdldQ?oc=5",
-   "published": "2026-12-01T21:08:41+00:00",
-   "id": "89fbefd05c9c",
-   "impact": 10,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|07654a927009": 1794452540.4312708,
-  "news|29aefd892494": 1794453383.1857202,
-  "big|DXY|2026-11-11": 1794454287.084457,
   "news|330a164bc890": 1794456104.9063733,
   "news|51b5d2d30ba9": 1794456105.8810384,
   "news|c3f161bce3ce": 1794457149.3921485,
@@ -8185,7 +8182,8 @@
   "news|2b4b887c1da9": 1796262549.0341256,
   "news|fc584308e93f": 1796262552.8366518,
   "news|ee6093c3b4bc": 1796263301.1605673,
-  "big|SILVER|2026-12-02": 1796266904.3272498
+  "big|SILVER|2026-12-02": 1796266904.3272498,
+  "news|66e1a723c809": 1796268687.8379788
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8673,6 +8671,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-03T03:31:27.838114+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US</b>\n📰 The Guardian · Jeu 03/12 04:07\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5"
+  },
+  {
    "ts": "2026-12-03T03:01:44.327307+00:00",
    "kind": "big_move",
    "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Argent (XAG)\n+3.197 aujourd'hui = 1.6× l'ATR\n🥇 🟢 haussier pour l'or"
@@ -8966,11 +8969,6 @@
    "ts": "2026-12-02T03:16:10.380986+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu pushes for new Iran strikes despite Trump’s opposition</b>\n📰 Yeni Safak English · Mar 01/12 07:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUtfQTEtVEdhY0dlZzVkaUZHcXZPLTd6eDdpUlp2MEJIeExjWWlYZDN2MGlncUZZcG1uR1hiLW1oRmR2aWpCZ295ZFY2V1RxeDhDbVdpTHR2UHk3ekhkVU5OLTJ2d0JlUjBKMGFJVnR0MkljMXFmd3FRX004MHNYMUpsVWpldVFRMEVXa19jLWtqaTFfZjcyMHE0MEViYVJ5ZUlIMQ?oc=5"
-  },
-  {
-   "ts": "2026-12-02T02:46:07.678186+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu pushes for renewed strikes on Iran</b>\n📰 Muslim Network TV · Mar 01/12 20:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVElFclE5OUtrSXZKYnc3OGFXZUxWbHVGb1hDYmtMVy14VU1zUDRTTDh5dW8yWVNVQUhnQ0dYR1NreGZlelBuMDJhU2VtNXZYMDI0Q0Qxd1hYeHRCRjlneDQwWEhSdmZvemswUDVJUk5xU09zeklGMl8tbDhOT3M?oc=5"
   }
  ],
  "daily_forecast": {
