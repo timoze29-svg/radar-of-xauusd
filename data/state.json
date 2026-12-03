@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "b661018c7286",
-  "2dd67ce213f8",
-  "c0519ef2cbb6",
-  "b74ac556c43f",
-  "90c285e05527",
   "980d9b7fe908",
   "7f98c1668ecb",
   "c96671618420",
@@ -3956,7 +3951,12 @@
   "486dfd166b9d",
   "f62558f981a4",
   "6d55e6ae4e01",
-  "c9fdf96677c8"
+  "c9fdf96677c8",
+  "acc2b44eb273",
+  "4eacd6104897",
+  "f8fdf71b50ae",
+  "3fc2e882b3f6",
+  "ad2fd6a9db90"
  ],
  "news": [
   {
@@ -3966,6 +3966,18 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWxQUXVLVnNoaW9DOFdzYjVtRVZvWno4dEU5RTRTb01zOFRhYkh3c0c0Wk5qdkdrbGNUaXZLOW42QkVENTU3VUNweUxfdWxEM204UnZHUmlFY3ZHdkZuNjMwUGVPS01CbWRBWTlyN0p3aWQwUk5VNExTS013ZHhjaGRVMW42U2VLUFBMQWJZOA?oc=5",
    "published": "2026-12-03T10:45:00+00:00",
    "id": "c17b74e527ff",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+   "source": "CNBC",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX3Y5U19aNkJvSjRFRjdEYlVLV0J6OGF0S1JuTnBNUERSU21NUXJuWjJYNXhmU2FwNk9rWFI5QUp6cExGR0FzMEg2WERMWi1GV1hlQ0JETDRlbHZkOHpiWXlWQ0V4cHYyWkRLaUtOWWpGLVFDRml1TmdRYXNacmpWNC1MWnNyUdIBiwFBVV95cUxPWHNpendCYlQ0RjNYOC1YMkdrZGE0M3otZzZpVENsN3diUThHMmlsbnkyam5rWV82MkhfYjNPZGpuVm1JNnNOakI4azBjV2ZUQ0U1NWc4eXdIMEtpeUQ5eFIyR2VyVGg4dUQwU18yVDhzZ2xEUHFBbEVRVGFQMHBXcExpMjUtVENqeHhv?oc=5",
+   "published": "2026-12-03T10:25:06+00:00",
+   "id": "ad2fd6a9db90",
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -4629,6 +4641,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Headed for ‘failure’? Markets brace for 50 bps RBI rate hike after jump in Q2 GDP deflator",
+   "source": "The Indian Express",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX3pLd0s4WHA0cTd3QjhFaXJpdXlCRHhKbDBfaXc4amxIakhKbEIxVkhKeS15WjBqclNCeWQzMWhpYzNxOThyZUp2RzhKTWoxR3owMG95VXlFOGl1R3RKN3MxMWpYaG1wM200cFBCaHRpVE92dmNoWEJmTFVhOUx5SmFSNUlXbTVNSWg3akFZOWhyWkRfazd6SHlqZm9DRnh4aGJWNWoxR0hEdkxHWGFzWGpWTmppaTQ1YkZ5TXFubmZHMmpEaTc3MG84Q3lwNFM5cHFfYmpIVHMycDhaSkxJ0gHfAUFVX3lxTFBfekt3SzhYcDRxN3dCOEVpcml1eUJEeEpsMF9pdzhqbEhqSEpsQjFWSEp5LXlaMGpyU0J5ZDMxaGljM3E5OHJlSnZHOEpNajFHejAwb3lVeUU4aXVHdEo3czExalhobXAzbTRwUEJodGlUT3Z2Y2hYQmZMVWE5THlKYVI1SVdtNU1JaDdqQVk5aHJaRF9rN3pIeWpmb0NGeHhoYlY1ajFHSER2TEdYYXNYalZOamlpNDViRnlNcW5uZkcyakRpNzcwbzhDeXA0UzlwcV9iakhUczJwOFpKTEk?oc=5",
+   "published": "2026-12-03T00:12:16+00:00",
+   "id": "3fc2e882b3f6",
+   "impact": -6,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6333,30 +6357,6 @@
    "impact": 1,
    "cat": "géopolitique",
    "raison": "Interception de missile au Moyen-Orient entretenant un plancher de soutien géopolitique résiduel.",
-   "method": "IA"
-  },
-  {
-   "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook",
-   "source": "WSJ",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
-   "published": "2026-12-02T07:30:00+00:00",
-   "id": "e4366c50af60",
-   "impact": -4,
-   "cat": "taux",
-   "raison": "Hausse des taux réels américains et optimisme boursier très défavorables aux métaux non-rémunérateurs.",
-   "method": "IA"
-  },
-  {
-   "title": "Ukraine War, Day 1,742: Zelensky — Russia “Trying to Break Us” With Attacks",
-   "source": "EA WorldView",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPckpWVjJRZldwUGxmZjMydEY1ekZqd3VOV0RoS1BMMUlLUXI3VG1LcE84T2xkcE85UFdKS0VrR0dIUUxUNTFwaWR6b3JsQzl0VW9MRTlPZlE5dVpTU1RFZGJBWDIwUEVuaVJHZFJMYWczZ21tV3NXV0hKRWRsTzVsbXdlTk1CUQ?oc=5",
-   "published": "2026-12-02T07:06:53+00:00",
-   "id": "3d47a4dfac10",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Déclaration soulignant la guerre d'usure sans introduire de choc opérationnel immédiat.",
    "method": "IA"
   }
  ],
