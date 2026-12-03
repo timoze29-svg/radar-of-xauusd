@@ -957,10 +957,6 @@
   }
  },
  "seen_news": [
-  "3924c30f00ce",
-  "ff9f6ecb2d65",
-  "f37cf322fc8c",
-  "304f1a6a867c",
   "72240d6d435e",
   "3ff7bdeb0713",
   "1ea78ab3f277",
@@ -3956,7 +3952,11 @@
   "2bd99948538d",
   "94cdb0c0612b",
   "db2d85af055e",
-  "678211200fb7"
+  "678211200fb7",
+  "1c8d337c1db7",
+  "1374378831e8",
+  "c380d7f3c4b0",
+  "bbeffac58ce9"
  ],
  "news": [
   {
@@ -6361,10 +6361,6 @@
   }
  ],
  "fired": {
-  "news|747c449e8f90": 1794491159.607436,
-  "news|2bb2a8a99982": 1794491160.5270402,
-  "brk|US10Y|pdh|up|2026-11-12": 1794491161.5084977,
-  "pre1h|2026-11-12T10:00:00-05:00": 1794491162.39518,
   "news|8411fc18b698": 1794492108.5953789,
   "post|2026-11-12T08:30:00-05:00": 1794492109.672342,
   "news|3e03944532e1": 1794492970.051201,
@@ -8173,7 +8169,8 @@
   "news|b1a10857d284": 1796301098.933479,
   "news|ddfaacd1854a": 1796301976.8311071,
   "rep|update|2026-12-03": 1796302909.5136912,
-  "news|3ba02544233f": 1796304687.3896914
+  "news|3ba02544233f": 1796304687.3896914,
+  "brk|US10Y|pdh|dn|2026-12-03": 1796305579.1875288
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8661,6 +8658,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-03T13:46:23.101187+00:00",
+   "kind": "dollar_pressure",
+   "text": "⚠️ <b>DOLLAR SOUS PRESSION — risque de baisse</b>\n🥇 Lecture : <b>HAUSSIER pour l'or</b>\n\n<b>Sur les 60 dernières minutes :</b>\n▫️ DXY +0.04%\n✅ Taux US 10 ans -5.2 pb\n✅ Pétrole -1.03%\n▫️ EUR/USD -0.15%\n✅ News dollar/Fed : 3 (impact moyen or +5.0)\n   • Turkish Lira: Inflation pressures ease but December rate cut unlikely - ING\n   • Trump's Late-Night Tariff Victory Lap Meets the Window Sticker: Average New Car Now $52,144\n\n<i>Pas assez d'historique pour chiffrer cette configuration : à confirmer avec ta technique.</i>"
+  },
+  {
+   "ts": "2026-12-03T13:46:19.187603+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Taux US 10 ans</b> casse le plus bas de la VEILLE\nNiveau : 5.044 → prix : <b>5.024</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.11 | 60j -0.01"
+  },
+  {
    "ts": "2026-12-03T13:31:27.389774+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Former Trump Defense Secretary Mark Esper calls Iran's demands for fully reopening Strait of Hormuz 'ridiculous' - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 03/12 12:19\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxNUDNBcHcxUnVELUVFUG51R1RSTDgwNFJxbVpaNjlMcTFobUs3eHNJTFNIQ0ltQ2t0SnlCU1c3ZWlHMFBfLTdGd0FyU19kdFpjV0dadExjTzQ0YWdYc1RlcHU2a2ptUGJUQ1Y4YW1vODJsYjZtZVhCdUI1Tmg5VEU2S1MyLUVuOTAwVnZRLTFFSEtXMDJ5cDBpM0lNeTlVc09QOUlB0gGoAUFVX3lxTE54T1dsbzlwbGJqeTNoaWRhTC1PUUxHZF9WVXNwY2NISlRPTFhfcXVGOVp5Q3o0a0pUaEs0TkkyemU0bTZrRTlyaTRLcHJiUFVPdmhTalBQTFpEMndLRGY3UE1ra2VXVVVuRFoyczVHVWRNM0VNV0VYM0ItZjVITk1UbXpLeW93bDhfV01jcl9ZVDY2T0oyR3pid3FYaG1ycjAzUEhWdmR6SA?oc=5"
@@ -8949,16 +8956,6 @@
    "ts": "2026-12-02T19:46:26.269365+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran War Day 278: Trump, Eisenkot ‘On the Same Wavelength’ About Iran</b>\n📰 The American Conservative · Mer 02/12 20:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM0hiZUF4TlFfOTY4SE5JOFRvdVFHbjdQY0RYQXFMZGxGLU1TeGNxRGYwaHVjUmttOXczSGVjWm5JLXNmNWtrQkJaWFdfWW9aanMtUzl5TXFsTGU1aUJnNTFxR0lIU3lzU2RMOFBWWWUtTFFxOURueWNxeUxyOUU3MjJIS1BCVUUzcVRFbHNJMW5vaXlSWnpGNHlFMXlQT0Uwd2FLelAxd2pMUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-02T18:31:33.214131+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>The Iran War Is Weakening Trump’s Top Allies</b>\n📰 Foreign Policy · Mer 02/12 19:19\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3NrR2xoS0RDOXBTOWlFWER5c1R3dks3akZKMTBlMW5OdXJvVm9pWUtvRmZ6a0Y3bkNrU3U4c3Vka2pmUlFpRE1INkQ3RzViT1VqaFZDc0NrMko1blkwQkpFYlRUTG84THpNc0oyTGRWVFBSRU5UNXFoeFpyS3BUc0QxYzkzRTMyMUFHR05RT25kcExuYndZVjBB?oc=5"
-  },
-  {
-   "ts": "2026-12-02T16:16:20.127652+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Rubio: Trump sees no reason to attack Iran right now</b>\n📰 The Times of Israel · Mer 02/12 12:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxPb3kyRlJfY19zZVRxRmNtaE9ibE5LVlh5WUR6VHoxamE5LU1VdE4xcnBmVmtCMW5fNXBobk9DRW0zZUlFSEZ4OTJVdHJwb2VXQ0pET2JIQUpXN1BkTU5jdEE1U1FSTHJ6emVpSW83WUFFMnJHZ3hiT3k1bi1kODgwbmFBcjkteXl0QzR4RUxCU1kzT0JfSVJtbnFEdjRDZw?oc=5"
   }
  ],
  "daily_forecast": {
@@ -9288,7 +9285,7 @@
   "ai": false
  },
  "dp_last": {
-  "status": "up",
-  "ts": "2026-12-01T13:46:23.542443+00:00"
+  "status": "down",
+  "ts": "2026-12-03T13:46:23.101148+00:00"
  }
 }
