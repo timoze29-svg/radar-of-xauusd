@@ -957,17 +957,6 @@
   }
  },
  "seen_news": [
-  "436835d1ef71",
-  "b03892f9623d",
-  "ac0403a7f57b",
-  "2d5207b5e7ad",
-  "324f59e121b6",
-  "8dd665e3c71f",
-  "09421fe43b20",
-  "726a0b06551e",
-  "77a708a69f81",
-  "7122d5a5fddf",
-  "a0e524fb68c1",
   "fc82dd33b65f",
   "93a45124f625",
   "85e174253ee3",
@@ -3956,7 +3945,18 @@
   "42d5d530cef8",
   "89dd9ca28a7d",
   "d923c3036584",
-  "4819651eb09e"
+  "4819651eb09e",
+  "8c236cf905dd",
+  "0c1b9967e62f",
+  "99f40751d98f",
+  "cfe01b89bec4",
+  "7bf56d811ed0",
+  "84958c4835d9",
+  "c82d4a3438fa",
+  "8bf5ea911fb9",
+  "1ed8172da1a5",
+  "b48fa182903c",
+  "deb949f56317"
  ],
  "news": [
   {
@@ -3969,6 +3969,18 @@
    "impact": 5,
    "cat": "taux",
    "raison": "haussier or (taux)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Ukraine War, Day 1,743: Russia Murders Kyiv’s Civilians for 3rd Straight Day",
+   "source": "EA WorldView",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT25HdVFJaWVMLUl4OThpTW9LaURWVzE0YVlNLVBRZmlvdVNxS3J4d1huOWdvM21wNEFPbHJLMF8xWUU1SXpMdXlVU1ZFRGl3NVVpNW9DbkV6OWJZb3ltcU5QWVlJeEsyNEV5a2xNSzlnTnAzYmd6b0NSVEJOU3lHVjRya2FPZXZ6TjhJRlVZSFBVSFFQM1ppLWNWZw?oc=5",
+   "published": "2026-12-03T09:44:11+00:00",
+   "id": "1ed8172da1a5",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6346,23 +6358,9 @@
    "cat": "fed",
    "raison": "baissier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "SA recession averted but investment and jobs remain scarce",
-   "source": "businessday.co.za",
-   "theme": "Géopolitique",
-   "link": "https://www.businessday.co.za/economy/2026-12-02-sa-inc-bleeds-as-recession-averted-but-jobs-crisis-persists/",
-   "published": "2026-12-02T05:30:00+00:00",
-   "id": "c707ad1d1cc9",
-   "impact": 5,
-   "cat": "emploi",
-   "raison": "haussier or (emploi)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|433fb701fc0a": 1794478569.0886607,
-  "news|2c8d4070ca6b": 1794478570.1637425,
   "news|6ee0c914da55": 1794479484.9540496,
   "news|b586eaf1e766": 1794479485.901709,
   "news|56be3a4be801": 1794482169.4469373,
@@ -8186,7 +8184,8 @@
   "big|BTC|2026-12-03": 1796291279.0821073,
   "news|d923c3036584": 1796292092.8663971,
   "news|89dd9ca28a7d": 1796292093.925536,
-  "news|42d5d530cef8": 1796292094.8835645
+  "news|42d5d530cef8": 1796292094.8835645,
+  "brk|GOLD|pdh|up|2026-12-03": 1796292978.943106
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8674,6 +8673,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-03T10:16:18.943173+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Or (XAUUSD)</b> casse le plus haut de la VEILLE\nNiveau : 3 706.00 → prix : <b>3 740.90</b>\nATR jour : 122.2$ | Pivot hebdo : 3585.3\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE au-dessus dans <b>50%</b> des cas (extension médiane 12$, 777 cas)."
+  },
+  {
    "ts": "2026-12-03T10:01:34.883664+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump vows ‘hell’ for Iran if Strait stays shut, says a deal is possible</b>\n📰 DD News · Mer 02/12 19:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmZTQVMxVW9GOWV0NUE5RjBERFZYQWxXYmljYlVWNDVfMmhqaTZNQmFTWHdOQzhtSFFhVVVjV2ZwRGU4T3Q5V2pEZ0VpZVQtUlBZRHZjX0ZPaVFwbU9CWFZuZWRpV3otQUNyRmw5enczcnYxVlI0RXVrel8tcjZRaHozUUdOeXRIN3pYWTVBeEMzdUR5Qk92SzFEOA?oc=5"
@@ -8967,11 +8971,6 @@
    "ts": "2026-12-02T13:46:17.302255+00:00",
    "kind": "post_event",
    "text": "📊 <b>RÉCAP 31 MIN APRÈS L'ANNONCE</b>\n\n🇺🇸 <b>ADP Non-Farm Employment Change</b> : prév. 80K (chiffre réel : voir ton calendrier)\n\n<b>Réaction :</b>\nDXY +0.05%\nTaux 10 ans +0.6 pb\nOr +24.6$ (extrême +25.4$, range 25.5$)\n\n⚪ Réaction mitigée : pas de lecture claire du marché\n😴 Petite réaction (moins de 25% de l'ATR) : l'annonce n'a pas changé la donne"
-  },
-  {
-   "ts": "2026-12-02T13:46:13.057359+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Katz: Opposition rushing to power to block Iran strike</b>\n📰 Israel National News · Mer 02/12 10:31\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nWnVYa1ByOEhPN2xXdFBjWDY2SHYwZTBZT1V5UW9LN2pfRm5JcUF1TVZCNl9GamxRODJETnlmVXNfZVo3TkdyUzBUSDZmM1R2Y0UwX19mNkk1QQ?oc=5"
   }
  ],
  "daily_forecast": {
