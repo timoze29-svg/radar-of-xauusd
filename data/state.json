@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "b906070c540b",
-  "199804ed33d1",
-  "86fc5f24a325",
   "2302729239a9",
   "418f66fbf6af",
   "6c44358c9760",
@@ -3956,7 +3953,10 @@
   "b3d59d736c88",
   "c051f79a8369",
   "81119e1e7751",
-  "7006d1c1c39e"
+  "7006d1c1c39e",
+  "8bf95c08b8eb",
+  "0f5f6137a310",
+  "42fa2de93afa"
  ],
  "news": [
   {
@@ -6361,8 +6361,6 @@
   }
  ],
  "fired": {
-  "news|34c4092a06a5": 1794488495.8433778,
-  "rep|update|2026-11-12": 1794488498.4547386,
   "news|460f55737181": 1794489374.1942337,
   "pre15m|2026-11-12T08:30:00-05:00": 1794489375.4291947,
   "news|747c449e8f90": 1794491159.607436,
@@ -8175,7 +8173,8 @@
   "brk|GOLD|pdh|up|2026-12-03": 1796292978.943106,
   "news|d2d99759403a": 1796294775.2107043,
   "news|b1a10857d284": 1796301098.933479,
-  "news|ddfaacd1854a": 1796301976.8311071
+  "news|ddfaacd1854a": 1796301976.8311071,
+  "rep|update|2026-12-03": 1796302909.5136912
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8663,6 +8662,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-03T13:01:46.066784+00:00",
+   "kind": "ny_update",
+   "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3782.80</b>  (+104.3$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-45) → maintenant -43 (FORTEMENT BAISSIER)\n❌ Scénario baissier INVALIDÉ (au-dessus de R1)\n📏 Range fait : 123$ sur ~115$ attendus (107%) → journée déjà bien remplie\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war - ABC News\n🟢 (+10) FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News\n🔴 (-8) Hot October CPI Strengthens the Case for Further Fed Tightening\n🔴 (-8) Gold and Silver Prices Surge: Why Precious Metals Are Rallying Despite a Hawkish Fed"
+  },
+  {
    "ts": "2026-12-03T12:46:16.831202+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>'Complete demolition': Trump outlines 4-hour attack plan if Iran deal isn't reached by 8 p.m. ET Tuesday - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 03/12 12:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGltUFRuUS1BMURfRS03WmV4dkprcE5rOER0YVozRERrYWVkYlJwZThQSVRHMVlFdlB0NUtfVC1ZQVk1Zm5JZllHb2hBUzhOMFJqMkl5LXBwRmxKMnRIY0s5c184VmVLRVVzYkIxMF9PSlBKLWpBWmhDTXJwaTEzelZfeEM4MUd6ODU1WXFMbnRIT1NaMWU2Wmc0LUhTSVgtbW42ctIBqgFBVV95cUxQOUZNOFlWUHFaRVlmRVBMS3FldGU0ci14NjEzS2hNT1dsbnp6YlJNX2ZyR1Iyck1hTlRYQW5UdVlJWlppMXpRNG9Fd296dXNod3dYdkFGOEpKT0lVTElQaWVveXZKLWFnSUt1Qmt1QjZIRUhfRERqNFpLZ1lnWjhVTi1VbjhRY0k3Und3ZHN5S0xXS3FKUjlkMmxiYU1BUFRrbjdXUHVMaVdyUQ?oc=5"
@@ -8956,11 +8960,6 @@
    "ts": "2026-12-02T16:16:16.708234+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Marco Rubio says Donald Trump sees no need for strikes on Iran due to economic pressure</b>\n📰 The Jerusalem Post · Mer 02/12 15:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiakFVX3lxTE5Xdm1lWl9ZYVhCZ1hfeFUxTzFZdmVWR05mNm14SzZMSHl0Yncxd3M1NW5EYU1RZ2piTjlFLW56VzJBTDVuSU5YN1V1THA2UWM2VzFRdFlvQmhPbXBKY1JxdlBzRm5KcWdHMEE?oc=5"
-  },
-  {
-   "ts": "2026-12-02T15:16:12.850901+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Analyst says Trump is ‘running out of time’ to end the conflict</b>\n📰 Arabian Business · Mer 02/12 10:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8974,8 +8973,8 @@
   "ai": false
  },
  "ny_update": {
-  "date": "2026-12-02T13:01:46.998346+00:00",
-  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3666.90</b>  (+43.8$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-39) → maintenant -39 (Baissier)\n⏳ En zone de vente (entre pivot et R1) : attendre une confirmation\n📏 Range fait : 73$ sur ~128$ attendus (57%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:15</b> 🇺🇸 ADP Non-Farm Employment Change (prév. 80K)\n    🔺 Au-dessus de 80K (économie plus forte que prévu) → moins de raisons de baisser les taux → dollar ↑ → <b>or ↓</b>\n    🔻 En dessous de 80K → effet inverse → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Iran war escalation raises concern over civilian death toll\n🟢 (+8) Katz accuses Gadi Eisenkot bloc seek to thwart joint US-Israel strike on Iran\n🟢 (+8) Katz: Eisenkot bloc seeks to stop US-Israeli Iran strike\n🟢 (+8) Katz: Joint US-Israel strike on Iran necessary",
+  "date": "2026-12-03T13:01:49.513657+00:00",
+  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3782.80</b>  (+104.3$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-45) → maintenant -43 (FORTEMENT BAISSIER)\n❌ Scénario baissier INVALIDÉ (au-dessus de R1)\n📏 Range fait : 123$ sur ~115$ attendus (107%) → journée déjà bien remplie\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war - ABC News\n🟢 (+10) FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News\n🔴 (-8) Hot October CPI Strengthens the Case for Further Fed Tightening\n🔴 (-8) Gold and Silver Prices Surge: Why Precious Metals Are Rallying Despite a Hawkish Fed",
   "ai": false
  },
  "track": [
