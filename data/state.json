@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1796235360.5163574,
+   "ts": 1796257866.9192111,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.78,
-     "date": "2026-11-30",
-     "chg5": 0.01,
-     "chg20": 0.15,
+     "last": 2.88,
+     "date": "2026-12-01",
+     "chg5": 0.09,
+     "chg20": 0.28,
      "hist": [
-      2.21,
       2.2,
       2.21,
       2.16,
@@ -129,19 +128,18 @@
       2.79,
       2.73,
       2.79,
-      2.78
+      2.78,
+      2.88
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.15,
-     "date": "2026-11-30",
-     "chg5": 0.0,
-     "chg20": -0.2,
+     "last": 2.16,
+     "date": "2026-12-02",
+     "chg5": 0.04,
+     "chg20": -0.13,
      "hist": [
-      2.35,
-      2.33,
       2.34,
       2.29,
       2.31,
@@ -259,18 +257,19 @@
       2.12,
       2.12,
       2.15,
-      2.15
+      2.15,
+      2.18,
+      2.16
      ],
      "gold_rel": 1
     },
     "US2Y": {
      "name": "Taux US 2 ans",
-     "last": 4.74,
-     "date": "2026-11-30",
-     "chg5": 0.11,
-     "chg20": 0.13,
+     "last": 4.84,
+     "date": "2026-12-01",
+     "chg5": 0.21,
+     "chg20": 0.28,
      "hist": [
-      4.15,
       4.13,
       4.13,
       4.05,
@@ -389,14 +388,15 @@
       4.63,
       4.61,
       4.69,
-      4.74
+      4.74,
+      4.84
      ],
      "gold_rel": -1
     },
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 3.89,
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "chg5": 0.01,
      "chg20": 0.01,
      "hist": [
@@ -444,7 +444,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -519,6 +518,7 @@
       3.88,
       3.88,
       3.88,
+      3.89,
       3.89
      ],
      "gold_rel": -1
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796254266.281702,
+   "ts": 1796257867.0488093,
    "data": [
     {
      "title": "German Prelim CPI m/m",
@@ -957,8 +957,6 @@
   }
  },
  "seen_news": [
-  "b0e4c2e9864a",
-  "fdc991d68c84",
   "a28e9255c3f6",
   "f34d74208772",
   "fd661370325f",
@@ -3956,7 +3954,9 @@
   "a9fc16a13fac",
   "35c2186dc3f8",
   "c52128a0abb9",
-  "d04aaaf9afb8"
+  "d04aaaf9afb8",
+  "f9623e9b28ae",
+  "c5717335232a"
  ],
  "news": [
   {
@@ -4038,6 +4038,18 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc0M1R3hKTDJGU2hCWjFZWEVjLXdncTNWekg3SEZ3T1pITVk3bHVwNklGUnBDYUV2WmV1WWxtMGZIczBhd09OOXFiaUREeWJrejF1WTBuRlVFVGFkUk5Ic29sNUplU3JmR3hkZ2xrZTZweVM4bm00SnNjclBNdHlrMw?oc=5",
    "published": "2026-12-02T22:04:29+00:00",
    "id": "b0b756d5c50f",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+   "source": "PBS",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVdpVHI0VzV5TnhaZ0dtVUFRQ0JHNFFEUGFUaDR0OU83SkZfWkx1NE9janIxSkZMNjV1aTNCTlY2cWZYeUoySG9JNGttRkZ5RHlhTEk3UWxkNnhzVXBXLVQtY2ZVY3BXT2tyYzVxS1p6R2Qwci1KOTI3T2hYWkQxb1VqX3RLeld0dUh1SmtaS3JydEhJbjRoVkZ0c0daQkR1UVVkWHFRblRKb292ZmRjdmFaRjZIcUZFaWZaeEtFOGZFVzRD0gHEAUFVX3lxTE51V2lUcjRXNXlOeFpnR21VQVFDQkc0UURQYVRoNHQ5TzdKRl9aTHU0T2NqcjFKRkw2NXVpM0JOVjZxZlh5SjJIb0k0a21GRnlEeWFMSTdRbGQ2eHNVcFctVC1jZlVjcFdPa3JjNXFLWnpHZDByLUo5MjdPaFhaRDFvVWpfdEt6V3R1SHVKa1pLcnJ0SEluNGhWRnRzR1pCRHVRVWRYcVFuVEpvb3ZmZGN2YVpGNkhxRkVpZlp4S0U4ZkVXNEM?oc=5",
+   "published": "2026-12-02T22:02:06+00:00",
+   "id": "c5717335232a",
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6346,18 +6358,6 @@
    "cat": "géopolitique",
    "raison": "Escalade meurtrière en Ukraine soutenant modestement la demande de valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Egypt’s FM discusses Middle East de-escalation with Pakistan, Iran, Nile Basin cooperation with Tanzania",
-   "source": "Dailynewsegypt",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSDJCejRVVTZuNG02WWxfZ1JfRHdLajNfRlVkUFcwTWpsNFNDazZpWWtQSmhDNURLTTdHakN6UkVJU1hKS3JDZm0xT0I2ZVM5bUNEYmFFa1NEcDYyRGFMdHp3OVg0eUNEWkdUaGdPVVoyT3BSX2ItVXFmRWdYVE5PUi1CUkQtejg1eUlKZ09RV1pjNmN1ODBFTVNPaGVrWUY4UjZrWGItYmlrTWhfNTUzT1RtLXRUWjlhQXIyZ2JITXN4c2FXTDdqUUVNQXVMY0hRM2xFcFhGdw?oc=5",
-   "published": "2026-12-01T17:33:03+00:00",
-   "id": "9809e7206502",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Tentatives diplomatiques de désescalade érodant légèrement la prime de risque.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8183,7 +8183,7 @@
   "news|dc7b28d892fd": 1796256106.9779284,
   "news|35c2186dc3f8": 1796256974.0187767
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
  "forecasts": {
   "2026-10-22": {
@@ -8669,6 +8669,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-03T00:31:27.626041+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -42)\nMoteurs principaux : Momentum or (vs MM50) (-15), Sentiment news 24h (+15), Dollar (DXY 5j) (-14)"
+  },
+  {
    "ts": "2026-12-03T00:16:14.018908+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move</b>\n📰 The New York Times · Mer 02/12 22:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5"
@@ -8962,11 +8967,6 @@
    "ts": "2026-12-01T22:46:20.136113+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Heads to China Seeking Diplomatic Gains amid Iran War Pressures</b>\n📰 Politics Today · Mar 01/12 22:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUVIWGR0WGM2YWtDNUJaWmpfUEVsaUpoSWhRam4tVno2cF9WZjZoQVNqQ0FYZW1ZREpVZFc0WHlIM0wydm8tREI5QXhNR01DdjZRc0RwMjFqY0xHU2tKZEhXQXl4dHpFTFdRMVp4WDJqc1c5YTRiNnRIOU0wbURHUmlIYkVrWmhnc2pFX0dQNnBuYTFmMlVTek4zQWpmQXh3SkE?oc=5"
-  },
-  {
-   "ts": "2026-12-01T22:31:42.752715+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Sanctioned Russian cargo ship said to have sunk off the coast of Egypt after coming under attack</b>\n📰 rockymounttelegram.com · Mar 01/12 22:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 http://www.rockymounttelegram.com/news/world/sanctioned-russian-cargo-ship-said-to-have-sunk-off-the-coast-of-egypt-after-coming/article_617041e9-753e-52db-a606-c22fb85395ce.html"
   }
  ],
  "daily_forecast": {
