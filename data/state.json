@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "7305f79be7e7",
-  "6573d21ec49f",
-  "c4e306ad249e",
-  "da9223cdb5b1",
-  "b88caea1f55d",
   "b0e4c2e9864a",
   "fdc991d68c84",
   "a28e9255c3f6",
@@ -3956,9 +3951,26 @@
   "1810d721a739",
   "378b440ea2ae",
   "c759b89e3eaa",
-  "dc7b28d892fd"
+  "dc7b28d892fd",
+  "efa918556f62",
+  "a9fc16a13fac",
+  "35c2186dc3f8",
+  "c52128a0abb9",
+  "d04aaaf9afb8"
  ],
  "news": [
+  {
+   "title": "10-Year Treasury Yield Climbs to 5.06%, Resetting Borrowing Costs",
+   "source": "24/7 Wall St.",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRm1oWnVmdEdMaTRaS0stZlJHeVhJY1h3cWR4WE5yZFB3ejd6UlhPa2dzV19UQk9NR2FuTEt6ZnlsV0JKSnZsZDM5aFhnem5keUY2UFFTQzF4TmJyTW1QWTRqYjR5MVBmUkFaLUlQdi1ZUUN4cUoxMmRHd2xyQzZkVXpFeVB4T2hocGI5UXZrMmRkZEJUSllrTEVQQ2l4OUVxQVdjQzdKdkMwYUhNZW41bDhiUE5sZDFyVFZBT1lobG9iSHQ3Y3VF?oc=5",
+   "published": "2026-12-03T00:06:53+00:00",
+   "id": "d04aaaf9afb8",
+   "impact": -5,
+   "cat": "taux",
+   "raison": "baissier or (taux)",
+   "method": "mots-clés"
+  },
   {
    "title": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears",
    "source": "StoneX",
@@ -4027,6 +4039,18 @@
    "published": "2026-12-02T22:04:29+00:00",
    "id": "b0b756d5c50f",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+   "source": "The New York Times",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
+   "published": "2026-12-02T21:42:18+00:00",
+   "id": "35c2186dc3f8",
+   "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6334,30 +6358,6 @@
    "cat": "géopolitique",
    "raison": "Tentatives diplomatiques de désescalade érodant légèrement la prime de risque.",
    "method": "IA"
-  },
-  {
-   "title": "Mortgage rates edge lower ahead of expected Fed rate hike",
-   "source": "HousingWire",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xZU5IaVlBM3gxQnFNY2xLRUFmUDFiYU1MNy1DalNUNjdfOXY4X0pncTBSM3NtSFg5OTE0WkFTMGhQNWVLcS1lU3pNTERNNG5ra1JQdnZBSFgxbVlsVm9nd2owX0pneEhSbzVjZmRreUZjNmcxbVE?oc=5",
-   "published": "2026-12-01T17:31:48+00:00",
-   "id": "3b2a3cdf33ab",
-   "impact": -3,
-   "cat": "fed",
-   "raison": "Anticipations de hausse de taux directeurs défavorables à la valorisation du métal jaune.",
-   "method": "IA"
-  },
-  {
-   "title": "The Bill for Trump’s Tariffs Will Be Delayed This Time",
-   "source": "Bloomberg.com",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUtEbjFWRmdsdlpBMW43NmhNX0pDb1NpX1dxS2p3QzBiMHZscXYxMGtCQnU5UWZHV3NYSHJUQ3pYUU1BNnpiMEhqTzdiRDFCenhYM19VX2RpT05ONDhPSXd4Y2h5NTJmbzVPc1ZYeXhQTWQxN3VFd3FJcFpRMGIyTzdzcHFPZDBUTFhRV1JmeUlDaWVnWDFTckQxMkVvbWhtME14QlJFMHRTYTY5YWJPajlaLWktY2pz?oc=5",
-   "published": "2026-12-01T17:28:16+00:00",
-   "id": "ebe49c5927b3",
-   "impact": -1,
-   "cat": "commerce",
-   "raison": "Impact tarifaire différé réduisant temporairement la pression sur la couverture contre l'inflation.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8180,7 +8180,8 @@
   "news|dc213f5300b2": 1796246173.3959117,
   "news|4deaefd40484": 1796254287.640473,
   "news|1810d721a739": 1796255168.4917214,
-  "news|dc7b28d892fd": 1796256106.9779284
+  "news|dc7b28d892fd": 1796256106.9779284,
+  "news|35c2186dc3f8": 1796256974.0187767
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8668,6 +8669,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-03T00:16:14.018908+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move</b>\n📰 The New York Times · Mer 02/12 22:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5"
+  },
+  {
    "ts": "2026-12-03T00:01:46.978016+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Dollar Gains on Crude Strength and Fed Rate Hike Expectations</b>\n📰 TradingView · Mer 02/12 16:36\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNMm1yOFp2TXZnN1BQSmgwQU9TcUJiWVhMV1lBTklCZlNUTHI5TEdYRXZkMnhHSW4xOS1XZzAtaXVkRW01NmlNVkdrOEM1TkJVSktRRUF6M2xKdXBrcHZZN1VrTnNLLWlBRE9HVi1ENk4yQXFVdFB3dWQ3ZFM2Uk00OThrUmx1bjJ1ZGluNFBJYzZRNWkydFBBcnNfQlpRQm5FTVdzRkFSX1Z2R3FibVhnUGxCMVlkVHNTbXJmSg?oc=5"
@@ -8961,11 +8967,6 @@
    "ts": "2026-12-01T22:31:42.752715+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Sanctioned Russian cargo ship said to have sunk off the coast of Egypt after coming under attack</b>\n📰 rockymounttelegram.com · Mar 01/12 22:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 http://www.rockymounttelegram.com/news/world/sanctioned-russian-cargo-ship-said-to-have-sunk-off-the-coast-of-egypt-after-coming/article_617041e9-753e-52db-a606-c22fb85395ce.html"
-  },
-  {
-   "ts": "2026-12-01T21:16:15.044117+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says he is willing to wait out Iran war, not seeking agreement</b>\n📰 WNDU · Mar 01/12 22:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxPbEFmUW03dUJLZm0wSktnZWFCVGRaZFU4bllBblo3ZVVrZzMtNkxJYTk4d3VQVXBFZllmZ2owcGxKclN6RXRMTUNhWlN3aUhpelZfdDZzZnpQRmZEd0dVQzk5NVRoYnFPM3J4ZWhtcnRRMmNEZG9VdDlOU19wX3dHTFVtSTJzc0FwdGE5MnlzVWZ6Y3hzYnFmNGw3SGpnUdIBsgFBVV95cUxQc1B0dFlPdDlsbWg1TzZYRlNHR2FLWjAwU290Q3RtQXpmaXAyU2xRMEpjOXpXalNvb2M0V2JBNXZLX2wtUXVJVEVFcXZuOUc3amVVRGdtbkpQSTA1U1RBOUkzSVNYbmdaVjJkbmFwODN3SzNSVHNMSTAtMEJIbkJXaFh2V0NaS1VKWjZ0X1FaNi0zQWpldFZsWlA0ZE1XT1JuWl9jc2g4Sm5CLTlWNFdmejNn?oc=5"
   }
  ],
  "daily_forecast": {
