@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "fb17bb5f3425",
-  "8228731fd819",
-  "f207f2686e24",
   "2e164fd2caed",
   "e91fce312044",
   "e70a0e406d3d",
@@ -3956,9 +3953,24 @@
   "2b4b887c1da9",
   "bf0fbd4587a2",
   "fc584308e93f",
-  "c73b541194ae"
+  "c73b541194ae",
+  "62f83489d50a",
+  "ee6093c3b4bc",
+  "b5fabeac31a1"
  ],
  "news": [
+  {
+   "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+   "source": "The New York Times",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5",
+   "published": "2026-12-03T01:20:42+00:00",
+   "id": "ee6093c3b4bc",
+   "impact": 10,
+   "cat": "politique US",
+   "raison": "haussier or (géopolitique, politique US)",
+   "method": "mots-clés"
+  },
   {
    "title": "Global Gold Prices Jump $52/oz Despite Fed Rate Hike Expectations",
    "source": "BigGo Finance",
@@ -6346,22 +6358,9 @@
    "cat": "inflation",
    "raison": "haussier or (inflation)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb",
-   "source": "FXEmpire",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQnA5WFdaTF9jN3ZrLWNtZ3dBQnFVcGJSaW9PRXp3OGxnU3p1djQ2RlVGMUcxbnpOWmJkV2pQV2wxNzJXaGF4RXgyNkF2SVkwQ0t1ZHFpUi1iYmVzamQ4c0pfZi1ZLTZ0d3lJUTJlUzUxNnVtdjNMWlNSY0N2TFlaOFZDelBPcU9CYW5XcExWRmlvNGtUQXNHOVpGNEg2Q1dvdEFUS0I2ZHdwSWZEdVVsTzFyRUtBNk5Y?oc=5",
-   "published": "2026-12-01T20:24:41+00:00",
-   "id": "c52efe66e5f9",
-   "impact": -4,
-   "cat": "dollar",
-   "raison": "Rebond du dollar et hausse des rendements créant un net vent contraire.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|d993c8f7da37": 1794448890.6141136,
   "news|d6aaf68eb525": 1794449872.871345,
   "news|03f48eb06523": 1794449873.6969955,
   "news|07654a927009": 1794452540.4312708,
@@ -8186,7 +8185,8 @@
   "news|83fd5294d201": 1796261483.7613628,
   "news|e4087df2d137": 1796261484.5421379,
   "news|2b4b887c1da9": 1796262549.0341256,
-  "news|fc584308e93f": 1796262552.8366518
+  "news|fc584308e93f": 1796262552.8366518,
+  "news|ee6093c3b4bc": 1796263301.1605673
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8674,6 +8674,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-03T02:01:41.160655+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Democrats Cool to Shutdown Fight Over Defunding the Iran War</b>\n📰 The New York Times · Jeu 03/12 02:20\n🧠 haussier or (géopolitique, politique US) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5"
+  },
+  {
    "ts": "2026-12-03T01:49:12.836795+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says U.S. doesn't need a deal with Iran to end the war</b>\n📰 Yahoo · Mer 02/12 21:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxNZElPU0xZUzc3T2hTdlFaNWJla01GTS1GbmpsU2tCX2JHS3VidlhlWWdGejZiLXdZeDlWS19kTGhZZDhjUV9ha2FveVFtc2R2VUJrcEtaZjhKWGF6U04zLVdfa0UwRVVzNlNfdHFIdzRHemJtVm9wUFhDMk5DZUI2ME9WZmFqeVM4TVZPMQ?oc=5"
@@ -8967,11 +8972,6 @@
    "ts": "2026-12-02T02:31:28.406598+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says he can end Iran war whenever he wants, but looking for long-term solution</b>\n📰 The Times of Israel · Mar 01/12 18:07\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLUJsdFlVMGp1TE9NNU10cEpjSVJoRnpoR3o5YnRYUWFfMzZ2OTZqcVJjZTk5Zk9UWjU5LWptU0h6d01ERm1fWjhyMDluLXVoVU9pVGlTUFJabEJDRHNYUE5ORVlFSlNYZnJWUGhSRnlWT3RKMl9tSlloUTF6cXkxZTJ3ZUNzcU1kanlaV1VIbzVyRG1PeXkwa2RzSzczSnBmcnd5cm14clM2cks3aTdCYTBiYVhhZTQxYWp0NnUzdVFWQ3ZiVWlPdA?oc=5"
-  },
-  {
-   "ts": "2026-12-02T01:31:39.451074+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Chuck Schumer will be next Senate majority leader; Israel transfers first Palestinian prisoner to new death row facility; U.S. kills six in Caribbean boat strike</b>\n📰 Drop Site News · Mar 01/12 17:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQdTFRcmJiQ0NKU1VqUXl0ZVM3U1YxanpCaXUtMHNRamlleFIyUzJ2a0s0QmVCVF80a09tamhfYkVzbEhyVkdJUlIzckJFVHhJMHpsUFU0RGJQWVlWcm9BalY2NWI3ajh2U2V6SVVVS2EyWWtCSzMyblVndFZ6bFhZWVJDLUNfT2tnNDJULWNGVnVBa1ZDNGhfT1ZKTVNLb1hJWHV0aWtodlZKRURpYllQX3BMamRxTWNfMmc?oc=5"
   }
  ],
  "daily_forecast": {
