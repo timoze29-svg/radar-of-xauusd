@@ -957,13 +957,6 @@
   }
  },
  "seen_news": [
-  "4408f5a4bea8",
-  "82e69d81be6a",
-  "5c79253691b3",
-  "7ce466b0a477",
-  "4afef9c28e2f",
-  "257f29145b52",
-  "0ff31c767c1f",
   "a81949a07774",
   "b7193da51a32",
   "8b5c49c180a9",
@@ -3956,7 +3949,14 @@
   "d8a6f2d9d261",
   "0ee7b3763f27",
   "7572486ec750",
-  "bdb126f32805"
+  "bdb126f32805",
+  "4668f7593f56",
+  "bf11ffcc5b16",
+  "3b422011675d",
+  "91da8bd8582f",
+  "f09161570562",
+  "f4d016eab9c3",
+  "e7c0d3a32588"
  ],
  "news": [
   {
@@ -4003,6 +4003,18 @@
    "published": "2026-12-03T02:59:26+00:00",
    "id": "cdf45ff1aef4",
    "impact": 3,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Will Trump’s Iran War come to America? | by Nick Licata, becomingacitizenactivists.org | Dec, 2026",
+   "source": "An Injustice!",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZG5vUWpYVTZ3YmlmZWlEemUwZkc5c1MyWTkycnpHOGJaTlhRR29hS2pIY0hxNnVpOVlPLXlCR0JmRkw5eVU1eVl6dzlISUNXV1hlMklnaHB0Ry1qYlpjQnU1M3d0eFVqVjFqN0YyQm9IYXJHQmw5Mm12aVBpeU43M2N3?oc=5",
+   "published": "2026-12-03T02:59:26+00:00",
+   "id": "bf11ffcc5b16",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6346,22 +6358,9 @@
    "cat": "politique US",
    "raison": "haussier or (politique US)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Baghdad and Erbil understandings halt escalation but do not end dispute",
-   "source": "middle-east-online.com",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzdYdXc2aFctTG43VnFhTVpFZEdENHZNSVduUk9XNHNTSUQwT1diRXBTSURTWUxrc0xGRm1MaUZQb2tHWGhBd1BHRVZSek50TXU0SHduNkpKd3ZfUWlwRWJtLXd6MElXd1FUQ2IzdXdtQUVWOWFFbTlwNE4tTWE1Tks0TDZLcExDdTc2bkJHYWtlSXJRekpZbWQ5Y3Vucy00bVFz?oc=5",
-   "published": "2026-12-01T21:44:14+00:00",
-   "id": "30be617b2a8a",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|e5d770e5ea9b": 1794459698.98214,
   "brk|GOLD|pdh|dn|2026-11-12": 1794460928.117003,
   "brk|DXY|pdh|up|2026-11-12": 1794460929.0703692,
   "cyc_end|2026-11-09/2026-11-15": 1794460929.9915526,
@@ -8181,7 +8180,8 @@
   "news|66e1a723c809": 1796268687.8379788,
   "news|8a5e5d604383": 1796270494.9237747,
   "news|238e1abcf942": 1796271383.093121,
-  "news|bdb126f32805": 1796273168.494105
+  "news|bdb126f32805": 1796273168.494105,
+  "news|bf11ffcc5b16": 1796274103.2767994
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8669,6 +8669,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-03T05:01:43.276896+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Will Trump’s Iran War come to America? | by Nick Licata, becomingacitizenactivists.org | Dec, 2026</b>\n📰 An Injustice! · Jeu 03/12 03:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxOZG5vUWpYVTZ3YmlmZWlEemUwZkc5c1MyWTkycnpHOGJaTlhRR29hS2pIY0hxNnVpOVlPLXlCR0JmRkw5eVU1eVl6dzlISUNXV1hlMklnaHB0Ry1qYlpjQnU1M3d0eFVqVjFqN0YyQm9IYXJHQmw5Mm12aVBpeU43M2N3?oc=5"
+  },
+  {
    "ts": "2026-12-03T04:46:08.494187+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Economist Steve Hanke Warns Fed Tightening Could Burst AI Bubble And Slow Economy, CIBC’s Chris Harvey Sees Less Hawkish Tone</b>\n📰 TradingView · Jeu 03/12 05:35\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikwJBVV95cUxNX3dPMUZ2RmltNm92aUduSDExTHZ0RzR1M09BdXlPeFI2ZjRXUEVDdXgzN0toZ3J2NmlaQUc2c1VqVmVvZUhWMGJQZkNzTGU4OFZDWkdIUFR4Z3hyS3Q3ZG9fZ05nVTRYcm9VeFVXbDFfWUhvYmRWOGNZWTVuM0FTQWlMY3NPcXVMM2pPZFR3blBNMDBBUlFtak1FQjNsc0phendZdm1paFRSTEVDVFBsa28yeWdLSEtpZF94Z0FESExQUnJLaktvdmdDcnBIa3NDLVhpTXRyMDd3SU9BVENLZ19YdDVndHEtR0U3dTRsRUJKRUNZMXJZekl4RWhNS3dmVnZSa0FwN1U0YVBwUHRhWGRNSQ?oc=5"
@@ -8962,11 +8967,6 @@
    "ts": "2026-12-02T06:01:33.972774+00:00",
    "kind": "daily",
    "text": "☀️ <b>PRÉVISION OR — MERCREDI 02/12</b>\nPrix : <b>3623.10</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-39/100)\n\n<b>Pourquoi :</b>\n🔴 Momentum or (vs MM50) : prix 3623 vs MM20 3807 / MM50 4004\n🔴 Dollar (DXY 5j) : +0.87% sur 5 jours\n🟢 Sentiment news 24h : 186 news notées, moyenne +0.39\n\n🌏 <b>Session Asie</b> (depuis minuit) : -9.9$ · plus haut 3644.6 / plus bas 3606.9 (range 38$)\nDXY -0.02% sur la nuit\n⚠️ Plus bas de la veille (3613) déjà cassé\n\n📏 <b>Range attendu aujourd'hui : ~128$</b> (ATR 120$ × profil du mercredi)\nDéjà fait en Asie : 38$ (30% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3739.4 | R1 3683.6 | <b>Pivot 3648.3</b> | S1 3592.5 | S2 3557.2\nVeille : PDH 3704.2 / PDL 3613.1  ·  Semaine passée : 3691 / 3425\n\n📅 <b>Annonces du jour</b>\n🔥 <b>14:15</b> 🇺🇸 ADP Non-Farm Employment Change (prév. 80K)\n    🔺 Au-dessus de 80K (économie plus forte que prévu) → moins de raisons de baisser les taux → dollar ↑ → <b>or ↓</b>\n    🔻 En dessous de 80K → effet inverse → <b>or ↑</b>\n\n📊 <b>Stats réelles</b>\n• Le mercredi, l'or a fini en hausse <b>55%</b> du temps (309 jours, ~6.0 ans)\n• Hier : -1.04% → après une veille en FORTE BAISSE, l'or a monté le lendemain <b>59%</b> du temps (215 cas)\n🕐 Le mercredi, plus HAUT du jour souvent vers 16h (12%), 2h (11%) · plus BAS vers 0h (13%), 14h (7%) (heure de Paris)\n🔄 Phase 1 (lun→mer) en cours : -61.0$ depuis l'ouverture de la semaine\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3648 → R1 3684\nObjectifs : PDL 3613 → S1 3592 → S2 3557\n❌ Invalidation : clôture H1 au-dessus de R1 3684\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3704 → R2 3739\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
-  },
-  {
-   "ts": "2026-12-02T04:16:14.855456+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>U.S. 10-year yield flirts with 5% as hawkish Fed, data deluge weigh on Treasuries By Investing.com</b>\n📰 Investing.com South Africa · Mar 01/12 16:17\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxOWjR1dl9FUmhWSnVVbGl0YXpTM2tVUzN2SFhhcVpVQm9qUXo0QkZwbGZjVHhTazBTZ2RKZ29vOHdFbWswdlZ2SUFqTDEyUEFOTkRwY3FQT2tmWEJGTTJROXJjZFM2XzRDRERRT3UzQ1pqTk1jN3FQbjdpeWtvR1ZiTWFGNS1TM1o1eklUeFY2SDNXRUJWTFQ5QWY3cUpMYWFRbDgwQUpHT0VsR3h2VVlUS0g0OXdKQTc4OEFyR1h6WQ?oc=5"
   }
  ],
  "daily_forecast": {
