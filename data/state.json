@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1796346106.7186623,
+   "ts": 1796368551.2502272,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -957,13 +957,6 @@
   }
  },
  "seen_news": [
-  "af9f54d58a55",
-  "a48baa42cca9",
-  "7dc0a52c970b",
-  "736b8393b1fc",
-  "12bbde7d06e2",
-  "23575e3e2277",
-  "b809a3cd6b44",
   "72c84842e2c3",
   "3401ed22e087",
   "f7ca0ea5ce14",
@@ -3956,9 +3949,28 @@
   "d64b3fdc62bd",
   "59f2a0ec65e1",
   "59479a667072",
-  "109785799ec1"
+  "109785799ec1",
+  "e10a16620558",
+  "da7171f99d0d",
+  "ffb2e05d344c",
+  "cd5beba33c4c",
+  "f44a5b840bae",
+  "8ea89ce39900",
+  "94c99937df30"
  ],
  "news": [
+  {
+   "title": "Trump favours resumption of strikes on Iran by new Israeli govt",
+   "source": "Rediff.com",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaTFlLVF4RUtrclo0Y2tPSmxmQXRlcldIZC1VbEp0MVNKM0tnSEtMX0d2Zi1VQUctT2MzMmNVUDR0cVNPVUZNdHpmdU5nTklTUjFCQS1GSjU3TG0wVXJZQ0pGTjBYRmpaUHZ3cWFJalg0VEdXWWdCVHB0Q19qc3RjazRVajNERUJoa3ZkdzB1WXdSbDZxTktxak5sQ2dweFpfS2d3OW5rTmxsV3RkV1RaTUMycFd6RWlldHdyV3lscTBvR3NzNGMyNFMybHNIT2JJT25lYkxXRW1Hc2JkSzlXTw?oc=5",
+   "published": "2026-12-04T06:38:43+00:00",
+   "id": "ffb2e05d344c",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Tariffs Are Back. The Arguments for Them Are Still Bad.",
    "source": "The Dispatch",
@@ -6346,22 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Oil Rises as Trump Threatens Sanctions on Iran Partners",
-   "source": "EnergyNow.com",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1ZrbFhQYklXcFB4WGpPQkVabnM2N0JwOTJnbzB2UlVKcTlJdnJGRTBEdmhiRG5HNHhmQ0xXNVY5WnBwaDFuTHpIdEVIelV5bTNTZHJzRW95RHYwUldTck9VUEd5dmlQcW83YUhlRWM4MGxmOXQ3SjJZSUpWaHlhS043ZlBuaVJOSVJmeUJqbmhTeEtyTFozMQ?oc=5",
-   "published": "2026-12-02T23:03:14+00:00",
-   "id": "3bf7a49b6296",
-   "impact": 5,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|b5a16c00940b": 1794554168.5363636,
   "news|f7f60e4faf3c": 1794555300.2081873,
   "news|58b8df410ff6": 1794557011.4432864,
   "news|aa019873714e": 1794557803.710458,
@@ -8140,7 +8139,9 @@
   "brk|DXY|pdh|up|2026-12-04": 1796364098.533888,
   "rep|daily|2026-12-04": 1796364100.4296556,
   "news|f213416bcff8": 1796366773.4312966,
-  "news|8817639a959d": 1796366777.47184
+  "news|8817639a959d": 1796366777.47184,
+  "news|ffb2e05d344c": 1796368569.386967,
+  "brk|GOLD|pdh|dn|2026-12-04": 1796368570.5734873
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8628,6 +8629,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-04T07:16:10.573543+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Or (XAUUSD)</b> casse le plus bas de la VEILLE\nNiveau : 3 662.90 → prix : <b>3 662.20</b>\nATR jour : 121.6$ | Pivot hebdo : 3585.3\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE en dessous dans <b>46%</b> des cas (extension médiane 12$, 685 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
+  },
+  {
+   "ts": "2026-12-04T07:16:09.387070+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump favours resumption of strikes on Iran by new Israeli govt</b>\n📰 Rediff.com · Ven 04/12 07:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaTFlLVF4RUtrclo0Y2tPSmxmQXRlcldIZC1VbEp0MVNKM0tnSEtMX0d2Zi1VQUctT2MzMmNVUDR0cVNPVUZNdHpmdU5nTklTUjFCQS1GSjU3TG0wVXJZQ0pGTjBYRmpaUHZ3cWFJalg0VEdXWWdCVHB0Q19qc3RjazRVajNERUJoa3ZkdzB1WXdSbDZxTktxak5sQ2dweFpfS2d3OW5rTmxsV3RkV1RaTUMycFd6RWlldHdyV3lscTBvR3NzNGMyNFMybHNIT2JJT25lYkxXRW1Hc2JkSzlXTw?oc=5"
+  },
+  {
    "ts": "2026-12-04T06:46:17.471946+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Tankers Still Burning in Middle East as Iran War De-Escalation Hopes Fade | Strait of Hormuz #shorts #shortvideo</b>\n📰 Hindustan · Jeu 03/12 22:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5cGFiY0JNSTlNdE84WkRiZkIwRlNHWVJjbVlRWlBPb0hVZ0VURkllYUFGY0dZZEtrSWU2RzNZUS1XeHVwOTJpRThaWXBuT1JWOW9YNnFLcW9sdVBIWnEwby1uZE8?oc=5"
@@ -8916,16 +8927,6 @@
    "ts": "2026-12-03T09:47:59.082188+00:00",
    "kind": "big_move",
    "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Bitcoin\n-4 932 aujourd'hui = 1.7× l'ATR\n🥇 ⚪ neutre pour l'or"
-  },
-  {
-   "ts": "2026-12-03T09:47:58.087697+00:00",
-   "kind": "breakout",
-   "text": "💥 <b>CASSURE MAJEURE</b> ⬇️\n\n<b>Bitcoin</b> casse le plus bas sur 1 AN\nNiveau : 55 150 → prix : <b>53 936</b>\n\n🥇 Lecture or : <b>⚪ neutre pour l'or</b>\nCorrélation avec l'or : 20j 0.25 | 60j 0.3"
-  },
-  {
-   "ts": "2026-12-03T09:47:54.517322+00:00",
-   "kind": "breakout",
-   "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>Bitcoin</b> casse le plus bas sur 20 JOURS\nNiveau : 55 150 → prix : <b>53 936</b>\n\n🥇 Lecture or : <b>⚪ neutre pour l'or</b>\nCorrélation avec l'or : 20j 0.25 | 60j 0.3"
   }
  ],
  "daily_forecast": {
