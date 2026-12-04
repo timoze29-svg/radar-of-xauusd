@@ -957,8 +957,6 @@
   }
  },
  "seen_news": [
-  "f2727749f7db",
-  "406c1f3dc61d",
   "43b8ef899fc8",
   "4b3e7851c904",
   "1ae45667f522",
@@ -3956,7 +3954,9 @@
   "c58afee92cc5",
   "c5efb58a16df",
   "977054b97745",
-  "75b4fb94247a"
+  "75b4fb94247a",
+  "5eddc90b92b6",
+  "de063b81d061"
  ],
  "news": [
   {
@@ -4015,6 +4015,18 @@
    "published": "2026-12-04T06:20:35+00:00",
    "id": "c58afee92cc5",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump says resuming Israeli strikes on Iran after new govt forms \"would certainly make sense\"",
+   "source": "Devdiscourse",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa3BUUGxoMjBITFZqdUM1ZGlyVTBvNlJpWTFYX0ZBWEdyMVBsWFpfVlpJNndtSFJWY2tiN0pfNVRGdzVCVTkxTmRRSUZ3RnVScUtlSWxtNXk4MWk1M0RXeG9hekFOX2dmRlpvUWJaSHFhNlI2WXZBUHV2WVY0UEVpRDNzMDlzODRlLUd1eWl5dU5HNDZLbzlQcWlHWGd3VS1mTVJhc3RZOVZQQVFRaHRwRVB4Sl9GeGRhRW9TZy1neHRVek5zeTU4OWlFVm9MMUtVaTZsRHB2SUdrUlJUU210MEQ1TmvSAeoBQVVfeXFMUFVWbjgwRUZWclJoejdpM3BoYkFaUGVrTnBaWVlOMWtyTUg3WXp0QzlhdTlSRTA5WXR2bjd4MEZDUWhib1AtYXhrTk5rNDdmbFNvX2prTEIyb05tcmNEYWh1V2kxUURueUdtUDZWYU9BOVI5UFZYcU9FMlF4eFdaRlBNUXNPNmQxMnhTNl9mLXNYUVoySlFjWGZ0djlkSEQxdVVlUkNHQm5xUi1fbFJDRURKZnQ5UjllU1FlOEI0NkJOT3pwZFNSYUMzVWRidVJhZ05wRzRfMnVraDRsZGhUaGNmd2RHeldrZ0N3?oc=5",
+   "published": "2026-12-04T06:08:47+00:00",
+   "id": "5eddc90b92b6",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6346,22 +6358,9 @@
    "cat": "taux",
    "raison": "baissier or (taux)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Russian drone attack kills orchestra member, Ukrainian opera suspends activity",
-   "source": "Reuters",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTFF3dGR5YnB6Wk0zbUdRRGFEU1lzWm12bzRpQzUyN3Rwb0NObElzSUtiX0t1cDZCVjc4eFpfVGRvdHBBOGF6Mmdsb0hfbVV3NGh6c2JtQVlvazl6Rk1nZE43cmxtSUN0OEZpb2hfc2plNjh0RmZQcGRiWTFHWjlMN1IycldJci12MmhpR2VOUWNYbWU0aFc4OEJ3R0U3ZEpjd29oc0pPaWpDbno2TlRHbks0alFVNUQ1dncw?oc=5",
-   "published": "2026-12-02T23:49:33+00:00",
-   "id": "6ff4bda9ec4c",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|f7f60e4faf3c": 1794555300.2081873,
   "news|58b8df410ff6": 1794557011.4432864,
   "news|aa019873714e": 1794557803.710458,
   "news|bcb018bbfcd6": 1794560539.5407631,
@@ -8141,7 +8140,8 @@
   "news|f213416bcff8": 1796366773.4312966,
   "news|8817639a959d": 1796366777.47184,
   "news|ffb2e05d344c": 1796368569.386967,
-  "brk|GOLD|pdh|dn|2026-12-04": 1796368570.5734873
+  "brk|GOLD|pdh|dn|2026-12-04": 1796368570.5734873,
+  "news|5eddc90b92b6": 1796370369.49512
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8629,6 +8629,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-04T07:46:09.495200+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says resuming Israeli strikes on Iran after new govt forms \"would certainly make sense\"</b>\n📰 Devdiscourse · Ven 04/12 07:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa3BUUGxoMjBITFZqdUM1ZGlyVTBvNlJpWTFYX0ZBWEdyMVBsWFpfVlpJNndtSFJWY2tiN0pfNVRGdzVCVTkxTmRRSUZ3RnVScUtlSWxtNXk4MWk1M0RXeG9hekFOX2dmRlpvUWJaSHFhNlI2WXZBUHV2WVY0UEVpRDNzMDlzODRlLUd1eWl5dU5HNDZLbzlQcWlHWGd3VS1mTVJhc3RZOVZQQVFRaHRwRVB4Sl9GeGRhRW9TZy1neHRVek5zeTU4OWlFVm9MMUtVaTZsRHB2SUdrUlJUU210MEQ1TmvSAeoBQVVfeXFMUFVWbjgwRUZWclJoejdpM3BoYkFaUGVrTnBaWVlOMWtyTUg3WXp0QzlhdTlSRTA5WXR2bjd4MEZDUWhib1AtYXhrTk5rNDdmbFNvX2prTEIyb05tcmNEYWh1V2kxUURueUdtUDZWYU9BOVI5UFZYcU9FMlF4eFdaRlBNUXNPNmQxMnhTNl9mLXNYUVoySlFjWGZ0djlkSEQxdVVlUkNHQm5xUi1fbFJDRURKZnQ5UjllU1FlOEI0NkJOT3pwZFNSYUMzVWRidVJhZ05wRzRfMnVraDRsZGhUaGNmd2RHeldrZ0N3?oc=5"
+  },
+  {
    "ts": "2026-12-04T07:16:10.573543+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Or (XAUUSD)</b> casse le plus bas de la VEILLE\nNiveau : 3 662.90 → prix : <b>3 662.20</b>\nATR jour : 121.6$ | Pivot hebdo : 3585.3\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE en dessous dans <b>46%</b> des cas (extension médiane 12$, 685 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
@@ -8922,11 +8927,6 @@
    "ts": "2026-12-03T10:01:32.866463+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 03/12 10:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ2hlRlY5RFh4YWgtOFBHaFNnc1dKRXh6Q243VXU0bUFUWk5TeThyVFM2Yk1jWUpnYWRUQkV6eGhZM3YzNzBzY296NXNwRlRXbWl1eFFVb0dvckZ4aUhsVHctOERRMkJJRTNZbVo1ZjVqejViYWxuaDRIY2Q0STZ2al9EVHlXVlgtbE9lSVhQbjZCSzZwTmtpM01uUWdxS2tPLWRj0gGoAUFVX3lxTE1wUUM0QkFNelExVzUzcVBxdnM2c1l4bklTdndFT3pzcEZVQXZkOVA0VHFRYXREZjAtcVhXcktBVi12VEZ6dVFRcEpVSEJZb0thLUs3NGY1d2pBV3BJOXdBS2NkWnJ1T0RrTWpzNm8yS2R5Q3ZnaDYyYmRMejdKYm5kd2RNZmhZOE9BdHRrU1NfdmlicXJUR3hZMDVTQldmN3lCWUFFYWIxdw?oc=5"
-  },
-  {
-   "ts": "2026-12-03T09:47:59.082188+00:00",
-   "kind": "big_move",
-   "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Bitcoin\n-4 932 aujourd'hui = 1.7× l'ATR\n🥇 ⚪ neutre pour l'or"
   }
  ],
  "daily_forecast": {
