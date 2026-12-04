@@ -957,12 +957,6 @@
   }
  },
  "seen_news": [
-  "db258c17a9aa",
-  "7b72dbfbcfa2",
-  "ab8effa13246",
-  "57dc7a300486",
-  "63f87f38940a",
-  "0af5498a7007",
   "7a78f4730f98",
   "a40d8b57de4b",
   "405c188c699f",
@@ -3956,7 +3950,13 @@
   "26cd81437195",
   "97acf36927cb",
   "e65d8fbe2f5e",
-  "fac8d052b068"
+  "fac8d052b068",
+  "46bbd4172461",
+  "d5ce988e33f5",
+  "70be71ca6373",
+  "7b9d60871182",
+  "59870e6b3612",
+  "774f1b22fcbd"
  ],
  "news": [
   {
@@ -4507,6 +4507,18 @@
    "published": "2026-12-04T09:04:11+00:00",
    "id": "2d6f5220b2cc",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran strikes Tel Aviv with cluster warheads in retaliation for killing of security chief",
+   "source": "DD News",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRnJtNTRXdkw0V3FyaFVGS3YzZFRaOGpReVA2ZGFMd3pfUnlPdlczM0dzNHRjZW5NREtPMGR5QmZCQUdDQXZVN3o1ZmU5X0p1TjZNaDFvZ2E2YVZRUUVsX1M5RFc5ZkdpWGEzTTBsX3RXRE15RzZJcmdBazBkSi1tWjVxemsxNk1ZVzhvU3NYd3l4MHd5c1JTVU1JNXFFS2lVYXlpMlN5cFFVbE1tTEI1ci1VUk8?oc=5",
+   "published": "2026-12-04T08:45:32+00:00",
+   "id": "d5ce988e33f5",
+   "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6346,29 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine Civilian Toll Rises as Russia Increases Strikes on Kyiv",
-   "source": "Bloomberg.com",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajc2Q3BfVzlaMFNOcmlnaXoyWmRNNmh1b1U0aERHMUhPRkM1OC1EMkxvd2ZRTXpBUnFFb3hYdXB4TjVnbmpkSTI0YjdMc1J2NlowVkRucjBXQTJQbVk1RVluamJuUXFERGVYY2tMS3NubGN0QldIeFA2TzVLMXRoZzZfY3ZDSDliajRuNW85NDNRNDd1VFJkYS1xYXA0d2FPV19aQmJ4dnU0OXo2Yjdjb3ZITV8?oc=5",
-   "published": "2026-12-03T09:06:52+00:00",
-   "id": "46ead5714294",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|c2c3a8744835": 1794582248.721691,
-  "news|29ee04507e62": 1794582249.6415982,
-  "news|9e0a689c207a": 1794582250.425391,
-  "post|2026-11-13T09:40:00-05:00": 1794582251.4573815,
-  "news|1a5432a10219": 1794583038.4940124,
-  "news|ccf01bb21b5c": 1794583040.6348813,
-  "news|4b53ca972f20": 1794583041.6518583,
-  "pre15m|2026-11-13T10:50:00-05:00": 1794583918.6980214,
   "pre1h|2026-11-13T12:00:00-05:00": 1794584800.6901417,
   "news|a0892e4d0577": 1794586574.553992,
   "post|2026-11-13T10:50:00-05:00": 1794586575.7174656,
@@ -8137,7 +8129,8 @@
   "news|1c9078b9e4a2": 1796395578.4952939,
   "news|69c1889c6431": 1796395579.4885478,
   "news|37ce8a71f9af": 1796395580.471768,
-  "brk|US10Y|pdh|dn|2026-12-04": 1796396506.1309433
+  "brk|US10Y|pdh|dn|2026-12-04": 1796396506.1309433,
+  "news|d5ce988e33f5": 1796399175.1118402
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8625,6 +8618,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-04T15:46:15.111969+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran strikes Tel Aviv with cluster warheads in retaliation for killing of security chief</b>\n📰 DD News · Ven 04/12 09:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQRnJtNTRXdkw0V3FyaFVGS3YzZFRaOGpReVA2ZGFMd3pfUnlPdlczM0dzNHRjZW5NREtPMGR5QmZCQUdDQXZVN3o1ZmU5X0p1TjZNaDFvZ2E2YVZRUUVsX1M5RFc5ZkdpWGEzTTBsX3RXRE15RzZJcmdBazBkSi1tWjVxemsxNk1ZVzhvU3NYd3l4MHd5c1JTVU1JNXFFS2lVYXlpMlN5cFFVbE1tTEI1ci1VUk8?oc=5"
+  },
+  {
    "ts": "2026-12-04T15:01:46.131007+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Taux US 10 ans</b> casse le plus bas de la VEILLE\nNiveau : 5.020 → prix : <b>5.012</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.22 | 60j 0.04"
@@ -8918,11 +8916,6 @@
    "ts": "2026-12-03T21:01:41.072892+00:00",
    "kind": "recap",
    "text": "🌙 <b>BILAN DU JOUR — JEUDI 03/12</b>\nOr : <b>+80.3$</b> depuis minuit · plus haut 3803.6 (14h10) / plus bas 3662.9 (01h10) · range 141$\n\n<b>❌ PRÉVISION FAUSSE</b>\nPrévu ce matin : 📉 BAISSIER (-45) à 3678.5 → maintenant 3767.4 (+88.9$)\nRange : 141$ réalisé vs ~115$ attendu (123%)\nNiveaux touchés : R1, R2, PDH\n\n📈 <b>Fiabilité des prévisions</b> : 65% de bonnes directions (24 ✅ / 13 ❌ / 2 ➖ sur 39 jours)\n20 derniers jours : 74%  ·  ✅✅✅❌✅❌✅✅❌❌\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +0.21% · Taux 10 ans +0.0 pb · Pétrole -3.66% · EUR/USD -0.23% · S&P 500 +0.05% · Argent +3.44%\n\n📰 <b>Ce qui a fait bouger</b>\n🔴 (-10) Dollar rallies on Fed rate hike expectations, safe-haven appeal\n🟢 (+10) Ukraine: Germany's Pistorius warns Russia against 'escalation' after strike damages embassy\n🟢 (+10) Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war - ABC News\n🟢 (+10) FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News\n\n📅 <b>Demain (vendredi)</b>\n🔥 <b>14:30</b> 🇺🇸 Average Hourly Earnings m/m (prév. 0.3%)\n🔥 <b>14:30</b> 🇺🇸 Non-Farm Employment Change (prév. 92K)\n🔥 <b>14:30</b> 🇺🇸 Unemployment Rate (prév. 4.1%)"
-  },
-  {
-   "ts": "2026-12-03T20:46:08.287673+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Dollar climbs on Fed rate hike expectations, safe-haven boost</b>\n📰 Reuters · Jeu 03/12 21:03\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ?oc=5"
   }
  ],
  "daily_forecast": {
