@@ -957,12 +957,6 @@
   }
  },
  "seen_news": [
-  "fa7ff1d51be3",
-  "3cd3038c1e81",
-  "77661f6a7736",
-  "fe7c68693a21",
-  "f29ea328a49e",
-  "2e0ea95ce6b3",
   "57a329f36e09",
   "2a24d5a4614c",
   "266629d80e96",
@@ -3956,9 +3950,27 @@
   "1c822cd77a28",
   "f455bc85331b",
   "53ef70568625",
-  "e2db3f191ceb"
+  "e2db3f191ceb",
+  "6532eb154ab1",
+  "1cdcc4d701e0",
+  "0a35b21a0bdb",
+  "ac2f03724b79",
+  "ba7d68683e2c",
+  "fbab9b9cd01a"
  ],
  "news": [
+  {
+   "title": "Kyiv strikes, phone call row signal Russia's escalating pressure on Europe",
+   "source": "France 24",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmMzb3dROXdwWjdqMU9IZGl3QlR3UW1Hbk5reDFaRG0tOUhIdWVhYzktSUFGX01BYnVRUExxZ2JTV2s4NzVBbXlXa2g3WG9QMy0zYWNUREVCd296bEhZTmhVRlNVMnhteUJYQUw5R2pTSUJkakQyMWdlc1R5eFZvQThRY201RVNKSnpVdS12SVoxOVFsNEpGX21SMG4xM3g0dXZEa3lqN2xQV1owSmM3MWIzdHNiZlk4aWJCSg?oc=5",
+   "published": "2026-12-04T16:37:21+00:00",
+   "id": "6532eb154ab1",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "US importers seek $31 bn in refunds over Trump’s unlawful global tariffs",
    "source": "Beinsure",
@@ -6346,22 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump Promised Iowa a New Steel Plant. Voters Still Punished Republicans for His Tariffs.",
-   "source": "Reason Magazine",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42cGNSRjZfaHZRdmNUSzVoc2FQemg0cU5GVVNqbG1fUVBLU2p6Q21qSDBqLWdOZzlzLVMyUGE4N2lWTzhKNVp4R0dVd2hZYU5BTXpxNFhqTV9mdjJ3OUg4UjF4UU41WTQ4bDJZb2MwTHY?oc=5",
-   "published": "2026-12-03T11:07:10+00:00",
-   "id": "a544afba3b63",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "pre15m|2026-11-13T12:00:00-05:00": 1794588396.5933154,
   "post|2026-11-13T12:00:00-05:00": 1794591097.1344295,
   "news|41718e3b8986": 1794591974.6530466,
   "news|f911818d9fd7": 1794592900.4307191,
@@ -8131,7 +8130,8 @@
   "news|1988c9946685": 1796400975.1305404,
   "news|82930ad108e3": 1796400976.0484564,
   "news|fbebf02094e8": 1796400976.9504585,
-  "news|a711265fee67": 1796402782.8508732
+  "news|a711265fee67": 1796402782.8508732,
+  "news|6532eb154ab1": 1796403018.657211
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8619,6 +8619,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-04T16:50:18.657299+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Kyiv strikes, phone call row signal Russia's escalating pressure on Europe</b>\n📰 France 24 · Ven 04/12 17:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmMzb3dROXdwWjdqMU9IZGl3QlR3UW1Hbk5reDFaRG0tOUhIdWVhYzktSUFGX01BYnVRUExxZ2JTV2s4NzVBbXlXa2g3WG9QMy0zYWNUREVCd296bEhZTmhVRlNVMnhteUJYQUw5R2pTSUJkakQyMWdlc1R5eFZvQThRY201RVNKSnpVdS12SVoxOVFsNEpGX21SMG4xM3g0dXZEa3lqN2xQV1owSmM3MWIzdHNiZlk4aWJCSg?oc=5"
+  },
+  {
    "ts": "2026-12-04T16:46:22.850943+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Donald Trump says Israeli strikes on Iran 'make sense' as Tehran threatens Hormuz</b>\n📰 The Jerusalem Post · Ven 04/12 15:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiakFVX3lxTE1lU05GTFlPWEJnV2FBT2xHRTNaRXozSklJRGt2X20yVEVZbENqOTZjSWRwUXFyNUZCUjlDUF9fTno2aVNvbHBWdDZXaWljdVdRU0p5Q1dPejRKU3pqTUNrSHJnbWt5X1h2MlE?oc=5"
@@ -8912,11 +8917,6 @@
    "ts": "2026-12-03T23:16:06.926210+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Israel Issues Global Travel Alert Ahead of Hanukkah , Warns of Iran - Backed Terror Attacks on Jewish Gatherings</b>\n📰 algemeiner.com · Jeu 03/12 23:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.algemeiner.com/2026/12/03/israel-issues-global-travel-alert-ahead-hanukkah-warns-iran-backed-terror-attacks-jewish-gatherings/"
-  },
-  {
-   "ts": "2026-12-03T22:47:22.756140+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Outgoing Rep. Al Green Introduces Impeachment Articles Over Trump’s Unconstitutional Iran War</b>\n📰 Common Dreams · Jeu 03/12 23:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZWFY5SzJwand0WDYwSUNsb0hiUWZCSVJMRENodnFyM3dZV2pNMHk1bXloYUprWGtLTUJ5eXJXVVpxNEwxZE5GYWJXYWRES3Q0VzJXTU9KemUwSlRVckVJcVFFX3hfRk5TY1JZd0NqYXQ?oc=5"
   }
  ],
  "daily_forecast": {
