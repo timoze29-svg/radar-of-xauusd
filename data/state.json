@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "9c7f852ba048",
-  "3c55ade7aa39",
-  "9d38ffcfba11",
-  "a4b6b3b45c49",
-  "0babe76a4e1f",
   "14711aff1480",
   "5571739a7333",
   "15a6eb5a5a62",
@@ -3956,7 +3951,12 @@
   "da1968cbf9a0",
   "3a75db413df4",
   "7f5f7e137e50",
-  "de05c79a2b86"
+  "de05c79a2b86",
+  "6ca94bbdafe1",
+  "e4cad709e010",
+  "680026a83acf",
+  "6c167058efa8",
+  "5c9d125cb1a3"
  ],
  "news": [
   {
@@ -3969,6 +3969,18 @@
    "impact": 4,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump Says Renewed Israeli Strikes on Iran 'Would Make Sense'; Iranian Carriers' UAE Flights Remain Suspended",
+   "source": "Avi-Go",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UVXdVOTAtaVpTN1pVaF9kNmg5Q1RkWkdKNjVuM3VtQVg1Tmd3UjNVS1l6aVRMSS14QjAtc1duVFVQVHVUZkUwY19pcUo4RkVzSTJFWnVGVXk4NnFUeUN3VXVoN2dqYUpDcldYRC1TeTdkYzQ?oc=5",
+   "published": "2026-12-04T22:42:49+00:00",
+   "id": "680026a83acf",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -4173,6 +4185,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Poland's Central Bank Signals Further Gold Purchases! Proposes Reaching 1,000 Tonnes in Gold Reserves by End-2027",
+   "source": "Moomoo",
+   "theme": "Banques centr.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEd1Nm81WmVoQ0lXS2pic3czdjVsSmJ6RE5veHVycUdILV80MTFsVElUcDlOa3N3WjJpUlJBWkVnYWI1OWdTX3FGY3VzczNXY1UyWFdWUEYxZVVhdUFMNjNUY0JNUXRrcHk5MF9mZFJhX0l1TEhmSHhVU3NPeU9CVE9lcHItWXNKUzJMMHdtdGl2YjhUV3ZGM2U2bU1QTmFQYWNlLVluWmFXZkpod3kyb2JZREQ?oc=5",
+   "published": "2026-12-04T18:12:30+00:00",
+   "id": "6c167058efa8",
+   "impact": 5,
+   "cat": "banques centrales",
+   "raison": "haussier or (banques centrales)",
    "method": "mots-clés"
   },
   {
@@ -6334,30 +6358,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Russia, failing on the front lines, hits Ukraine’s cities instead",
-   "source": "The Economist",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVZMWGNzZUlZY1d0TDJhbmhha21rdjBGWVM0eGh1Z0F6X21feUlRWnBZN0RLUUdQU0tFZGlXSTRHT2JUaU53cjVUUE5NNFppYUFhcUpMM2VNYm1CV1Z4R3E3VW1BQUNNN1JyUkpXWVFHZVdlTVVqM3pWbjJpV1BoYUpNN3lOQ0RNdjNWV20zVzdGWGU1VTVTQVV2YkRqVXJsalZyQmhtUzQ4dw?oc=5",
-   "published": "2026-12-03T15:03:33+00:00",
-   "id": "ed377e4a39a4",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Maintien des hostilités en Ukraine alimentant faiblement la prime de risque géopolitique.",
-   "method": "IA"
-  },
-  {
-   "title": "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify",
-   "source": "www.tmgm.com",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM0hIWTVlam96TU82UVJlWFlDOHFCU05PWWdCQUR1eXl6YkhVZU1RMWM0RVZZZV80dkRMTmU3VTJlNkEtckg0Nlk4TVFOc2NxWlctVEhMQ013WldBbHhsc3M4Nmw0SjM1LV96eE1NWHZoQWYxWmtMWWx6cWh6RVItdnlmbVJYTEZ3V3Q1UDg2Rm5kdnB2Q2xCWGxuaklYUTZjOUktbndCbXFTNC1YVXpnczdYWXlpOV9BRFZ0bVlYMHFjUlpBeDBYMnpFM3JLeU5L?oc=5",
-   "published": "2026-12-03T15:02:26+00:00",
-   "id": "e38ee9f24e3d",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8133,7 +8133,8 @@
   "rep|recap|2026-12-04": 1796418101.9260442,
   "news|e7cd4a5849fc": 1796419890.8527944,
   "news|6e22f5c3401e": 1796422576.8966374,
-  "news|67dd0fa8d567": 1796425296.3580637
+  "news|67dd0fa8d567": 1796425296.3580637,
+  "news|680026a83acf": 1796427926.321773
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8621,6 +8622,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-04T23:45:26.321849+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Says Renewed Israeli Strikes on Iran 'Would Make Sense'; Iranian Carriers' UAE Flights Remain Suspended</b>\n📰 Avi-Go · Ven 04/12 23:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE1UVXdVOTAtaVpTN1pVaF9kNmg5Q1RkWkdKNjVuM3VtQVg1Tmd3UjNVS1l6aVRMSS14QjAtc1duVFVQVHVUZkUwY19pcUo4RkVzSTJFWnVGVXk4NnFUeUN3VXVoN2dqYUpDcldYRC1TeTdkYzQ?oc=5"
+  },
+  {
    "ts": "2026-12-04T23:01:36.358152+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>103 Days, Zero U.S. Aircraft Carriers: How the Iran War Opened a Gap Against China in Indo-Pacific</b>\n📰 EurAsian Times · Ven 04/12 19:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxONDV6TUNkMUVCdmlRWjdDV0hsdHo0MGozbGQ1ekFicWY0MlZFdEVuaWh5M3IxY3pQUV9zY05oUnlRaE1DclhRZ2xwekQxc2dYenA1RWRpVXFSNmhTdDYyR3g1X2FFclVDODZYc0VwNVFMbWY4azJPMk5ONjhJZ25oQlFzOVR2X054Z05Mb1ZEN2JHQXJIYWdUcXMwTm96STNZQmwtZ1pUUlRkMW1tRmoyYklZbnVyNnN4aG5EOE9zTEpRLWlY0gHEAUFVX3lxTE40NXpNQ2QxRUJ2aVFaN0NXSGx0ejQwajNsZDV6QWJxZjQyVkV0RW5paHkzcjFjelBRX3NjTmhSeVFoTUNyWFFnbHB6RDFzZ1h6cDVFZGlVcVI2aFN0NjJHeDVfYUVyVUM4NlhzRXA1UUxtZjhrMk8yTk42OElnbmhCUXM5VHZfTnhnTkxvVkQ3YkdBckhhZ1RxczBOb3pJM1lCbC1nWlRSVGQxbW1GajJiSVludXI2c3hobkQ4T3NMSlEtaVg?oc=5"
@@ -8914,11 +8920,6 @@
    "ts": "2026-12-04T06:01:38.533956+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 105.10 → prix : <b>105.11</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.13 | 60j -0.07"
-  },
-  {
-   "ts": "2026-12-04T05:31:38.389821+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump and Netanyahu Explored all Iran Options Including Attack, Israeli Official Says</b>\n📰 EnergyNow.com · Jeu 03/12 22:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQMDgyTWpjcGJvZzNIU1o5eTE0Z1dKTTdDWlFVMDBtNHhLNnBmVUl4MGRYOGpYYXV0ZkdSNG5VU0JpUklNTkNNMGE5Sy1saUJ4MWM1MEhyc0dTb0Z4U3dwdWE0WlRacTFULWRudF9EeUJPQkJmZGNYOFpPbzdWbnVDVDIzbFk3ZGU0d0VfUkEwNHlsdHc3c00teGx4UmlYdHlVTmV5N1RoWUplVGNidzVMY202a29ZQQ?oc=5"
   }
  ],
  "daily_forecast": {
