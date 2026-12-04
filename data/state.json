@@ -957,7 +957,6 @@
   }
  },
  "seen_news": [
-  "c5799ce1717e",
   "e75c93fbb966",
   "37334df80bfb",
   "90b8f41c6078",
@@ -3956,7 +3955,8 @@
   "8e383328fde7",
   "80143ae00403",
   "a9c3778027bf",
-  "4e8ae19ed931"
+  "4e8ae19ed931",
+  "a5718478e4e4"
  ],
  "news": [
   {
@@ -6361,7 +6361,6 @@
   }
  ],
  "fired": {
-  "news|def189892ba2": 1794548773.3822577,
   "news|176dc4186f3d": 1794549707.619273,
   "rep|daily|2026-11-13": 1794549710.2559326,
   "news|baabc9ab715c": 1794550808.8961263,
@@ -8140,27 +8139,13 @@
   "news|4fdaf39ab32a": 1796351491.2226598,
   "news|bb1691555bbd": 1796353300.8121963,
   "news|2c069db6ef8e": 1796359565.9362369,
-  "news|5665fcdc04d3": 1796362298.3897357
+  "news|5665fcdc04d3": 1796362298.3897357,
+  "brk|DXY|pdh|up|2026-12-04": 1796364098.533888,
+  "rep|daily|2026-12-04": 1796364100.4296556
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
  "forecasts": {
-  "2026-10-23": {
-   "dir": "range",
-   "score": -2,
-   "p0": 4018.19995,
-   "exp_range": 66.0,
-   "levels": {
-    "P": 4087.17,
-    "R1": 4137.53,
-    "S1": 4010.03,
-    "R2": 4214.67,
-    "S2": 3959.67,
-    "PDH": 4164.3,
-    "PDL": 4036.8
-   },
-   "ts": "2026-10-23T05:04:17.269623+00:00"
-  },
   "2026-10-26": {
    "dir": "range",
    "score": 12,
@@ -8624,9 +8609,35 @@
     "PDL": 3594.8
    },
    "ts": "2026-12-03T06:01:47.183284+00:00"
+  },
+  "2026-12-04": {
+   "dir": "down",
+   "score": -44,
+   "p0": 3670.69995,
+   "exp_range": 117.9,
+   "levels": {
+    "P": 3745.8,
+    "R1": 3828.7,
+    "S1": 3688.0,
+    "R2": 3886.5,
+    "S2": 3605.1,
+    "PDH": 3803.6,
+    "PDL": 3662.9
+   },
+   "ts": "2026-12-04T06:01:39.606896+00:00"
   }
  },
  "alerts": [
+  {
+   "ts": "2026-12-04T06:01:39.606920+00:00",
+   "kind": "daily",
+   "text": "☀️ <b>PRÉVISION OR — VENDREDI 04/12</b>\nPrix : <b>3670.70</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-44/100)\n\n<b>Pourquoi :</b>\n🟢 Sentiment news 24h : 146 news notées, moyenne +0.50\n🔴 Momentum or (vs MM50) : prix 3671 vs MM20 3773 / MM50 3981\n🔴 Dollar (DXY 5j) : +1.05% sur 5 jours\n\n🌏 <b>Session Asie</b> (depuis minuit) : -88.4$ · plus haut 3778.7 / plus bas 3668.1 (range 111$)\nDXY +0.05% sur la nuit\n\n📏 <b>Range attendu aujourd'hui : ~118$</b> (ATR 122$ × profil du vendredi)\nDéjà fait en Asie : 111$ (94% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3886.5 | R1 3828.7 | <b>Pivot 3745.8</b> | S1 3688.0 | S2 3605.1\nVeille : PDH 3803.6 / PDL 3662.9  ·  Semaine passée : 3691 / 3425\n\n📅 <b>Annonces du jour</b>\n🔥 <b>14:30</b> 🇺🇸 Average Hourly Earnings m/m (prév. 0.3%)\n    🔺 Au-dessus de 0.3% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.3% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Non-Farm Employment Change (prév. 92K)\n🔥 <b>14:30</b> 🇺🇸 Unemployment Rate (prév. 4.1%)\n\n📊 <b>Stats réelles</b>\n• Le vendredi, l'or a fini en hausse <b>56%</b> du temps (301 jours, ~6.0 ans)\n• Hier : +2.48% → après une veille en FORTE HAUSSE, l'or a monté le lendemain <b>50%</b> du temps (244 cas)\n🕐 Le vendredi, plus HAUT du jour souvent vers 16h (15%), 0h (12%) · plus BAS vers 0h (12%), 15h (8%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -4.6$, depuis mercredi -8.8$ → lun→mer sans vraie direction (pattern non applicable)\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3746 → R1 3829\nObjectifs : S1 3688 → PDL 3663 → S2 3605\n❌ Invalidation : clôture H1 au-dessus de R1 3829\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3804 → R2 3886\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
+  },
+  {
+   "ts": "2026-12-04T06:01:38.533956+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 105.10 → prix : <b>105.11</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.13 | 60j -0.07"
+  },
   {
    "ts": "2026-12-04T05:31:38.389821+00:00",
    "kind": "news",
@@ -8916,21 +8927,11 @@
    "ts": "2026-12-03T09:02:02.989324+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Mikhailov: Trump has no interest in renewed escalation with Iran</b>\n📰 TodayPress.tv · Jeu 03/12 09:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxNaE9qaTlQb3VOUnFsV0xiQkMtWHJwOFZGWEt0dWlEaEpoVXY2cWdlZVE0bEVGQ09RcHpPdFFkdno0cm5FdFFFUkRCZ3U4Rk5KemRuS09FVGVoZkRnUF9MQTRMYXdCSy1iY0hUY2ZPMzRnai03ZWhCWTYydjBvU284RFpvT2tDOFBjNGJQbUVmMDFxZl9UWG1tVzJ3?oc=5"
-  },
-  {
-   "ts": "2026-12-03T08:46:49.221111+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran Threatens “Painful” Retaliation as US Weighs Renewed Strikes</b>\n📰 Politics Today · Mer 02/12 12:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxNanhpZVVuOE1ZQTloOUhYT0lZZkM3LWxYWFlkQWJWY281LWtxVmZhdmNJS0VyQU9NTElYejJ5RkRObDFyWnBvZFdBUXhlRlVXUEtPNjczajJBXzdhQWVYbzJqaWJ4M1MwM1VSMlJ2NnR3aDFwbWZqNHU4c2V5NG5iZWRLTVpCdF9HSGhUUkU0ME5aSE5VMl8xbVZB?oc=5"
-  },
-  {
-   "ts": "2026-12-03T08:46:48.234192+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Midterm backlash adds new pressures to Trump's Iran war strategy</b>\n📰 WLOS · Jeu 03/12 01:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxNWlZTeEktNl9uaEpsajhGdVh6LUxBX0QxM05HYVE5aFd4N1JtS3ZtOHRtNno3WVJ2dG4yLV9GaGowaFBiajUyNjVmc3JTNC0xbnhlbkttak91alVTdklubVFVSlcwclhOS1hmNE1oU2tZSGV3ekl2Q1RXSi13WExmVjJyN0tMOXo4eWlPVUI1TEt3N2J4RE80NjFJbmFQOTJESFd1OFQ1SlFZQWhSVVdGSW8xemkwUU1BbzZWZGNn?oc=5"
   }
  ],
  "daily_forecast": {
-  "date": "2026-12-03T06:01:48.150439+00:00",
-  "text": "☀️ <b>PRÉVISION OR — JEUDI 03/12</b>\nPrix : <b>3678.50</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-45/100)\n\n<b>Pourquoi :</b>\n🔴 Dollar (DXY 5j) : +1.33% sur 5 jours\n🔴 Momentum or (vs MM50) : prix 3678 vs MM20 3790 / MM50 3992\n🟢 Sentiment news 24h : 163 news notées, moyenne +0.49\n\n🌏 <b>Session Asie</b> (depuis minuit) : -8.0$ · plus haut 3687.8 / plus bas 3662.9 (range 25$)\nDXY +0.20% sur la nuit\n\n📏 <b>Range attendu aujourd'hui : ~115$</b> (ATR 122$ × profil du jeudi)\nDéjà fait en Asie : 25$ (22% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3771.3 | R1 3725.4 | <b>Pivot 3660.1</b> | S1 3614.2 | S2 3548.9\nVeille : PDH 3706.0 / PDL 3594.8  ·  Semaine passée : 3691 / 3425\n\n📅 <b>Annonces du jour</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📊 <b>Stats réelles</b>\n• Le jeudi, l'or a fini en hausse <b>51%</b> du temps (303 jours, ~6.0 ans)\n• Hier : +1.43% → après une veille en FORTE HAUSSE, l'or a monté le lendemain <b>49%</b> du temps (243 cas)\n🕐 Le jeudi, plus HAUT du jour souvent vers 2h (12%), 0h (12%) · plus BAS vers 0h (14%), 16h (11%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -4.6$, depuis mercredi -1.0$ → lun→mer sans vraie direction (pattern non applicable)\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3660 → R1 3725\nObjectifs : S1 3614 → PDL 3595 → S2 3549\n❌ Invalidation : clôture H1 au-dessus de R1 3725\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3706 → R2 3771\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>",
+  "date": "2026-12-04T06:01:40.429618+00:00",
+  "text": "☀️ <b>PRÉVISION OR — VENDREDI 04/12</b>\nPrix : <b>3670.70</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-44/100)\n\n<b>Pourquoi :</b>\n🟢 Sentiment news 24h : 146 news notées, moyenne +0.50\n🔴 Momentum or (vs MM50) : prix 3671 vs MM20 3773 / MM50 3981\n🔴 Dollar (DXY 5j) : +1.05% sur 5 jours\n\n🌏 <b>Session Asie</b> (depuis minuit) : -88.4$ · plus haut 3778.7 / plus bas 3668.1 (range 111$)\nDXY +0.05% sur la nuit\n\n📏 <b>Range attendu aujourd'hui : ~118$</b> (ATR 122$ × profil du vendredi)\nDéjà fait en Asie : 111$ (94% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3886.5 | R1 3828.7 | <b>Pivot 3745.8</b> | S1 3688.0 | S2 3605.1\nVeille : PDH 3803.6 / PDL 3662.9  ·  Semaine passée : 3691 / 3425\n\n📅 <b>Annonces du jour</b>\n🔥 <b>14:30</b> 🇺🇸 Average Hourly Earnings m/m (prév. 0.3%)\n    🔺 Au-dessus de 0.3% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.3% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Non-Farm Employment Change (prév. 92K)\n🔥 <b>14:30</b> 🇺🇸 Unemployment Rate (prév. 4.1%)\n\n📊 <b>Stats réelles</b>\n• Le vendredi, l'or a fini en hausse <b>56%</b> du temps (301 jours, ~6.0 ans)\n• Hier : +2.48% → après une veille en FORTE HAUSSE, l'or a monté le lendemain <b>50%</b> du temps (244 cas)\n🕐 Le vendredi, plus HAUT du jour souvent vers 16h (15%), 0h (12%) · plus BAS vers 0h (12%), 15h (8%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -4.6$, depuis mercredi -8.8$ → lun→mer sans vraie direction (pattern non applicable)\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3746 → R1 3829\nObjectifs : S1 3688 → PDL 3663 → S2 3605\n❌ Invalidation : clôture H1 au-dessus de R1 3829\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3804 → R2 3886\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>",
   "ai": false
  },
  "weekly_forecast": {
