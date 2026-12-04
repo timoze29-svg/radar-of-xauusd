@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796378477.022529,
+   "ts": 1796382079.8344448,
    "data": [
     {
      "title": "German Prelim CPI m/m",
@@ -957,14 +957,6 @@
   }
  },
  "seen_news": [
-  "da1fcbbf7fbe",
-  "1c98f6971747",
-  "a2585d5cf516",
-  "5ea6e600d342",
-  "53cf341688d9",
-  "1fab390b85d3",
-  "18aad30d697d",
-  "649e436692b9",
   "83860be89647",
   "6c817960440f",
   "a132689dcc6c",
@@ -3956,9 +3948,29 @@
   "1da8e8e90e05",
   "ef8e2953cf28",
   "9d67de4aa91e",
-  "011f2fa02d32"
+  "011f2fa02d32",
+  "6a48a9a437a4",
+  "3f765d279bd0",
+  "62cb09b701b8",
+  "ab2381abfa06",
+  "38285691a727",
+  "a293ae5c0ba5",
+  "b2ee9975923c",
+  "1ad477a0d0bf"
  ],
  "news": [
+  {
+   "title": "Strong US labor market allows Fed to prioritize inflation control with rate hikes",
+   "source": "Crypto Briefing",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkItMTNXRjRwc2RKUzhqZ0V1dy03N0N1NE9pcFo5R1JpSHdmeGRjSEtsaVEyUXdiSUlKOEZQdkFkd3p6Vk5OU0pYaXprd055WlhURzdyc1I4YWphLVdSYkNqcUJSa2VQbDZ0U01mUmE3ZHVNX21peDVQUE1zWEJRNXdlcEdfRWpQMWJ4SEJxVHVDaDlmeFNfdGpBV0REdUZpcmtEZWtn?oc=5",
+   "published": "2026-12-04T10:52:01+00:00",
+   "id": "a293ae5c0ba5",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
    "source": "WSJ",
@@ -6346,23 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Global Gold Prices Jump $52/oz Despite Fed Rate Hike Expectations",
-   "source": "BigGo Finance",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRFlXeW55R08tSDFVX0NiUkEwbHZTNUxZb251YVdwM3NtbkNBa1NXSGVUZ1gwdnFTcFNfVjczN1RSZnBYYVdiS1E2c08wT0VIWElXSG1TUm9fSmRFQXN4WWl1OUNiR3lmMURnT1M4VWhMelp3Rnc?oc=5",
-   "published": "2026-12-03T00:56:00+00:00",
-   "id": "2b4b887c1da9",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|54398bfef4f4": 1794565965.744654,
-  "brk|DXY|pdh|up|2026-11-13": 1794567702.8659992,
   "news|4573c4253f50": 1794570371.659547,
   "news|e33cbb8d9845": 1794571355.2852066,
   "news|1ef1f8a19cbe": 1794572179.4813614,
@@ -8142,7 +8140,8 @@
   "news|e7d632609999": 1796374351.195819,
   "news|64f887b02cc0": 1796375051.167701,
   "news|ed37c22d0e65": 1796377580.6445975,
-  "news|9f0492ff6f40": 1796379375.8247967
+  "news|9f0492ff6f40": 1796379375.8247967,
+  "news|a293ae5c0ba5": 1796382467.642401
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8630,6 +8629,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-04T11:07:47.642478+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Strong US labor market allows Fed to prioritize inflation control with rate hikes</b>\n📰 Crypto Briefing · Ven 04/12 11:52\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkItMTNXRjRwc2RKUzhqZ0V1dy03N0N1NE9pcFo5R1JpSHdmeGRjSEtsaVEyUXdiSUlKOEZQdkFkd3p6Vk5OU0pYaXprd055WlhURzdyc1I4YWphLVdSYkNqcUJSa2VQbDZ0U01mUmE3ZHVNX21peDVQUE1zWEJRNXdlcEdfRWpQMWJ4SEJxVHVDaDlmeFNfdGpBV0REdUZpcmtEZWtn?oc=5"
+  },
+  {
    "ts": "2026-12-04T10:16:15.824922+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump pivots to new 10% global tariff, new probes after Supreme Court setback</b>\n📰 DD News · Ven 04/12 09:35\n🧠 haussier or (commerce, fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxOVnRhc29fUF9ZbGF2X084NnctejJ0MGJxRGtsRFBiMnhXdWdpV3JubGdDOXRJRTF1eGlDQUFtdmlLdWRhcWhYVGFTb3JwRWVlNlJCTGp5ODM2V2NhWWx0Z1VYdmwzQU5nWEI1bU1IeGNvRWdnV2pKd2Nsci1lTlc4U2hFUGdtMG10cDM1aC1NYVZZYkRISG9NeVhMcklBUWlwMTBR?oc=5"
@@ -8923,11 +8927,6 @@
    "ts": "2026-12-03T12:46:16.831202+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>'Complete demolition': Trump outlines 4-hour attack plan if Iran deal isn't reached by 8 p.m. ET Tuesday - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 03/12 12:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGltUFRuUS1BMURfRS03WmV4dkprcE5rOER0YVozRERrYWVkYlJwZThQSVRHMVlFdlB0NUtfVC1ZQVk1Zm5JZllHb2hBUzhOMFJqMkl5LXBwRmxKMnRIY0s5c184VmVLRVVzYkIxMF9PSlBKLWpBWmhDTXJwaTEzelZfeEM4MUd6ODU1WXFMbnRIT1NaMWU2Wmc0LUhTSVgtbW42ctIBqgFBVV95cUxQOUZNOFlWUHFaRVlmRVBMS3FldGU0ci14NjEzS2hNT1dsbnp6YlJNX2ZyR1Iyck1hTlRYQW5UdVlJWlppMXpRNG9Fd296dXNod3dYdkFGOEpKT0lVTElQaWVveXZKLWFnSUt1Qmt1QjZIRUhfRERqNFpLZ1lnWjhVTi1VbjhRY0k3Und3ZHN5S0xXS3FKUjlkMmxiYU1BUFRrbjdXUHVMaVdyUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-03T12:31:38.933577+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold and Silver Prices Surge: Why Precious Metals Are Rallying Despite a Hawkish Fed</b>\n📰 Coinpedia · Jeu 03/12 12:21\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1p5dml5X0R0TFlSdVNFa2ZsRG1EUkh3akoyWWFjQmF3eGV2NmszQVh0WkJrR3B6V1BvREJMa3ZwT1E3cFNFZzlxQThhaXNvTkFKRXNHaDBHb2VFRGNvUE1NVXM3MnZaMjlETUZCQU85cWJtcEZWNmdmV0tWYzdKYW1xNjJrcVppMXdRcVU3RWZMZlNnVDZzNlljZnpvUkFrQnYzUE5jY1hzVDI2QjBtTjNfWm85ZnVuSEFlQ2hR0gHDAUFVX3lxTE1jUkdQT3E0WE5NVk14OGFMVWtUNUFta2FvRVhmSW9ZT2NLaVN3d3BXcXNSclNObWtwNVJnX0FJOUVNaERRb29KbkdpZUVOR2dvX3hLdG80U1ZJbm1mTGF5dk5iSzM3Y0VxNlQydGxtQ1JDRzRzenllazM1M2h0S2kteTdoNGF1Q091Zldhd2M1YzFhUFpDQ0MwQkg3NEs0RVB4eVhOcHJIM3dPN3Z2YXpaQnRNZUhHcHZOUDhfbDJFejFtOA?oc=5"
   }
  ],
  "daily_forecast": {
