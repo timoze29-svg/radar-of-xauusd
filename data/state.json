@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "832533ccaf01",
-  "ea8267c02947",
-  "ab6755a51d95",
   "69ecc8111ad6",
   "0f86d6eef94b",
   "88cd864961a0",
@@ -3956,7 +3953,10 @@
   "7539962d23eb",
   "6421ed6e90f1",
   "646e9fe2aec3",
-  "374bcd9277d0"
+  "374bcd9277d0",
+  "496bc8003c9e",
+  "1a5b17a72576",
+  "dde5991de488"
  ],
  "news": [
   {
@@ -5664,6 +5664,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Israel strikes Lebanon as fighting forces postponement of US-Iran talks",
+   "source": "WWMT",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQUmFwQkh5b09HTWFzZVZRY1Njd0FxMkozNW93dnhsQ3F4QTVGbjlqbjN0T3F6YWU3TlN2cVBoTWlUU095RmtGcVJTM2lNRnVObW41UDNNcXBLSjNVblQyX1Z1RWhZTm1LTGFnNjVxdEZ6STMzbmFhRWdTQWZBWm9GNnQtSzNNM3JRVmJTY1ZfTGhVSlhlNDBwZXpRa185OHdmQVUzMndCdFBILXFSb2cyMUdkNzdBZ0k5Z2c0SzNjMGh4cTF3MkhFZDcyeDVBOG1Cdi1lNU1WaXY2bzd5Z0daUDdRUENpd3BiWTNOb3AxdHlxZEpYN2VBa3kya3hycTV5SkJHSU0yaUt5SnNTVmZpSzVXdkxaM19oaVNuRkY3Vm5UTF9jdjhQZWFDR0ZpWFdrbWk5TFdDTVJWSWxSb0VDNGtkVHhJR1F6SHNvSGZnbE9oRmZ5dUZJN0Z6RU1mR01D?oc=5",
+   "published": "2026-12-03T03:09:33+00:00",
+   "id": "1a5b17a72576",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
    "source": "The Guardian",
    "theme": "Russie/Ukraine",
@@ -6345,18 +6357,6 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Interim trade deal with U.S. could be announced at G20, but nothing finalized yet: sources",
-   "source": "CBC",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT2d6RFE0aW1KVGFpbVJwREk1M2VzN3RNOXJMLXhqeWNTd2NiaURjTV92MjFyTGJ3SzlBTjd4elhSMmZYMi1odFNvU2VUZ1A2cXE5SnZTREhBcnBlR0JWZ2hGTzBZU2xxRVdPc0doYnJrQjBTSWZmc2JGVkVHSEJRNHJn?oc=5",
-   "published": "2026-12-02T20:01:00+00:00",
-   "id": "1aa3309e0844",
-   "impact": -3,
-   "cat": "commerce",
-   "raison": "baissier or (commerce)",
    "method": "mots-clés"
   }
  ],
@@ -8150,7 +8150,8 @@
   "news|2970a721b28f": 1796343375.4212441,
   "news|155047d70541": 1796345168.6018934,
   "news|4f565133f083": 1796345171.9194932,
-  "news|7539962d23eb": 1796346129.55438
+  "news|7539962d23eb": 1796346129.55438,
+  "news|1a5b17a72576": 1796346968.607595
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8638,6 +8639,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-04T01:16:08.607689+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel strikes Lebanon as fighting forces postponement of US-Iran talks</b>\n📰 WWMT · Jeu 03/12 04:09\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi4AJBVV95cUxQUmFwQkh5b09HTWFzZVZRY1Njd0FxMkozNW93dnhsQ3F4QTVGbjlqbjN0T3F6YWU3TlN2cVBoTWlUU095RmtGcVJTM2lNRnVObW41UDNNcXBLSjNVblQyX1Z1RWhZTm1LTGFnNjVxdEZ6STMzbmFhRWdTQWZBWm9GNnQtSzNNM3JRVmJTY1ZfTGhVSlhlNDBwZXpRa185OHdmQVUzMndCdFBILXFSb2cyMUdkNzdBZ0k5Z2c0SzNjMGh4cTF3MkhFZDcyeDVBOG1Cdi1lNU1WaXY2bzd5Z0daUDdRUENpd3BiWTNOb3AxdHlxZEpYN2VBa3kya3hycTV5SkJHSU0yaUt5SnNTVmZpSzVXdkxaM19oaVNuRkY3Vm5UTF9jdjhQZWFDR0ZpWFdrbWk5TFdDTVJWSWxSb0VDNGtkVHhJR1F6SHNvSGZnbE9oRmZ5dUZJN0Z6RU1mR01D?oc=5"
+  },
+  {
    "ts": "2026-12-04T01:02:09.554475+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran conflict widens as Israel strikes Lebanon after Hezbollah attacks</b>\n📰 DD News · Jeu 03/12 07:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWREVkpSYVozQlhLZ1ZxWVBBSlJkZEtSWXlYcmx5VUYyTmNnWWJIeFRoQUd2UmhwemlnWG5zV3JselVTbXNaQnlPcWdwWWtwU0NSTHhzaWtjRXQtVURzZjAzMEhmU3NTNnI4NzdhLUpadDRKc3hTU0hCV2tpMkxOZVc0NldYVmM0MWZXMF9aeWNTT0wtdEM0QmdBdFk?oc=5"
@@ -8931,11 +8937,6 @@
    "ts": "2026-12-03T07:01:39.777968+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Saudi Arabia intercepts Houthi missile targeting Riyadh</b>\n📰 Arabian Business · Jeu 03/12 02:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
-  },
-  {
-   "ts": "2026-12-03T07:01:38.729362+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump and the Erosion of the Nuclear Taboo</b>\n📰 CounterPunch.org · Jeu 03/12 07:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUktYSTZiSFM3cDcyWlhZeXV4MXJLcUY1d0tIejh3aXQ2T3VyZUxtMm5mdzM5dENFQlF4VGZETG4xdDlxeFRfWmk3Qzd0ZUdMMXhoZ2FucjVvZUIzYWNKTnVkbjRNNHpSM0pJeFY0bWJRRXJtLUlTaVY4bHJVSWdVQktFRXI2X0pkMzRN?oc=5"
   }
  ],
  "daily_forecast": {
