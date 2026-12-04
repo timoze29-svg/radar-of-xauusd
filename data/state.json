@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "295e56ae9b1e",
-  "f719b5f6a37b",
-  "979f07947e08",
   "eac194a33d17",
   "cbbd0c736c4b",
   "12cacf70caf7",
@@ -3956,9 +3953,24 @@
   "59c20848004b",
   "bdf6ddebdbb1",
   "5a094b56b108",
-  "ab6cafa7861d"
+  "ab6cafa7861d",
+  "3dad5d694947",
+  "2c069db6ef8e",
+  "aa7f235b0d10"
  ],
  "news": [
+  {
+   "title": "Trump tells NewsNation Israel strikes on Iran may make sense",
+   "source": "NewsNation",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVW1LcERjZW1tMGpkbTJDMWFTblh2T25UVWVVRHgyRUdsLUNhQTFWMG5Lc1hzM3I3WEJ0VzdMTEFhVzNReGtKWDZvRVZYdGF2NWhja01iRUN6aUFiVTk2QkhSU3puSzY3Wk4tdGRhY3VBQ1JOVU5Ea0pyWmNxalNrb25n0gGHAUFVX3lxTFBaZV9vVDg1YXJSODViX1AwNG5sM0JKcmJ6UGVBTS1tY0lpX2ZzV1NvemJXNlVVOXhKVy1EMDJFVldHdlowdXV2MkROZ1B0RzUxTDhYY0VuOVdHR0JCYlJHcWhhMnRqZEljNUFoNllzTUVaRXZncVZocHAxOUhHS29SNzZhNUJyZw?oc=5",
+   "published": "2026-12-04T04:24:58+00:00",
+   "id": "2c069db6ef8e",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Two US companies sue for US$31b in refunds over Trump tariffs",
    "source": "Malay Mail",
@@ -6346,26 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
-   "source": "The New York Times",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
-   "published": "2026-12-02T21:42:18+00:00",
-   "id": "35c2186dc3f8",
-   "impact": 10,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|2d74210f9b8a": 1794539968.1015098,
-  "news|0e79873eea9b": 1794539971.108849,
-  "news|8ce4382521e3": 1794539971.9235523,
-  "news|054f86d92b8a": 1794543380.3868558,
-  "news|a1e09422f5ab": 1794544282.7264693,
   "news|def189892ba2": 1794548773.3822577,
   "news|176dc4186f3d": 1794549707.619273,
   "rep|daily|2026-11-13": 1794549710.2559326,
@@ -8143,7 +8138,8 @@
   "news|1a5b17a72576": 1796346968.607595,
   "news|5d982d1770b6": 1796347887.999612,
   "news|4fdaf39ab32a": 1796351491.2226598,
-  "news|bb1691555bbd": 1796353300.8121963
+  "news|bb1691555bbd": 1796353300.8121963,
+  "news|2c069db6ef8e": 1796359565.9362369
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8631,6 +8627,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-04T04:46:05.936323+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump tells NewsNation Israel strikes on Iran may make sense</b>\n📰 NewsNation · Ven 04/12 05:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxOVW1LcERjZW1tMGpkbTJDMWFTblh2T25UVWVVRHgyRUdsLUNhQTFWMG5Lc1hzM3I3WEJ0VzdMTEFhVzNReGtKWDZvRVZYdGF2NWhja01iRUN6aUFiVTk2QkhSU3puSzY3Wk4tdGRhY3VBQ1JOVU5Ea0pyWmNxalNrb25n0gGHAUFVX3lxTFBaZV9vVDg1YXJSODViX1AwNG5sM0JKcmJ6UGVBTS1tY0lpX2ZzV1NvemJXNlVVOXhKVy1EMDJFVldHdlowdXV2MkROZ1B0RzUxTDhYY0VuOVdHR0JCYlJHcWhhMnRqZEljNUFoNllzTUVaRXZncVZocHAxOUhHS29SNzZhNUJyZw?oc=5"
+  },
+  {
    "ts": "2026-12-04T03:01:40.812306+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran fires back at bases and ships despite war’s most intensive strikes</b>\n📰 DD News · Jeu 03/12 08:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxPVnl4VXk1aXFrZUlORU1haFA5RlhZWTRjbmxhQldsal9zdlNyT2ozelNDVEFkd0tWbUlJN3NjeHZzZ0NDcmY3LTBjOGMzWTRRWDY4cUg5SExQeklMYVpJeUNmdTY3MVRld213STQ5bzVvQVdZTUgtTks2TndxS00wamVmck9zNDNpNFIwaWtETXpxUHZXQ2ZFdV9fWlA?oc=5"
@@ -8924,11 +8925,6 @@
    "ts": "2026-12-03T08:32:22.597569+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Gold prices crash 21% since US-Iran war began: Why is safe-haven rally missing this time? Key factors explained</b>\n📰 Livemint · Jeu 03/12 09:19\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwJBVV95cUxQMzJ0ajJVRVRuODE2dUhpZjVHeTRGYWdaWmRoTUw0Vjc4QjR1TGNaaXJ3ODA4ckRqbnJUVzV0bXpBVUd1N01vVXFHVllneXhJeHB5Vk5XUVJBaTRyTGRsangwRHdiUXhBYXV2SDQyamQ5VHhLYWctSVRCOWQ1ZlZlT05fZHFMWVR3NnlJdVJkS1FUQnpSTlBEbVBodWx2ZHVVb3VsVk1JMFFFYlB6T0ZHYnFlajVMczg2b1p2VjRpM2ZkR0Vsb053di1vZEo4T2Z0WjFVTnJJR0VhbWIxbV8tdEt0dWlRT0FBTUJIVTVBbk92QXIyTW5QaUowT2NPMEJHaDNzSXVISdIBjAJBVV95cUxNcm5CYnRtNDUydm5vdUZ0X2w4OW9lTW9mT2F6dFdzWGRXV1lmQThPOTdxRDJqMGpaQ2xFNE5Ocm04TXhYYnJkTUxua2htbXF2aWszYXRYamZCekJBdGtjdkl4ZWhRMjh2R3ZwajUxY2J0ZkdxbkxNcXpuXzZlcFJad0szYWEyRlgwX0tNamdNZ1pTVVlub3ZmNUYybmQ5T3B5SUpnYklhcjNLWHBoZ0F4X2VoM1hLMnozM0lvc0VYYmU3WnJtZG5Bd01zNkdoamY2YlBBSGVkLURnQllXWUNIdGlucjhPTXg2czhDMV9DT29wNXFoWm9zUklNNFNKck5HVVdUZF9iMVZSaVox?oc=5"
-  },
-  {
-   "ts": "2026-12-03T08:16:55.261420+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>DXY: US Dollar Hits 21-Month High as Traders Brace for Back-to-Back Fed Rate Hikes</b>\n📰 TradingView · Jeu 03/12 07:08\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxObkhwTWF1S1NVOTVuQktfaTFVUmI0M2JsWFRPMGtxckZfWHlzQ3FjVHYwVkRvaE1JUXpuY2NBMVFmaTMtVFRuUG1VZFFWOXNzRkFzLUxyZ1JlTmlnTmoyWWN3c19aSTRsY09VTkY2V1IybTIxX2JJVVo3YVZCNDNRcnhWLUtpTkF3LVVySnpETXVJa3R6VFJXeS1HRWo2cjdxb1RCdE4tOFV4eW8yUzRHV2cwcFBhTXRNWU9RaTRJMDE3ODNzMXlDOHBrbHV3N203WTVCVEROSkhpUlE?oc=5"
   }
  ],
  "daily_forecast": {
