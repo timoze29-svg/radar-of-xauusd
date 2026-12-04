@@ -957,10 +957,6 @@
   }
  },
  "seen_news": [
-  "a5b46c82632a",
-  "c020217c3264",
-  "c6c7980b7aa7",
-  "8e39983bbb50",
   "926bc5fcc5d2",
   "86b2c4e4045f",
   "baa5a961ba25",
@@ -3956,7 +3952,11 @@
   "895d8e0f9363",
   "2046eb39b9bc",
   "68aa3505a7df",
-  "dde280d29e42"
+  "dde280d29e42",
+  "b3ab5fdbdd11",
+  "aa579ee9ef5d",
+  "cb4c69c63b91",
+  "6815fc0a040a"
  ],
  "news": [
   {
@@ -4572,6 +4572,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Iran war live: Three tankers explode as Strait of Hormuz crisis deepens",
+   "source": "Arabian Business",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+   "published": "2026-12-04T10:27:43+00:00",
+   "id": "aa579ee9ef5d",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "The U.S. Dollar Index is rising as U.S. Treasury yields climb.",
    "source": "Moomoo",
    "theme": "Dollar",
@@ -4774,6 +4786,18 @@
    "cat": "géopolitique",
    "raison": "Controverse militaire sans escalade directe immédiate, impact refuge très marginal.",
    "method": "IA"
+  },
+  {
+   "title": "ECO summit: PM Shehbaz invites US, Iran to Islamabad for de-escalation talks",
+   "source": "Business Recorder",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ1VzMC01cUJtRks0QzYxTkFraklRTUc0VU9XR1ZQVnlCOWdOYkpidFd2Z0lZOUlKOUttVVBENmg5QmM1SENGYUNTQy1zZUc2SjE1aWdtZzdPWnB6LXVsXzNEQVB4SjZweXVRalRTTktMa3NmLWl5dno2TExIQXA3dXoyYmdyVzBYMTVDc0tORXVlSm5wbmI3T3ZRRGcxZzA5QzVGMGpYdFc3S1pfR085ckhwakrSAVZBVV95cUxNMUFyTjJyZ1U1QzQyWlFvVEFVSkEwbkJseHBabWJpaHhKM3dma0tKYl82MlZWQU43aHRCRW1ObmVaUEZ0T3RQYkdxdldOenJtZWN6dzZlZw?oc=5",
+   "published": "2026-12-04T06:55:05+00:00",
+   "id": "6815fc0a040a",
+   "impact": 1,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Trump favours resumption of strikes on Iran by new Israeli govt",
@@ -6334,30 +6358,6 @@
    "cat": "géopolitique",
    "raison": "Tensions accrues avec Téhéran soutenant la prime de risque géopolitique sur le métal jaune.",
    "method": "IA"
-  },
-  {
-   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "source": "BBC",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVkdZRlo1UEg0bktOLWFxVU1HRnR6NlNGTUdXQ0dOdE83TVJvQkgwWkNXTXlzRnZSZXNpZ2YwRlRLRFZSWFRIZHdkWDBmV1FmUjlyT1JPYjlzZ28?oc=5",
-   "published": "2026-12-03T11:58:48+00:00",
-   "id": "81119e1e7751",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Hot October CPI Strengthens the Case for Further Fed Tightening",
-   "source": "The Conference Board",
-   "theme": "Inflation US",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjJmcjluQklHcHprUWxhZTRyV2VXaFZuOUY4bFN3SDlqbk1NS3pybm5xdkpvM1ItVHJCT2hTYVNVOVdpalZnZmgxdG8zY2Rpdll4ZWdDd0VUMFd0SFVGLVpNRTRTMmxKeDVlN0piZmhGNEtxUjQ4QS1idzg1YjNBckhCX0tIN1Z4WlNXNGlMZW9oSWM?oc=5",
-   "published": "2026-12-03T11:56:42+00:00",
-   "id": "46cb9631a7d8",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8134,7 +8134,8 @@
   "news|0b0d7b78d8af": 1796403733.3471565,
   "news|8afb92909a17": 1796404567.1376429,
   "news|907d6f599048": 1796404568.1095548,
-  "news|22d45244b774": 1796405498.1980736
+  "news|22d45244b774": 1796405498.1980736,
+  "news|aa579ee9ef5d": 1796406371.146039
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8622,6 +8623,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-04T17:46:11.146145+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran war live: Three tankers explode as Strait of Hormuz crisis deepens</b>\n📰 Arabian Business · Ven 04/12 11:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
+  },
+  {
    "ts": "2026-12-04T17:31:38.198161+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>JUST ACCEPT IT – Trump Urges Americans to Accept Higher Gas Prices as he Escalates Iran Rhetoric</b>\n📰 EnergyNow.com · Ven 04/12 14:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxNanNwS2dTZ0c0SmdsZlFKaHVXR1dneXh3YmJMdXZKd3Z2enBIZGswN2xNOVB4ODByblJudl8yczY3UHhNempWdHBrWkw1LWV4TVBkZzVEWEhkUDlMNjlmeVltcG5vYjhfVXZmRFh6bTdwYS1HNEoxZ0pVUmhCcjZ0bHRtSjlackFNTGw4bHlvbmhlNGJhc1hocjBsYjU1emRLQXJyc0ZzMmV2dE9yM05n?oc=5"
@@ -8915,11 +8921,6 @@
    "ts": "2026-12-04T00:01:44.553089+00:00",
    "kind": "big_move",
    "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Bitcoin\n-6 008 aujourd'hui = 2.0× l'ATR\n🥇 🔴 baissier pour l'or"
-  },
-  {
-   "ts": "2026-12-04T00:01:40.681591+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>UN Says It Has ‘Reasonable Grounds to Believe’ Israel Committed War Crimes in Lebanon</b>\n📰 https://globalpost.com/ · Jeu 03/12 16:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOUdHSHpFRERNSDZEdEJ5TENzU0JtX0M3RTdHYTRDY2M3UlpFN3k0YzdFd0JtNEFmYlZ5RWsxRmU3dDAzTVVwN2hsUmI3SVJISDdPem8zOU52NldZcWE2N216WU5MU0YwQ2FySmlMQmU0cE9Da0RLZnBiMUZBc1A5d0ZGdEE1Y1NQMkRXSnZiREFsWTZWeFk1UXZqVWtBTzQzWDVTdXYwZ2ItZ1RIZGQ5YmN0RTFxUQ?oc=5"
   }
  ],
  "daily_forecast": {
