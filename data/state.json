@@ -957,8 +957,6 @@
   }
  },
  "seen_news": [
-  "519a828b5fdd",
-  "1198f825931b",
   "639b87a64a32",
   "118b9f519ab5",
   "63b71f3c7446",
@@ -3956,7 +3954,9 @@
   "18f6f2697616",
   "4ed2a384d2ac",
   "15b436bec968",
-  "71a8379b14db"
+  "71a8379b14db",
+  "ee9b0f8d08bf",
+  "673e6e8e57d5"
  ],
  "news": [
   {
@@ -4075,6 +4075,18 @@
    "published": "2026-12-05T18:17:00+00:00",
    "id": "90701f981aae",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "All sides of the Iran War are finding incentives to escalate",
+   "source": "The Hill",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjZHYkppdDBkeG1TcXZULThPOGNKRkNKS0dWcFNwbkVEcE41MzZQZVR1OE4xWVhZanVPTHJCSy1RcXVoOTJyaUlvWmVhWGg4X0RzbDNsdl9zaFZUeWs0eUR5Z2RnTEdKeFZScGxOekJfbndHSUp1UWNHdzJGUnk2c3lFbmhSSk8yVUJJVldB0gGTAUFVX3lxTFBxdXFPb2NWaWk1RzVPNHNEYzRsSWpUZkxzTHZteGZNX25tZ0E3LVVYclZWZVpDcnc2djM4Wm95SXVJOXY2dVZ5aVJ2OWVmUkgxa2JZaS1qMmNGRzZ6cGJfVlZ1V0s3cHpNaVlIN21iangtNjJjVUNNd3o0MXdLZTRXVHBJOEtGUW9yaXhCWFdmVW95NA?oc=5",
+   "published": "2026-12-05T18:00:00+00:00",
+   "id": "ee9b0f8d08bf",
+   "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6346,25 +6358,9 @@
    "cat": "géopolitique",
    "raison": "Intensification des frappes russes préservant la prime de risque géopolitique en Europe.",
    "method": "IA"
-  },
-  {
-   "title": "U.S. Treasury yields fall after shock payrolls contraction By Investing.com",
-   "source": "Investing.com Australia",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVXBaTU44Z1ctUngtckRWM1FqZlVyUkV2Zk5pcU5kdWVLN3BGbUtPM2RQbnJxNTkxRk51Q0N5RTRjb3gxVFpHNVRVQ200MWd4Z2IwUTNkMVQ5TF9LdnloU3hOWUxPbll1QXp3SHUzR1lyMzRtSFk0Mm1xOGk3S2tSWTV1X0lKekx0Q1dRem91NjEzeGVWcGxoWUtHWWFFM1B2V1h0emotdWJYM2tsRG5zNEt6cEp1YVhEeHE1dHVn?oc=5",
-   "published": "2026-12-04T12:09:04+00:00",
-   "id": "2c4d10f80de9",
-   "impact": 6,
-   "cat": "taux",
-   "raison": "Plongeon des rendements obligataires après contraction de l'emploi, mécanique très favorable.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|fd3a325f2cbb": 1794692797.5237393,
-  "news|751918fd6fd7": 1794692800.144902,
-  "news|43d7c42b7ca3": 1794692801.0291507,
-  "news|b2250d64bd42": 1794693880.681799,
   "big|BTC|2026-11-15": 1794700905.0132709,
   "news|a9cae8bcfa53": 1794703751.8928008,
   "news|6ba0ff0ad838": 1794703754.5278416,
@@ -8109,7 +8105,8 @@
   "news|b0a97014fda3": 1796500901.1309264,
   "news|4e7d2e5a3172": 1796501764.662805,
   "news|0f933ed1a70a": 1796505368.9276187,
-  "news|0ae2193e8b77": 1796506285.958876
+  "news|0ae2193e8b77": 1796506285.958876,
+  "news|ee9b0f8d08bf": 1796508964.8447013
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8597,6 +8594,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-05T22:16:04.844780+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>All sides of the Iran War are finding incentives to escalate</b>\n📰 The Hill · Sam 05/12 19:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjZHYkppdDBkeG1TcXZULThPOGNKRkNKS0dWcFNwbkVEcE41MzZQZVR1OE4xWVhZanVPTHJCSy1RcXVoOTJyaUlvWmVhWGg4X0RzbDNsdl9zaFZUeWs0eUR5Z2RnTEdKeFZScGxOekJfbndHSUp1UWNHdzJGUnk2c3lFbmhSSk8yVUJJVldB0gGTAUFVX3lxTFBxdXFPb2NWaWk1RzVPNHNEYzRsSWpUZkxzTHZteGZNX25tZ0E3LVVYclZWZVpDcnc2djM4Wm95SXVJOXY2dVZ5aVJ2OWVmUkgxa2JZaS1qMmNGRzZ6cGJfVlZ1V0s3cHpNaVlIN21iangtNjJjVUNNd3o0MXdLZTRXVHBJOEtGUW9yaXhCWFdmVW95NA?oc=5"
+  },
+  {
    "ts": "2026-12-05T21:46:08.815176+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-14), Dollar (DXY 5j) (-13)"
@@ -8890,11 +8892,6 @@
    "ts": "2026-12-04T14:46:19.488662+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran refuses to make concessions regarding the Strait of Hormuz, while Trump speaks of new strikes</b>\n📰 Українські Національні Новини (УНН) · Ven 04/12 15:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNLTJWQUZ3X0RWXzZfdFg0dHVnRzlLVC02TVpsZUt0bFprb04ycFBQXzVoa2Vjb2RybW9zcnZOb0xMMVFOX3djUndTR1VzSV91RnFzX21ZQmctSUVGMktZb1pPeXIyZXRvb2VhZ0NqbmdVV0VPOEI4MlpqXzR0Y2V5VmlZUWJ0U3ItUUR5WFdBU0oyaEtvWElQZ1FSQkJicGxPb1gzOXlyblNVWUJLaHFMTHIzZFd5ZlZCNWZpb9IBuwFBVV95cUxPYVpfSmh3RVJLUE5KakRneDFZaExFTGhhZHVfdzJ4ZnFXWTk2RVJNd2lxX1pMZ2d6RFZTU3VPMUZxcEtVb1huMjhweC1DM3k4V2kwcE5xZURpVkxqSDJtb0NiZW5ZcXB2YnBOU0FYc2U1dXdmcmd2ckd3T0dLc2ZNMUdUS0YtazVpeFJYRms5M3F3eXN1V1lVMFlLZjUtcXRPUnVUdUxHYU0zUjhnanNSZWZiejNGSnRWdVZR?oc=5"
-  },
-  {
-   "ts": "2026-12-04T14:46:18.495383+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump says renewed Israeli strikes on Iran 'make sense' as Tehran vows to keep Hormuz closed</b>\n📰 The Jerusalem Post · Ven 04/12 15:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiakFVX3lxTE1lU05GTFlPWEJnV2FBT2xHRTNaRXozSklJRGt2X20yVEVZbENqOTZjSWRwUXFyNUZCUjlDUF9fTno2aVNvbHBWdDZXaWljdVdRU0p5Q1dPejRKU3pqTUNrSHJnbWt5X1h2MlE?oc=5"
   }
  ],
  "daily_forecast": {
