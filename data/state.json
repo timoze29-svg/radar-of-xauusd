@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1796413552.9119196,
+   "ts": 1796436077.1663198,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.91,
-     "date": "2026-12-02",
-     "chg5": 0.12,
-     "chg20": 0.29,
+     "last": 2.95,
+     "date": "2026-12-03",
+     "chg5": 0.22,
+     "chg20": 0.3,
      "hist": [
-      2.21,
       2.16,
       2.17,
       2.15,
@@ -129,18 +128,18 @@
       2.79,
       2.78,
       2.88,
-      2.91
+      2.91,
+      2.95
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.13,
-     "date": "2026-12-03",
-     "chg5": 0.01,
-     "chg20": -0.17,
+     "last": 2.11,
+     "date": "2026-12-04",
+     "chg5": -0.04,
+     "chg20": -0.15,
      "hist": [
-      2.29,
       2.31,
       2.32,
       2.29,
@@ -259,18 +258,18 @@
       2.15,
       2.18,
       2.16,
-      2.13
+      2.13,
+      2.11
      ],
      "gold_rel": 1
     },
     "US2Y": {
      "name": "Taux US 2 ans",
      "last": 4.86,
-     "date": "2026-12-02",
-     "chg5": 0.23,
-     "chg20": 0.27,
+     "date": "2026-12-03",
+     "chg5": 0.25,
+     "chg20": 0.25,
      "hist": [
-      4.13,
       4.05,
       4.09,
       4.07,
@@ -389,6 +388,7 @@
       4.69,
       4.74,
       4.84,
+      4.86,
       4.86
      ],
      "gold_rel": -1
@@ -396,7 +396,7 @@
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 3.89,
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "chg5": 0.01,
      "chg20": 0.01,
      "hist": [
@@ -442,7 +442,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -517,6 +516,7 @@
       3.88,
       3.88,
       3.88,
+      3.89,
       3.89,
       3.89,
       3.89
@@ -957,11 +957,6 @@
   }
  },
  "seen_news": [
-  "e779192ebfe0",
-  "fb75f742ca36",
-  "5a2303a402f0",
-  "8e11c593aa1d",
-  "1bbc6fec039f",
   "b8e8db4d1410",
   "38539b55ca9d",
   "482852308c85",
@@ -3956,7 +3951,12 @@
   "86d7e23b822d",
   "16034c7c1ece",
   "530997404470",
-  "795de6c3ec49"
+  "795de6c3ec49",
+  "b69b467ac3eb",
+  "72e61c96d0f7",
+  "afc19ccc0033",
+  "e4e9965d4e88",
+  "49c9497312f2"
  ],
  "news": [
   {
@@ -4002,6 +4002,18 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcG5DVWlaVFRWYi11dGJQUk9NdjNaeHQ5a1Rpel94MFFCOWxEWFJWRnpwazFvdEVpbUFWaUNBeDhtS3MzTXJkejhTTmlOelFZUDVUeGJmVG9nd05aUnJXZ1JKYTdtZ2pBR0FhNHBkNUIzYzhjS1Raak1qT3ZFN296bXI0NGQ5SU5sejdvd1RNRWRIOXVaTVB5eVlIZXRSbU12UEttRUpCdVMySXltTFJDRFRrbG1DTHptQW9BcEFIcw?oc=5",
    "published": "2026-12-05T00:01:57+00:00",
    "id": "795de6c3ec49",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say",
+   "source": "CNN",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmdjcjRibEtvNURSaEFUQVkzenNqQjJ2cVdGekxyVDJ6YmNaZHhrTFlTVExmdmdPbExGeXhIVG56ZDNwVzVCLTVlT0EtMGxUb1ZSbjUwQ3lCZENiRm5FZ2J3NHFrQ1UtS0U2ODJqLVU1dW45amtEa0YteDBkV1FHdzF5V3hBMHVWS1p4RDdXdw?oc=5",
+   "published": "2026-12-04T23:05:55+00:00",
+   "id": "72e61c96d0f7",
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -4233,6 +4245,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Negative non-farm payrolls growth does not alter expectations for a rate hike next week, but Wall Street has lowered its bets for next year. The \"New Fed Communicator\": Employment data is confusing, but inflation remains the focal point.",
+   "source": "富途牛牛",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZVVPQnRWOFY5Zm1VQlNmUGluMUNpRVJRVGpQeXd4RksyNVBjdmNtM2wtNG8wZTRDaG5LSlVwOGRVNTd2cGRKamZVQTdXNktVYkpVc3lCbVdnT3VnTE8zN291SEIzUExzYU1JWUtlbWZZOGFmM1VIWGNCM2tCS3ZfNGNnOGg5aXNOQWcySnNvTmdyeS02NTVaRGZyT09jMXdqMDAtSTdvcDBNaG5r?oc=5",
+   "published": "2026-12-04T18:48:18+00:00",
+   "id": "e4e9965d4e88",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -4603,6 +4627,18 @@
    "published": "2026-12-04T13:21:26+00:00",
    "id": "a9a051fafcb6",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Middle East latest: IRGC says three oil tankers hit naval mines in Strait of Hormuz",
+   "source": "The National",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlFSaTl5dGlOdVRtQ1dFVkFwMVJmV3NxNHFUd3NwOWNvWmR6YWlteUNlUnhqZDBJWWpDcmFsUDN4Q0hUWnVtX09QTnJLQXMwbE9XNWVwaFNqRVRYSG1ySHBTeVk5eWN4N0hzUzZfakgzWmRweFMyckpKb3k1Ni1JWkhuUktxcFFVczUwYQ?oc=5",
+   "published": "2026-12-04T13:05:09+00:00",
+   "id": "afc19ccc0033",
+   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6322,48 +6358,9 @@
    "cat": "dollar",
    "raison": "baissier or (dollar, fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump's tariffs create the \"Wild West\" on America's factory floors",
-   "source": "The Daily News | Texas' Oldest Newspaper",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZUdHOGpDMlZ5TUhnWlZIMTUzcjJJSjJyLWNyYnBZQkpfNlJIam9JRWViN1NyYWhORDhFWFVRWDlnRHIwMU9LbnRnVFRqQlpEQzBWdVFWRnRaSENSejloeFRMdXlWd0ROYjR3aFk1dFlrckdiX2hCMEFwY1g2eHk5eWZZVDhjd2dEY0VXWFhaYjlYNVJFbDRmRWRUSXhfTF94TG9EQXdYQnpFQ0tnNDVLZnJ5OG1jTmsyU0FEenNOLWhreGo4WU9NV200bUZvTTRhZzBUT0NkWFdIam5Sc0dPU29fTWgwRXlaSzYxdVFn?oc=5",
-   "published": "2026-12-03T15:54:41+00:00",
-   "id": "4f5b41c6fe1d",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "US dollar index climbs to 21-month high as rate hike expectations strengthen",
-   "source": "The Jerusalem Post",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTXAtV0VUdGxROUhoem1vYkVQODFaMjRiY1dLSE53Q2ptMGFNSGlDOHp1ZGtHdExIckl2dUNGZmFMNTE1LW8ya015WlJleDVyWHRoSmhFMDNWVWhsakUxUW9vUEFZM2RJRmdNZU51TmxXQWdtbl9UZW9ORXZuYjc2M0EtNnpwQQ?oc=5",
-   "published": "2026-12-03T15:53:16+00:00",
-   "id": "2a20b5cf659a",
-   "impact": -6,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine’s Refinery Strikes Leave Russia Facing Record Fuel Bill",
-   "source": "Bloomberg.com",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnplSWpOWUQwMUk5VF9HYlRFMHI3aUdRTFp3cVMzSHhPN29zZGN3NUo2V0czUV9Zazk0MDBVWHFWbHRHa2FrRUw1bTA3LWg0ajJkRWdKc2dRM3QwNUdKdVhhWVF6WlFjTDhEVkxRbXB0TkNkMXdyMUlTbmZPQmVmS2szOVE4dUFIRkZDZVA2eGhkc3dsT3B1emE5WkNwcGpvTlNfZVdVdmpxa3ZaTzVGcHlGM0I?oc=5",
-   "published": "2026-12-03T15:51:50+00:00",
-   "id": "ee7b1c307d15",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "post|2026-11-13T19:00:00-05:00": 1794616568.4583468,
-  "news|8a1cc95cb86f": 1794618274.94456,
-  "news|e1876d03f528": 1794618969.2981572,
   "news|7c23bafc3e60": 1794622283.2985206,
   "news|c846686f1476": 1794623492.8803875,
   "big|BTC|2026-11-14": 1794623493.8978105,
@@ -8134,7 +8131,8 @@
   "news|6e22f5c3401e": 1796422576.8966374,
   "news|67dd0fa8d567": 1796425296.3580637,
   "news|680026a83acf": 1796427973.2569838,
-  "big|BTC|2026-12-05": 1796428902.2611496
+  "big|BTC|2026-12-05": 1796428902.2611496,
+  "news|e4e9965d4e88": 1796436105.8169754
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8622,6 +8620,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-05T02:01:45.817091+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Negative non-farm payrolls growth does not alter expectations for a rate hike next week, but Wall Street has lowered its bets for next year. The \"New Fed Communicator\": Employment data is confusing, but inflation remains the focal point.</b>\n📰 富途牛牛 · Ven 04/12 19:48\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxOZVVPQnRWOFY5Zm1VQlNmUGluMUNpRVJRVGpQeXd4RksyNVBjdmNtM2wtNG8wZTRDaG5LSlVwOGRVNTd2cGRKamZVQTdXNktVYkpVc3lCbVdnT3VnTE8zN291SEIzUExzYU1JWUtlbWZZOGFmM1VIWGNCM2tCS3ZfNGNnOGg5aXNOQWcySnNvTmdyeS02NTVaRGZyT09jMXdqMDAtSTdvcDBNaG5r?oc=5"
+  },
+  {
    "ts": "2026-12-05T00:01:42.261226+00:00",
    "kind": "big_move",
    "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Bitcoin\n-7 146 aujourd'hui = 2.1× l'ATR\n🥇 ⚪ neutre pour l'or"
@@ -8915,11 +8918,6 @@
    "ts": "2026-12-04T06:46:13.431383+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Strikes on Iran Spark Regional Escalation, Spread to Lebanon</b>\n📰 Politics Today · Jeu 03/12 23:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVVsR3pLWkQyLUhVOWtUR2ZvaDJOWjFRYTFSVlE2SDVuajJzSWxKUTNfNlpvWmpYRm9QRTNLZTlwb2FFRzcyUm82Qm5yWmNpdFQyaHJmdkNkSEc4NEFRc3pWdmFQSHEzUm53dVpNRzdyaVFKLVRuS0N4THJGaGUtNWFWM2ZUZ3kxNjRObjRxVmpFSXFZ?oc=5"
-  },
-  {
-   "ts": "2026-12-04T06:01:39.606920+00:00",
-   "kind": "daily",
-   "text": "☀️ <b>PRÉVISION OR — VENDREDI 04/12</b>\nPrix : <b>3670.70</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-44/100)\n\n<b>Pourquoi :</b>\n🟢 Sentiment news 24h : 146 news notées, moyenne +0.50\n🔴 Momentum or (vs MM50) : prix 3671 vs MM20 3773 / MM50 3981\n🔴 Dollar (DXY 5j) : +1.05% sur 5 jours\n\n🌏 <b>Session Asie</b> (depuis minuit) : -88.4$ · plus haut 3778.7 / plus bas 3668.1 (range 111$)\nDXY +0.05% sur la nuit\n\n📏 <b>Range attendu aujourd'hui : ~118$</b> (ATR 122$ × profil du vendredi)\nDéjà fait en Asie : 111$ (94% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3886.5 | R1 3828.7 | <b>Pivot 3745.8</b> | S1 3688.0 | S2 3605.1\nVeille : PDH 3803.6 / PDL 3662.9  ·  Semaine passée : 3691 / 3425\n\n📅 <b>Annonces du jour</b>\n🔥 <b>14:30</b> 🇺🇸 Average Hourly Earnings m/m (prév. 0.3%)\n    🔺 Au-dessus de 0.3% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.3% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Non-Farm Employment Change (prév. 92K)\n🔥 <b>14:30</b> 🇺🇸 Unemployment Rate (prév. 4.1%)\n\n📊 <b>Stats réelles</b>\n• Le vendredi, l'or a fini en hausse <b>56%</b> du temps (301 jours, ~6.0 ans)\n• Hier : +2.48% → après une veille en FORTE HAUSSE, l'or a monté le lendemain <b>50%</b> du temps (244 cas)\n🕐 Le vendredi, plus HAUT du jour souvent vers 16h (15%), 0h (12%) · plus BAS vers 0h (12%), 15h (8%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -4.6$, depuis mercredi -8.8$ → lun→mer sans vraie direction (pattern non applicable)\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3746 → R1 3829\nObjectifs : S1 3688 → PDL 3663 → S2 3605\n❌ Invalidation : clôture H1 au-dessus de R1 3829\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3804 → R2 3886\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
   }
  ],
  "daily_forecast": {
