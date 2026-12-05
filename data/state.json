@@ -957,9 +957,6 @@
   }
  },
  "seen_news": [
-  "189bebd6af1d",
-  "f4fca236c9cc",
-  "6e0359be14b0",
   "9094213ae0f1",
   "eb1f0d608646",
   "6e7fdb1d6df3",
@@ -3956,7 +3953,10 @@
   "91d4a7348abc",
   "447c7b3eb92f",
   "3f2fbaf2d14d",
-  "df198664c143"
+  "df198664c143",
+  "ad9ade3581dd",
+  "bd1317c50b2e",
+  "90120a819245"
  ],
  "news": [
   {
@@ -4329,6 +4329,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Dollar Drops as US Nov Payrolls Unexpectedly Fall",
+   "source": "TradingView",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWEdsZHAtQUx1SVpWYmg5VU9uOXE5SUI5U2ZHMlAtUXd6UFFUMTNlMTRLRFEzOEJaMVJ5WmNWM2RhaXMxTWdjamZBWEVpMzJCWm9BQzh4RWM0eGo1S3g3NUN2dEk3ckpWczd1SnpSdGlQRlN3eF9laEFBeDljck5RYVNwMlJKLWNzcFE4bktsVzAzd3ZXOHJXdDQyUUxlaDFLNXdKTGdGYzMxZE9o?oc=5",
+   "published": "2026-12-04T20:32:01+00:00",
+   "id": "90120a819245",
+   "impact": 5,
+   "cat": "dollar",
+   "raison": "haussier or (dollar)",
    "method": "mots-clés"
   },
   {
@@ -5364,6 +5376,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Fed raises rates in search of ‘timelier’ drop in inflation, sees more tightening ahead",
+   "source": "DD News",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY01TLVNtdy1aVnBkOUY5WUdId0s3ZzA1c1FCenNsZC1TMUdIVzdwUktnVkpkNU5jeThabi1qN012LXZGRUJMb3ZrOEFDOUhlUUxpY18xSGZTcU1xbnpITXdUVzJ6ZVBseThFMWxOQU9GcE5qdEk3bzk2eVJHVzc0SmU4Q0FsNngxd19mRFRsNTdNSk9vNjQzUXpLNnJwSVc2OXItRENjWEZOUjF3Unc?oc=5",
+   "published": "2026-12-04T08:36:03+00:00",
+   "id": "bd1317c50b2e",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Trump pivots to new 10% global tariff, new probes after Supreme Court setback",
    "source": "DD News",
    "theme": "Tarifs",
@@ -6334,34 +6358,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Iran Has Shot Down Over $1 Billion Worth of US Drones Amid War, Report Finds",
-   "source": "Truthout",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHNYQXgwUmJRekxWTDR2ZmI2Q01lWGI5ZGNzOVpmcy12Y05KQUlzNUR0aGJWckJzcHo3cGlIY1NHNERtckg3UDd6dlZsVk10X3NlRl9YVWdiMzdsbGV2ekRjUmxpSTV4akJjQ19YM0ctc3hsUUhGMU4wU1hOX2k3TXNZQ3liVWFqQTNCb3ZYdDBBY0dISDEyMFFYc2dteTdWSTJpdjRSNzQ?oc=5",
-   "published": "2026-12-03T18:40:52+00:00",
-   "id": "e7d632609999",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Gold Price Forecast: Gold Surges 3% as Stocks and Crypto Markets Fall",
-   "source": "Coinpaper",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEp1aFRXR3NZczBpSF9LQnZyNnJSeW9Pc1J5YUpucEE2eGgwT1NvdTR0TXkxM0JUcnpSOTFBU3dLMkstWTkwLU9mRm5KU1VNQ2dMemdmbGZ4ZFpCQ2FheUI1ZVk0S25UTUUxdTA0N0gxS2FyU3czR1hFdENsZHIwWjNpYm9PUVFaaFBjNUxCUDF1WF9GZFhpZmhyZw?oc=5",
-   "published": "2026-12-03T18:34:51+00:00",
-   "id": "f0aee5a9a733",
-   "impact": 3,
-   "cat": "or",
-   "raison": "haussier or (or)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|e48790e252ac": 1794630870.4884186,
   "news|b96e4cb9b24f": 1794636968.0016952,
   "news|8268896c5a69": 1794642366.9691615,
   "news|1f53a9fcce4c": 1794647957.0087976,
@@ -8130,7 +8129,8 @@
   "news|4448d3368fe6": 1796438787.5034816,
   "news|d5be3e2dea97": 1796438788.286158,
   "news|597392de13c8": 1796441480.048837,
-  "news|a60329c62413": 1796444171.339948
+  "news|a60329c62413": 1796444171.339948,
+  "news|bd1317c50b2e": 1796446894.8869278
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8618,6 +8618,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-05T05:01:34.887024+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed raises rates in search of ‘timelier’ drop in inflation, sees more tightening ahead</b>\n📰 DD News · Ven 04/12 09:36\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQY01TLVNtdy1aVnBkOUY5WUdId0s3ZzA1c1FCenNsZC1TMUdIVzdwUktnVkpkNU5jeThabi1qN012LXZGRUJMb3ZrOEFDOUhlUUxpY18xSGZTcU1xbnpITXdUVzJ6ZVBseThFMWxOQU9GcE5qdEk3bzk2eVJHVzc0SmU4Q0FsNngxd19mRFRsNTdNSk9vNjQzUXpLNnJwSVc2OXItRENjWEZOUjF3Unc?oc=5"
+  },
+  {
    "ts": "2026-12-05T04:16:11.340041+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Three private planes at Israel’s Ben Gurion Airport damaged by Iran missile debris</b>\n📰 DD News · Ven 04/12 19:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWXhoejZENE1kQnVTZ0s3NzVxNUxydERxVWpmQkNQQzlOWTBFVXdLREJsckMyQnRkcjRLWk5pN1pRZzJtNVotU0xGLWh5QUs1ZTh5MDM5ZUVmVzJ2V1lOa2xqWGFERWdPOXBkSUJDcWdHSWwwX2JLR244MUFzXzM1UkxuT1NXSUQ0Y295a18wb2hkUWlhcnY5clNUY0NoZjMwS0xLV192dVFId2M?oc=5"
@@ -8911,11 +8916,6 @@
    "ts": "2026-12-04T09:04:11.167814+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran’s Old Ally Is Being Pulled to War in Support of an American Partner</b>\n📰 Newsweek · Jeu 03/12 22:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2VRc0JINlpka19Ja2pNY2JEVllrVG5yY2puZEx1UjgzWTJCbzd2Q08xUTFEUzROdGhBRHBuRHNyN0J1SFVHak9XS2xuZXJCNko1bm1WRS1GeHdDeGNHTnJWdzd0bm55SnFnQWx5UnhGc3YxVWFMckxnVVRmRFhsblFvUGtKMHNGR01Zck9nMlBhX0MwdEJBVG5ZbjJIY0VZN0gwZm41ckg?oc=5"
-  },
-  {
-   "ts": "2026-12-04T08:52:31.195942+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Has Shot Down Over $1 Billion Worth of US Drones Amid War, Report Finds</b>\n📰 Truthout · Jeu 03/12 19:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHNYQXgwUmJRekxWTDR2ZmI2Q01lWGI5ZGNzOVpmcy12Y05KQUlzNUR0aGJWckJzcHo3cGlIY1NHNERtckg3UDd6dlZsVk10X3NlRl9YVWdiMzdsbGV2ekRjUmxpSTV4akJjQ19YM0ctc3hsUUhGMU4wU1hOX2k3TXNZQ3liVWFqQTNCb3ZYdDBBY0dISDEyMFFYc2dteTdWSTJpdjRSNzQ?oc=5"
   }
  ],
  "daily_forecast": {
