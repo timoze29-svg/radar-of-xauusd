@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796439677.5857966,
+   "ts": 1796444152.6096222,
    "data": [
     {
      "title": "German Prelim CPI m/m",
@@ -957,10 +957,6 @@
   }
  },
  "seen_news": [
-  "9d7f6cb608ef",
-  "a2229e1981a1",
-  "bbe1203e3827",
-  "f416876a9df2",
   "4a238bcbd7f4",
   "693c34587b8c",
   "eb1607f66d9a",
@@ -3956,7 +3952,11 @@
   "7abed0fd56ec",
   "3c90f1569877",
   "886c37af79f9",
-  "a7d894a80adf"
+  "a7d894a80adf",
+  "8e087f43679b",
+  "5da307198edf",
+  "a60329c62413",
+  "f39049457e17"
  ],
  "news": [
   {
@@ -4329,6 +4329,18 @@
    "impact": 5,
    "cat": "taux",
    "raison": "haussier or (taux)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Three private planes at Israel’s Ben Gurion Airport damaged by Iran missile debris",
+   "source": "DD News",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWXhoejZENE1kQnVTZ0s3NzVxNUxydERxVWpmQkNQQzlOWTBFVXdLREJsckMyQnRkcjRLWk5pN1pRZzJtNVotU0xGLWh5QUs1ZTh5MDM5ZUVmVzJ2V1lOa2xqWGFERWdPOXBkSUJDcWdHSWwwX2JLR244MUFzXzM1UkxuT1NXSUQ0Y295a18wb2hkUWlhcnY5clNUY0NoZjMwS0xLV192dVFId2M?oc=5",
+   "published": "2026-12-04T18:57:16+00:00",
+   "id": "a60329c62413",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6346,24 +6358,9 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites?",
-   "source": "ACLED",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
-   "published": "2026-12-03T17:52:58+00:00",
-   "id": "790eb3fd25a3",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|a90da913131b": 1794627080.8728354,
-  "news|538f231b23ae": 1794627967.581591,
-  "news|9a73f6c1a405": 1794628893.923973,
   "news|e48790e252ac": 1794630870.4884186,
   "news|b96e4cb9b24f": 1794636968.0016952,
   "news|8268896c5a69": 1794642366.9691615,
@@ -8132,7 +8129,8 @@
   "news|29608e1ba18f": 1796438786.7155776,
   "news|4448d3368fe6": 1796438787.5034816,
   "news|d5be3e2dea97": 1796438788.286158,
-  "news|597392de13c8": 1796441480.048837
+  "news|597392de13c8": 1796441480.048837,
+  "news|a60329c62413": 1796444171.339948
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8620,6 +8618,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-05T04:16:11.340041+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Three private planes at Israel’s Ben Gurion Airport damaged by Iran missile debris</b>\n📰 DD News · Ven 04/12 19:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWXhoejZENE1kQnVTZ0s3NzVxNUxydERxVWpmQkNQQzlOWTBFVXdLREJsckMyQnRkcjRLWk5pN1pRZzJtNVotU0xGLWh5QUs1ZTh5MDM5ZUVmVzJ2V1lOa2xqWGFERWdPOXBkSUJDcWdHSWwwX2JLR244MUFzXzM1UkxuT1NXSUQ0Y295a18wb2hkUWlhcnY5clNUY0NoZjMwS0xLV192dVFId2M?oc=5"
+  },
+  {
    "ts": "2026-12-05T03:31:20.048898+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War</b>\n📰 The New York Times · Sam 05/12 04:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5"
@@ -8913,11 +8916,6 @@
    "ts": "2026-12-04T08:52:31.195942+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Has Shot Down Over $1 Billion Worth of US Drones Amid War, Report Finds</b>\n📰 Truthout · Jeu 03/12 19:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHNYQXgwUmJRekxWTDR2ZmI2Q01lWGI5ZGNzOVpmcy12Y05KQUlzNUR0aGJWckJzcHo3cGlIY1NHNERtckg3UDd6dlZsVk10X3NlRl9YVWdiMzdsbGV2ekRjUmxpSTV4akJjQ19YM0ctc3hsUUhGMU4wU1hOX2k3TXNZQ3liVWFqQTNCb3ZYdDBBY0dISDEyMFFYc2dteTdWSTJpdjRSNzQ?oc=5"
-  },
-  {
-   "ts": "2026-12-04T08:04:45.515936+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Price Today (December 4): Brent crude dips to $93 despite rising Iran attacks. What are experts saying</b>\n📰 The Economic Times · Ven 04/12 03:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgJBVV95cUxOYVVtT1JhV1NYN3RJN3lXM0FrQ3U4b0JxTmhTNDZlU1VHRnhLellWc3E3dWh5aDVwUmZPeFZtemxrUVByc0ZXWDZ6emI2THFoQUlVNHV4MDFDNkxzZ0xHOU13NFU5QUl3MlZVeG9NbldyZXNnSmhtTkktQnd3S0h6d2pZT3RSaXRSZ0g3d3FBaWszZmlwWFlaMkFvZnF5MDdWTzR2ODZDQThJWF94Ml94QVNWVjBJRXMxUnpEcVdobkRSUGxkanJfY3V3djBWekU5UWhhRjBCYW16SVluZHRvSld2NmhaMzlNcGVjdm5sOWlDcTExSFhDV1dnOTdfYmlrTFZ2MlVkemFSdFhtSmRWdnRR0gGSAkFVX3lxTE5hVW1PUmFXU1g3dEk3eVczQWtDdThvQnFOaFM0NmVTVUdGeEt6WVZzcTd1aHloNXBSZk94Vm16bGtRUHJzRldYNnp6YjZMcWhBSVU0dXgwMUM2THNnTEc5TXc0VTlBSXcyVlV4b01uV3Jlc2dKaG1OSS1Cd3dLSHp3allPdFJpdFJnSDd3cUFpazNmaXBYWVoyQW9mcXkwN1ZPNHY4NkNBOElYX3gyX3hBU1ZWMElFczFSekRxV2huRFJQbGRqcl9jdXd2MFZ6RTlRaGFGMEJhbXpJWW5kdG9KV3Y2aFozOU1wZWN2bmw5aUNxMTFIWENXV2c5N19iaWtMVnYyVWR6YVJ0WG1KZFZ2dFE?oc=5"
   }
  ],
  "daily_forecast": {
