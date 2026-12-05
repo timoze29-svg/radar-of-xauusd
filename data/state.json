@@ -760,19 +760,19 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1796433371.494721,
+   "ts": 1796505374.1093786,
    "data": {
     "gold_hours": {
      "0": {
-      "n": 116,
+      "n": 115,
       "high": [
        [
         0,
-        15.5
+        14.8
        ],
        [
         15,
-        10.3
+        10.4
        ],
        [
         22,
@@ -782,55 +782,55 @@
       "low": [
        [
         0,
-        19.8
+        20.0
        ],
        [
         2,
-        11.2
+        11.3
        ],
        [
         16,
-        10.3
+        10.4
        ]
       ]
      },
      "1": {
-      "n": 123,
+      "n": 122,
       "high": [
        [
         22,
-        12.2
+        12.3
        ],
        [
         2,
         9.8
        ],
        [
-        14,
-        8.9
+        0,
+        9.0
        ]
       ],
       "low": [
        [
         0,
-        11.4
+        11.5
        ],
        [
         16,
-        10.6
+        10.7
        ],
        [
         2,
-        8.9
+        8.2
        ]
       ]
      },
      "2": {
-      "n": 122,
+      "n": 121,
       "high": [
        [
         16,
-        11.5
+        11.6
        ],
        [
         2,
@@ -844,7 +844,7 @@
       "low": [
        [
         0,
-        13.1
+        13.2
        ],
        [
         14,
@@ -896,7 +896,7 @@
        ],
        [
         0,
-        12.0
+        12.8
        ],
        [
         17,
@@ -910,26 +910,26 @@
        ],
        [
         15,
-        7.7
+        8.5
        ],
        [
-        16,
-        7.7
+        2,
+        6.8
        ]
       ]
      }
     },
     "dollar": {
-     "n_hours": 5980,
+     "n_hours": 5956,
      "horizon_h": 2,
      "base_gold_up": 52.9,
-     "base_dxy_down": 47.6,
+     "base_dxy_down": 47.8,
      "down": {
       "3": {
-       "n": 246,
-       "p_dxy": 51.6,
+       "n": 244,
+       "p_dxy": 52.0,
        "p_gold": 55.3,
-       "gold_avg": 1.3
+       "gold_avg": 1.4
       },
       "4": {
        "n": 58,
@@ -940,15 +940,15 @@
      },
      "up": {
       "3": {
-       "n": 273,
-       "p_dxy": 55.3,
-       "p_gold": 48.7,
-       "gold_avg": -0.7
+       "n": 270,
+       "p_dxy": 55.2,
+       "p_gold": 48.9,
+       "gold_avg": -0.8
       },
       "4": {
-       "n": 76,
-       "p_dxy": 57.9,
-       "p_gold": 51.3,
+       "n": 75,
+       "p_dxy": 57.3,
+       "p_gold": 50.7,
        "gold_avg": 0.1
       }
      }
@@ -957,10 +957,6 @@
   }
  },
  "seen_news": [
-  "ca3dce7fe379",
-  "ed6a341a3d84",
-  "df507a0e5e7b",
-  "40c1b3c128b9",
   "ae827cf6ae1d",
   "dd7ac3a3f246",
   "d3149e5f5624",
@@ -3956,7 +3952,11 @@
   "37b0b1a477e1",
   "036c781a7e3c",
   "0f11f4fc2d69",
-  "05d5bc687f7c"
+  "05d5bc687f7c",
+  "3647762d66ec",
+  "0f933ed1a70a",
+  "579260f06a7a",
+  "09d0b062c693"
  ],
  "news": [
   {
@@ -3967,6 +3967,18 @@
    "published": "2026-12-05T19:22:00+00:00",
    "id": "fdfbe2c22e1c",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran Ready for Diplomacy with the US, Warns of Retaliation in the Event of a New Attack - Dukagjini",
+   "source": "Lajmet e fundit",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEhRRFBCekpNdjlBM0o2dFRHQmlqZjRvSExidzlCWGhDZ2xiWnU0aWJpeVlIT1pIYy14alVHek12RzhuNEhJOTYtRlEtaFVJaVo1M3NPNFFKTXBpWnUtUzQ0UG0zZHlSZ3cxQTdOejFGZkVpTHFrT25FVlEyZ0gtTFJuOXcyeEZnYXZxQVpIbVgtbEU?oc=5",
+   "published": "2026-12-05T19:10:50+00:00",
+   "id": "0f933ed1a70a",
+   "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6346,27 +6358,9 @@
    "cat": "géopolitique",
    "raison": "Risque d'extension régionale de la guerre au Moyen-Orient favorable à l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Dollar Index breaks 105 as Fed tightening bets pressure euro, sterling and risk assets",
-   "source": "VT Markets",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbWZQdHhacW5xbXduUXJ3dnZ6VXdXMTduUmxwUWRhTVpfLTI0Vlk2R3FEcXBJd0lXcjE4SGgtaVVSR1JfbVZQRUVtVURia0Fmbl9ZODJBaGxtZHRaS1JRRWViWnNnbUlRUXRWTnNYQmVFSWVEOUlELXZlTEVBeDB3VkJBOFNuSk5CcU42c3pLUHcwOVR2ZFdvdjh2bW92OU1VY21LZWRlaC1lNF95OGtHSzNMSXlhLXJYU3dDWDh2UXR1SVY1OEhJZnFZdw?oc=5",
-   "published": "2026-12-04T11:38:19+00:00",
-   "id": "56f150f8024a",
-   "impact": -6,
-   "cat": "dollar",
-   "raison": "Envolée du dollar au-dessus de 105 et durcissement monétaire pénalisant l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|0b7f91a97b4a": 1794687365.4579031,
-  "news|162948fcbc8a": 1794687366.353555,
-  "news|dcd69b5bb087": 1794687367.201806,
-  "news|bab40ac176d5": 1794688295.0616612,
-  "news|80edbf1017ef": 1794688298.7401469,
-  "news|64d4c72ebf4a": 1794688299.7456126,
   "news|e87c987ae759": 1794690978.3648305,
   "news|2d368b60140a": 1794691881.2199652,
   "news|fd3a325f2cbb": 1794692797.5237393,
@@ -8115,7 +8109,8 @@
   "news|fdfbe2c22e1c": 1796499978.4658687,
   "news|32bbc37f5283": 1796499982.1405537,
   "news|b0a97014fda3": 1796500901.1309264,
-  "news|4e7d2e5a3172": 1796501764.662805
+  "news|4e7d2e5a3172": 1796501764.662805,
+  "news|0f933ed1a70a": 1796505368.9276187
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8603,6 +8598,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-05T21:16:08.927718+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran Ready for Diplomacy with the US, Warns of Retaliation in the Event of a New Attack - Dukagjini</b>\n📰 Lajmet e fundit · Sam 05/12 20:10\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEhRRFBCekpNdjlBM0o2dFRHQmlqZjRvSExidzlCWGhDZ2xiWnU0aWJpeVlIT1pIYy14alVHek12RzhuNEhJOTYtRlEtaFVJaVo1M3NPNFFKTXBpWnUtUzQ0UG0zZHlSZ3cxQTdOejFGZkVpTHFrT25FVlEyZ0gtTFJuOXcyeEZnYXZxQVpIbVgtbEU?oc=5"
+  },
+  {
    "ts": "2026-12-05T20:16:05.666133+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-14), Dollar (DXY 5j) (-13)"
@@ -8896,11 +8896,6 @@
    "ts": "2026-12-04T14:31:36.282969+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel preps for possible new war with Iran amid US tensions</b>\n📰 The New Arab · Ven 04/12 15:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxOWjYwaTZVeG40d0laMTBEOG1GWmxxeFd3U0NzRUJWZlZ1RlFLeHpaRFBtVWlrWVZLNFpaRjh6VzFfYjNoUU0wdGM2bklkWnVYamJURDcySE8xZW56WklFT3pqT2RaelMzaVl3WTBJYUM4VENYTDRaa1lRSHRCRlFKUktqVlFvbUHSAYwBQVVfeXFMTUFSaWZtTWVUVW4tSWhfOUxCM2ZsOGpqUUkwT3pLTV9VakxKNnhRUVRYZU9CazVpWlJadlJZMnVJQzlBckNJOWFjTHk5ajlOX3RSWHpKbUFmcUNKaDRFa01qRjNjVm1mUlFyREM1NEpDV3FmdmxiWTZteUVMY2xHdHduby1oWEFzVUZCWjk?oc=5"
-  },
-  {
-   "ts": "2026-12-04T14:16:14.778978+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>US Dollar reaches 21-month high at 105.00 as expectations of Fed rate hikes strengthen</b>\n📰 www.tmgm.com · Jeu 03/12 16:45\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUS1FTTVZZXpBaUx2eWJOX2JnUzNNeldwTy1jZm1KN0FxcGJ6a1VxNkRPYmlZTmptNlZrazBkZ3ljQWpNSVJyWDJ4UUJxZTB0OWV0eS1XX29faEdHVm9JYktIQVRVSnR6djY0NENpRDliQzZ3cEtQc0VLbGVSSjlsbFVkXzNMdVRTR2lhSlJMNU93MDh4czdQeERaQXVaZEJCZE5GRk53bEk4WXFIbWk4VjQ1ZVJ2a2t1YnRPX0NEUEE3TUZBS1JXVnlyTG9VTVQ3?oc=5"
   }
  ],
  "daily_forecast": {
