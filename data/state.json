@@ -957,13 +957,6 @@
   }
  },
  "seen_news": [
-  "0babe76a4e1f",
-  "14711aff1480",
-  "5571739a7333",
-  "15a6eb5a5a62",
-  "c20f15c7b4f9",
-  "0b2796fbb443",
-  "f97a3893cd53",
   "9b72cc7ef847",
   "ef0431e8a24e",
   "e11a4fd800db",
@@ -3956,7 +3949,14 @@
   "6ca94bbdafe1",
   "e4cad709e010",
   "680026a83acf",
-  "d2b28c40e7f9"
+  "d2b28c40e7f9",
+  "93d1b9160f91",
+  "7c0dddcb515f",
+  "2a3280297486",
+  "72f11b013f51",
+  "5c9d125cb1a3",
+  "6e4fa1bdcc70",
+  "539b370d4fd7"
  ],
  "news": [
   {
@@ -4282,6 +4282,18 @@
    "cat": "géopolitique",
    "raison": "Frappe ciblée en Russie, légère hausse ponctuelle de la prime de risque.",
    "method": "IA"
+  },
+  {
+   "title": "Dollar Falls on Weak US Payroll Report",
+   "source": "TradingView",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSU1naXFPRVg2RHhXNlNwd1JYOWpieGFSLWJ6WG1vTEZVTE12aWhWejg2R0hVYm1mXzEtRUFCSUFGc25YSWwwWVVsdmo0VWtqMzNpQThvblVjMUdEWU0xN3pXZ21Bc2xtbi05dVJMenpjR05yYTBnYnFlRHF5Q3o4QXg3RHkxSEZmT1BKZ3pNVkJBN3ZQNXdpNWdGRERwZw?oc=5",
+   "published": "2026-12-04T15:34:44+00:00",
+   "id": "72f11b013f51",
+   "impact": 5,
+   "cat": "dollar",
+   "raison": "haussier or (dollar)",
+   "method": "mots-clés"
   },
   {
    "title": "Dollar Faces Fed Test as Markets Price in Aggressive Tightening",
@@ -6346,34 +6358,9 @@
    "cat": "fed",
    "raison": "haussier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Russia strikes Ukraine’s cities because of front-line failures",
-   "source": "The Economist",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmRSLUVKOUtIbWhLQjRKWDhTRHpBVUpHV25DWmlaTDVMWFRoT0twWmtFeV84SlUzbFF6bXNSbGFUVVhZdmppUzQ2N2wyOVU3aFh5dkdCNUF4OVc1YVZIamhMbzU5ekNOclM2c3VGMkcwakRMUUJSTFNxZVBGLWtZQjEwSWJFUkI4LW5tY3Mxc2NfaVpnd2JzcTMxVGVFLXViZHpISlJLblg?oc=5",
-   "published": "2026-12-03T15:03:33+00:00",
-   "id": "6f8cdd43376e",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Russia, failing on the front lines, hits Ukraine’s cities instead",
-   "source": "The Economist",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVZMWGNzZUlZY1d0TDJhbmhha21rdjBGWVM0eGh1Z0F6X21feUlRWnBZN0RLUUdQU0tFZGlXSTRHT2JUaU53cjVUUE5NNFppYUFhcUpMM2VNYm1CV1Z4R3E3VW1BQUNNN1JyUkpXWVFHZVdlTVVqM3pWbjJpV1BoYUpNN3lOQ0RNdjNWV20zVzdGWGU1VTVTQVV2YkRqVXJsalZyQmhtUzQ4dw?oc=5",
-   "published": "2026-12-03T15:03:33+00:00",
-   "id": "ed377e4a39a4",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Maintien des hostilités en Ukraine alimentant faiblement la prime de risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "pre15m|2026-11-13T19:00:00-05:00": 1794613746.9027102,
   "post|2026-11-13T19:00:00-05:00": 1794616568.4583468,
   "news|8a1cc95cb86f": 1794618274.94456,
   "news|e1876d03f528": 1794618969.2981572,
@@ -8146,7 +8133,8 @@
   "news|e7cd4a5849fc": 1796419890.8527944,
   "news|6e22f5c3401e": 1796422576.8966374,
   "news|67dd0fa8d567": 1796425296.3580637,
-  "news|680026a83acf": 1796427973.2569838
+  "news|680026a83acf": 1796427973.2569838,
+  "big|BTC|2026-12-05": 1796428902.2611496
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8634,6 +8622,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-05T00:01:42.261226+00:00",
+   "kind": "big_move",
+   "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Bitcoin\n-7 146 aujourd'hui = 2.1× l'ATR\n🥇 ⚪ neutre pour l'or"
+  },
+  {
    "ts": "2026-12-04T23:46:13.257077+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Says Renewed Israeli Strikes on Iran 'Would Make Sense'; Iranian Carriers' UAE Flights Remain Suspended</b>\n📰 Avi-Go · Ven 04/12 23:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE1UVXdVOTAtaVpTN1pVaF9kNmg5Q1RkWkdKNjVuM3VtQVg1Tmd3UjNVS1l6aVRMSS14QjAtc1duVFVQVHVUZkUwY19pcUo4RkVzSTJFWnVGVXk4NnFUeUN3VXVoN2dqYUpDcldYRC1TeTdkYzQ?oc=5"
@@ -8927,11 +8920,6 @@
    "ts": "2026-12-04T06:01:39.606920+00:00",
    "kind": "daily",
    "text": "☀️ <b>PRÉVISION OR — VENDREDI 04/12</b>\nPrix : <b>3670.70</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-44/100)\n\n<b>Pourquoi :</b>\n🟢 Sentiment news 24h : 146 news notées, moyenne +0.50\n🔴 Momentum or (vs MM50) : prix 3671 vs MM20 3773 / MM50 3981\n🔴 Dollar (DXY 5j) : +1.05% sur 5 jours\n\n🌏 <b>Session Asie</b> (depuis minuit) : -88.4$ · plus haut 3778.7 / plus bas 3668.1 (range 111$)\nDXY +0.05% sur la nuit\n\n📏 <b>Range attendu aujourd'hui : ~118$</b> (ATR 122$ × profil du vendredi)\nDéjà fait en Asie : 111$ (94% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3886.5 | R1 3828.7 | <b>Pivot 3745.8</b> | S1 3688.0 | S2 3605.1\nVeille : PDH 3803.6 / PDL 3662.9  ·  Semaine passée : 3691 / 3425\n\n📅 <b>Annonces du jour</b>\n🔥 <b>14:30</b> 🇺🇸 Average Hourly Earnings m/m (prév. 0.3%)\n    🔺 Au-dessus de 0.3% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.3% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Non-Farm Employment Change (prév. 92K)\n🔥 <b>14:30</b> 🇺🇸 Unemployment Rate (prév. 4.1%)\n\n📊 <b>Stats réelles</b>\n• Le vendredi, l'or a fini en hausse <b>56%</b> du temps (301 jours, ~6.0 ans)\n• Hier : +2.48% → après une veille en FORTE HAUSSE, l'or a monté le lendemain <b>50%</b> du temps (244 cas)\n🕐 Le vendredi, plus HAUT du jour souvent vers 16h (15%), 0h (12%) · plus BAS vers 0h (12%), 15h (8%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -4.6$, depuis mercredi -8.8$ → lun→mer sans vraie direction (pattern non applicable)\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3746 → R1 3829\nObjectifs : S1 3688 → PDL 3663 → S2 3605\n❌ Invalidation : clôture H1 au-dessus de R1 3829\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3804 → R2 3886\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
-  },
-  {
-   "ts": "2026-12-04T06:01:38.533956+00:00",
-   "kind": "breakout",
-   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 105.10 → prix : <b>105.11</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.13 | 60j -0.07"
   }
  ],
  "daily_forecast": {
