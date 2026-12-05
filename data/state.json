@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796481950.2566588,
+   "ts": 1796486476.1652343,
    "data": [
     {
      "title": "German Prelim CPI m/m",
@@ -957,8 +957,6 @@
   }
  },
  "seen_news": [
-  "ae8d87134590",
-  "b40d23269eac",
   "ef8647d6eb5e",
   "569755737ae5",
   "92f921d3e22e",
@@ -3956,7 +3954,9 @@
   "eb457692a13d",
   "8f2059c04c80",
   "6e27d1635aa6",
-  "96d8c492e354"
+  "96d8c492e354",
+  "fb76858859f7",
+  "9d3c85d03418"
  ],
  "news": [
   {
@@ -3966,6 +3966,18 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXQ3TjI2MHNScUVJcnA1QVg5ZU45VzlNcmxvSjJLT2JIcDBITG9MRlczLXhlQUdtYnNxZzBxa1Nta0FCM3ZXb0tFek5sSm5PRDVVY0FHbkhPbWRtN3BHRDNSYnY0V3ZfNWFTLVU1UGdvQzRLOXJ2TnpkVDZpbmZHSkw0XzFrZ2tKME1pT0Q3N29IbVZiX1lVcnlQWjFfQ1lHNlAwQ2FIMndTQm1RQUV2TnRtdnhSN0FnT1BHWNIBwgFBVV95cUxQUndTOFRTWVhjRDdGS01pTDU3ZmpWYVVOSmtsNTRDWUdBazRjNDY3cjI4QTJUeXBmbVBsLV9WZ2I2V0ZKMG55aDNWY3dILUhUdjNkLTUyMHV1Q0pqUFNWWmktbTQ0QUVHS2JOdUxac3JMWlBKT3l0UkZXZGxDZTZFQk5GOG12M29lUjNfb3p2ODlta2ZDYktVNFE0QzB4MWhGa2pURGduM1NqdGZ3UGdjWVN1bl9uXzV6WEJkaFE4Z3VaZw?oc=5",
    "published": "2026-12-05T15:34:21+00:00",
    "id": "6e27d1635aa6",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
+   "source": "AP News",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
+   "published": "2026-12-05T15:26:00+00:00",
+   "id": "9d3c85d03418",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6346,22 +6358,9 @@
    "cat": "géopolitique",
    "raison": "Pression juridique chinoise sur Taïwan alimentant un bruit de fond géopolitique haussier.",
    "method": "IA"
-  },
-  {
-   "title": "US Treasury Yields Rise on Stronger Economic Data",
-   "source": "اسلام تايمز",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUZpOWdjbkMtMXVIYmpsdHdPRFk4VE9KN3lBdVRpR0FwSC1aeHRhUXZSS2VSYWRvYWNTSWVrV3k1NDlJR3pZeDl6eGw5cGhGV3RjTVZJU0xzbHkzWWFVbHdmSGNpRS1Gc3pMZFFDV0ItWk1wQkUtOEYwM05SRDc2ZmZuaUY2Wmo2UGE2YjlscWd4Qlp6SVZF?oc=5",
-   "published": "2026-12-04T09:24:41+00:00",
-   "id": "2b133fc0c0f1",
-   "impact": -3,
-   "cat": "taux",
-   "raison": "Rendements réels en hausse sous l'effet de bons indicateurs économiques américains.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|fa21a05c99d3": 1794671166.5949106,
   "news|3b041addaa42": 1794672139.851455,
   "news|72e5a76b68b8": 1794673811.461694,
   "news|c4d0a8731a6b": 1794673814.9614964,
@@ -8123,7 +8122,8 @@
   "news|833f83c752ed": 1796453168.4875815,
   "news|6a9b1f0fb332": 1796476749.7351482,
   "news|2574ee3ae89a": 1796484822.7611325,
-  "news|6e27d1635aa6": 1796485566.503714
+  "news|6e27d1635aa6": 1796485566.503714,
+  "news|9d3c85d03418": 1796486498.3586454
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8611,6 +8611,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-05T16:01:38.358716+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran says war with US remains volatile as leaders at Doha Forum voice frustration</b>\n📰 AP News · Sam 05/12 16:26\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5"
+  },
+  {
    "ts": "2026-12-05T15:46:06.503800+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum</b>\n📰 Al Jazeera · Sam 05/12 16:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXQ3TjI2MHNScUVJcnA1QVg5ZU45VzlNcmxvSjJLT2JIcDBITG9MRlczLXhlQUdtYnNxZzBxa1Nta0FCM3ZXb0tFek5sSm5PRDVVY0FHbkhPbWRtN3BHRDNSYnY0V3ZfNWFTLVU1UGdvQzRLOXJ2TnpkVDZpbmZHSkw0XzFrZ2tKME1pT0Q3N29IbVZiX1lVcnlQWjFfQ1lHNlAwQ2FIMndTQm1RQUV2TnRtdnhSN0FnT1BHWNIBwgFBVV95cUxQUndTOFRTWVhjRDdGS01pTDU3ZmpWYVVOSmtsNTRDWUdBazRjNDY3cjI4QTJUeXBmbVBsLV9WZ2I2V0ZKMG55aDNWY3dILUhUdjNkLTUyMHV1Q0pqUFNWWmktbTQ0QUVHS2JOdUxac3JMWlBKT3l0UkZXZGxDZTZFQk5GOG12M29lUjNfb3p2ODlta2ZDYktVNFE0QzB4MWhGa2pURGduM1NqdGZ3UGdjWVN1bl9uXzV6WEJkaFE4Z3VaZw?oc=5"
@@ -8904,11 +8909,6 @@
    "ts": "2026-12-04T12:46:14.217648+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump on possible Israeli strike on Iran: ‘We’ll see what happens’ | Jesse Weber Live</b>\n📰 NewsNation · Ven 04/12 13:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVG14OUUzeFllMzlzMEFVSU1IWUh4UW1HRGVOcjI5eVFkcV9Vcy1zYzRjUTNESkNXWDhwSm9vNkdtaEIweVBPTjdOVG1TSWVsNzJzLXQ2QlhrckNTR2JLSTlnMS1jbHVpdzZnVDl3Z1lpbF9HdHpYa3JTZnYxNTlxdkl6YmJJV2FwRXFxajRZdGJsaGY0NnltWm9nZUtXeEdYYXBoY05neGtfdmpGTV9aR2hvcDVmMU9VQWVhRUdmYXlZajdJRTlrdkppR2thbm5q0gHWAUFVX3lxTE5FbmdvTTBkSW9aODVEeDJTWW16OHNRQnlZZklXcjYxYmtQWERiakFITFdDb25WMGJFMzVBTTNtMjRMZTFYUHp1dzdpVTc0TnpLeG9MQXFEOWZ6M2FmZjBPSHNzUnZ3eURmdW5LNE1JWWZrUER2SkNFUG9JSXZfSnk0UEpEYUNjU21vUExsNlI0NHJPam05UFlrNEM0bkRtYlB6dnlCLUJzVDA0SVk3aV9hQVFZTkxLVWZtRU9jeWxyQzRiU0MxTnhDemY1YVZVM1Y2a2NKMHc?oc=5"
-  },
-  {
-   "ts": "2026-12-04T12:31:28.907085+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Dollar Index breaks 105 as Fed tightening bets pressure euro, sterling and risk assets</b>\n📰 VT Markets · Ven 04/12 12:38\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxQbWZQdHhacW5xbXduUXJ3dnZ6VXdXMTduUmxwUWRhTVpfLTI0Vlk2R3FEcXBJd0lXcjE4SGgtaVVSR1JfbVZQRUVtVURia0Fmbl9ZODJBaGxtZHRaS1JRRWViWnNnbUlRUXRWTnNYQmVFSWVEOUlELXZlTEVBeDB3VkJBOFNuSk5CcU42c3pLUHcwOVR2ZFdvdjh2bW92OU1VY21LZWRlaC1lNF95OGtHSzNMSXlhLXJYU3dDWDh2UXR1SVY1OEhJZnFZdw?oc=5"
   }
  ],
  "daily_forecast": {
