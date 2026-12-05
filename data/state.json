@@ -957,12 +957,6 @@
   }
  },
  "seen_news": [
-  "9e92c44dbce8",
-  "3c22382489e2",
-  "c282e029e4c0",
-  "c098fd807955",
-  "23a914d99563",
-  "3b6b4206c142",
   "448d167dab1d",
   "f0d0ea6b2386",
   "13633dbd4193",
@@ -3956,7 +3950,13 @@
   "3e40bb3bf7c2",
   "363464364e22",
   "cc26ed154428",
-  "9883e863f546"
+  "9883e863f546",
+  "761ae0058014",
+  "42b475219bd1",
+  "9ee7985c47cd",
+  "4fc5400cc82d",
+  "93364ebbdd60",
+  "8ed6a204fd70"
  ],
  "news": [
   {
@@ -3990,6 +3990,18 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
    "published": "2026-12-05T15:26:00+00:00",
    "id": "9d3c85d03418",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "World leaders say US-Iran war lacks clear exit strategy",
+   "source": "UkrMedia News",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVFkyejd5azZucEs4emp2Ni0xTEhmS1BDNkRHRVU5VTRKMFpiMHZ4NlVkVm9ZTjZ3dGJkOXBmZFRvcW5BVGZ4WGtBVzQtVUY3MXNQYnNnQldyUFU2U3h0NkZWLU93MmNrTThjZHIzT3VOVFNCNExiN2trb3RfYkNiYkFQWmlpMm8?oc=5",
+   "published": "2026-12-05T15:20:35+00:00",
+   "id": "42b475219bd1",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -4114,6 +4126,18 @@
    "cat": "géopolitique",
    "raison": "Évocation de pourparlers de paix pouvant tempérer marginalement la prime de risque.",
    "method": "IA"
+  },
+  {
+   "title": "12 Killed by Russian Attacks on Ukraine, Key Dam Targeted",
+   "source": "The Moscow Times",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOHl2SXRrZmkxUWFCMDI1NS1aWXJCdERqNE5oNHpvVzRlMFVYcURBeGp6eWlURTZUcFpHUXozTlpTNFZjak0zMG5zaXZueDlTRWQxeERqbmJEaTd4TC1WeG1JMWR6YzFua0RpV3lUYW1oZVBxYXJNS20xdFBMM3pJSkpYcEMtbzdlNWRZLV9hMTljT3lwbkpfbzU1ejhXT1psUHRRSzVRQVl1dw?oc=5",
+   "published": "2026-12-05T12:37:51+00:00",
+   "id": "93364ebbdd60",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Streeting says Poland is right amid call to shoot down missiles over Ukraine",
@@ -4762,6 +4786,18 @@
    "cat": "géopolitique",
    "raison": "Conflit persistant au Moyen-Orient maintenant une légère prime de risque géopolitique.",
    "method": "IA"
+  },
+  {
+   "title": "The 2008 crisis never ended. Its long tail will push a major sovereign into default",
+   "source": "Fortune",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGphQkNXY2N3a2d5RDR2SXVnVnlwMmZRUTZVWnNseHliVkh1a3ZraTI5Wm9YMUlwRHpjNEVNeWlCSl9faUJ6WjA4a09aRFo2NDNZNzBwNHdVaUxydHY3aFQxZHNyWUtkQmd4SzRHUlM2Nzg1a0FXWEdMc0Rfd1BnNU1WZnVabkpQN1lKbHY5Zw?oc=5",
+   "published": "2026-12-05T08:00:00+00:00",
+   "id": "8ed6a204fd70",
+   "impact": 4,
+   "cat": "politique US",
+   "raison": "haussier or (politique US)",
+   "method": "mots-clés"
   },
   {
    "title": "Qatar's Emir, Trump discuss regional de-escalation, maritime security, Gaza",
@@ -6321,42 +6357,6 @@
    "impact": 2,
    "cat": "taux",
    "raison": "Baisse des rendements souverains réduisant le coût d'opportunité de détenir de l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-   "source": "CNBC",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIRmJMdHdqRXBXUGxqQ0ZOa2d2NC1FSFJzVXRjTzdvTmlYOFhZM1hXaGFYd3d4QXdRakFYNGJaeUxuREhNZmJYVWlTV1gyUUdhQWNpaW0zd3pJbkp3TkFWN1NwaDhDVWZkSEVzWjA2VdIBdEFVX3lxTE16ME1ocHNacXZWSU5KM2RNQWFZTGI3NWRBR2VfdDVUY2tZWWk2Z3hKSnZPVEc0ckhkODhnWXN6MG5CdzlnRE16QVN5MURDdUJNU1JVWndPcW1aQ3IzdjZrUG1wUUNYVWx1alZJYUhmN0tGblJT?oc=5",
-   "published": "2026-12-04T09:51:03+00:00",
-   "id": "01e80826e338",
-   "impact": 5,
-   "cat": "taux",
-   "raison": "Baisse des taux obligataires américains réduisant le coût d'opportunité de détenir de l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Crude oil extends decline on minor de-escalation signals, but persistent risks could keep downside limited",
-   "source": "investingLive",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPakhOQVpTYWtsdGhmUU1Lbkl2ZmJwZmJneDVZSlVBNFNKUklnTlg1aU1HbmhiQ2FQcUd4ZnI0ZDdhN3c2bTR4cjZ4cm9LdUtyd1B6QjRYcHV0X0U1NWlDYkpGclpjZFRFUlpiemthdTBWREdYa1ZhaDdBWFZoemY0TXlKTmlWVGdxQjZZemRRN1A2Q2FLT1dmb3E5NkFOdTFZeEVvUTlkcG16M0x4NHkyQ1hzWDJ6QjdmRXREQVpQTHplX1ZXcFBtUEhZZzl1eDAwdGVVRFNSOVA3cDVL?oc=5",
-   "published": "2026-12-04T09:47:34+00:00",
-   "id": "c64938d87451",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Léger reflux des tensions et baisse du brut modérant la prime de risque géopolitique.",
-   "method": "IA"
-  },
-  {
-   "title": "Why Trump’s tariff ‘pressure tactic’ offers India slim gains at steep cost",
-   "source": "South China Morning Post",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRGJFOEU2ZUgxcEtnbjdFWXNPLVJ4ZFlwdEVFeFBHY1BWWEdaRjI3NHNWNURDLThhRVFHT1JOZzE5Um84eGNfODRzZXZvVkNMUHVpVUo5dXYwV2U1TEFSeWtsM1VGRGVZUTZ2SXQzSnI5WEY5QkRBb09tYlNYZUI0OEloOUxSWm1EOVp0Qko2WG03SUZuSFF6SGs4QlplRkFJaXFWQWtfVE1tcVBGVG5PUWhnNVlTNm5yMlY1dkZ5SE8zdXU4WEhwWm1pWUFmWFpa0gHQAUFVX3lxTE1fT05BTG44UmJkOGNIMGZwb0g5TTlKNUl0cnpSeUVxVTk4Zk9Nck9OSlBmbW92SjNDZjk4Zl9hQ3owMVpDS29naDlQb1RTYk9vWTZXaFRoS1F5YTZ4M2UzV21fRHRmRUcySDNiUkh6NjYybTE1dXotaS1UMGp4OVZvQm05RWtjcVVfVHF3MzB4MkxJVFNoTDBBWmhreXpxRDJZY0F5OEdTX3JfaGtRTlJOczZxVVBIUlBRb0djT25UY3E5d3BpWVdIWEZRbVFwX3c?oc=5",
-   "published": "2026-12-04T09:46:32+00:00",
-   "id": "adef78fd903e",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Frictions tarifaires bilatérales stimulant légèrement la demande d'or face à l'incertitude.",
    "method": "IA"
   }
  ],
@@ -8121,7 +8121,8 @@
   "news|2574ee3ae89a": 1796484822.7611325,
   "news|6e27d1635aa6": 1796485566.503714,
   "news|9d3c85d03418": 1796486498.3586454,
-  "news|0b222a23db97": 1796488280.4842417
+  "news|0b222a23db97": 1796488280.4842417,
+  "news|42b475219bd1": 1796489167.6865306
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8609,6 +8610,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-05T16:46:07.686616+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>World leaders say US-Iran war lacks clear exit strategy</b>\n📰 UkrMedia News · Sam 05/12 16:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNVFkyejd5azZucEs4emp2Ni0xTEhmS1BDNkRHRVU5VTRKMFpiMHZ4NlVkVm9ZTjZ3dGJkOXBmZFRvcW5BVGZ4WGtBVzQtVUY3MXNQYnNnQldyUFU2U3h0NkZWLU93MmNrTThjZHIzT3VOVFNCNExiN2trb3RfYkNiYkFQWmlpMm8?oc=5"
+  },
+  {
    "ts": "2026-12-05T16:31:20.484322+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump vows to strike Iran again unless lasting deal is reached</b>\n📰 Iran International · Sam 05/12 04:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRllyeVpYc2Nwa0dOamg2Tng0bWVvS2ZCam4zSHdpbDVjZWs1RHM0MUJNRWRJNGlmWlAyNjNtUmw1bjViUUNnbDByaHRjZ3djSWhIdy1QSnVTaWRKT2c?oc=5"
@@ -8902,11 +8908,6 @@
    "ts": "2026-12-04T13:01:41.619589+00:00",
    "kind": "ny_update",
    "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3674.50</b>  (+3.8$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-44) → maintenant -47 (FORTEMENT BAISSIER)\n✅ Le scénario baissier TIENT\n📏 Range fait : 125$ sur ~118$ attendus (106%) → journée déjà bien remplie\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 Average Hourly Earnings m/m (prév. 0.3%)\n    🔺 Au-dessus de 0.3% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.3% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Non-Farm Employment Change (prév. 92K)\n🔥 <b>14:30</b> 🇺🇸 Unemployment Rate (prév. 4.1%)\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Rubio says US struck Iran fearing it would retaliate for Israeli attack - ABC News\n🟢 (+10) Russia continues to terrorise civilians across Ukraine with attacks far beyond the front lines. With today’s disbursement, we are providing more vital support to Ukraine’s defence. Drones, ammunition and air defence systems, including European-made SAMP/T.\n🟢 (+10) Trump pivots to new 10% global tariff, new probes after Supreme Court setback\n🟢 (+8) Trump on possible Israeli strike on Iran: ‘We’ll see what happens’ | Jesse Weber Live"
-  },
-  {
-   "ts": "2026-12-04T13:01:40.336741+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection</b>\n📰 CBS News · Ven 04/12 01:17\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5"
   }
  ],
  "daily_forecast": {
