@@ -968,9 +968,6 @@
   }
  },
  "seen_news": [
-  "905f3b51cacf",
-  "87b2c98aa1f4",
-  "d015a7b12087",
   "df7ec25beb94",
   "7ff0524c6db3",
   "7374476b9579",
@@ -3967,9 +3964,24 @@
   "e935caa1a603",
   "db1ac9025f0f",
   "a6544e7fa5a1",
-  "05026e6fe20a"
+  "05026e6fe20a",
+  "6111f527f193",
+  "138a07dde91d",
+  "9e205ea3b2ea"
  ],
  "news": [
+  {
+   "title": "Gold Price Outlook: GLD Inflows Rise Ahead of CPI as Trump Urges Rate Cuts",
+   "source": "Benzinga",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1VsSUlMZ0hEX0RRa1h4enBuYkVHcnRrU1Y2WmpjQk1hU2d5NjNJWDREMlNTRGZJQUF1OFdWMWlqdkxHaDd5N3ZJZ000ZV9xcDZReDZ6aFduTF93VTlwdzlpa3BrcGMyZExkVTM5LXBoM0czSlk4M1hjZGJpQzNfX3NSbDNYZFdVa0ZXbEh1bHVoZGhDR1RjdzRYVWFyV0NmZ2pPdTZGTzN6eUI4TGdXUjQ2ODM4Y2kwdDlyZm03bFV2dTdjTjdZenJOR1VzZw?oc=5",
+   "published": "2026-12-06T20:30:06+00:00",
+   "id": "6111f527f193",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump Calls on Federal Reserve to Make 'Giant' Interest Rate Cut",
    "source": "NTD News",
@@ -4278,6 +4290,18 @@
    "published": "2026-12-06T16:00:00+00:00",
    "id": "61c21919419f",
    "impact": 5,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Russia unlikely to end Ukraine war soon: CIA director",
+   "source": "Taipei Times",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWYlp2UTgtdmRVOVlRTFJpUVR4VnVnTzZ5aEpoellsYUJHUUx6NmIyWlJKXzRVRGdVbFRCNzJoYlJiZ05FV1FOZXpZTVRtbzlWZnR0WnJIazU1cEU4RV9PWmI0T0FveU9uOUwwOU55MDlTbXE4d18xQQ?oc=5",
+   "published": "2026-12-06T16:00:00+00:00",
+   "id": "9e205ea3b2ea",
+   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6345,34 +6369,9 @@
    "cat": "géopolitique",
    "raison": "Prolongation d'un conflit ouvert USA-Iran et Gaza, soutien massif à la valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Saudi - led coalition reports Houthi missile , drone attacks in Farasan , southern region",
-   "source": "aa.com.tr",
-   "theme": "Géopolitique",
-   "link": "https://aa.com.tr/en/world/saudi-led-coalition-reports-houthi-missile-drone-attacks-in-farasan-southern-region/4148723",
-   "published": "2026-12-05T12:30:00+00:00",
-   "id": "a4f7d630b957",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Frappes de drones et missiles en Arabie saoudite, maintenant la prime de risque géopolitique.",
-   "method": "IA"
-  },
-  {
-   "title": "Iran war live : Tehran claims another US F - 16 downed US jet near Hormuz | US - Israel war on Iran News",
-   "source": "aljazeera.com",
-   "theme": "Géopolitique",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?update=5215695",
-   "published": "2026-12-05T12:30:00+00:00",
-   "id": "39039d71c8f2",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Escalade militaire directe entre l'Iran et les forces américano-israéliennes, très haussier pour l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|f55fd60823bf": 1794774768.6950262,
   "news|da3fbd4630c7": 1794777372.9556391,
   "news|5c85c75cb116": 1794777375.7402086,
   "news|859536b8189f": 1794777376.72543,
@@ -8104,7 +8103,8 @@
   "news|57606ecc4a0f": 1796584581.229446,
   "news|8195c3fbe847": 1796585482.4405053,
   "news|3e2284178408": 1796586370.0550768,
-  "news|5efc655edea2": 1796587291.807792
+  "news|5efc655edea2": 1796587291.807792,
+  "news|6111f527f193": 1796589963.994935
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8592,6 +8592,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-06T20:46:03.995025+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Gold Price Outlook: GLD Inflows Rise Ahead of CPI as Trump Urges Rate Cuts</b>\n📰 Benzinga · Dim 06/12 21:30\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1VsSUlMZ0hEX0RRa1h4enBuYkVHcnRrU1Y2WmpjQk1hU2d5NjNJWDREMlNTRGZJQUF1OFdWMWlqdkxHaDd5N3ZJZ000ZV9xcDZReDZ6aFduTF93VTlwdzlpa3BrcGMyZExkVTM5LXBoM0czSlk4M1hjZGJpQzNfX3NSbDNYZFdVa0ZXbEh1bHVoZGhDR1RjdzRYVWFyV0NmZ2pPdTZGTzN6eUI4TGdXUjQ2ODM4Y2kwdDlyZm03bFV2dTdjTjdZenJOR1VzZw?oc=5"
+  },
+  {
    "ts": "2026-12-06T20:01:31.807885+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Calls on Federal Reserve to Make 'Giant' Interest Rate Cut</b>\n📰 NTD News · Dim 06/12 20:49\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxONFdROV9UcHpadHd0VzRRNUtOX1RsaWJldXNwQUdpUzlSV25RQnBZYTdjWDVMMXVVSzUwTnF3cU9Wd1FpUnVleGpMNGI5WFVtQnN1NkNFeGluZUszdWd3R3VmVUdxQlhjWDhWcUxseTRINnc1ZTA5WEd0dWxTbXhTclZkTEZUOUo2SlYtS3NhTm8wOWNIN2M5SFZFdw?oc=5"
@@ -8885,11 +8890,6 @@
    "ts": "2026-12-05T13:19:09.735232+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on</b>\n📰 The New Indian Express · Sam 05/12 12:19\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxQbE5iRnh3ZTZoYi1ZUnJyaElRSjEwcTQ0YW9xNzU0R19aWVh2V09DdTFmYV95bnpxS1BDOWJBanRKTHdNWEZYSXhfWWlxRjBvS3FOZ1Uxa1VGb0w1NTBZVGpzZ1FJWHdRU2hsY3A0OTh6YTB2cF95Z1ByWjlQWnloWjh3c09RVEM1Ymt2bWZWa1hQTDdyYXlrcHNiMXJYMVprQnh0RjVFcXRfZ2Vja01PWXBpRklyTG9qTG8xc2xaT1dnbkNaUDY0WHpn0gHXAUFVX3lxTE1KYTJ0RGVtb01ZVDNMdHZpal9ROTNXd0p4bXpYTFNOZGNBSmJFNXc5czFzM1lHN1pUaTVDOUw2aDZFQnZQYjNUamdiNXB1S2h5VFB6VzU2c3QzSnFLS1dWcng1ZWR4ME9WempHZGhTMkQyby1PTmJ6N1I0N1NqSmtyaF9UWXpfMkROQ3RiUGZYVFNsU2Z4QXVXMW1wX1dIa1hTRWcwcjFCeVNSN1pIcXRCb0dzS18xbGZ6YXhKVEJBZFY2bGxPeXZfcnBFSmhsWTRvcDBMcEtn?oc=5"
-  },
-  {
-   "ts": "2026-12-05T08:19:46.684595+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -41)\nMoteurs principaux : Taux réels 10 ans (20j) (-14), Momentum or (vs MM50) (-13), Dollar (DXY 5j) (-13)"
   }
  ],
  "daily_forecast": {
