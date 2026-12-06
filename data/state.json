@@ -968,8 +968,6 @@
   }
  },
  "seen_news": [
-  "47d89c5b5102",
-  "3338223fa071",
   "d65017e06d77",
   "a207f8dd2f18",
   "883dd550bda0",
@@ -3967,7 +3965,9 @@
   "bcf1fcb1501e",
   "adccd8ef9dfa",
   "8bc8b4e51e12",
-  "e2cd5a81afc6"
+  "e2cd5a81afc6",
+  "e9ef52582540",
+  "8ce4e16f07da"
  ],
  "news": [
   {
@@ -3992,6 +3992,18 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Fed and Bank of Canada expected to hike rates as focus shifts to 2027",
+   "source": "Digg",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XRC1xdGpTRFNVbG9jcXNOaGhTOS1MTG1vdE9qLWh3NlhQQ29IRlc5WDVfUlVmcGk0T0UweFgxbkV5Q1d6MlN5b2JKTC1sWTE0V1E?oc=5",
+   "published": "2026-12-06T12:02:04+00:00",
+   "id": "8ce4e16f07da",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6357,18 +6369,6 @@
    "cat": "géopolitique",
    "raison": "Frappe tragique mais récurrente en Ukraine, impact refuge marginal déjà intégré.",
    "method": "IA"
-  },
-  {
-   "title": "Trump Reissues Warning Aimed at South Korea, Japan and China: 'Up to 300% Tariffs Without a US Factory'",
-   "source": "BigGo Finance",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12azB0c3p0R3gyTldtNUxOeGxTaGhPVkI0OVRLX3MtaEpnSFFfVmYxYXlMbGxqdWZQdWZnNG1rQzhhWFJDMFJ3ZlAxTlhUT2d4Z29RZ0YzWnRWS2xHX2R3eTFTRFhrVkhTZks5Qm1xVFVGY3ctMFE?oc=5",
-   "published": "2026-12-05T05:25:00+00:00",
-   "id": "baec73d38dc4",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Pression sur les partenaires clés asiatiques alimentant l'incertitude macroéconomique globale.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8109,7 +8109,8 @@
   "news|6332d3019dde": 1796548721.8238158,
   "news|2bb2a8a99982": 1796556033.5397725,
   "news|1c43c576e938": 1796559559.5738673,
-  "news|8bc8b4e51e12": 1796561170.3804724
+  "news|8bc8b4e51e12": 1796561170.3804724,
+  "news|8ce4e16f07da": 1796562100.5818045
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8597,6 +8598,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-06T13:01:40.581908+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed and Bank of Canada expected to hike rates as focus shifts to 2027</b>\n📰 Digg · Dim 06/12 13:02\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XRC1xdGpTRFNVbG9jcXNOaGhTOS1MTG1vdE9qLWh3NlhQQ29IRlc5WDVfUlVmcGk0T0UweFgxbkV5Q1d6MlN5b2JKTC1sWTE0V1E?oc=5"
+  },
+  {
    "ts": "2026-12-06T12:46:10.380557+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Fitch upgrades Middle East banking sector outlook, cites resilience amid Iran war</b>\n📰 Al Arabiya English · Dim 06/12 11:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMzZDaE1XSU5SanpEMzRmblpuLTRsZzFGRExSQzJld0hZZmczemVlMUg3V2ZMeVBBd2Vveld6bnVfbldBTFlfTEJkS1Fwa3hWWGZkUWpMS1pfanIzcmFSUTJDalpsSFl4a3k3d2o1eGlaRE1MMkVQUWNxR0gzaXFjSk55MFgyRGltNVY1MHZ3ZEtUU3c1TkhSZS1MWUthT1FnTFlIY1A3Um5jeTVHZFE4MkRnY01ncEFPeDlDV2JKUkw4eG9xZmdVeWhXMk0yaTVlYnpNVktxc01OVDQtNmZxRHNyb2lwU01vQXfSAeoBQVVfeXFMUDM2Q2hNV0lOUmp6RDM0Zm5abi00bGcxRkRMUkMyZXdIWWZnM3plZTFIN1dmTHlQQXdlb3pXem51X25XQUxZX0xCZEtRcGt4VlhmZFFqTEtaX2pyM3JhUlEyQ2pabEhZeGt5N3dqNXhpWkRNTDJFUFFjcUdIM2lxY0pOeTBYMkRpbTVWNTB2d2RLVFN3NU5IUmUtTFlLYU9RZ0xZSGNQN1JuY3k1R2RRODJEZ2NNZ3BBT3g5Q1diSlJMOHhvcWZnVXloVzJNMmk1ZWJ6TVZLcXNNTlQ0LTZmcURzcm9pcFNNb0F3?oc=5"
@@ -8890,11 +8896,6 @@
    "ts": "2026-12-04T20:46:07.453771+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+9/10)\n\n<b>Powell Honors Volcker, Defends Fed Independence Amid Trump Pressure</b>\n📰 Forth.News · Ven 04/12 13:42\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OaENtdTNlY1hZVFhCcEp0cldYeGhEeUszQ2Rpekh5YWVTNXliWUxScERNQ0ljRzVlNHBEcldXSmdhZVZnV0hDcjQ1ZUgxT0p5R1FLaHpRQ2ZidzRnZmVmNGNB?oc=5"
-  },
-  {
-   "ts": "2026-12-04T20:46:06.601627+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Warns Against New Escalation by US and Allies</b>\n📰 EnergyNow · Ven 04/12 19:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxORWJYTFI0TFNwSVF3NVhpUWtqejRtdDNmcVZVV2NlWTR5VHVKN1E3aVREcnMyQmt2X0N5d05wVm1UbWdsbG80QmJLMG1YaFRybU5fSE91WFFmSFY3OEdQWmdpVWdKaHNxQmNoRkNSUE81aG1tTmVidHRBWUctX2R2cVc5akQyaU0?oc=5"
   }
  ],
  "daily_forecast": {
