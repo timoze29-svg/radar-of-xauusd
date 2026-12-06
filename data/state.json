@@ -968,11 +968,6 @@
   }
  },
  "seen_news": [
-  "4bf896a8057c",
-  "027a17964d3c",
-  "71d7f126d67e",
-  "4e15d9f7d347",
-  "becd9e61a4a7",
   "b1e672924a78",
   "e07de2318452",
   "9e6678be23ef",
@@ -3967,9 +3962,26 @@
   "196a86fe4583",
   "a001be7d780d",
   "05182ca239a7",
-  "71c04c43dea7"
+  "71c04c43dea7",
+  "32c53b4f0df0",
+  "977ebb20e2b1",
+  "34e61ee2f63f",
+  "b891c4d54e22",
+  "9bf9a144ebba"
  ],
  "news": [
+  {
+   "title": "Trump threatens tariffs of up to 300% without U.S. factories",
+   "source": "upi",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0YzUGp4UmZVdDY5UDFIZ1JZakptNzA2TUVieGtvb0JQcXQ0N1B4anhxaER5aWJqYV9NVVNyd1hmNFhIYzhKUkpPd21YV3VMcUY1N2NReUcxN2FlWVZ4ODFaUjdKUXlZWkQzNmdWTWlhQ003RVB0VjdtQUJIRG44Mm1Tc29KN0txcHB2WU44Y9IBlAFBVV95cUxPTUpzWmdId2NELXdJU2hGR3NiRFJsbk9EelduWU13Z0ZUZHllSVVBMnpCVUVkX0pRWjJlYkdxelZsekxhN1FuTTVrNDdrYzE2TVFXbks2c0dUYnlNMFF5T0FtaWp0SC1CblVuWDZMb1FpZm5ObUdOUU9rTVFWNVh4V0k0WlhnTmI0WUFubGVONW5WSkFn?oc=5",
+   "published": "2026-12-06T22:27:02+00:00",
+   "id": "b891c4d54e22",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
   {
    "title": "Houthis strike skyscraper in central Riyadh with drone after threatening attack",
    "source": "The Times of Israel",
@@ -4004,6 +4016,18 @@
    "impact": 8,
    "cat": "fed",
    "raison": "haussier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war",
+   "source": "Fortune",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeEY2Ym5XR2V3UTBNWHJpMm1YU01kcmZfd0g1T2ZZV0xYaVJ5NTFBWkxCNVhLaEJ4amFfX2ZrRmNhUEhiOC1OTF9YWFEzNTFhNHZaX0dNd2lsQ3V2TGpYZjdCU2F1UUNaNFJlb3hPYi1ESU9oRGxlbWhiNVNLSkpKRHRKeEM0UmhMblBZSDJER0ZMQ19QU0M3UndmVjduOHlLeHZBU2tn?oc=5",
+   "published": "2026-12-06T19:54:00+00:00",
+   "id": "34e61ee2f63f",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6345,30 +6369,6 @@
    "cat": "géopolitique",
    "raison": "Pertes militaires américaines rapportées dans le détroit d'Ormuz, forte poussée de tension géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "5 killed in attack on mining project in SW Pakistan ; 2 dozen still hostage",
-   "source": "aa.com.tr",
-   "theme": "Géopolitique",
-   "link": "https://aa.com.tr/en/world/5-killed-in-attack-on-mining-project-in-sw-pakistan-2-dozen-still-hostage/4148592",
-   "published": "2026-12-05T12:30:00+00:00",
-   "id": "84e22f72de8f",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Attaque meurtrière contre un site minier au Pakistan, tension régionale très localisée.",
-   "method": "IA"
-  },
-  {
-   "title": "Qatar PM calls for dialogue  to save live in Middle East and beyond | Conflict News",
-   "source": "aljazeera.com",
-   "theme": "Géopolitique",
-   "link": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond",
-   "published": "2026-12-05T12:30:00+00:00",
-   "id": "b51d3d6c780e",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Appels diplomatiques au dialogue au Moyen-Orient, apaisant temporairement les craintes d'escalade.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8103,7 +8103,8 @@
   "news|5efc655edea2": 1796587291.807792,
   "news|6111f527f193": 1796589963.994935,
   "news|a7ca0bcab074": 1796590900.8799593,
-  "news|73c5b40db304": 1796591898.3355167
+  "news|73c5b40db304": 1796591898.3355167,
+  "news|34e61ee2f63f": 1796596293.5968657
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8591,6 +8592,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-06T22:31:33.596947+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war</b>\n📰 Fortune · Dim 06/12 20:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxNeEY2Ym5XR2V3UTBNWHJpMm1YU01kcmZfd0g1T2ZZV0xYaVJ5NTFBWkxCNVhLaEJ4amFfX2ZrRmNhUEhiOC1OTF9YWFEzNTFhNHZaX0dNd2lsQ3V2TGpYZjdCU2F1UUNaNFJlb3hPYi1ESU9oRGxlbWhiNVNLSkpKRHRKeEM0UmhMblBZSDJER0ZMQ19QU0M3UndmVjduOHlLeHZBU2tn?oc=5"
+  },
+  {
    "ts": "2026-12-06T22:16:04.797830+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-14), Fed (2 ans vs taux Fed) (-10)"
@@ -8884,11 +8890,6 @@
    "ts": "2026-12-05T16:46:07.686616+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>World leaders say US-Iran war lacks clear exit strategy</b>\n📰 UkrMedia News · Sam 05/12 16:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNVFkyejd5azZucEs4emp2Ni0xTEhmS1BDNkRHRVU5VTRKMFpiMHZ4NlVkVm9ZTjZ3dGJkOXBmZFRvcW5BVGZ4WGtBVzQtVUY3MXNQYnNnQldyUFU2U3h0NkZWLU93MmNrTThjZHIzT3VOVFNCNExiN2trb3RfYkNiYkFQWmlpMm8?oc=5"
-  },
-  {
-   "ts": "2026-12-05T16:31:20.484322+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump vows to strike Iran again unless lasting deal is reached</b>\n📰 Iran International · Sam 05/12 04:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRllyeVpYc2Nwa0dOamg2Tng0bWVvS2ZCam4zSHdpbDVjZWs1RHM0MUJNRWRJNGlmWlAyNjNtUmw1bjViUUNnbDByaHRjZ3djSWhIdy1QSnVTaWRKT2c?oc=5"
   }
  ],
  "daily_forecast": {
