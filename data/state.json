@@ -968,12 +968,6 @@
   }
  },
  "seen_news": [
-  "cf7f76f2f281",
-  "0a68ec3ef5bd",
-  "64add071ba82",
-  "01eb45ba37d2",
-  "98ef18568b94",
-  "fd28ef22fab1",
   "7bbfd7cf891d",
   "2cc0a2a9908c",
   "10b1ad4d0f76",
@@ -3967,9 +3961,27 @@
   "8487656dbf82",
   "31b1fdc2017d",
   "fbe4bb9ebc69",
-  "c19796e31d24"
+  "c19796e31d24",
+  "641f78defd94",
+  "0a637f9f27fb",
+  "8fd4dc7cc2cd",
+  "dca769bec2d7",
+  "92d16250b4ce",
+  "0a688c3037ff"
  ],
  "news": [
+  {
+   "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+   "source": "Al Jazeera",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5",
+   "published": "2026-12-06T23:29:06+00:00",
+   "id": "641f78defd94",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Could Democrats’ tariff rollback win veto-proof support?",
    "source": "Punchbowl News",
@@ -6357,18 +6369,6 @@
    "cat": "géopolitique",
    "raison": "Risque d'implication accrue de l'OTAN contre des missiles russes, haussier pour la valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Trump China trade war : Why tariffs really wont bring back American manufacturing",
-   "source": "vox.com",
-   "theme": "Géopolitique",
-   "link": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america",
-   "published": "2026-12-05T12:30:00+00:00",
-   "id": "563672dec29e",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Incertitudes sur les droits de douane de Trump, facteur légèrement stagflationniste favorable à l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8106,7 +8106,8 @@
   "news|73c5b40db304": 1796591898.3355167,
   "news|34e61ee2f63f": 1796596293.5968657,
   "news|c19796e31d24": 1796599881.9902365,
-  "brk|GOLD|pdh|up|2026-12-06": 1796599886.1074314
+  "brk|GOLD|pdh|up|2026-12-06": 1796599886.1074314,
+  "news|641f78defd94": 1796600769.5931532
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8594,6 +8595,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-06T23:46:09.593247+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting</b>\n📰 Al Jazeera · Lun 07/12 00:29\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5"
+  },
+  {
    "ts": "2026-12-06T23:31:26.107496+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Or (XAUUSD)</b> casse le plus haut de la VEILLE\nNiveau : 3 821.80 → prix : <b>3 830.80</b>\nATR jour : 129.6$ | Pivot hebdo : 3585.3\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE au-dessus dans <b>50%</b> des cas (extension médiane 12$, 777 cas)."
@@ -8887,11 +8893,6 @@
    "ts": "2026-12-05T18:46:12.933462+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Evening recap: Houthis threaten strikes on Riyadh; Hezbollah supporters stage fifth day of protests; Araghchi warns Middle East tensions could ‘escalate at any moment’</b>\n📰 L'Orient Today · Sam 05/12 19:31\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwJBVV95cUxPSHNiQ0ZJeFoxN2tJMFEtaldrOEFuUXdtZmZBXzBOMF9Vdmsza3kwbld1RENWSE9mSlV3STVZYml6bktjTDdQdGpFc0p2REF2d0c3ZnRaalBfVkgtQ2xYLTlDU0VTTTNRWlI3cWRHRzBKLTRwNU9id0p5SjUtVlZHUXY5NTNaUk1Bd0VVNDlpb0RwYWxYUGRGSzBaS0xwdmRwdFl0VUg5bVljMEFGNmxxSE84c01Ga01nOUxWOGE1QnU0RjBUVVVVT2FpRHM4M0JPZGMySGF6ajFsbTJNazA0NkVaY2dJazloQ3lUNjFCNFpydFROTUpiQ2ZYUE1yTTN5c21BQ3F3UTdKSk5MYlE1ZmRyM0pET3dZWjlqWlNQd1JyYTNRQlRLajhubw?oc=5"
-  },
-  {
-   "ts": "2026-12-05T18:16:14.792744+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Iran FM defends attacks on Arab states, threatens renewed crackdown at home</b>\n📰 Iran International · Sam 05/12 18:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E?oc=5"
   }
  ],
  "daily_forecast": {
