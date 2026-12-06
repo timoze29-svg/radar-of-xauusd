@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796555757.1516979,
+   "ts": 1796560259.8772278,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -968,10 +968,6 @@
   }
  },
  "seen_news": [
-  "658a4811e073",
-  "a10c66d9b6c3",
-  "8ab62cc14b62",
-  "6d55a0e9a90e",
   "cb52cb9ae8ab",
   "e0d44ed5e465",
   "f4f7fdf52a4d",
@@ -3967,9 +3963,25 @@
   "1c43c576e938",
   "09b09d0897a6",
   "9288a1d0932b",
-  "d5d3ee473540"
+  "d5d3ee473540",
+  "dd4604ba28c4",
+  "c70d52fe98d0",
+  "cc7ac029351c",
+  "bcf1fcb1501e"
  ],
  "news": [
+  {
+   "title": "After Barely Getting Past Jensen Huang's Bad News, Nerves Are Frayed Again... What Will Warsh Say Early Thursday?",
+   "source": "매일경제",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhT005b3djQ0J2MHpRbTZlLTF2QWxoVDF1OWpHWHAyWFRfVVRLeTVYSC1aQ09XRkMwRlB5V18zdXZJZ3pGU051Q2hRY0xUbjQ?oc=5",
+   "published": "2026-12-06T12:19:16+00:00",
+   "id": "cc7ac029351c",
+   "impact": -1,
+   "cat": "fed",
+   "raison": "L'attente de propos potentiellement hawkish de Kevin Warsh pèse légèrement sur l'or.",
+   "method": "IA"
+  },
   {
    "title": "Lebanon's Aoun Calls for De-escalation, Respect for State Institutions",
    "source": "www.jordannews.jo",
@@ -4025,10 +4037,10 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaVNmX0xybUExd2JzcG1YLTBKa181emhTcFl4T0tiUnVHY0UyR2lQaXdheEo5UnVjNkxXOFdrM0w2VmFSTjBpQlNGZUQ0VHd3V3FMcTNCZ3ZoUFp4QmZ1ZnN4NFZHUFBrWnVpcjhWSmtIcV81bnVJc2VYbGx5Zw?oc=5",
    "published": "2026-12-06T11:00:15+00:00",
    "id": "1c43c576e938",
-   "impact": 8,
+   "impact": -1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Moindre risque d'escalade militaire immédiate avec l'Iran, réduisant légèrement la prime de risque géopolitique.",
+   "method": "IA"
   },
   {
    "title": "Ukraine War, Day 1,746: CIA Head — Putin Will Likely Accept Talks If Winter Offensive Fails",
@@ -4103,16 +4115,28 @@
    "method": "IA"
   },
   {
+   "title": "Russia Targets Christmas Tree Gathering in Ukraine, Injuring Two-Year-Old Girl and Her Baby Brother",
+   "source": "UNITED24 Media",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbzUzNWdnRFd5NUlFeDYzUlk3al83MTI2dDBnQjM3a24wWWI1REZhcUk5MjFMM2pERm1jaGl1THg5dDk2TTFkaU96VU9BMUhkM2JwQm4xbWI0M0ZuNGJXbVY5LW9HZTRXelJQMTJVTnRNTzF0UndmMjFkdWJmeG9DWk0teC0tc0NLTmZWbGhudXQ2cWp6N2VGS3NhRHdVejFGRnUxWTRKRE1Cb1FHMFRMUlJJUDV0VnJKaXlFdHYxMjN6cHZiWGxoVWdPV2p3WlhjMTZpdlpyci1VRjhaSGc?oc=5",
+   "published": "2026-12-06T10:14:44+00:00",
+   "id": "bcf1fcb1501e",
+   "impact": 1,
+   "cat": "géopolitique",
+   "raison": "Frappe tragique en Ukraine maintenant le risque géopolitique sans escalade systémique nouvelle.",
+   "method": "IA"
+  },
+  {
    "title": "Trump’s tariffs have raised goods-price inflati...",
    "source": "Pluang",
    "theme": "Tarifs",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUZCS1NBRTd2OHk5NllfYWNTYlVkOWp1dEJDWXVpems1RW9INnNKcXl5TmI4UWVLdElqTmtRaXRjcWtEcUZfX0pNSmNWYVFtZUZXeGFocHBXc0dFYmtlSEdFbEtJR3B1LXBmZV8tcEUwVDQtbDQySThJNlNvalRkZWc4eDA?oc=5",
    "published": "2026-12-06T10:13:58+00:00",
    "id": "b60c9bc9b307",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
+   "impact": 1,
+   "cat": "inflation",
+   "raison": "Inflation accrue soutenant la couverture or, tempérée par la perspective de taux réels élevés.",
+   "method": "IA"
   },
   {
    "title": "CIA Chief: Russia Unlikely to Consider Ukraine Peace Deal Before Spring",
@@ -6344,30 +6368,6 @@
    "impact": -1,
    "cat": "or",
    "raison": "Révision à la baisse d'une prévision bancaire pesant très légèrement sur le sentiment.",
-   "method": "IA"
-  },
-  {
-   "title": "Middle East latest: Houthi rebels strike Saudi Red Sea island port",
-   "source": "The National",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1dDcC1oT1hscGtUZFZhNGhOTTZfS2VjUXotV25OZk56NjBKM09XRk1kWk9zSnAySVE4aU54LVdiNzBSMkRGMU9jb1lEaXJKcVZjcWt6QnM1NUV4Q0REblhJWnJYMEJvRlZZSFUyX3dhekNNVjRaVEh3bk5KdGlxYzdyWjdZa3UzYnRweUc2Wnc3OEh2Zlo3NkFGbHJ1Y0hYSGxNS09BMjFWSDg3aDZ1WC1iTVI?oc=5",
-   "published": "2026-12-05T04:56:26+00:00",
-   "id": "d588a8fec206",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Menace sur les infrastructures régionales et le trafic maritime soutenant les valeurs refuges.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump pushes for approval of US$1.5 trillion defence budget to counter China",
-   "source": "South China Morning Post",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHEyM2pDVXd3ZGIyb0NHenNhWDVpWVVmZllUQmZwN3ZxUXR4aElYQzlaSE0tWmswN3laWFBPTmhDWS1iS1RET1ZuVHFfbEFOTEZtU3dHRTM4dHY3SlA4LVd3RGNCVHA1b0ZQTTN6MjFzQzNTMDNoN2JBRVFiZGkyU0tIck9WN0pmVmlheEhfQ2I0OE1OUXV6SUQyOGZzT2N1TS1OQWZTVnh2UGxfOE1fakdYQ1RxS1ZpVVRSQlFCU1dSSEF3aHJ1dml1UmfSAcwBQVVfeXFMTmhMNld2X0paa1FKWS13TElsN0tGZkFCQjM3TUhZLXdGSUJzTEdmWXB0VF8xeXg0bFhYSGV2LThyLUJDMGNQa2xCWGR3QWIwR2QxcDI2c0JzdnJRMG10QV9TXzZZOExBX2c0V3RkZmxqZVl3bVBpeW0tcUMxcWgyaGJEdmVYRUdrUTlydmhrQXdWVnJCaXZWWHlPYVdLM2FZNHFIbHZJSjRuc3JGLVRwS19ST1F2eHpoOWtIWS1SVGl6SThyc0JYSU1NR1VJ?oc=5",
-   "published": "2026-12-05T04:37:37+00:00",
-   "id": "f31fb779e388",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Tensions sino-américaines accrues et creusement du déficit budgétaire, léger soutien refuge pour l'or.",
    "method": "IA"
   }
  ],
