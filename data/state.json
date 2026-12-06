@@ -968,11 +968,6 @@
   }
  },
  "seen_news": [
-  "a613f1f546cb",
-  "bf7d14b8f94b",
-  "bde066709194",
-  "037b00c1a80b",
-  "688ed1fc5d1d",
   "658a4811e073",
   "a10c66d9b6c3",
   "8ab62cc14b62",
@@ -3967,7 +3962,12 @@
   "09da9c591f66",
   "08e5ccebfd76",
   "b60c9bc9b307",
-  "a2d106326eb6"
+  "a2d106326eb6",
+  "18f255aca3f3",
+  "1c43c576e938",
+  "09b09d0897a6",
+  "9288a1d0932b",
+  "d5d3ee473540"
  ],
  "news": [
   {
@@ -4017,6 +4017,18 @@
    "cat": "fed",
    "raison": "Hausse des taux attendue, augmentant les rendements réels et le coût d'opportunité de l'or.",
    "method": "IA"
+  },
+  {
+   "title": "Republicans weigh a final act in power: Restricting Iran war funding",
+   "source": "CNN",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaVNmX0xybUExd2JzcG1YLTBKa181emhTcFl4T0tiUnVHY0UyR2lQaXdheEo5UnVjNkxXOFdrM0w2VmFSTjBpQlNGZUQ0VHd3V3FMcTNCZ3ZoUFp4QmZ1ZnN4NFZHUFBrWnVpcjhWSmtIcV81bnVJc2VYbGx5Zw?oc=5",
+   "published": "2026-12-06T11:00:15+00:00",
+   "id": "1c43c576e938",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Ukraine War, Day 1,746: CIA Head — Putin Will Likely Accept Talks If Winter Offensive Fails",
@@ -6357,25 +6369,9 @@
    "cat": "géopolitique",
    "raison": "Tensions sino-américaines accrues et creusement du déficit budgétaire, léger soutien refuge pour l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Qatar's Amir, US president discuss de-escalation in Middle East",
-   "source": "Report.az",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcTdNS21odjl4VFZzT080OUUtSzNwT0pjWC1uNG9yTEUtVkQ4bFE3a00wY1ZJdExFN2U1R3dMUFNRSkZMdEhVUmd1Rlk3NjVLWjZFSzhxTWhuYTdBelpLNzRWcU45QkJ0WTh5TUxqSHpMTnBCc1F1M2I4Z2ZQQ3p1N1lUSFBacjhmMXlZcUM1V2s0cGs3WE1VTTVPMzBQZ1pK?oc=5",
-   "published": "2026-12-05T04:30:46+00:00",
-   "id": "3f2fbaf2d14d",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Les discussions de désescalade réduisent temporairement la prime de risque géopolitique sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|df6a2f558881": 1794741736.2335527,
-  "news|5e883fda0264": 1794742653.5861447,
-  "news|f716c9d7704a": 1794744128.5319953,
-  "news|a47a84edca15": 1794744131.4037232,
   "news|8a2c2050d016": 1794746066.6024013,
   "news|f7868e600d24": 1794750730.885791,
   "news|52d706350b73": 1794750733.5825548,
@@ -8112,7 +8108,8 @@
   "news|5b58a16418dc": 1796537773.7086105,
   "news|3c4647352330": 1796541376.84113,
   "news|6332d3019dde": 1796548721.8238158,
-  "news|2bb2a8a99982": 1796556033.5397725
+  "news|2bb2a8a99982": 1796556033.5397725,
+  "news|1c43c576e938": 1796559559.5738673
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8600,6 +8597,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-06T12:19:19.573953+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Republicans weigh a final act in power: Restricting Iran war funding</b>\n📰 CNN · Dim 06/12 12:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaVNmX0xybUExd2JzcG1YLTBKa181emhTcFl4T0tiUnVHY0UyR2lQaXdheEo5UnVjNkxXOFdrM0w2VmFSTjBpQlNGZUQ0VHd3V3FMcTNCZ3ZoUFp4QmZ1ZnN4NFZHUFBrWnVpcjhWSmtIcV81bnVJc2VYbGx5Zw?oc=5"
+  },
+  {
    "ts": "2026-12-06T11:20:33.539867+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>U.S., Israel Launch Attacks on Iran – Israel Shuts Down Gas Fields</b>\n📰 EnergyNow.com · Sam 05/12 18:40\n🧠 Escalade militaire directe contre l'Iran déclenchant une puissante ruée vers les valeurs refuges. [IA]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFBOVUNWU1RUSmlEMVZZempwdHMzOGt5dlJpUjJXOC12azJ4T0c3Yl9jZlJ0ZXdQUnFaQy1nSlNZNG02WEpNYnV5bEo3TndDR01HVVFCcjNVMk5xbjNHUVJrcE05cy1qblJQUERXTV8zemxlY182MnVwU1k5WDV6WEhWblFxc1BKa01YN0piUGVrVVNxMFUwVQ?oc=5"
@@ -8893,11 +8895,6 @@
    "ts": "2026-12-04T20:31:31.097201+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Warren Says ‘Not One More Penny’ for Trump’s Illegal Iran War as Funding Deadline Looms</b>\n📰 Common Dreams · Ven 04/12 19:21\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQnFYRFVPcC15Zk9IUVc5OEhOM2lXLUtQMXJEMkJyR1Z3TVVwT01CR2NuZERwcHE5akF5bXNwMjhqOTlkZ1oyWmhKWDZjQzNxdmZkVjFOelRMNDRvRmZWRmZyeUNQUTJaWFQwQUNteko2aUZCWGc?oc=5"
-  },
-  {
-   "ts": "2026-12-04T20:31:27.128430+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump to make the case for his foreign policy and Iran war</b>\n📰 MS NOW · Ven 04/12 21:26\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMifkFVX3lxTE5rSzJmOVBxdDItckxJMUxjSjFUR1dGeTRFTlJZU1hqZk90eENralpEWWpRb1BJQTYzemY2N3J1cnl3c20xQktUcVpFaVZGZWpLTVJsOTgzUUIweE1GamFkUTRSNHJwenI3Y2pBWk1yTURieUNfUkVCMkxXRzVlQQ?oc=5"
   }
  ],
  "daily_forecast": {
