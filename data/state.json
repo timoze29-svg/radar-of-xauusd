@@ -968,9 +968,6 @@
   }
  },
  "seen_news": [
-  "d04ceb20979b",
-  "0b8482062fc4",
-  "a0b37e30780a",
   "4bf896a8057c",
   "027a17964d3c",
   "71d7f126d67e",
@@ -3967,7 +3964,10 @@
   "70bf4e88cb7c",
   "737c747f44ef",
   "5ea8b312d8e2",
-  "196a86fe4583"
+  "196a86fe4583",
+  "a001be7d780d",
+  "05182ca239a7",
+  "71c04c43dea7"
  ],
  "news": [
   {
@@ -8105,7 +8105,7 @@
   "news|a7ca0bcab074": 1796590900.8799593,
   "news|73c5b40db304": 1796591898.3355167
  },
- "last_bias_label": "FORTEMENT BAISSIER",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-10-26": {
@@ -8591,6 +8591,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-06T22:16:04.797830+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-14), Fed (2 ans vs taux Fed) (-10)"
+  },
+  {
    "ts": "2026-12-06T21:18:22.254004+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -44)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-14), Dollar (DXY 5j) (-13)"
@@ -8884,11 +8889,6 @@
    "ts": "2026-12-05T16:31:20.484322+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump vows to strike Iran again unless lasting deal is reached</b>\n📰 Iran International · Sam 05/12 04:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRllyeVpYc2Nwa0dOamg2Tng0bWVvS2ZCam4zSHdpbDVjZWs1RHM0MUJNRWRJNGlmWlAyNjNtUmw1bjViUUNnbDByaHRjZ3djSWhIdy1QSnVTaWRKT2c?oc=5"
-  },
-  {
-   "ts": "2026-12-05T16:01:38.358716+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran says war with US remains volatile as leaders at Doha Forum voice frustration</b>\n📰 AP News · Sam 05/12 16:26\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5"
   }
  ],
  "daily_forecast": {
