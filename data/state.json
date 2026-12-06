@@ -968,9 +968,6 @@
   }
  },
  "seen_news": [
-  "d62dc21a7cfb",
-  "a3d168b235c2",
-  "debdbf47ac9d",
   "425e2006e13c",
   "25b2222e06d2",
   "94651cbc1a82",
@@ -3967,7 +3964,10 @@
   "f30fa8eaea00",
   "ddd87c27e2c7",
   "e3d2d62a6ea8",
-  "01b19c7d8aac"
+  "01b19c7d8aac",
+  "2c4ac352ceaa",
+  "57606ecc4a0f",
+  "08ec6369e55f"
  ],
  "news": [
   {
@@ -4125,6 +4125,18 @@
    "cat": "géopolitique",
    "raison": "Menaces de guerre entre Washington et Téhéran alimentant fortement la demande de valeur refuge.",
    "method": "IA"
+  },
+  {
+   "title": "Trump demands ’giant’ Fed rate cut, blames central bank for ’dead’ housing market",
+   "source": "Investing.com",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQUZTNlFwOG9RVU9BVVNzOGJ5OWpaeXQxelFuQW5WdkJnM2pWOVNLOE12SXhoZ2tMbnRWczBEaGc1R0dMN0g2S0diZEtqNFVPeTBRLUE4SUJsd0VWRHR0anIxSU9ONzNPVlNQR1dCc0RRazRhNGxFQzBKb3lKVjdyZm1uVU03UllCSzR2WnFDLWZyMzRqQ3lPZUdrN0JTemRXTUQ4elczTlQwMG5kYU9ManU5aURXM3ROQ0hLZkt3ZWFZbzJzX1pUaS16QXpTZw?oc=5",
+   "published": "2026-12-06T16:01:54+00:00",
+   "id": "57606ecc4a0f",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
+   "method": "mots-clés"
   },
   {
    "title": "Odds of conflict in Taiwan Strait low but present",
@@ -6357,18 +6369,6 @@
    "cat": "géopolitique",
    "raison": "La désescalade au Moyen-Orient réduit légèrement la prime de risque géopolitique sur l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Four Killed by Russian Attacks on Ukraine, Key Dam Targeted",
-   "source": "U.S. News & World Report",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOFRPOU82T3ZtMkhlazRKYTJJTEl1T1JBSFFvc3JmbjVzOXJRVjhiRUJnaFZuZndDWVk1cEtPYXVJZE1DczczLXNOeklUVEtDS1dxWkFWeGVkUEY3alRSdlhPb2o3aXJ1Ykl0UVBjVkMwMHVWY2hFcWhlSUg0c09HdldPQUNpRTVDbnYyajhzRUEtVXJveGs1VGlMTTcyWWNqOVVNVW1YTXdxbURLMG9j?oc=5",
-   "published": "2026-12-05T12:13:01+00:00",
-   "id": "48fdb9c6741b",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Poursuite du conflit en Ukraine déjà largement intégrée par les marchés financiers.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8104,9 +8104,10 @@
   "news|d20afda8fdb2": 1796579163.4387665,
   "news|5431367d30b9": 1796580970.5483162,
   "news|b36a37bccaed": 1796581891.5544713,
-  "news|c4212951374d": 1796582765.9981441
+  "news|c4212951374d": 1796582765.9981441,
+  "news|57606ecc4a0f": 1796584581.229446
  },
- "last_bias_label": "FORTEMENT BAISSIER",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-10-26": {
@@ -8592,6 +8593,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-06T19:16:25.242002+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-14), Dollar (DXY 5j) (-13)"
+  },
+  {
+   "ts": "2026-12-06T19:16:21.229527+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump demands ’giant’ Fed rate cut, blames central bank for ’dead’ housing market</b>\n📰 Investing.com · Dim 06/12 17:01\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxQQUZTNlFwOG9RVU9BVVNzOGJ5OWpaeXQxelFuQW5WdkJnM2pWOVNLOE12SXhoZ2tMbnRWczBEaGc1R0dMN0g2S0diZEtqNFVPeTBRLUE4SUJsd0VWRHR0anIxSU9ONzNPVlNQR1dCc0RRazRhNGxFQzBKb3lKVjdyZm1uVU03UllCSzR2WnFDLWZyMzRqQ3lPZUdrN0JTemRXTUQ4elczTlQwMG5kYU9ManU5aURXM3ROQ0hLZkt3ZWFZbzJzX1pUaS16QXpTZw?oc=5"
+  },
+  {
    "ts": "2026-12-06T18:46:05.998233+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>'DECEITFUL': Iran RIPS Apart Trump's 'Hormuz Is Open' Claim, Dares POTUS On Critical Oil Chokepoint</b>\n📰 The Times of India · Dim 06/12 18:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxNemNJQXFFT0xEQ2FHX2FCcnJwWk1UMThGVlF1aV8wRGdjSDBqM09HOHJfOTBxeU11ak9KMXR6WkoxSjlSaWt1YWRkRGJQbXNOZG9CR0I3WUJ2MFBOM0NqbEF2NTkyMnppTjM2bm8zazhHb3NKM1J4WG01UElISnU5dDJaMDE0Q3BBS0ROZDFpeXduTktEd25zV1FycVByNEsxWTJ2WEV0Z3RaUWNDa19uelpJbVd4X0NsOFBSaW9lQVVyenZjVG1KZnNaN01DNk0ybGgzRHdvdzNZQTFESzdVZHhGTTQ1MGtoS1ZVOE1vVUQyaGw1aEh2aEwtR2ZzSW9VS0Vr0gGIAkFVX3lxTE5saFdCM0ZlWm53c2RkZl9aeEhjTmdNdVpKVDVfTWdqa1NSaGlkM2l5Wng2ZmtISjRyeGdMeTU4WFl0ZTFULWtzU0JyZk1ZNnBuMUJLcll0RGY3ZkxCUUZXcE5zakljTWRoQU5lR3NfZnA4eEctQjhWWS1QWFZDQzkyWHhoaGlKcGd6Qzc0S3ZSOTNkZ2U2VUlaaFFVT0lNWFV1TVlYWEIwLVk4Y0pqWTNfUXF3UEY5SmJBYUsyalV3SFplOEFiNmtLdkR1ZnZFbXBVYXpZOTVnb056blRaUTFUS0xwOXRSdWxQSUJuczNveEhWSjZCaWstRFl3UXlOZTVEUV9OWkx2cA?oc=5"
@@ -8880,16 +8891,6 @@
    "ts": "2026-12-05T05:01:34.887024+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed raises rates in search of ‘timelier’ drop in inflation, sees more tightening ahead</b>\n📰 DD News · Ven 04/12 09:36\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQY01TLVNtdy1aVnBkOUY5WUdId0s3ZzA1c1FCenNsZC1TMUdIVzdwUktnVkpkNU5jeThabi1qN012LXZGRUJMb3ZrOEFDOUhlUUxpY18xSGZTcU1xbnpITXdUVzJ6ZVBseThFMWxOQU9GcE5qdEk3bzk2eVJHVzc0SmU4Q0FsNngxd19mRFRsNTdNSk9vNjQzUXpLNnJwSVc2OXItRENjWEZOUjF3Unc?oc=5"
-  },
-  {
-   "ts": "2026-12-05T04:16:11.340041+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Three private planes at Israel’s Ben Gurion Airport damaged by Iran missile debris</b>\n📰 DD News · Ven 04/12 19:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWXhoejZENE1kQnVTZ0s3NzVxNUxydERxVWpmQkNQQzlOWTBFVXdLREJsckMyQnRkcjRLWk5pN1pRZzJtNVotU0xGLWh5QUs1ZTh5MDM5ZUVmVzJ2V1lOa2xqWGFERWdPOXBkSUJDcWdHSWwwX2JLR244MUFzXzM1UkxuT1NXSUQ0Y295a18wb2hkUWlhcnY5clNUY0NoZjMwS0xLV192dVFId2M?oc=5"
-  },
-  {
-   "ts": "2026-12-05T03:31:20.048898+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War</b>\n📰 The New York Times · Sam 05/12 04:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5"
   }
  ],
  "daily_forecast": {
