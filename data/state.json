@@ -968,10 +968,6 @@
   }
  },
  "seen_news": [
-  "d606304a9cc9",
-  "bc26e0fbe254",
-  "b6bda71c6c51",
-  "ad5250d27c22",
   "cf7f76f2f281",
   "0a68ec3ef5bd",
   "64add071ba82",
@@ -3967,7 +3963,11 @@
   "191fc2badad7",
   "9a4d88f8cba4",
   "75c40274867e",
-  "1328a1d0d4e8"
+  "1328a1d0d4e8",
+  "8487656dbf82",
+  "31b1fdc2017d",
+  "fbe4bb9ebc69",
+  "c19796e31d24"
  ],
  "news": [
   {
@@ -4016,6 +4016,18 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump wants a giant Fed rate cut, but markets see 95%-plus odds of a hike this week",
+   "source": "investingLive",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVlTTFNyV3VaNndER2lEU0xjLWJzTnhmQXNzcUJZS1huX1BuM2dCX0E5TXdfSFFrOWNnd0ZabEczSFE4N0VTSVlaS19ZbTdQMFBPV1pEMi1nWElyektLbWt6S0xsV3BPcGw2MHNRVzhycHZVdFBZdERmak9KMVJoWTdmODAwQi1Ua053b3VfaGU2dFhhd0VMVnBtand4b1Q2TGJWamE5b2o0OENvLTFEMFlLckhGT3pnS2l3MWZOcw?oc=5",
+   "published": "2026-12-06T21:10:02+00:00",
+   "id": "c19796e31d24",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6357,18 +6369,6 @@
    "cat": "commerce",
    "raison": "Incertitudes sur les droits de douane de Trump, facteur légèrement stagflationniste favorable à l'or.",
    "method": "IA"
-  },
-  {
-   "title": "US F - 16 jet  struck by a missile fired by another US jet , Iran top military command claims",
-   "source": "aa.com.tr",
-   "theme": "Géopolitique",
-   "link": "https://aa.com.tr/en/americas/us-f-16-jet-struck-by-a-missile-fired-by-another-us-jet-irans-top-military-command-claims/4148622",
-   "published": "2026-12-05T12:30:00+00:00",
-   "id": "e2927ee14211",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Allégations d'incident militaire américain lié à l'Iran, accentuant la demande de valeur refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8104,7 +8104,9 @@
   "news|6111f527f193": 1796589963.994935,
   "news|a7ca0bcab074": 1796590900.8799593,
   "news|73c5b40db304": 1796591898.3355167,
-  "news|34e61ee2f63f": 1796596293.5968657
+  "news|34e61ee2f63f": 1796596293.5968657,
+  "news|c19796e31d24": 1796599881.9902365,
+  "brk|GOLD|pdh|up|2026-12-06": 1796599886.1074314
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8592,6 +8594,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-06T23:31:26.107496+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Or (XAUUSD)</b> casse le plus haut de la VEILLE\nNiveau : 3 821.80 → prix : <b>3 830.80</b>\nATR jour : 129.6$ | Pivot hebdo : 3585.3\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE au-dessus dans <b>50%</b> des cas (extension médiane 12$, 777 cas)."
+  },
+  {
+   "ts": "2026-12-06T23:31:21.990340+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump wants a giant Fed rate cut, but markets see 95%-plus odds of a hike this week</b>\n📰 investingLive · Dim 06/12 22:10\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVlTTFNyV3VaNndER2lEU0xjLWJzTnhmQXNzcUJZS1huX1BuM2dCX0E5TXdfSFFrOWNnd0ZabEczSFE4N0VTSVlaS19ZbTdQMFBPV1pEMi1nWElyektLbWt6S0xsV3BPcGw2MHNRVzhycHZVdFBZdERmak9KMVJoWTdmODAwQi1Ua053b3VfaGU2dFhhd0VMVnBtand4b1Q2TGJWamE5b2o0OENvLTFEMFlLckhGT3pnS2l3MWZOcw?oc=5"
+  },
+  {
    "ts": "2026-12-06T22:31:33.596947+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war</b>\n📰 Fortune · Dim 06/12 20:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxNeEY2Ym5XR2V3UTBNWHJpMm1YU01kcmZfd0g1T2ZZV0xYaVJ5NTFBWkxCNVhLaEJ4amFfX2ZrRmNhUEhiOC1OTF9YWFEzNTFhNHZaX0dNd2lsQ3V2TGpYZjdCU2F1UUNaNFJlb3hPYi1ESU9oRGxlbWhiNVNLSkpKRHRKeEM0UmhMblBZSDJER0ZMQ19QU0M3UndmVjduOHlLeHZBU2tn?oc=5"
@@ -8880,16 +8892,6 @@
    "ts": "2026-12-05T18:16:14.792744+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Iran FM defends attacks on Arab states, threatens renewed crackdown at home</b>\n📰 Iran International · Sam 05/12 18:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E?oc=5"
-  },
-  {
-   "ts": "2026-12-05T17:46:11.209172+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump invokes Reagan as he defends Iran war, tariffs amid political setbacks</b>\n📰 KRTV · Sam 05/12 18:20\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ09pa1dabVA3MFhLeXBkTXEtQVIyVG9BaVRLS3FjZWFrZ2YycFRUQ2ZxbnRLYXB2SVRxUUV5YmpvM3N0WUpKS3MxcVdtbnBwTG9uYlR3VlpLaDlRbENuNEJ4SmlOdHcxbTkyaVUyYVV5NndRbm9uRk1YMzN1LUdiQ2JEdjBrOG55TXA5MjRUTlBJMHFSYjFwcU1ZNFc3TzJrbUFwN3ZHUVBJWDY4UmM3bXhMMGY1S1Q2WS1n?oc=5"
-  },
-  {
-   "ts": "2026-12-05T16:46:07.686616+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>World leaders say US-Iran war lacks clear exit strategy</b>\n📰 UkrMedia News · Sam 05/12 16:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNVFkyejd5azZucEs4emp2Ni0xTEhmS1BDNkRHRVU5VTRKMFpiMHZ4NlVkVm9ZTjZ3dGJkOXBmZFRvcW5BVGZ4WGtBVzQtVUY3MXNQYnNnQldyUFU2U3h0NkZWLU93MmNrTThjZHIzT3VOVFNCNExiN2trb3RfYkNiYkFQWmlpMm8?oc=5"
   }
  ],
  "daily_forecast": {
