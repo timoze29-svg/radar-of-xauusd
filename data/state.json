@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796586346.378875,
+   "ts": 1796590866.8784153,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -968,12 +968,6 @@
   }
  },
  "seen_news": [
-  "df7ec25beb94",
-  "7ff0524c6db3",
-  "7374476b9579",
-  "125eca00a2de",
-  "8b0ebe689021",
-  "ab5eaca02080",
   "1713229c28ec",
   "cc13b77b579c",
   "f02295cfe820",
@@ -3967,7 +3961,13 @@
   "05026e6fe20a",
   "6111f527f193",
   "138a07dde91d",
-  "9e205ea3b2ea"
+  "9e205ea3b2ea",
+  "2fa90e12fae3",
+  "57db8bd1a8f1",
+  "9e06e71fa7f4",
+  "a7ca0bcab074",
+  "dd9d41547cbb",
+  "18911cf4dcb9"
  ],
  "news": [
   {
@@ -4085,6 +4085,18 @@
    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNemNJQXFFT0xEQ2FHX2FCcnJwWk1UMThGVlF1aV8wRGdjSDBqM09HOHJfOTBxeU11ak9KMXR6WkoxSjlSaWt1YWRkRGJQbXNOZG9CR0I3WUJ2MFBOM0NqbEF2NTkyMnppTjM2bm8zazhHb3NKM1J4WG01UElISnU5dDJaMDE0Q3BBS0ROZDFpeXduTktEd25zV1FycVByNEsxWTJ2WEV0Z3RaUWNDa19uelpJbVd4X0NsOFBSaW9lQVVyenZjVG1KZnNaN01DNk0ybGgzRHdvdzNZQTFESzdVZHhGTTQ1MGtoS1ZVOE1vVUQyaGw1aEh2aEwtR2ZzSW9VS0Vr0gGIAkFVX3lxTE5saFdCM0ZlWm53c2RkZl9aeEhjTmdNdVpKVDVfTWdqa1NSaGlkM2l5Wng2ZmtISjRyeGdMeTU4WFl0ZTFULWtzU0JyZk1ZNnBuMUJLcll0RGY3ZkxCUUZXcE5zakljTWRoQU5lR3NfZnA4eEctQjhWWS1QWFZDQzkyWHhoaGlKcGd6Qzc0S3ZSOTNkZ2U2VUlaaFFVT0lNWFV1TVlYWEIwLVk4Y0pqWTNfUXF3UEY5SmJBYUsyalV3SFplOEFiNmtLdkR1ZnZFbXBVYXpZOTVnb056blRaUTFUS0xwOXRSdWxQSUJuczNveEhWSjZCaWstRFl3UXlOZTVEUV9OWkx2cA?oc=5",
    "published": "2026-12-06T17:06:02+00:00",
    "id": "c4212951374d",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Israel says it killed senior Hamas leader in Gaza strike",
+   "source": "The Washington Post",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHA3bF9qQ09VWVNfTXhCZ0tBTXB5WWtJM0R1RlNsNm1IX1hQSkdOXy1EdDRwWnpnWmxYOXRLM19sekhVazJxVWtXbzRicVFzUVpxMVE4WmZ2a0E4XzBWS1dlQjdtY0FmRlNUMDNvM2FUQk9HSTZERVJhM1hlYzYyM25HRHdjYWRrel9Zc29MakJrNGwydU1IR2FwV21KN0ltNjdoeA?oc=5",
+   "published": "2026-12-06T17:01:43+00:00",
+   "id": "a7ca0bcab074",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6357,18 +6369,6 @@
    "cat": "géopolitique",
    "raison": "Appels diplomatiques au dialogue au Moyen-Orient, apaisant temporairement les craintes d'escalade.",
    "method": "IA"
-  },
-  {
-   "title": "Leaders at Doha Forum voice frustration as US - Iran war and Gaza strikes drag on",
-   "source": "dailyadvance.com",
-   "theme": "Géopolitique",
-   "link": "http://www.dailyadvance.com/news/world/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on/article_bf1aa528-5b5f-503d-aa97-9214ccb5f933.html",
-   "published": "2026-12-05T12:30:00+00:00",
-   "id": "43dfbb266644",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Prolongation d'un conflit ouvert USA-Iran et Gaza, soutien massif à la valeur refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8104,7 +8104,8 @@
   "news|8195c3fbe847": 1796585482.4405053,
   "news|3e2284178408": 1796586370.0550768,
   "news|5efc655edea2": 1796587291.807792,
-  "news|6111f527f193": 1796589963.994935
+  "news|6111f527f193": 1796589963.994935,
+  "news|a7ca0bcab074": 1796590900.8799593
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8592,6 +8593,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-06T21:01:40.880023+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel says it killed senior Hamas leader in Gaza strike</b>\n📰 The Washington Post · Dim 06/12 18:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHA3bF9qQ09VWVNfTXhCZ0tBTXB5WWtJM0R1RlNsNm1IX1hQSkdOXy1EdDRwWnpnWmxYOXRLM19sekhVazJxVWtXbzRicVFzUVpxMVE4WmZ2a0E4XzBWS1dlQjdtY0FmRlNUMDNvM2FUQk9HSTZERVJhM1hlYzYyM25HRHdjYWRrel9Zc29MakJrNGwydU1IR2FwV21KN0ltNjdoeA?oc=5"
+  },
+  {
    "ts": "2026-12-06T20:46:03.995025+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Gold Price Outlook: GLD Inflows Rise Ahead of CPI as Trump Urges Rate Cuts</b>\n📰 Benzinga · Dim 06/12 21:30\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1VsSUlMZ0hEX0RRa1h4enBuYkVHcnRrU1Y2WmpjQk1hU2d5NjNJWDREMlNTRGZJQUF1OFdWMWlqdkxHaDd5N3ZJZ000ZV9xcDZReDZ6aFduTF93VTlwdzlpa3BrcGMyZExkVTM5LXBoM0czSlk4M1hjZGJpQzNfX3NSbDNYZFdVa0ZXbEh1bHVoZGhDR1RjdzRYVWFyV0NmZ2pPdTZGTzN6eUI4TGdXUjQ2ODM4Y2kwdDlyZm03bFV2dTdjTjdZenJOR1VzZw?oc=5"
@@ -8885,11 +8891,6 @@
    "ts": "2026-12-05T15:33:42.761224+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>Iran media says Iranian air defences took out downed US F-16 fighter jet</b>\n📰 The Times of Israel · Sam 05/12 08:02\n🧠 Escalade militaire directe USA-Iran potentielle, puissant choc haussier de valeur refuge. [IA]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNN0V1Vk8tcTkxYno5NTBPdk50dGpqZWNOUjNveHU4VXo2TWdFeDhEdXFXNzk2am1KTzJLalgySHBFYXc0N0RPTWpEOEhqNUdVOHBrM0txbU1GcFNTQldCanpqT0NfbklXUTJsNjR1N3JoRE1Vb2l0VVpCZEp2cnFJWEdMeG9Ub2tDdEdnV2hkRmtUc3FqZDJqc3gxSVFHdnMxQ0tPZFBYdFIyR29malprQU5ITDgwWWFpYkE?oc=5"
-  },
-  {
-   "ts": "2026-12-05T13:19:09.735232+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on</b>\n📰 The New Indian Express · Sam 05/12 12:19\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxQbE5iRnh3ZTZoYi1ZUnJyaElRSjEwcTQ0YW9xNzU0R19aWVh2V09DdTFmYV95bnpxS1BDOWJBanRKTHdNWEZYSXhfWWlxRjBvS3FOZ1Uxa1VGb0w1NTBZVGpzZ1FJWHdRU2hsY3A0OTh6YTB2cF95Z1ByWjlQWnloWjh3c09RVEM1Ymt2bWZWa1hQTDdyYXlrcHNiMXJYMVprQnh0RjVFcXRfZ2Vja01PWXBpRklyTG9qTG8xc2xaT1dnbkNaUDY0WHpn0gHXAUFVX3lxTE1KYTJ0RGVtb01ZVDNMdHZpal9ROTNXd0p4bXpYTFNOZGNBSmJFNXc5czFzM1lHN1pUaTVDOUw2aDZFQnZQYjNUamdiNXB1S2h5VFB6VzU2c3QzSnFLS1dWcng1ZWR4ME9WempHZGhTMkQyby1PTmJ6N1I0N1NqSmtyaF9UWXpfMkROQ3RiUGZYVFNsU2Z4QXVXMW1wX1dIa1hTRWcwcjFCeVNSN1pIcXRCb0dzS18xbGZ6YXhKVEJBZFY2bGxPeXZfcnBFSmhsWTRvcDBMcEtn?oc=5"
   }
  ],
  "daily_forecast": {
