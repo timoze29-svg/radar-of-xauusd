@@ -968,9 +968,6 @@
   }
  },
  "seen_news": [
-  "1dcb842e2b5a",
-  "1f8a96aae0ae",
-  "75f53b16695c",
   "01badab2bc3a",
   "fdadc6945385",
   "b6029b7cd0d1",
@@ -3967,7 +3964,10 @@
   "886b8b538807",
   "c4a66a549a48",
   "b7708fa84516",
-  "d122ca2e1c3e"
+  "d122ca2e1c3e",
+  "6de97b91bf16",
+  "d079bb325d59",
+  "9835148844dd"
  ],
  "news": [
   {
@@ -4193,6 +4193,18 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWFsSTRqTXdfYWJnOFkxbFpvY0xxMGhYUHhabndaY1B1eUpNOTcwMWRmcTJhLXAzaVFvdUpzeVNUbWVHWERMYmVaZklLQ011Q2NpZjdzZUdPazRaZ0NDcXhGQmdiX2wwbWtmQ01nSmV6bEJiTXdCY0lhZDhOM2w4NzVlNlpfNlpOZ19OUm5sRVA1bG1QaE5tcWZXVEM0OXUyRmNMektSQkc?oc=5",
    "published": "2026-12-07T09:40:30+00:00",
    "id": "65cd29f9f42c",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+   "source": "CNBC",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0dWZEWGVuRGxsMnpmQnlLMzhfQ3RpOW5PTHlpQllISTVwb095RE1RUHVnd0RSZE5vRUlqWEVUWmtPM3VQTFNKRS1rNzFlOVRVVjk0UEQ2NDI5YlphdkhDOExNNWhRTWxfOEJfOFhNVHNJcThQRDRCTFpNdWPSAYIBQVVfeXFMUFV3dXRvUUdYSWtkMnlxSEYyMzZXMFV5OTdqWTFkUUxPQzdQRlhxRkUzRFg3ak9mUFpwb0NrdnJUMlRhR0d5WlJ6UVNLQ2lLYTVPOHRzcDJ6S0FVVVFqbGUxemZlUldkM0p5MmF1WXRLQ2IwdXBXeW1OS2EwYjZma1IxUQ?oc=5",
+   "published": "2026-12-07T09:38:27+00:00",
+   "id": "d079bb325d59",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6357,18 +6369,6 @@
    "cat": "emploi",
    "raison": "Contraction surprise de l'emploi américain faisant chuter les rendements obligataires et le dollar.",
    "method": "IA"
-  },
-  {
-   "title": "Global Gold Nears $3,800/oz; Vietnam's SJC Gold Bars Rise to 138 Million VND per Tael",
-   "source": "BigGo Finance",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GaWRNc1JNOTlYbkJIZkNZWHBqZGc0TUhuTXJjZjVyNXBTc3NPeFlJbjI5QXdGR1RQNXg5MkotWXRhNDJzMTRfdzlFTTdsXzAyZnBuSVIyNHNjZGZydjJtSmhHc2hXUGMyc0RqU0c0VnBlZDJKYXc?oc=5",
-   "published": "2026-12-06T04:55:00+00:00",
-   "id": "50da74a1c8ac",
-   "impact": 2,
-   "cat": "or",
-   "raison": "Signe d'une forte demande physique locale et d'un momentum haussier persistant.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8086,7 +8086,8 @@
   "news|4c7b2fb1298b": 1796645088.1604698,
   "news|45cb74385dea": 1796645088.9098723,
   "news|e71d5b50f3cb": 1796645776.557328,
-  "pre1h|2026-12-07T08:30:00-05:00": 1796645777.504528
+  "pre1h|2026-12-07T08:30:00-05:00": 1796645777.504528,
+  "news|d079bb325d59": 1796646689.8237698
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8574,6 +8575,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-07T12:31:29.823865+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink</b>\n📰 CNBC · Lun 07/12 10:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTFA0dWZEWGVuRGxsMnpmQnlLMzhfQ3RpOW5PTHlpQllISTVwb095RE1RUHVnd0RSZE5vRUlqWEVUWmtPM3VQTFNKRS1rNzFlOVRVVjk0UEQ2NDI5YlphdkhDOExNNWhRTWxfOEJfOFhNVHNJcThQRDRCTFpNdWPSAYIBQVVfeXFMUFV3dXRvUUdYSWtkMnlxSEYyMzZXMFV5OTdqWTFkUUxPQzdQRlhxRkUzRFg3ak9mUFpwb0NrdnJUMlRhR0d5WlJ6UVNLQ2lLYTVPOHRzcDJ6S0FVVVFqbGUxemZlUldkM0p5MmF1WXRLQ2IwdXBXeW1OS2EwYjZma1IxUQ?oc=5"
+  },
+  {
    "ts": "2026-12-07T12:16:17.504877+00:00",
    "kind": "pre_event",
    "text": "⏳ <b>DANS 74 MIN — 14:30</b>\n\n🇪🇺 <b>ECB President-Designate Hernandez de Cos Speaks</b>  prév. — | préc. —\n🥇 Annonce à fort impact\n\n<b>Scénarios pour l'or :</b>\n🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n\n📌 Contexte : DXY -0.31% aujourd'hui · taux 10 ans +0 pb · biais or -29 (Baissier)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 130$ → attends-toi à des mèches rapides."
@@ -8867,11 +8873,6 @@
    "ts": "2026-12-06T17:46:03.438836+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump urges Fed to deliver 'giant' rate cut</b>\n📰 Breakingthenews.net · Dim 06/12 17:45\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZZRXFwS0xZTTAySW80ZXVtbnB3OGYwQk1wV0RreTRpQTY5SXhNNGs5OEkyX0ZSUjRfdUJqVDNrRDR4MTJiVVVGOHRYY292WDZ6b0VFVDJuMGM3YWJxRmdZU084Z01Nazhyb2tocFBuSTRxSUU4SWdGWGRFMm9MYXJ4THY4RWZYcXJvWUJiQVhrdw?oc=5"
-  },
-  {
-   "ts": "2026-12-06T17:16:08.493624+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump calls for a 'giant' Fed rate cut this week</b>\n📰 TradingView · Dim 06/12 17:29\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQa01QdEVaNUNibHlMamEzeE8zUGJUYzNDNmJjR0N0ajh6Y09CZzM4MFpXcDJjQ0xSV3JsemdLdzNXQ2JNclQ2TThkYUwxVjVwcHQ1bzlFUG14eFl3bmdFUDB3RWRYeDNqLUFCNlY0bUVCaXF3ZkxZRDlmc3JNc3pVMGNKSDFjNGhrdUdfMngybzJfeTh6RGViOXlYWTd1U25TbUE0QWh0MHVYenM0alE?oc=5"
   }
  ],
  "daily_forecast": {
