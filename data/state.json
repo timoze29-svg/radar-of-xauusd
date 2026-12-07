@@ -526,7 +526,7 @@
    }
   },
   "cot": {
-   "ts": 1796609755.4452107,
+   "ts": 1796653871.166647,
    "data": {
     "date": "2026-12-01",
     "net": 151238,
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796650267.7272131,
+   "ts": 1796653871.28349,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -968,11 +968,6 @@
   }
  },
  "seen_news": [
-  "6bdec7ad4090",
-  "f00f61fc839f",
-  "011298f93377",
-  "7fe604056856",
-  "984076c44b52",
   "7162e4db271f",
   "75dfaffabd0a",
   "f557136ddca7",
@@ -3967,9 +3962,26 @@
   "2f555ef95720",
   "074f1a5e2dbf",
   "6265a57b43d7",
-  "3a6ee7b4b082"
+  "3a6ee7b4b082",
+  "1ef2b5ec7901",
+  "b4477208cd4e",
+  "cd5c5bff9e4b",
+  "1b1fa3c1ccde",
+  "1f2c964025bd"
  ],
  "news": [
+  {
+   "title": "China's Central Bank Buys the Dips in Gold to Overtake France and Italy",
+   "source": "BullionVault",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWxlMnBkYTJrODlnR0ZBOFZXd3BCMEJjUmdwakkxRGZlVzZkcmFGRlV3WmNmRFliZmp6bEYySDdRcjQ0bG5tNFFXci1kNDhZTlBjUzNQbWJGLTlWbXg1dWt5aVZhVGRHZ3BOQjRRd2xqelpxRF9TcS1qTTRNMTJXSDZhcThJZjVJWEdHUWg3N2g4QQ?oc=5",
+   "published": "2026-12-07T14:23:30+00:00",
+   "id": "b4477208cd4e",
+   "impact": 5,
+   "cat": "banques centrales",
+   "raison": "haussier or (banques centrales)",
+   "method": "mots-clés"
+  },
   {
    "title": "Would Japan Fight in a Taiwan Strait War?",
    "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
@@ -6357,22 +6369,9 @@
    "cat": "géopolitique",
    "raison": "Mise en garde contre l'escalade, apaisant marginalement les tensions régionales.",
    "method": "IA"
-  },
-  {
-   "title": "Trump humiliated as Federal Reserve expected to raise interest rates",
-   "source": "TAG24 NEWS USA INC",
-   "theme": "Fed",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUEZra3V6M1pPbnBsQlc3TWJyMC1yYWFMLWYwejZXMnVDLUxmQ2R2ZG9NMXliM2NEa3dsbUtDS0ZTS2M0ekhjZ2g4b2xnZWhXcW1tNVFuTGg5RGFmNnVMNTJ2OE9PQzlzdUUwNXByYzg2RU1wRllsNnhzQTFNQkJTb0hHeE1USDkzc2xRNzAzb0hETVdwOFlTVGVIb1ZNSk9QMTdpcUNpSWZXdVRFRnV0U3hHeHg1bUVzcjBhNElEb2tWalVMcDU5dlJ3NERKQdIB0wFBVV95cUxQYl9vcjdsX3psR2xtTkxtYTN2OEJNRG16ajlHTjRYU3o5ZFF4bjh0YWtiTEJBMm1LYktCN0F5dklMSTROdkFxay1MbWg3Z2V1TjZ2STdJaHhEZU5KcDlLbWRiMXhjdEl2bUhueERSRTZNMVQ0c0NYQk5fSEZDd0VYR2NaSUY4dmRqZDFNUTd1bzJRYWM3cW1aeU5hZVpxc0hMQVJ2VVJUelhxdXd6X0JtMlUtMWp6bjZ0M0dOY1U4cEhmdnU1LUczbE5SR1RBSi15UHdr?oc=5",
-   "published": "2026-12-06T07:51:56+00:00",
-   "id": "ffc6bb735ee9",
-   "impact": -3,
-   "cat": "fed",
-   "raison": "Des anticipations de hausses de taux renforcent le dollar et pèsent sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|80941767ea43": 1794838580.5440857,
   "post|2026-11-16T09:05:00-05:00": 1794839505.4793487,
   "news|0dd962eeb777": 1794840380.8535147,
   "news|9581a0ab4364": 1794840381.8638804,
@@ -8083,7 +8082,8 @@
   "news|63162625daa3": 1796650293.4233477,
   "news|38c4207ed4f9": 1796650297.095788,
   "post|2026-12-07T08:30:00-05:00": 1796652106.9611495,
-  "news|074f1a5e2dbf": 1796652973.8242435
+  "news|074f1a5e2dbf": 1796652973.8242435,
+  "brk|SPX|pwh|dn|2026-12-07/2026-12-13": 1796653898.432292
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8571,6 +8571,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-07T14:31:38.432345+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>S&amp;P 500</b> casse le plus bas de la SEMAINE PASSÉE\nNiveau : 7 269.2 → prix : <b>7 242.8</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.68 | 60j 0.52"
+  },
+  {
    "ts": "2026-12-07T14:16:13.824331+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eisenkot Calls Katz 'Liar' Over Claim Coalition Was Formed to Block Iran Strike</b>\n📰 Haaretz · Lun 07/12 13:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAJBVV95cUxOX2U5QXlvZ0VBclpvQTMtVWhWb0RvbEp5TDQ5ZDVtTDlBTGJCeGtrM0lNSlQ3ZEFaTWdhWWtFV2NvX1ZPOWl3RTBnZG10dHVyaDZVUTBXMm1ia19GQU5xWHFOTHpSMzdpMV92b0pkX04xWWhuWHNJVmJnUG5oMWcycy14cGlKVS1nT0QzQ2VoRWhjTkhrRE1paW9Cc2JBNUN1QXFXSnFIVnVseGZScy1jNUp5bEQ0TTNrT0VoRUktLTVLT2JNTXhCMFVvRUhzTkRNQ1g3TGNXRDB3WHkwQjVITVE5eGVOb3hQT1pFR1dOQXJJOWZ1ek56bncwQnZqQlF0cDd3TEFGUXFRM1N0bUZoSkliMHFVX2RIUm5fanl5VUxpa3la?oc=5"
@@ -8864,11 +8869,6 @@
    "ts": "2026-12-06T20:46:03.995025+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Gold Price Outlook: GLD Inflows Rise Ahead of CPI as Trump Urges Rate Cuts</b>\n📰 Benzinga · Dim 06/12 21:30\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1VsSUlMZ0hEX0RRa1h4enBuYkVHcnRrU1Y2WmpjQk1hU2d5NjNJWDREMlNTRGZJQUF1OFdWMWlqdkxHaDd5N3ZJZ000ZV9xcDZReDZ6aFduTF93VTlwdzlpa3BrcGMyZExkVTM5LXBoM0czSlk4M1hjZGJpQzNfX3NSbDNYZFdVa0ZXbEh1bHVoZGhDR1RjdzRYVWFyV0NmZ2pPdTZGTzN6eUI4TGdXUjQ2ODM4Y2kwdDlyZm03bFV2dTdjTjdZenJOR1VzZw?oc=5"
-  },
-  {
-   "ts": "2026-12-06T20:01:31.807885+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Calls on Federal Reserve to Make 'Giant' Interest Rate Cut</b>\n📰 NTD News · Dim 06/12 20:49\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxONFdROV9UcHpadHd0VzRRNUtOX1RsaWJldXNwQUdpUzlSV25RQnBZYTdjWDVMMXVVSzUwTnF3cU9Wd1FpUnVleGpMNGI5WFVtQnN1NkNFeGluZUszdWd3R3VmVUdxQlhjWDhWcUxseTRINnc1ZTA5WEd0dWxTbXhTclZkTEZUOUo2SlYtS3NhTm8wOWNIN2M5SFZFdw?oc=5"
   }
  ],
  "daily_forecast": {
