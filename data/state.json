@@ -968,10 +968,6 @@
   }
  },
  "seen_news": [
-  "0c60400c02fe",
-  "0eb1c00d1c83",
-  "29bbac95a22e",
-  "5cc298abbb9d",
   "48e2f1142afc",
   "1579874e2fd3",
   "cb57faf2bbbe",
@@ -3967,9 +3963,25 @@
   "5290eb433bb1",
   "590c49d2ec8d",
   "2af28c8ce1f4",
-  "8ef47f569ce6"
+  "8ef47f569ce6",
+  "2a53e694a5e0",
+  "d5a9f2ce31be",
+  "bac333046769",
+  "29144478e33f"
  ],
  "news": [
+  {
+   "title": "Poll: American voters don't want to go to war over Taiwan",
+   "source": "Responsible Statecraft",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14Z2hiWnREYkwwWllxV2dMdnl2U0FpU2paakZ1elkxMzNCX1o0RDc3azVlVmNEcjRNaTV2aEpFYjYyc01fYzRlbE0xT3k4V3BYdHAtY3h6NkVGY1VTZlVSRUkwQXRfVGZPVGc?oc=5",
+   "published": "2026-12-07T05:06:30+00:00",
+   "id": "d5a9f2ce31be",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Next Congress will work immediately to end Trump's Iran war, Democrats say",
    "source": "Middle East Eye",
@@ -6357,18 +6369,6 @@
    "cat": "politique US",
    "raison": "Rhétorique belliqueuse et droits de douane stimulant l'aversion au risque et la couverture inflationniste.",
    "method": "IA"
-  },
-  {
-   "title": "Oil Prices Extend Gains on Escalating Middle East Hostilities",
-   "source": "EnergyNow.com",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkhhUjAwdlB6ckdSaEtIT2Q4ODRtdU1aeXZuVy1KZzF4SmZYdVh4RUh2eVl1em5oRURJMVgwcEp3SFJfU25ZU1o2OW9lS1FVQVVaalZwdGJOVlU1eTdoZ2RoV0gtb0VweEpoN0ZYU2NCX21MYTF2M2lESnM1WEJhWHc2VVhpR20yaEtHbFpraVoyMnF6VElF?oc=5",
-   "published": "2026-12-05T17:19:07+00:00",
-   "id": "cd0b9095a92c",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Hausse du brut et tensions régionales stimulant la couverture contre l'inflation.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8109,7 +8109,7 @@
   "news|5b68000ddb7a": 1796618767.8846688,
   "news|996da829a7bf": 1796618768.764332
  },
- "last_bias_label": "FORTEMENT BAISSIER",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-10-26": {
@@ -8595,6 +8595,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-07T05:16:10.337401+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -38)\nMoteurs principaux : Taux réels 10 ans (20j) (-14), Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-10)"
+  },
+  {
    "ts": "2026-12-07T05:01:39.726532+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -42)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-14), Dollar (DXY 5j) (-14)"
@@ -8888,11 +8893,6 @@
    "ts": "2026-12-06T04:46:09.128726+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran’s Araghchi says US war goals have failed, urges negotiated solution</b>\n📰 Al Jazeera · Sam 05/12 16:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0I5dlppM2F5dkxCSi1BWkc2eE1INzFPTVk0a1NsdWhUNnktQk42aEgxU05VSUk2ZlZaU2NmVHdyZUo0dFdTUkRBZ2w3SWQyZUdpRFdmMWluRWR6eVBnMGFvVkRfOWx3dHBFSjNYVmI1NTFzV0k4WFIxRWNXRTFQSXZTd1o0Q3o4dXFCTWVMU2dYSzRodDJnUmdFMHltRmhpUlVjODdRdExadTNpblQ3eNIBtgFBVV95cUxPdVpvSGRUVEI0YnRQbXdJOGFMNHcyNmJlMjQwbGphRkdlbzdjQkhlcnRIaTdwTkRxNTJ2U3JoR2hNVzkybTNyLS01VE5LQ1hXYmFuWlBKeDBGUmhnZmJ1Y2pGUE9LSXk1QUdGOFhma0Z3bUdDcXlkRmQxc21KYzhxMUdzbTBLVFJ5TVFoS1p3dlI0NUl3Zjd1MmpiSzFnNW10LS0wNWZ2ZXdER3R4T2Z2X1pDYUdFdw?oc=5"
-  },
-  {
-   "ts": "2026-12-06T04:46:08.381336+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>‘Patient’ Putin banking on another winter strike to break Ukraine: CIA chief</b>\n📰 South China Morning Post · Dim 06/12 04:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3plVGV2Rzk0OEkxT0EyU0hEZDdXQzl1bFpjNm13Y2t4RUFId09ERFVCQmJZRHpKVFFFSWFnQWkzcHpqdktLOTQ5dXpDTVhtbXVVNGNnOVFzcUpJNUN1VENmbnc3S3RkV24zemhTd25NcWpFOFk0VEpCX3hJcDFsS2JHelVPYUdWNzk3ODdTODZqV2QtSUlWaERMcHZUOTY4Z0hVaXBudjNkLUZOY0xJWldZa0ZuNWt2aWdUaGJCRzVHNlJ3R3I2U1I5VjV0SlZGWThlQ9IB1AFBVV95cUxPb2ZTTW8xczZqb1duV1RWeTEwcnJLUDlQX3RYT2JZRXkzMkc2R2pwM0tRSXNFMzFjN1ZyVmN1eVNaMDYxenJNQTdadVNQZktEOFJkZkhibXVqWWRkdFFSeTZhUWJ4NlVsV3NOYV9EMFpkYndQbXlneHB1bHRPMFM3Tjl6T08yU0x3V0ptLUtnWEVHYjlkVTZCNEJVTzF0eEdTTVRmTUlXaktvRkEtZGw4NDZuTVlwTzQ1ZjNNUjQwc3BWZF8zdG1MRGRVSkVsaWY2d2ZBbQ?oc=5"
   }
  ],
  "daily_forecast": {
