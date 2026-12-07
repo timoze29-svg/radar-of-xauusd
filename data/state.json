@@ -968,10 +968,6 @@
   }
  },
  "seen_news": [
-  "7299ec9c7c6e",
-  "2c739e143431",
-  "0408c1886d6d",
-  "e6a4c96f3559",
   "8ddcd10e207f",
   "cbd71fc42a6c",
   "88ef3453a0a7",
@@ -3967,9 +3963,25 @@
   "fa79c11f11ad",
   "5a13dd72b129",
   "2472da631800",
-  "ad9bd6ce504c"
+  "ad9bd6ce504c",
+  "04eb9a189f54",
+  "593cfc977248",
+  "19c678cc25ac",
+  "d80b6e969994"
  ],
  "news": [
+  {
+   "title": "Next Congress will work immediately to end Trump's Iran war, Democrats say",
+   "source": "Middle East Eye",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNREhjR25PdUJidVBfNHlyeGx3dFJCbkMzdzFrRW44TkUwZlREWVcxdk83dm9lWEIyenc1bmtwbl81RlRhMDFzUUFXdm9ZbFhhOGN0czdkSHBsYnJSTGJ6bFlfb3dSdmo1OXRLXzI0b2N2WUV0RDVRcnowZVJvUWJNT2k4MU1kQVFoQTZhbEVEUmVkcXBvSjZkWHJYVkZZUG5OX1FSbm5BNXVXN1lPMUxQSUxub1FaVEFheVZlWjk3NUZaWU9y?oc=5",
+   "published": "2026-12-07T03:36:00+00:00",
+   "id": "593cfc977248",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "US President Trump’s 300% tariff threat piles pressure on Samsung, SK hynix",
    "source": "Asia News Network",
@@ -6357,18 +6369,6 @@
    "cat": "géopolitique",
    "raison": "Frappes militaires directes et choc pétrolier déclenchant un réflexe refuge majeur.",
    "method": "IA"
-  },
-  {
-   "title": "U.S. Jobs Slump: 6,000 Lost as Inflation Threat Persists",
-   "source": "STL.News",
-   "theme": "Emploi US",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SSS1oWmZlSkE1LWN2X0h0aTJ1SkVZU2Z0aXlVLThWWE9oZjcxOE1BRXJYT0RlR0F2eGEwYy1TZHRfdW92elZrUVA4c21INzBkRHltTzhPQVJJWjFoRXc?oc=5",
-   "published": "2026-12-05T16:52:15+00:00",
-   "id": "63e5d8b1cce1",
-   "impact": 4,
-   "cat": "emploi",
-   "raison": "Risque de stagflation aux États-Unis, environnement historiquement très porteur pour l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8108,7 +8108,8 @@
   "news|09a16f40e1be": 1796609772.317326,
   "news|e679b760ccc9": 1796609776.0362487,
   "news|b99481bad6dc": 1796614285.2291725,
-  "news|063e9ca5b2e2": 1796614286.3281062
+  "news|063e9ca5b2e2": 1796614286.3281062,
+  "news|593cfc977248": 1796616969.4721308
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8596,6 +8597,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-07T04:16:09.472206+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Next Congress will work immediately to end Trump's Iran war, Democrats say</b>\n📰 Middle East Eye · Lun 07/12 04:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxNREhjR25PdUJidVBfNHlyeGx3dFJCbkMzdzFrRW44TkUwZlREWVcxdk83dm9lWEIyenc1bmtwbl81RlRhMDFzUUFXdm9ZbFhhOGN0czdkSHBsYnJSTGJ6bFlfb3dSdmo1OXRLXzI0b2N2WUV0RDVRcnowZVJvUWJNT2k4MU1kQVFoQTZhbEVEUmVkcXBvSjZkWHJYVkZZUG5OX1FSbm5BNXVXN1lPMUxQSUxub1FaVEFheVZlWjk3NUZaWU9y?oc=5"
+  },
+  {
    "ts": "2026-12-07T03:31:26.328228+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes</b>\n📰 Bloomberg · Lun 07/12 03:15\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5"
@@ -8889,11 +8895,6 @@
    "ts": "2026-12-06T00:01:38.954603+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Doha Forum 2026: Iran says US failed to achieve its war aims</b>\n📰 Euronews.com · Sam 05/12 18:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNbTJjOTdyc2c3WFlTUHVBU1VQX2N5OWdZN3o2U2NhaURadUVnNWpCOUZuY3pSTjBtS1pNeWhGTTJhTU82MGF1R3h1d3NGNUVNNEhEMU02RnpOMUxXYkdqaFA4cUN5ZE9id3JCWWhEMjBOcHdQZW5sLW1GbzRwQUJGTDU1dnFUN0tXMEp6MlFwdVQ2WkFRVzNhcjItbUlYZ2JXUlZ6ajV0ZmQxejVQRTg5QVdZV0pSYUsxQ3c?oc=5"
-  },
-  {
-   "ts": "2026-12-05T23:46:10.156581+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz</b>\n📰 DW.com · Sam 05/12 23:21\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5"
   }
  ],
  "daily_forecast": {
