@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1796591748.455652,
+   "ts": 1796614263.1625583,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796610659.3530345,
+   "ts": 1796614263.2155912,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -968,10 +968,6 @@
   }
  },
  "seen_news": [
-  "7e6fe391bc03",
-  "c52efe66e5f9",
-  "b74c14064acc",
-  "90e9e8c4184b",
   "15d808946699",
   "0f16b0505090",
   "bbc5f79032fa",
@@ -3967,7 +3963,11 @@
   "e5bf419b8f54",
   "29208a8052d6",
   "7a7c933991dd",
-  "97ea1174a144"
+  "97ea1174a144",
+  "b99481bad6dc",
+  "6561935b838e",
+  "063e9ca5b2e2",
+  "61b093d3d8d3"
  ],
  "news": [
   {
@@ -3980,6 +3980,30 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+   "source": "CNBC",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sS0trY3d4UW5Yd3ZPdTRwck94cVkwY1djMkV1ODF4cGtsMDU4TGNMcllrdFNUdk45UVpydjFYUllxVVVnemFHNFRPTTloRTd4UktvUTU0ajhyVkh2T1pySzVGZk5rS2tFVG8weGdEZ9IBdEFVX3lxTE1iSEZLaTZYZFFLQnFIVFB1aW1lbWZ4VEl6ZUhMOE5NQ28waktKR1Bqc0l4aC1ieUFRUHVfejdhSkc2S3dqUjVhUkQzV2lxMndXTUNwOVg2akNXa1RwNzRKUGRJcEs3QUwya0xpZTY5QV84ellJ?oc=5",
+   "published": "2026-12-07T02:47:00+00:00",
+   "id": "b99481bad6dc",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+   "source": "Bloomberg",
+   "theme": "Banques centr.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+   "published": "2026-12-07T02:15:00+00:00",
+   "id": "063e9ca5b2e2",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6345,36 +6369,9 @@
    "cat": "taux",
    "raison": "Poussée des rendements obligataires renforçant le coût d'opportunité au détriment de l'or.",
    "method": "IA"
-  },
-  {
-   "title": "US’ Trump gives no timeline for arms sale",
-   "source": "Taipei Times",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRbWtiZ0RJRlZIUmpCWGNaYzZ6a01YY0FuUUwzLXdVVUlPMFhRMkF2bUVFOWg1WUw2UWpucWVRcEpKZVZ3NWJsZVljWHNneHd1WXdSSkZOcF9pREdIY2ZzMW1FVVVwN0NDNUtDVU5Bb0oxdTZQdU92emVn?oc=5",
-   "published": "2026-12-05T16:00:00+00:00",
-   "id": "29a751e98498",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Incertitude reportée sur Taïwan, temporisant légèrement les tensions directes sino-américaines.",
-   "method": "IA"
-  },
-  {
-   "title": "Disagreement Over Timing: Three Reasons Israel May Delay a Strike on Iran",
-   "source": "شبكة يافا الإخبارية",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Pd2NZWTNqVmFTSXpBV3lUWnZqb3VBa2J3MkZUU0FMakI4LTdGMGowWGVGdTFnLWZzVVBqOVpCejJ3SGZONzNyVW9kZzNycTZV?oc=5",
-   "published": "2026-12-05T15:36:21+00:00",
-   "id": "3a31f20c156e",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Report potentiel des frappes réduisant temporairement la prime de risque géopolitique sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|d14f85a394b0": 1794797177.8392363,
-  "news|f5b676743ed0": 1794798281.3390825,
-  "news|1125df8e0790": 1794798282.2569835,
   "news|d539aeb17a50": 1794802569.8168106,
   "news|7bdac87376a1": 1794802572.45694,
   "news|773cf420caca": 1794802573.2119582,
@@ -8109,7 +8106,9 @@
   "news|f92b8b0ff6fa": 1796607085.2540362,
   "news|dd2f2055c08e": 1796607086.0639193,
   "news|09a16f40e1be": 1796609772.317326,
-  "news|e679b760ccc9": 1796609776.0362487
+  "news|e679b760ccc9": 1796609776.0362487,
+  "news|b99481bad6dc": 1796614285.2291725,
+  "news|063e9ca5b2e2": 1796614286.3281062
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8597,6 +8596,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-07T03:31:26.328228+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes</b>\n📰 Bloomberg · Lun 07/12 03:15\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5"
+  },
+  {
+   "ts": "2026-12-07T03:31:25.229275+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall</b>\n📰 CNBC · Lun 07/12 03:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMib0FVX3lxTE5sS0trY3d4UW5Yd3ZPdTRwck94cVkwY1djMkV1ODF4cGtsMDU4TGNMcllrdFNUdk45UVpydjFYUllxVVVnemFHNFRPTTloRTd4UktvUTU0ajhyVkh2T1pySzVGZk5rS2tFVG8weGdEZ9IBdEFVX3lxTE1iSEZLaTZYZFFLQnFIVFB1aW1lbWZ4VEl6ZUhMOE5NQ28waktKR1Bqc0l4aC1ieUFRUHVfejdhSkc2S3dqUjVhUkQzV2lxMndXTUNwOVg2akNXa1RwNzRKUGRJcEs3QUwya0xpZTY5QV84ellJ?oc=5"
+  },
+  {
    "ts": "2026-12-07T02:16:17.218717+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Taux réels 10 ans (20j) (-14), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-10)"
@@ -8885,16 +8894,6 @@
    "ts": "2026-12-05T23:46:10.156581+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz</b>\n📰 DW.com · Sam 05/12 23:21\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5"
-  },
-  {
-   "ts": "2026-12-05T23:31:29.270781+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>TERROR ATTACK FOILED : IDF Eliminates Six Armed Terrorists Near Syrian Border , Releases Dramatic Radio Recordings</b>\n📰 theyeshivaworld.com · Sam 05/12 22:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.theyeshivaworld.com/news/israel-news/2632593/terror-attack-foiled-idf-eliminates-six-armed-terrorists-near-syrian-border-releases-dramatic-radio-recordings.html"
-  },
-  {
-   "ts": "2026-12-05T23:31:28.281002+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>IRAN STANDOFF : Foreign Minister Admits U . S . Sanctions Are Hurting Tehran , Warns Renewed War Could Erupt At Any Moment</b>\n📰 theyeshivaworld.com · Sam 05/12 22:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html"
   }
  ],
  "daily_forecast": {
