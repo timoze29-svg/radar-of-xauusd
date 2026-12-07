@@ -968,10 +968,6 @@
   }
  },
  "seen_news": [
-  "01badab2bc3a",
-  "fdadc6945385",
-  "b6029b7cd0d1",
-  "985fdd71aa12",
   "cd5dabfe7f00",
   "2b14d6697992",
   "1bf34392f827",
@@ -3967,7 +3963,11 @@
   "d122ca2e1c3e",
   "6de97b91bf16",
   "d079bb325d59",
-  "9835148844dd"
+  "9835148844dd",
+  "654f75bea94e",
+  "00d7566c5017",
+  "bf63eee04874",
+  "0d182c24fed6"
  ],
  "news": [
   {
@@ -4482,6 +4482,18 @@
    "published": "2026-12-07T06:03:35+00:00",
    "id": "23523354fd7c",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Rubio says Trump's war against Iran not 'necessarily popular' but needed to stop a nuclear threat",
+   "source": "Charleston Gazette-Mail",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYjM1elFQTHp1cHo2M19US2NFaGZlZUFOREFrS0tFMlVqWW9jNWdKMnJqY3VVY09nR3NnMHJmMENJbjVBb2dLN2c5c054el9nWk5CR2RNWWJBbnMtT1RsMmNrZ2htaWY1ejNNNXRibmNFWnV5OTdWQ1hoenB6NThNTFYxQUJWSDcydDhLZ0hZTFdud2E3NlJpMThTaHEzdHplZGgyVjBGVFBXOUl1NEw0a2t3eVVONWN5RjZQVng0NnpqT1NZTVZhTFlLU0xNZGlrOEpJYm0xaXpSUHdnNWRHdFJheUg5bjRzOEZfTWhwSS1pYkkzTDFwdHZiYmwtWjNGcDBZcTlXeEV6Y28?oc=5",
+   "published": "2026-12-07T06:00:00+00:00",
+   "id": "0d182c24fed6",
+   "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6357,22 +6369,9 @@
    "cat": "géopolitique",
    "raison": "Absence de paix à court terme en Ukraine maintenant la prime de risque intacte.",
    "method": "IA"
-  },
-  {
-   "title": "US unexpectedly sheds jobs in November",
-   "source": "NST Online",
-   "theme": "Emploi US",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcTFwUEhDSmlfVGJPRmM0UW1CQjNYVnRPYS1zMjl1aHdfZ0ltV3NvdktSUjNzOW8yNVBRWEc2NWxHek9LODJ4OWNZSEtpNWVLdno3SWs2Q0pwYlRNMDJQS1d2c0RPZHZ6djZCZVVvNGtfLVRZUjJwMDZZa0ZFSElSS3dyd3AwSHNTM0s4QVBVZnVKcTU3alpfc0NIUURZd9IBngFBVV95cUxPcTFwUEhDSmlfVGJPRmM0UW1CQjNYVnRPYS1zMjl1aHdfZ0ltV3NvdktSUjNzOW8yNVBRWEc2NWxHek9LODJ4OWNZSEtpNWVLdno3SWs2Q0pwYlRNMDJQS1d2c0RPZHZ6djZCZVVvNGtfLVRZUjJwMDZZa0ZFSElSS3dyd3AwSHNTM0s4QVBVZnVKcTU3alpfc0NIUURZdw?oc=5",
-   "published": "2026-12-06T05:00:22+00:00",
-   "id": "1012358ddbf2",
-   "impact": 5,
-   "cat": "emploi",
-   "raison": "Contraction surprise de l'emploi américain faisant chuter les rendements obligataires et le dollar.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|6e812267f444": 1794832475.262309,
   "pre1h|2026-11-16T09:05:00-05:00": 1794833274.8177786,
   "news|3045c94a4f78": 1794834099.6234388,
   "news|508083ad2b46": 1794834100.4833496,
@@ -8087,7 +8086,8 @@
   "news|45cb74385dea": 1796645088.9098723,
   "news|e71d5b50f3cb": 1796645776.557328,
   "pre1h|2026-12-07T08:30:00-05:00": 1796645777.504528,
-  "news|d079bb325d59": 1796646689.8237698
+  "news|d079bb325d59": 1796646689.8237698,
+  "news|0d182c24fed6": 1796647569.7183967
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8575,6 +8575,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-07T12:46:09.718482+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Rubio says Trump's war against Iran not 'necessarily popular' but needed to stop a nuclear threat</b>\n📰 Charleston Gazette-Mail · Lun 07/12 07:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYjM1elFQTHp1cHo2M19US2NFaGZlZUFOREFrS0tFMlVqWW9jNWdKMnJqY3VVY09nR3NnMHJmMENJbjVBb2dLN2c5c054el9nWk5CR2RNWWJBbnMtT1RsMmNrZ2htaWY1ejNNNXRibmNFWnV5OTdWQ1hoenB6NThNTFYxQUJWSDcydDhLZ0hZTFdud2E3NlJpMThTaHEzdHplZGgyVjBGVFBXOUl1NEw0a2t3eVVONWN5RjZQVng0NnpqT1NZTVZhTFlLU0xNZGlrOEpJYm0xaXpSUHdnNWRHdFJheUg5bjRzOEZfTWhwSS1pYkkzTDFwdHZiYmwtWjNGcDBZcTlXeEV6Y28?oc=5"
+  },
+  {
    "ts": "2026-12-07T12:31:29.823865+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink</b>\n📰 CNBC · Lun 07/12 10:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTFA0dWZEWGVuRGxsMnpmQnlLMzhfQ3RpOW5PTHlpQllISTVwb095RE1RUHVnd0RSZE5vRUlqWEVUWmtPM3VQTFNKRS1rNzFlOVRVVjk0UEQ2NDI5YlphdkhDOExNNWhRTWxfOEJfOFhNVHNJcThQRDRCTFpNdWPSAYIBQVVfeXFMUFV3dXRvUUdYSWtkMnlxSEYyMzZXMFV5OTdqWTFkUUxPQzdQRlhxRkUzRFg3ak9mUFpwb0NrdnJUMlRhR0d5WlJ6UVNLQ2lLYTVPOHRzcDJ6S0FVVVFqbGUxemZlUldkM0p5MmF1WXRLQ2IwdXBXeW1OS2EwYjZma1IxUQ?oc=5"
@@ -8868,11 +8873,6 @@
    "ts": "2026-12-06T18:16:10.548388+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>BofA Warns: For the Fed to Resume Rate Cuts, Markets May First Endure a Round of Pain</b>\n📰 Longbridge · Dim 06/12 09:03\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTE83andXMzRLenlHaWw2ajB3MUw0QkFtSENiX3JaaDlqMElWSkV4M3FNU3RBSnBWd1NramlZM1VzTjlOUVJ6OUlCS09ITFpsWmd1cVE?oc=5"
-  },
-  {
-   "ts": "2026-12-06T17:46:03.438836+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump urges Fed to deliver 'giant' rate cut</b>\n📰 Breakingthenews.net · Dim 06/12 17:45\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZZRXFwS0xZTTAySW80ZXVtbnB3OGYwQk1wV0RreTRpQTY5SXhNNGs5OEkyX0ZSUjRfdUJqVDNrRDR4MTJiVVVGOHRYY292WDZ6b0VFVDJuMGM3YWJxRmdZU084Z01Nazhyb2tocFBuSTRxSUU4SWdGWGRFMm9MYXJ4THY4RWZYcXJvWUJiQVhrdw?oc=5"
   }
  ],
  "daily_forecast": {
