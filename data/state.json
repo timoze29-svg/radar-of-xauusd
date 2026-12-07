@@ -968,11 +968,6 @@
   }
  },
  "seen_news": [
-  "9fe2bf31faee",
-  "38d53821bf57",
-  "52ae4f5fd963",
-  "b3aaa3b5b4d1",
-  "427612162fe5",
   "31c189613b47",
   "50e22a0469a9",
   "6a5401c8e9c7",
@@ -3967,7 +3962,12 @@
   "d46918b5b2f8",
   "2eeb2da3a697",
   "91827f6e6018",
-  "1b7e14f5b72d"
+  "1b7e14f5b72d",
+  "bdd9009be266",
+  "705104ba06e8",
+  "722bd93ca7e1",
+  "a2701e3d64d1",
+  "186068159e89"
  ],
  "news": [
   {
@@ -8113,7 +8113,7 @@
   "news|f92b8b0ff6fa": 1796607085.2540362,
   "news|dd2f2055c08e": 1796607086.0639193
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
  "forecasts": {
   "2026-10-26": {
@@ -8599,6 +8599,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-07T01:46:03.280028+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -40)\nMoteurs principaux : Taux réels 10 ans (20j) (-14), Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-10)"
+  },
+  {
    "ts": "2026-12-07T01:31:26.064034+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran says it captured US drone intact in Strait of Hormuz</b>\n📰 Anadolu Ajansı · Dim 06/12 18:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1hBZVJ1Rld4ZHVkQ2FhQzRxaGhzV0pfMGN5RVVhYUxFNFNmUTczMDhZcnJEY1hrVGwyNWNEaGJwQzVPS3B0bXRLMlNydk9RZE5HMVJoQkcwcFFacUtLc2U4S3F0UmF1WHVhaWFtMkNlbERCU3dGZk16bGtIdElrNGpTTER4YWNXT01ENTV0by1zZVI2am0tckpESQ?oc=5"
@@ -8892,11 +8897,6 @@
    "ts": "2026-12-05T22:31:15.789776+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Pakistan: 8 killed, over 950 rescued in mine attack; all 7 terrorists neutralised</b>\n📰 The Economic Times · Sam 05/12 19:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS19qOXpnM1pkbnpVVzdWQmtHYjdRQ1YzM1UydDNaMEJSSTBqek5aZ1lNT0gxTXpMWW1MSEdBMG5zRjFmdnczN18tLTdTWV9tMGltdzFYTmhyMllPaHVEc2ZJRWpVOU10TlZNanQ1SmRRdkhMMDFrWlFKVmFJX2xLa1pYT3ZvdTN3RzZmTVM2MkVzTmRXcXZWSHhob1ZNc252anBIa0lJQnktX1N4TVVVUVJ6T2h4a1Fpc3JqLUl2M1pRbUFqdU82UzBOS2w5M05sdUFXdVM2Uy1Xbkdoa0xlbm9wcTV3ZXNMdTRFXzltT3UtMHZ3bmlSWXNB0gH6AUFVX3lxTE5LX2o5emczWmRuelVXN1ZCa0diN1FDVjMzVTJ0M1owQlJJMGp6TlpnWU1PSDFNekxZbUxIR0EwbnNGMWZ2dzM3Xy0tN1NZX20waW13MVhOaHIyWU9odURzZklFalU5TXROVk1qdDVKZFF2SEwwMWtaUUpWYUlfbEtrWlhPdm91M3dHNmZNUzYyRXNOZFdxdlZIeGhvVk1zbnZqcEhrSUlCeS1fU3hNVVVRUnpPaHhrUWlzcmotSXYzWlFtQWp1TzZTME5LbDkzTmx1QVd1UzZTLVduR2hrTGVub3BxNXdlc0x1NEVfOW1PdS0wdnduaVJZc0E?oc=5"
-  },
-  {
-   "ts": "2026-12-05T22:16:04.844780+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>All sides of the Iran War are finding incentives to escalate</b>\n📰 The Hill · Sam 05/12 19:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjZHYkppdDBkeG1TcXZULThPOGNKRkNKS0dWcFNwbkVEcE41MzZQZVR1OE4xWVhZanVPTHJCSy1RcXVoOTJyaUlvWmVhWGg4X0RzbDNsdl9zaFZUeWs0eUR5Z2RnTEdKeFZScGxOekJfbndHSUp1UWNHdzJGUnk2c3lFbmhSSk8yVUJJVldB0gGTAUFVX3lxTFBxdXFPb2NWaWk1RzVPNHNEYzRsSWpUZkxzTHZteGZNX25tZ0E3LVVYclZWZVpDcnc2djM4Wm95SXVJOXY2dVZ5aVJ2OWVmUkgxa2JZaS1qMmNGRzZ6cGJfVlZ1V0s3cHpNaVlIN21iangtNjJjVUNNd3o0MXdLZTRXVHBJOEtGUW9yaXhCWFdmVW95NA?oc=5"
   }
  ],
  "daily_forecast": {
