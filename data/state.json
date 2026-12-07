@@ -968,11 +968,6 @@
   }
  },
  "seen_news": [
-  "1dba9b5e915f",
-  "9b773cce0467",
-  "63dcc0134225",
-  "2ee4e715a1c8",
-  "9765b4cf2a82",
   "917bdc7c12cc",
   "a7cac256e326",
   "aff83d5595bc",
@@ -3967,7 +3962,12 @@
   "19b81c456645",
   "4448f1b2a116",
   "f70613ce5d05",
-  "6ea466764bd0"
+  "6ea466764bd0",
+  "36299bbebc0e",
+  "23523354fd7c",
+  "a190b2080bbd",
+  "8cd0fddf0298",
+  "c88516271133"
  ],
  "news": [
   {
@@ -4028,6 +4028,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Donald Trump is running out of time in Iran as Democrats vow to defund his war",
+   "source": "The Irish Times",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaXhYUGRzSXh5amxqejNlVUppZ0kxdE1ZUkViaHZQYzdNeVB5LVd5U2dOazFPamc3dzdLVHBtSERMOGFXanhROU1ucGo3RnFzUGItR3lGczZLdHlERXJXenVIUEwxWjFGVGg4VWF3Yk5JbHFyYjA4Z2wtSG5Ja0puVEIyQ2NHV0VJbktwb19ENHZsVkR1Ym8wdDVhNWd0NGw3eU1ybUhncVNBVmVFNHhNNGZhMi1XZkRfQndGMGtlUlRmU1huMlFVR1ZYbVZOeXU5?oc=5",
+   "published": "2026-12-07T06:03:35+00:00",
+   "id": "23523354fd7c",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6357,22 +6369,9 @@
    "cat": "géopolitique",
    "raison": "Rhétorique politique sans nouvelle dynamique opérationnelle sur les marchés financiers.",
    "method": "IA"
-  },
-  {
-   "title": "Middle East latest: Iran's Araghchi hints at possible shift in nuclear doctrine",
-   "source": "The National",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1dDcC1oT1hscGtUZFZhNGhOTTZfS2VjUXotV25OZk56NjBKM09XRk1kWk9zSnAySVE4aU54LVdiNzBSMkRGMU9jb1lEaXJKcVZjcWt6QnM1NUV4Q0REblhJWnJYMEJvRlZZSFUyX3dhekNNVjRaVEh3bk5KdGlxYzdyWjdZa3UzYnRweUc2Wnc3OEh2Zlo3NkFGbHJ1Y0hYSGxNS09BMjFWSDg3aDZ1WC1iTVI?oc=5",
-   "published": "2026-12-05T18:52:18+00:00",
-   "id": "6ab9f60546ef",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Menace de prolifération nucléaire iranienne accroissant significativement le risque systémique mondial.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|2415d35b6c6b": 1794814293.134299,
   "news|81c347758bb5": 1794817522.3607767,
   "news|6a1dbdaca927": 1794819133.2776668,
   "news|44c16061e0d2": 1794819134.1411443,
@@ -8085,7 +8084,8 @@
   "rep|daily|2026-12-07": 1796623296.9103928,
   "news|83c1c195e1d9": 1796625087.861503,
   "news|171fe9f84419": 1796626909.3700497,
-  "news|1d6940e0a76f": 1796627761.7002676
+  "news|1d6940e0a76f": 1796627761.7002676,
+  "news|23523354fd7c": 1796629572.7092524
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8573,6 +8573,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-07T07:46:12.709331+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Donald Trump is running out of time in Iran as Democrats vow to defund his war</b>\n📰 The Irish Times · Lun 07/12 07:03\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaXhYUGRzSXh5amxqejNlVUppZ0kxdE1ZUkViaHZQYzdNeVB5LVd5U2dOazFPamc3dzdLVHBtSERMOGFXanhROU1ucGo3RnFzUGItR3lGczZLdHlERXJXenVIUEwxWjFGVGg4VWF3Yk5JbHFyYjA4Z2wtSG5Ja0puVEIyQ2NHV0VJbktwb19ENHZsVkR1Ym8wdDVhNWd0NGw3eU1ybUhncVNBVmVFNHhNNGZhMi1XZkRfQndGMGtlUlRmU1huMlFVR1ZYbVZOeXU5?oc=5"
+  },
+  {
    "ts": "2026-12-07T07:16:01.700383+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says ‘Buy’ Before Prices Climb Higher</b>\n📰 TradingView · Lun 07/12 07:49\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihAJBVV95cUxOSmdtU3VNbTNKNkJ3c0JYRUQ1WmhIUXhPQTJzZ2Fra2FUR0otQU14TmRsN3l3ckoybXFDcnQ2aENhWF8tZkZaejAtZEExaWdCeUJWTlVSLWZITFg2NzhmeWVlSDZiOVBsdWRWU0lKMDJJZjZCY3BIbENEYXdrSzdGUk05eDJjYndkaC1IdTVmZmVkY24tWWRTVGVmdmlaLW9KRDlQbUdoMWpJVmZndzZnNGNFT2N5aVlHamNnRFg3QVdpekRjLTY0cFB6ZkR1UXhscDdtYVZzNTJVOTFrZ19pYVFxZnN3LUVUdENkcGZjemF5RWxvUk84bFZRb1hYcDllR0kwaw?oc=5"
@@ -8866,11 +8871,6 @@
    "ts": "2026-12-06T09:18:41.823912+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Launches New Strikes on US Military Facilities in Kuwait and Bahrain Amid Peace Talks</b>\n📰 https://globalpost.com/ · Dim 06/12 09:12\n🧠 Escalade militaire majeure au Moyen-Orient provoquant un puissant réflexe d'achat refuge. [IA]\n🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxNdmVYTW1PZ0pGdWtQV0V5dEdDeThqdkRQaFhCQVRhTUNhaTZlcTdmV3Y0YlY1ZXUxU19JUWlRNzVKc21FWExWMW9iX050QjBPUm1Ocl9haDdVUWhWN0hHUEEyd0N3dERTOTV1dUZNakp1dVU4RllKNkVaZ1hBSWtLckl0LUZJak44X19IQU5zTzJqblRiZFFTWloxY0JvMUtzTDk3THRLVVdpaXhKMFJIMWhGdmVkV2ViaVctdm1rTQ?oc=5"
-  },
-  {
-   "ts": "2026-12-06T07:16:16.841204+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-7/10)\n\n<b>US Federal Reserve expected to raise rates as inflation bites</b>\n📰 Gulf News · Dim 06/12 05:43\n🧠 Perspective de hausses de taux de la Fed poussant rendements et dollar à la hausse. [IA]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPeklidXVhX2hxLWZBNkpOMjdGZlU5VjVzdU5xamJmalJIeWVJWTBSWmhXcGowcmhOeEZCSHBnck9GaDM3ajBfYmd1dUhVVVB2Z1doSnpUN0dNTUI1WFpibnJueFNNMW5RWURndWhoRldmajNyNmphMldEUXJTYWYwVnpFQlBydE84cDNHVl9sMW5oNXZBMzhXTkc0Y2hQU2k5TnZWNy14MGZFRnVQZnJsQnJ0RdIBxgFBVV95cUxOWUVROHBuRXhIcVFXMTZYOTV3a1c5dE9fcWdVQjBhUDNQMmVhbEF4ZGhKbGo2TG5ucVg0UWR1b1R0RV90MzJMRVlseXZHeGIxMFJnNjlaelkzdkg0X0ZmNFpsVWpFaFpSOXpuWDktbHpqUGctcTM0ZHFUMktMbVIzaDZPd0d5VkNObFNVUnVZb2pJWXU1c1FidjFad2thSGNheWlHb1dGRjdjSTZ1NGZMbUw4ckttVlFQWHE4OXAwRzZXNTcwSUE?oc=5"
   }
  ],
  "daily_forecast": {
