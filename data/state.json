@@ -968,12 +968,6 @@
   }
  },
  "seen_news": [
-  "6d0bb9fd4f08",
-  "653621847915",
-  "8cdaf3c60b86",
-  "76e640aa5115",
-  "e890cee4dff6",
-  "02c9c114fc31",
   "71440f3f19b0",
   "55ee84b92a39",
   "dc43fa06f6d9",
@@ -3967,9 +3961,27 @@
   "7291aa1b9898",
   "b2eed69d66aa",
   "21a64a2f2170",
-  "374c1478e39d"
+  "374c1478e39d",
+  "989eb124f6aa",
+  "af6e6142e560",
+  "78b65e266f13",
+  "32a24c767c88",
+  "9bd508d9aeee",
+  "042c29333eea"
  ],
  "news": [
+  {
+   "title": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown",
+   "source": "Reuters",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcEtoT0xsb0RyNy1qQV9zZVJpME1fTmxBNHpCWEZKRzBQbDJUbkdGQVNhTWIxZjR2WURfYlpna0hXY3RWSzBaV0dhQTItM3puS2x2dVkyOENrVFhLMDRHTm9qcTlQNXVEckdGU2lHMmE2Mm9xczZrNHVOb1dGN3dqQU5MOGg0NUx1Q0lfOWpETEdtcktnRnZFSXRfN3FQSHNaVVA3Mzg5ZzkyZ2dKMWRpM3A0MTZmZTBhS2dsWUR3U1lMRnotN25CakROd18?oc=5",
+   "published": "2026-12-07T19:42:12+00:00",
+   "id": "78b65e266f13",
+   "impact": 10,
+   "cat": "politique US",
+   "raison": "haussier or (géopolitique, politique US)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump threatens troop withdrawals, ending Ukraine aid under shutdown",
    "source": "USA Today",
@@ -5243,6 +5255,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Trump demands giant Fed rate cuts as Warsh faces another hike",
+   "source": "TheStreet",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYURMeTZSQVZXWU9jRHAtamYyTmJlSm1BYmsyeWVQN1JPUG16Y2treTgwc0lqX0lRTThJLUJpZnA1VlFtekVINlh5UG9BZWszN3NQU2s1blJLTy1ka1RfSWdLQU5JTlZ3X2tsLVBXRnZQTWFiVDJJU0s5TW1RN1hYdjJWemNuclE?oc=5",
+   "published": "2026-12-07T01:50:00+00:00",
+   "id": "32a24c767c88",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Donald Trump urges Federal Reserve to deliver ‘giant’ rate cut",
    "source": "JournalArta",
    "theme": "Fed",
@@ -6344,30 +6368,6 @@
    "impact": 2,
    "cat": "géopolitique",
    "raison": "Élimination de leader accentuant les craintes de ripostes régionales.",
-   "method": "IA"
-  },
-  {
-   "title": "Hezbollah escalates as all eyes fall on Lebanon's next moves",
-   "source": "The Jerusalem Post",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VelVqNHE0M0tQWVBQaGd2TWpfaEJqcGZ1S1p5MkhUOXFJN1NTcjdLS2NtUTM0S0Z0YzNVR0Z0UjNwSjFBRExtYXBCZ1ZwTkVKV0RrRHhjRTBxYXdr?oc=5",
-   "published": "2026-12-06T12:06:40+00:00",
-   "id": "9e66d86103f6",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Escalade du Hezbollah ravivant les craintes de conflit régional ouvert.",
-   "method": "IA"
-  },
-  {
-   "title": "Fed and Bank of Canada expected to hike rates as focus shifts to 2027",
-   "source": "Digg",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XRC1xdGpTRFNVbG9jcXNOaGhTOS1MTG1vdE9qLWh3NlhQQ29IRlc5WDVfUlVmcGk0T0UweFgxbkV5Q1d6MlN5b2JKTC1sWTE0V1E?oc=5",
-   "published": "2026-12-06T12:02:04+00:00",
-   "id": "8ce4e16f07da",
-   "impact": -4,
-   "cat": "taux",
-   "raison": "Perspectives de resserrement monétaire durable défavorables aux actifs sans rendement.",
    "method": "IA"
   }
  ],
@@ -8063,7 +8063,9 @@
   "brk|OIL|pwh|dn|2026-12-07/2026-12-13": 1796672784.793306,
   "news|cec3066bb462": 1796673706.1323726,
   "news|b2eed69d66aa": 1796675488.6899178,
-  "news|7291aa1b9898": 1796675492.3192027
+  "news|7291aa1b9898": 1796675492.3192027,
+  "news|78b65e266f13": 1796676380.0173664,
+  "news|32a24c767c88": 1796676381.0024118
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8551,6 +8553,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-07T20:46:21.002534+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump demands giant Fed rate cuts as Warsh faces another hike</b>\n📰 TheStreet · Lun 07/12 02:50\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxPYURMeTZSQVZXWU9jRHAtamYyTmJlSm1BYmsyeWVQN1JPUG16Y2treTgwc0lqX0lRTThJLUJpZnA1VlFtekVINlh5UG9BZWszN3NQU2s1blJLTy1ka1RfSWdLQU5JTlZ3X2tsLVBXRnZQTWFiVDJJU0s5TW1RN1hYdjJWemNuclE?oc=5"
+  },
+  {
+   "ts": "2026-12-07T20:46:20.017460+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown</b>\n📰 Reuters · Lun 07/12 20:42\n🧠 haussier or (géopolitique, politique US) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxPcEtoT0xsb0RyNy1qQV9zZVJpME1fTmxBNHpCWEZKRzBQbDJUbkdGQVNhTWIxZjR2WURfYlpna0hXY3RWSzBaV0dhQTItM3puS2x2dVkyOENrVFhLMDRHTm9qcTlQNXVEckdGU2lHMmE2Mm9xczZrNHVOb1dGN3dqQU5MOGg0NUx1Q0lfOWpETEdtcktnRnZFSXRfN3FQSHNaVVA3Mzg5ZzkyZ2dKMWRpM3A0MTZmZTBhS2dsWUR3U1lMRnotN25CakROd18?oc=5"
+  },
+  {
    "ts": "2026-12-07T20:31:32.319344+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Says the Housing Market Is ‘Dead’ Because of the Fed as He Calls for Rate Cuts</b>\n📰 Realtor.com · Lun 07/12 18:57\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmt4Nl8wcENoSnhjX3dNT3BjUW5ZQWg4RkY0c3VqdXBhX3BxcGVfdUhhMlI4OVZTWjBETlF2MEp0MC1rbmRGRVZ0VEYyR19TR05qeGVSc2NZaF9mUndzeC1EQ1BwclNwTkxMR1hBd04xN0V1a080T0xyNnYtMEQyVXoyS3BudXM3MFdZVUdRNENPQVRZWE1USlFyYw?oc=5"
@@ -8839,16 +8851,6 @@
    "ts": "2026-12-07T01:31:22.818407+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump turns up heat on Fed, demands ‘giant’ rate cut as inflation refuses to cool</b>\n📰 The Economic Times · Lun 07/12 02:09\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUFFvemxUX29JblV5M1FOcmxFcDFPQ2VZcGlPaWFfNl9ENVBWcHB2SG5vaXRaUVdLTHdYS1V6UkNCaGwtT1FhcEFOci16a1JWZjZ6VWVIcl9MMm0ycUpxUGVVdDlWQTBTQ3VWa0NORTB5T2IwSkJ4U1FPWWJMQVMxMDFWbzk4UFk0dVQtenZmQS1mNlBHMzlUWS1ZRnJJelB6TlRiRWo1QWkzV2IycUR2TG50a2J5dGpYUUhHVGhyY3dnMW5XbDZYVGVFN0E4Vjd0dkdEakZlVG5FcE9oOWFIaW9MVFlYOUVpd3VISXAyU0NfaTht0gH6AUFVX3lxTE1GSTVBWlpQeVdXREFLdXA5THJhNzZaMGZIVm9aaEd0TFFsTE1zV2s4b2EwTVMza0pzaVVfQXp6T3RQamQ0ZzAwcTI0RS11emFDUEp2MVdnWjV2czRKTVNKZ1VvQ0ZFV2MtVVNZVk5JY0hZMWoxUW1CRUdwbVR3Zk13YnVMVVM4ZTNYRnVHbTBVYlV4WTVHVk0tTEswTmNmTlMyQ1E2VFY2Y3UxVmdoaHR5cnRBd3AzSjl2UFR1clBWY0pueFhpc0JTMy1FSUFCN2FJSE5iOC1NWExjUXlRTVNSUHdUNFUwdDhOdkE0VmN6NGJQVnZGUW1Yd2c?oc=5"
-  },
-  {
-   "ts": "2026-12-07T01:01:41.265179+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut</b>\n📰 The Hill · Lun 07/12 01:33\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxOam9HSUlVNGozXzFDWEZINlN1MHVxYkw4cHdCcUJpaWVYOUFXaEpyQWtkT3RQeHNMMVRGUXNGdEM5dDBHZjVFd1k5Z1ZnakYwOFAzZGU3elJJODNfb0F0UGdGQ3dOdUk3eFlMSlIyVmZldUI1VmhkWVNMYUFHYk5lckVqRG85b0c2a1A1QtIBkgFBVV95cUxPNnZHRzBoRWpKbEdhaTJlMjh6U1JNUkpxY19YMEFLNGRidmUzVzFuUkxzRy02M01OMEFfNE1EbnpzNEVjYXAzQVdEV1pMakVfLUVDV0dhbEZ5Q1AzZ1JoR1NxZ0dlNERTQXhQbm5pX1Q4YU9pRmMzUGhjVGMxeVllT3RPeFJmXzV3MWFmNUlhSGkzUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-07T01:01:40.432404+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ukraine war briefing: Kyiv and Moscow in ‘strategic stalemate’ but Putin poised to fight through winter, says CIA chief</b>\n📰 The Guardian · Lun 07/12 01:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMEtfOFp6VlhhT2g2Mkd2S19mcEpZaWFOaWF3Z0FRUzFGX1Jka3dOcmNqTmc1bzdYWUF5VDlwaEthRzNkd0hfOTRsb1BudGw1RWJQcEREWk1vS3hWWmRiNllONGRndHVVY2R2dkVOMndzc2tLcGl4U0pqQl95NnpWbFEtV0RpMnRweXhZZExxLXFHQTVmbUhaTjNHWk8tY0hVWmVOUTBSNlZKS2VWZTVNNjAtdHRJTFNLMTlDM2JYeno5ODFzZk5QZ0ozZTZOUi1wYUJDTzdMdlhNaW80ZlF1WWNfNlhNNUotS3hLS2x4eXktZGs?oc=5"
   }
  ],
  "daily_forecast": {
