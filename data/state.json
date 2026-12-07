@@ -968,10 +968,6 @@
   }
  },
  "seen_news": [
-  "43a2bc00e8c1",
-  "2ea296936a6e",
-  "124c22345192",
-  "6e1d37b17200",
   "0fea2d8655ed",
   "6dd60fae2553",
   "7c318dd8a839",
@@ -3967,7 +3963,11 @@
   "a25ed9bd3840",
   "e295b49ee2bb",
   "4e5e417fbad6",
-  "f10bff65ab51"
+  "f10bff65ab51",
+  "2518d6d3c533",
+  "a2b767e522a7",
+  "eda63fbacaa1",
+  "9478fec4d1f1"
  ],
  "news": [
   {
@@ -4100,6 +4100,18 @@
    "impact": -6,
    "cat": "fed",
    "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump says admin ‘stands ready, willing, and able to help’ NYC clean up crime after heinous subway killing of chef, recent attacks",
+   "source": "Yahoo",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUJVaVdrWDV2bmhrQWt5YnpXaURQSTZtSUZidVNxOHZGb2p3bkpFeHpHeVVzV0hpZlV0RjBzR0k4R3RsZGpVNmZyTU1YSTJjcURmVU1oNzdZSXRyeVlBaXB5czVJa05wVWtVU0o3V2VwVFR2b1RpenNETV9OR2V3MGF3cldjTkNoYVRV?oc=5",
+   "published": "2026-12-07T00:59:00+00:00",
+   "id": "a2b767e522a7",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6357,33 +6369,9 @@
    "cat": "géopolitique",
    "raison": "Avertissement verbal maintenant une tension latente dans la région pétrolière du Golfe.",
    "method": "IA"
-  },
-  {
-   "title": "Trump invokes Reagan as he defends Iran war, tariffs amid political setbacks",
-   "source": "KRTV",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ09pa1dabVA3MFhLeXBkTXEtQVIyVG9BaVRLS3FjZWFrZ2YycFRUQ2ZxbnRLYXB2SVRxUUV5YmpvM3N0WUpKS3MxcVdtbnBwTG9uYlR3VlpLaDlRbENuNEJ4SmlOdHcxbTkyaVUyYVV5NndRbm9uRk1YMzN1LUdiQ2JEdjBrOG55TXA5MjRUTlBJMHFSYjFwcU1ZNFc3TzJrbUFwN3ZHUVBJWDY4UmM3bXhMMGY1S1Q2WS1n?oc=5",
-   "published": "2026-12-05T17:20:11+00:00",
-   "id": "48e4901f17d7",
-   "impact": 3,
-   "cat": "politique US",
-   "raison": "Rhétorique belliqueuse et droits de douane stimulant l'aversion au risque et la couverture inflationniste.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|1296bc4eda20": 1794805297.8688545,
-  "big|SILVER|2026-11-13": 1794805300.7383413,
-  "big|COPPER|2026-11-13": 1794805301.7448554,
-  "news|dc85d93c2add": 1794806172.7412736,
-  "brk|GOLD|pdh|dn|2026-11-16": 1794806173.9114869,
-  "brk|SILVER|pwh|dn|2026-11-16/2026-11-22": 1794806174.9123912,
-  "brk|SILVER|h20|dn|2026-11-16/2026-11-22": 1794806175.9034255,
-  "brk|SILVER|h250|dn|2026-11-16/2026-11-22": 1794806176.8941216,
-  "brk|COPPER|pwh|dn|2026-11-16/2026-11-22": 1794806177.9064744,
-  "brk|COPPER|h20|dn|2026-11-16/2026-11-22": 1794806178.8953032,
-  "news|1a4a143f454d": 1794808009.9550438,
-  "news|a78184ce0d89": 1794808012.8569202,
   "news|3b05a1e7275f": 1794808919.5576098,
   "news|11d39b68ef68": 1794808920.3165543,
   "news|f791a34aabc8": 1794808921.0740054,
@@ -8107,27 +8095,14 @@
   "news|063e9ca5b2e2": 1796614286.3281062,
   "news|593cfc977248": 1796616969.4721308,
   "news|5b68000ddb7a": 1796618767.8846688,
-  "news|996da829a7bf": 1796618768.764332
+  "news|996da829a7bf": 1796618768.764332,
+  "news|a2b767e522a7": 1796623291.0415351,
+  "rep|weekly|2026-12-07": 1796623295.9483438,
+  "rep|daily|2026-12-07": 1796623296.9103928
  },
  "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
-  "2026-10-26": {
-   "dir": "range",
-   "score": 12,
-   "p0": 4025.5,
-   "exp_range": 72.6,
-   "levels": {
-    "P": 4015.73,
-    "R1": 4042.37,
-    "S1": 3981.27,
-    "R2": 4076.83,
-    "S2": 3954.63,
-    "PDH": 4050.2,
-    "PDL": 3989.1
-   },
-   "ts": "2026-10-26T06:01:55.537224+00:00"
-  },
   "2026-10-27": {
    "dir": "range",
    "score": 5,
@@ -8591,9 +8566,40 @@
     "PDL": 3662.9
    },
    "ts": "2026-12-04T06:01:39.606896+00:00"
+  },
+  "2026-12-07": {
+   "dir": "down",
+   "score": -37,
+   "p0": 3783.69995,
+   "exp_range": 125.7,
+   "levels": {
+    "P": 3752.9,
+    "R1": 3852.2,
+    "S1": 3684.0,
+    "R2": 3921.1,
+    "S2": 3584.7,
+    "PDH": 3821.8,
+    "PDL": 3653.6
+   },
+   "ts": "2026-12-07T06:01:36.065606+00:00"
   }
  },
  "alerts": [
+  {
+   "ts": "2026-12-07T06:01:36.065629+00:00",
+   "kind": "daily",
+   "text": "☀️ <b>PRÉVISION OR — LUNDI 07/12</b>\nPrix : <b>3783.70</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-37/100)\n\n<b>Pourquoi :</b>\n🔴 Momentum or (vs MM50) : prix 3784 vs MM20 3764 / MM50 3973\n🔴 Taux réels 10 ans (20j) : 2.95% (+0.30 sur 20j)\n🟢 Sentiment news 24h : 143 news notées, moyenne +0.34\n\n🌏 <b>Session Asie</b> (depuis minuit) : -37.1$ · plus haut 3847.8 / plus bas 3778.6 (range 69$)\nDXY +0.03% sur la nuit\n⚠️ Plus haut de la veille (3822) déjà cassé\n\n📏 <b>Range attendu aujourd'hui : ~126$</b> (ATR 130$ × profil du lundi)\nDéjà fait en Asie : 69$ (55% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3921.1 | R1 3852.2 | <b>Pivot 3752.9</b> | S1 3684.0 | S2 3584.7\nVeille : PDH 3821.8 / PDL 3653.6  ·  Semaine passée : 3822 / 3595\n\n📅 <b>Annonces du jour</b>\n🔥 <b>14:30</b> 🇪🇺 ECB President-Designate Hernandez de Cos Speaks\n    🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n    🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n\n📊 <b>Stats réelles</b>\n• Le lundi, l'or a fini en hausse <b>51%</b> du temps (280 jours, ~6.0 ans)\n• Hier : +0.33% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1047 cas)\n🕐 Le lundi, plus HAUT du jour souvent vers 0h (15%), 15h (10%) · plus BAS vers 0h (20%), 2h (11%) (heure de Paris)\n🔄 Phase 1 (lun→mer) en cours : -41.9$ depuis l'ouverture de la semaine\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3753 → R1 3852\nObjectifs : S1 3684 → PDL 3654 → S2 3585\n❌ Invalidation : clôture H1 au-dessus de R1 3852\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3822 → R2 3921\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
+  },
+  {
+   "ts": "2026-12-07T06:01:35.094160+00:00",
+   "kind": "weekly",
+   "text": "🗓 <b>PRÉVISION OR — SEMAINE DU 07/12/2026</b>\nPrix : <b>3783.70</b>  (+3.22% sur 5j)\n\n🧭 <b>Biais macro or : Baissier (-37/100)</b>\n🔴 Momentum or (vs MM50) : prix 3784 vs MM20 3764 / MM50 3973\n🔴 Taux réels 10 ans (20j) : 2.95% (+0.30 sur 20j)\n🟢 Sentiment news 24h : 143 news notées, moyenne +0.34\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.86% vs Fed 3.89% → hausses anticipées\n🔴 Dollar (DXY 5j) : +0.59% sur 5 jours\n🔴 Taux US 10 ans (5j) : +9 pb sur 5 jours\n\n📐 <b>Niveaux clés or</b>\nR2 3960.3 | R1 3871.8 | <b>Pivot 3733.3</b> | S1 3644.8 | S2 3506.3\nSem. passée : PH 3821.8 / PB 3594.8 / clôt. 3783.3\nRange hebdo moyen (10 sem.) : <b>236$</b> | ATR jour : 129.6$\n\n📅 <b>News éco de la semaine</b>\n• Lun 07/12 14:30 — EUR ECB President-Designate Hernandez de Cos Speaks\n🔥 Mer 09/12 02:30 — CNY CPI y/y (prév. 0.6%)\n🔥 Mer 09/12 20:00 — USD Federal Funds Rate (prév. 4.25%)\n🔥 Mer 09/12 20:00 — USD FOMC Economic Projections\n🔥 Mer 09/12 20:00 — USD FOMC Statement\n🔥 Mer 09/12 20:30 — USD FOMC Press Conference\n🔥 Jeu 10/12 08:00 — EUR German Final CPI m/m (prév. -0.5%)\n🔥 Jeu 10/12 14:30 — USD Core CPI m/m (prév. 0.2%)\n🔥 Jeu 10/12 14:30 — USD Core CPI y/y (prév. 2.9%)\n🔥 Jeu 10/12 14:30 — USD CPI m/m (prév. -0.1%)\n🔥 Jeu 10/12 14:30 — USD CPI y/y (prév. 3.7%)\n🔥 Ven 11/12 08:45 — EUR French Final CPI m/m (prév. -0.7%)\n🔥 Ven 11/12 15:40 — USD FOMC Member Barkin Speaks\n🔥 Ven 11/12 15:40 — USD FOMC Member Goolsbee Speaks\n🔥 Ven 11/12 20:00 — USD FOMC Member Waller Speaks\n🔥 Ven 11/12 20:15 — USD FOMC Member Cook Speaks\n\n🔄 <b>Cycle hebdo (sur 313 semaines)</b>\nInversion jeu→ven vs lun→mer : <b>50.2%</b> des semaines (<b>52.9%</b> si lun→mer est fort, > 23$)\nRetracement médian quand ça inverse : 90.9%\nPlus haut de la semaine le plus souvent : Ven (31.6%) | plus bas : Lun (32.9%)\n\n📰 <b>Ce qui a bougé ce week-end / fin de semaine</b>\n🟢 (+10) Live - US and Iran report separate tanker attacks around Hormuz\n🟢 (+8) Next Congress will work immediately to end Trump's Iran war, Democrats say\n🟢 (+8) U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall\n🔴 (-8) Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes\n🟢 (+8) Softening US Job Market Could See Fed Pacing Rate Cuts Going Forward\n🟢 (+8) White House demands giant Fed rate cuts as Warsh faces another hike\n\n📉 <b>Scénario principal : BAISSIER</b>\nLun→mer : chercher des ventes sur rebond vers 3733 / 3872, objectifs 3645 puis 3506.\nJeu→ven : si la baisse lun→mer est forte, retour possible vers le pivot.\n❌ Invalidation : clôture journalière au-dessus de 3872.\n\n<i>Outil d'aide à la décision, pas un conseil financier.</i>"
+  },
+  {
+   "ts": "2026-12-07T06:01:31.041627+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says admin ‘stands ready, willing, and able to help’ NYC clean up crime after heinous subway killing of chef, recent attacks</b>\n📰 Yahoo · Lun 07/12 01:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUJVaVdrWDV2bmhrQWt5YnpXaURQSTZtSUZidVNxOHZGb2p3bkpFeHpHeVVzV0hpZlV0RjBzR0k4R3RsZGpVNmZyTU1YSTJjcURmVU1oNzdZSXRyeVlBaXB5czVJa05wVWtVU0o3V2VwVFR2b1RpenNETV9OR2V3MGF3cldjTkNoYVRV?oc=5"
+  },
   {
    "ts": "2026-12-07T05:16:10.337401+00:00",
    "kind": "bias",
@@ -8878,31 +8884,16 @@
    "ts": "2026-12-06T06:16:09.013253+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed, Bank of Canada expected to kick off year-end rate hikes, Bloomberg reports</b>\n📰 Digg · Dim 06/12 06:23\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XRC1xdGpTRFNVbG9jcXNOaGhTOS1MTG1vdE9qLWh3NlhQQ29IRlc5WDVfUlVmcGk0T0UweFgxbkV5Q1d6MlN5b2JKTC1sWTE0V1E?oc=5"
-  },
-  {
-   "ts": "2026-12-06T05:31:30.061777+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?</b>\n📰 Al Jazeera · Sam 05/12 23:18\n🧠 Escalade militaire majeure dans le détroit d'Ormuz, déclenchant un réflexe de valeur refuge. [IA]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxOal9vMTNKa3pEUHBDQkdGcUdIQXNYb0oyYkJ4MWpmeDhtbHl4NS1feExjOFd4ZGRlQ0FZek5TdWtXS2s4RGRMdjN3czBDclh4dzJfY3l0YVFzZVZ1OE8ydlQwWGVaME1PY1hfb1RGVWtjQmNHc0JrV19FbzlGaFFGWlJMUUtISVBmUVNCU09PNkhOMjJGdEdLanRMZzhaS21OTE1lZWJQdlZKV3NiMEHSAbMBQVVfeXFMTzl5WHpyX3dCYVROTHdlU0FIMi1WUVNwSlBkaWJhcWc2RDd2VlZJS2FuTjNzdGVxaVJ1eHZCbUdHZlBwUHlIVXhqOGs5WjhEaUxIa3ZwdFFDSU84OWFaLUhQMnBJc0Q0eXlEUmtQbHcxZ3pJRmN4S0VKN0ZkeTJKSmN6MlNnd082ZVROdWgtSXhKaWNibE1uX2psakRQWjZTQWhNc3FGaU1WMjBsb3ZWVkZPU3c?oc=5"
-  },
-  {
-   "ts": "2026-12-06T05:16:05.699713+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Araghchi Warns US Iran War Risks Escalation at Doha Forum</b>\n📰 cwibc.co.id · Dim 06/12 03:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ncXFPeS1TcUg4Q05DSGNtSkNpWkRFT1Q0TnJkYkhOY1lCYVpCbWUxMzNadlZXZTBoNVZ2SHRTVzdWUEg5SFBfa1E4SkNwZDh2WHVkTUtOS2drdWExeDFVM0tQUXQ?oc=5"
-  },
-  {
-   "ts": "2026-12-06T04:46:09.128726+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran’s Araghchi says US war goals have failed, urges negotiated solution</b>\n📰 Al Jazeera · Sam 05/12 16:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0I5dlppM2F5dkxCSi1BWkc2eE1INzFPTVk0a1NsdWhUNnktQk42aEgxU05VSUk2ZlZaU2NmVHdyZUo0dFdTUkRBZ2w3SWQyZUdpRFdmMWluRWR6eVBnMGFvVkRfOWx3dHBFSjNYVmI1NTFzV0k4WFIxRWNXRTFQSXZTd1o0Q3o4dXFCTWVMU2dYSzRodDJnUmdFMHltRmhpUlVjODdRdExadTNpblQ3eNIBtgFBVV95cUxPdVpvSGRUVEI0YnRQbXdJOGFMNHcyNmJlMjQwbGphRkdlbzdjQkhlcnRIaTdwTkRxNTJ2U3JoR2hNVzkybTNyLS01VE5LQ1hXYmFuWlBKeDBGUmhnZmJ1Y2pGUE9LSXk1QUdGOFhma0Z3bUdDcXlkRmQxc21KYzhxMUdzbTBLVFJ5TVFoS1p3dlI0NUl3Zjd1MmpiSzFnNW10LS0wNWZ2ZXdER3R4T2Z2X1pDYUdFdw?oc=5"
   }
  ],
  "daily_forecast": {
-  "date": "2026-12-04T06:01:40.429618+00:00",
-  "text": "☀️ <b>PRÉVISION OR — VENDREDI 04/12</b>\nPrix : <b>3670.70</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-44/100)\n\n<b>Pourquoi :</b>\n🟢 Sentiment news 24h : 146 news notées, moyenne +0.50\n🔴 Momentum or (vs MM50) : prix 3671 vs MM20 3773 / MM50 3981\n🔴 Dollar (DXY 5j) : +1.05% sur 5 jours\n\n🌏 <b>Session Asie</b> (depuis minuit) : -88.4$ · plus haut 3778.7 / plus bas 3668.1 (range 111$)\nDXY +0.05% sur la nuit\n\n📏 <b>Range attendu aujourd'hui : ~118$</b> (ATR 122$ × profil du vendredi)\nDéjà fait en Asie : 111$ (94% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3886.5 | R1 3828.7 | <b>Pivot 3745.8</b> | S1 3688.0 | S2 3605.1\nVeille : PDH 3803.6 / PDL 3662.9  ·  Semaine passée : 3691 / 3425\n\n📅 <b>Annonces du jour</b>\n🔥 <b>14:30</b> 🇺🇸 Average Hourly Earnings m/m (prév. 0.3%)\n    🔺 Au-dessus de 0.3% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.3% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Non-Farm Employment Change (prév. 92K)\n🔥 <b>14:30</b> 🇺🇸 Unemployment Rate (prév. 4.1%)\n\n📊 <b>Stats réelles</b>\n• Le vendredi, l'or a fini en hausse <b>56%</b> du temps (301 jours, ~6.0 ans)\n• Hier : +2.48% → après une veille en FORTE HAUSSE, l'or a monté le lendemain <b>50%</b> du temps (244 cas)\n🕐 Le vendredi, plus HAUT du jour souvent vers 16h (15%), 0h (12%) · plus BAS vers 0h (12%), 15h (8%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -4.6$, depuis mercredi -8.8$ → lun→mer sans vraie direction (pattern non applicable)\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3746 → R1 3829\nObjectifs : S1 3688 → PDL 3663 → S2 3605\n❌ Invalidation : clôture H1 au-dessus de R1 3829\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3804 → R2 3886\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>",
+  "date": "2026-12-07T06:01:36.910348+00:00",
+  "text": "☀️ <b>PRÉVISION OR — LUNDI 07/12</b>\nPrix : <b>3783.70</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-37/100)\n\n<b>Pourquoi :</b>\n🔴 Momentum or (vs MM50) : prix 3784 vs MM20 3764 / MM50 3973\n🔴 Taux réels 10 ans (20j) : 2.95% (+0.30 sur 20j)\n🟢 Sentiment news 24h : 143 news notées, moyenne +0.34\n\n🌏 <b>Session Asie</b> (depuis minuit) : -37.1$ · plus haut 3847.8 / plus bas 3778.6 (range 69$)\nDXY +0.03% sur la nuit\n⚠️ Plus haut de la veille (3822) déjà cassé\n\n📏 <b>Range attendu aujourd'hui : ~126$</b> (ATR 130$ × profil du lundi)\nDéjà fait en Asie : 69$ (55% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3921.1 | R1 3852.2 | <b>Pivot 3752.9</b> | S1 3684.0 | S2 3584.7\nVeille : PDH 3821.8 / PDL 3653.6  ·  Semaine passée : 3822 / 3595\n\n📅 <b>Annonces du jour</b>\n🔥 <b>14:30</b> 🇪🇺 ECB President-Designate Hernandez de Cos Speaks\n    🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n    🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n\n📊 <b>Stats réelles</b>\n• Le lundi, l'or a fini en hausse <b>51%</b> du temps (280 jours, ~6.0 ans)\n• Hier : +0.33% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1047 cas)\n🕐 Le lundi, plus HAUT du jour souvent vers 0h (15%), 15h (10%) · plus BAS vers 0h (20%), 2h (11%) (heure de Paris)\n🔄 Phase 1 (lun→mer) en cours : -41.9$ depuis l'ouverture de la semaine\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3753 → R1 3852\nObjectifs : S1 3684 → PDL 3654 → S2 3585\n❌ Invalidation : clôture H1 au-dessus de R1 3852\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3822 → R2 3921\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>",
   "ai": false
  },
  "weekly_forecast": {
-  "date": "2026-11-30T06:01:40.034908+00:00",
-  "text": "🗓 <b>PRÉVISION OR — SEMAINE DU 30/11/2026</b>\nPrix : <b>3686.00</b>  (+4.85% sur 5j)\n\n🧭 <b>Biais macro or : Neutre (-7/100)</b>\n🟢 Sentiment news 24h : 200 news notées, moyenne +0.54\n🔴 Momentum or (vs MM50) : prix 3686 vs MM20 3841 / MM50 4034\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.61% vs Fed 3.88% → hausses anticipées\n🟢 Taux US 10 ans (5j) : -12 pb sur 5 jours\n🔴 Taux réels 10 ans (20j) : 2.73% (+0.09 sur 20j)\n🔴 Dollar (DXY 5j) : +0.32% sur 5 jours\n\n📐 <b>Niveaux clés or</b>\nR2 3851.1 | R1 3745.3 | <b>Pivot 3585.3</b> | S1 3479.5 | S2 3319.5\nSem. passée : PH 3691.0 / PB 3425.2 / clôt. 3639.6\nRange hebdo moyen (10 sem.) : <b>228$</b> | ATR jour : 123.4$\n\n📅 <b>News éco de la semaine</b>\n🔥 Lun 30/11 08:29 — EUR German Prelim CPI m/m (prév. -0.3%)\n🔥 Lun 30/11 11:00 — EUR Italian Prelim CPI m/m (prév. -0.2%)\n🔥 Mar 01/12 11:00 — EUR Core CPI Flash Estimate y/y (prév. 2.6%)\n🔥 Mar 01/12 11:00 — EUR CPI Flash Estimate y/y (prév. 3.8%)\n🔥 Mar 01/12 16:00 — USD FOMC Member Bowman Speaks\n🔥 Mer 02/12 08:30 — CHF CPI m/m (prév. -0.3%)\n🔥 Mer 02/12 14:15 — USD ADP Non-Farm Employment Change (prév. 80K)\n• Ven 04/12 14:30 — USD Average Hourly Earnings m/m (prév. 0.3%)\n🔥 Ven 04/12 14:30 — USD Non-Farm Employment Change (prév. 92K)\n• Ven 04/12 14:30 — USD Unemployment Rate (prév. 4.1%)\n\n🔄 <b>Cycle hebdo (sur 313 semaines)</b>\nInversion jeu→ven vs lun→mer : <b>49.8%</b> des semaines (<b>52.9%</b> si lun→mer est fort, > 23$)\nRetracement médian quand ça inverse : 90.6%\nPlus haut de la semaine le plus souvent : Ven (31.6%) | plus bas : Lun (33.2%)\n\n📰 <b>Ce qui a bougé ce week-end / fin de semaine</b>\n🟢 (+10) Iran war live : US claims to destroy Iranian mine - laying drone in Hormuz | US - Israel war on Iran News\n🟢 (+10) US forces strike Iranian drone attempting to drop sea mines in Strait of Hormuz\n🟢 (+10) Watch Italy’s Meloni warns Ukraine as Russia-Ukraine war escalates - FNC\n🟢 (+10) Italy’s Meloni warns Ukraine as Russia-Ukraine war escalates\n🟢 (+10) Several U.S. trade partners promise retaliatory tariffs amid Trump accusations of unfair practices\n🟢 (+10) Iran: IAEA must condemn US, Israeli strikes before inspecting nuclear sites\n\n↔️ <b>Scénario principal : RANGE</b> entre 3480 et 3745.\nAttendre la cassure de la semaine passée (3425 / 3691) ou les grosses news pour prendre une direction. Jouer les extrêmes du range, pas le milieu.\n\n<i>Outil d'aide à la décision, pas un conseil financier.</i>",
+  "date": "2026-12-07T06:01:35.948303+00:00",
+  "text": "🗓 <b>PRÉVISION OR — SEMAINE DU 07/12/2026</b>\nPrix : <b>3783.70</b>  (+3.22% sur 5j)\n\n🧭 <b>Biais macro or : Baissier (-37/100)</b>\n🔴 Momentum or (vs MM50) : prix 3784 vs MM20 3764 / MM50 3973\n🔴 Taux réels 10 ans (20j) : 2.95% (+0.30 sur 20j)\n🟢 Sentiment news 24h : 143 news notées, moyenne +0.34\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.86% vs Fed 3.89% → hausses anticipées\n🔴 Dollar (DXY 5j) : +0.59% sur 5 jours\n🔴 Taux US 10 ans (5j) : +9 pb sur 5 jours\n\n📐 <b>Niveaux clés or</b>\nR2 3960.3 | R1 3871.8 | <b>Pivot 3733.3</b> | S1 3644.8 | S2 3506.3\nSem. passée : PH 3821.8 / PB 3594.8 / clôt. 3783.3\nRange hebdo moyen (10 sem.) : <b>236$</b> | ATR jour : 129.6$\n\n📅 <b>News éco de la semaine</b>\n• Lun 07/12 14:30 — EUR ECB President-Designate Hernandez de Cos Speaks\n🔥 Mer 09/12 02:30 — CNY CPI y/y (prév. 0.6%)\n🔥 Mer 09/12 20:00 — USD Federal Funds Rate (prév. 4.25%)\n🔥 Mer 09/12 20:00 — USD FOMC Economic Projections\n🔥 Mer 09/12 20:00 — USD FOMC Statement\n🔥 Mer 09/12 20:30 — USD FOMC Press Conference\n🔥 Jeu 10/12 08:00 — EUR German Final CPI m/m (prév. -0.5%)\n🔥 Jeu 10/12 14:30 — USD Core CPI m/m (prév. 0.2%)\n🔥 Jeu 10/12 14:30 — USD Core CPI y/y (prév. 2.9%)\n🔥 Jeu 10/12 14:30 — USD CPI m/m (prév. -0.1%)\n🔥 Jeu 10/12 14:30 — USD CPI y/y (prév. 3.7%)\n🔥 Ven 11/12 08:45 — EUR French Final CPI m/m (prév. -0.7%)\n🔥 Ven 11/12 15:40 — USD FOMC Member Barkin Speaks\n🔥 Ven 11/12 15:40 — USD FOMC Member Goolsbee Speaks\n🔥 Ven 11/12 20:00 — USD FOMC Member Waller Speaks\n🔥 Ven 11/12 20:15 — USD FOMC Member Cook Speaks\n\n🔄 <b>Cycle hebdo (sur 313 semaines)</b>\nInversion jeu→ven vs lun→mer : <b>50.2%</b> des semaines (<b>52.9%</b> si lun→mer est fort, > 23$)\nRetracement médian quand ça inverse : 90.9%\nPlus haut de la semaine le plus souvent : Ven (31.6%) | plus bas : Lun (32.9%)\n\n📰 <b>Ce qui a bougé ce week-end / fin de semaine</b>\n🟢 (+10) Live - US and Iran report separate tanker attacks around Hormuz\n🟢 (+8) Next Congress will work immediately to end Trump's Iran war, Democrats say\n🟢 (+8) U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall\n🔴 (-8) Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes\n🟢 (+8) Softening US Job Market Could See Fed Pacing Rate Cuts Going Forward\n🟢 (+8) White House demands giant Fed rate cuts as Warsh faces another hike\n\n📉 <b>Scénario principal : BAISSIER</b>\nLun→mer : chercher des ventes sur rebond vers 3733 / 3872, objectifs 3645 puis 3506.\nJeu→ven : si la baisse lun→mer est forte, retour possible vers le pivot.\n❌ Invalidation : clôture journalière au-dessus de 3872.\n\n<i>Outil d'aide à la décision, pas un conseil financier.</i>",
   "ai": false
  },
  "ny_update": {
