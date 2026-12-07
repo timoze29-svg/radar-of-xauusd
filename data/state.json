@@ -968,9 +968,6 @@
   }
  },
  "seen_news": [
-  "30be617b2a8a",
-  "0e292fc8e803",
-  "aaef2d4145b1",
   "ba4106c001a5",
   "51f253f536e5",
   "5a1bd14ee32e",
@@ -3967,7 +3964,10 @@
   "b24f1427014b",
   "307b14998556",
   "b9999355c93b",
-  "c331cd6c6218"
+  "c331cd6c6218",
+  "171fe9f84419",
+  "4015f1c864dc",
+  "602d70ca0fee"
  ],
  "news": [
   {
@@ -3980,6 +3980,18 @@
    "impact": 2,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Gold prices retreat as investors weigh Fed tightening outlook By Investing.com",
+   "source": "Investing.com",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNDFTOUJKWGUyVWNKTVozc0JQb0ZUUHVmMHEzdG14R2lVNEdGNFJvcXhaNHBNYnpkSHNQT3BPSHJLSFU5ME1HQ09aQjNkNmw0OWYwS0RmNTFTanE0ZWtJdVJfV3F6Zk4xWU9yTjc0ejRRd0xvelpKdF81dWNRbno1eW1oMklBR0IwQ3F2cWVxMzZZOEhtRE13UUtYWTgyLXZPUkJKUGhaRHl6WkJBd3ItamwxOVB0ZVFDcU11N1pYb1phUlVrUFZIb2JLS25kTWxk?oc=5",
+   "published": "2026-12-07T06:08:13+00:00",
+   "id": "171fe9f84419",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6357,26 +6369,9 @@
    "cat": "géopolitique",
    "raison": "Escalade militaire directe contre l'Iran déclenchant une puissante ruée vers les valeurs refuges.",
    "method": "IA"
-  },
-  {
-   "title": "U.S. Food Service and Lodging Lose 26,300 Jobs in November",
-   "source": "Vinetur",
-   "theme": "Emploi US",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU1ctdGtzTV96TjgySUQ5a0s3Tjh1Nm1odWFhUl95QWE5eWFtOGNCaWw5eGJoaVk4aG1udDZKWnJKa2VSRVdzVHp3MEExMWV1TTEwSUdpNHhEUGlLSnd0aW5tNjZPek9COS1EVlBxQ21XdElaN2p3UHRmVHZzRW9GQm1yTzNHcEwtSVRpanRlZzlsWE5EU2ZOSVpSSXBOSUZzbjJQYtIBqgFBVV95cUxOYjdNNVF3M19KdHQ2aE9kMGY2bFNKUTF2VDZYWXFqaXFXOGltOWpReEc2UUpoVC1OLVBlMDJpU1VSWEd6WVl6RHBTUldEeG14dy1VNnFyZXl4TUt1bmoyb1ZKYjM4QkR1WjctQjhWMEliUHU3c0dlZHp1amEybWcxQVhoX1VKc1ZKcGlHa1ZYUDRVYzNra2c2T2R0Y3lKSzNRUXE4aGU0VFlyQQ?oc=5",
-   "published": "2026-12-05T17:34:45+00:00",
-   "id": "ae064f391b33",
-   "impact": 1,
-   "cat": "emploi",
-   "raison": "Pertes d'emplois sectorielles confirmant le ralentissement de l'économie américaine, soutien modéré aux baisses de taux.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|aae39ae60e71": 1794810723.7852888,
-  "brk|DXY|pdh|up|2026-11-16": 1794811754.6417542,
-  "brk|DXY|pwh|up|2026-11-16/2026-11-22": 1794811755.5594087,
-  "brk|DXY|h20|up|2026-11-16/2026-11-22": 1794811756.4405966,
-  "brk|DXY|h250|up|2026-11-16/2026-11-22": 1794811757.3105404,
   "news|93c25771d68f": 1794812952.6798017,
   "news|671723a43ad1": 1794812955.2509222,
   "news|ce377fddf310": 1794812956.1734219,
@@ -8091,7 +8086,8 @@
   "news|a2b767e522a7": 1796623291.0415351,
   "rep|weekly|2026-12-07": 1796623295.9483438,
   "rep|daily|2026-12-07": 1796623296.9103928,
-  "news|83c1c195e1d9": 1796625087.861503
+  "news|83c1c195e1d9": 1796625087.861503,
+  "news|171fe9f84419": 1796626909.3700497
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8579,6 +8575,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-07T07:01:49.370119+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold prices retreat as investors weigh Fed tightening outlook By Investing.com</b>\n📰 Investing.com · Lun 07/12 07:08\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNDFTOUJKWGUyVWNKTVozc0JQb0ZUUHVmMHEzdG14R2lVNEdGNFJvcXhaNHBNYnpkSHNQT3BPSHJLSFU5ME1HQ09aQjNkNmw0OWYwS0RmNTFTanE0ZWtJdVJfV3F6Zk4xWU9yTjc0ejRRd0xvelpKdF81dWNRbno1eW1oMklBR0IwQ3F2cWVxMzZZOEhtRE13UUtYWTgyLXZPUkJKUGhaRHl6WkJBd3ItamwxOVB0ZVFDcU11N1pYb1phUlVrUFZIb2JLS25kTWxk?oc=5"
+  },
+  {
    "ts": "2026-12-07T06:31:27.861568+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump demands giant rate cuts, says the Federal Reserve is to blame for housing woes</b>\n📰 AOL.com · Lun 07/12 02:50\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMifkFVX3lxTFBzRVYxQVl2U1A1N0JyLTlkVXJQOHRsUUZwMTUwVXBhS25QY18zS1ZORWg0enpJaEx6TWFmZWotN0FYU0U4LWQ0eUVPNHkxZDB5QWR2aTI5Nm9RdXJIdV8teFpndnpQd2dsTlpFQkhmUTV4WEFJdk1LbmkwZDZzQQ?oc=5"
@@ -8872,11 +8873,6 @@
    "ts": "2026-12-06T06:16:13.708737+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Democrats will use majority to end  Trump illegal war in Iran : US senator</b>\n📰 presstv.co.uk · Dim 06/12 05:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.presstv.co.uk/Detail/2026/12/06/782439/us-senator-says-democrats-will-use-majority-to-end-trumps-illegal-war-in-iran"
-  },
-  {
-   "ts": "2026-12-06T06:16:12.776705+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Five oil tankers catch fire in Strait of Hormuz , Iran says  | Peak Oil News and Message Boards</b>\n📰 peakoil.com · Dim 06/12 05:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://peakoil.com/publicpolicy/five-oil-tankers-catch-fire-in-strait-of-hormuz-iran-says"
   }
  ],
  "daily_forecast": {
