@@ -968,7 +968,6 @@
   }
  },
  "seen_news": [
-  "71e5639ffb9c",
   "e12280d14942",
   "8e331c5dbf07",
   "b0e561aef485",
@@ -3967,7 +3966,8 @@
   "d06100126bb5",
   "fea218217409",
   "234e18f88990",
-  "a84d8a9eb184"
+  "a84d8a9eb184",
+  "97beae45115c"
  ],
  "news": [
   {
@@ -3990,6 +3990,18 @@
    "published": "2026-12-07T16:11:16+00:00",
    "id": "11f69a462041",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Katz: Eisenkot ‘rushed’ to form government to stave off Iran strike; Yashar: ‘Outright lie’",
+   "source": "The Times of Israel",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzFyUzVzWEdKQ0ZTcWNLYWZfV3QtOVhFTENlTVZTSURtcGVxUUJjeDhrV2VHeDBZdmRkcVZwU2NOWjEzazd4eloxeE9lS1E1d1BkOFpMRjVLZTJ1dkVPdm5FM1JMa3k3UEpPdW1leDd1VXdGRk9sMXVucXBHT2hYRWdVMGVSSE5HUmM1SThJRWVmWVZhU1JYOGk3UXF5YXRXdmg0eGJzR2llVUxRdmpxRFVwLUNfQdIBuwFBVV95cUxNOU9rX0RCX1JTeTlWT1ZBSU9GMzZSRkRfTm1aanI5NHBYSnFWdWpmbjZwX2duSktQV1NOTWJTY0JQSmJRblBxcTFFbzJycjkyM3VRWGtTYThUd25MZEl1MHhORTFXSDdGdHBaV0U2bHQwdUJwb0hPTmJjLWlrQjE2VF9HZWNIS2RVRlFIbTFJLWpPZW5fdlhhN2otR2NpcFNTaERoaDNtQ3k4eDFpYWhBVTFWakxIem1ybWJn?oc=5",
+   "published": "2026-12-07T15:34:55+00:00",
+   "id": "97beae45115c",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6357,18 +6369,6 @@
    "cat": "inflation",
    "raison": "Inflation accrue soutenant la couverture or, tempérée par la perspective de taux réels élevés.",
    "method": "IA"
-  },
-  {
-   "title": "CIA Chief: Russia Unlikely to Consider Ukraine Peace Deal Before Spring",
-   "source": "Modern Diplomacy",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX1R1eDRFaG9lNk5rOHRicDNMVkI3UExwQjhVX25WWTUxSWE0akFRRV91enZIWFlxMVlTSVpocFN0TjB5MmwwZ1lqZ3ZwdGdjN3ZiUzZQbzBPbWdEQkRYUnF3VHctWEtRUi1scG9yYTJHaGRfM1JjSXBJWFpQSHhvbUVZcmZBOE5iUXFMeFRrT3FmMjNZcEpKNHI1RzNlMWFqYjEzR2R4LUFieFdLTEE?oc=5",
-   "published": "2026-12-06T10:06:12+00:00",
-   "id": "53a367389d2c",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Absence de paix rapide en Ukraine soutenant la valeur refuge à court terme.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8071,7 +8071,8 @@
   "brk|SPX|pwh|dn|2026-12-07/2026-12-13": 1796653898.432292,
   "news|bb9b574b1018": 1796655559.8483229,
   "news|d06100126bb5": 1796662910.112308,
-  "news|fea218217409": 1796662913.4149873
+  "news|fea218217409": 1796662913.4149873,
+  "news|97beae45115c": 1796663773.465881
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8559,6 +8560,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-07T17:16:13.465977+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Katz: Eisenkot ‘rushed’ to form government to stave off Iran strike; Yashar: ‘Outright lie’</b>\n📰 The Times of Israel · Lun 07/12 16:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzFyUzVzWEdKQ0ZTcWNLYWZfV3QtOVhFTENlTVZTSURtcGVxUUJjeDhrV2VHeDBZdmRkcVZwU2NOWjEzazd4eloxeE9lS1E1d1BkOFpMRjVLZTJ1dkVPdm5FM1JMa3k3UEpPdW1leDd1VXdGRk9sMXVucXBHT2hYRWdVMGVSSE5HUmM1SThJRWVmWVZhU1JYOGk3UXF5YXRXdmg0eGJzR2llVUxRdmpxRFVwLUNfQdIBuwFBVV95cUxNOU9rX0RCX1JTeTlWT1ZBSU9GMzZSRkRfTm1aanI5NHBYSnFWdWpmbjZwX2duSktQV1NOTWJTY0JQSmJRblBxcTFFbzJycjkyM3VRWGtTYThUd25MZEl1MHhORTFXSDdGdHBaV0U2bHQwdUJwb0hPTmJjLWlrQjE2VF9HZWNIS2RVRlFIbTFJLWpPZW5fdlhhN2otR2NpcFNTaERoaDNtQ3k4eDFpYWhBVTFWakxIem1ybWJn?oc=5"
+  },
+  {
    "ts": "2026-12-07T17:01:53.415094+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Eisenkot would back joint US-Israeli attack on Iran, party says</b>\n📰 Iran International · Lun 07/12 14:03\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E?oc=5"
@@ -8852,11 +8858,6 @@
    "ts": "2026-12-06T22:16:04.797830+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-14), Fed (2 ans vs taux Fed) (-10)"
-  },
-  {
-   "ts": "2026-12-06T21:18:22.254004+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -44)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-14), Dollar (DXY 5j) (-13)"
   }
  ],
  "daily_forecast": {
