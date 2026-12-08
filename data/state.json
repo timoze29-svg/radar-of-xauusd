@@ -526,7 +526,7 @@
    }
   },
   "cot": {
-   "ts": 1796697955.8481884,
+   "ts": 1796742083.3378623,
    "data": {
     "date": "2026-12-01",
     "net": 151238,
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796737553.8841813,
+   "ts": 1796742083.4179358,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -602,6 +602,17 @@
      "actual": "",
      "gold_label": "",
      "gold_weight": 7
+    },
+    {
+     "title": "Treasury Sec Bessent Speaks",
+     "country": "USD",
+     "impact": "Medium",
+     "date": "2026-12-08T09:30:00-05:00",
+     "forecast": "",
+     "previous": "",
+     "actual": "",
+     "gold_label": "",
+     "gold_weight": 4
     },
     {
      "title": "CPI y/y",
@@ -968,10 +979,6 @@
   }
  },
  "seen_news": [
-  "f9623e9b28ae",
-  "c5717335232a",
-  "6193df40c368",
-  "f5777059239d",
   "4dde8647e127",
   "41bd26911fdf",
   "0330cdeb9c2f",
@@ -3967,7 +3974,11 @@
   "f928aa04d491",
   "0c26382af0a2",
   "e87a22c08563",
-  "d3c6c659baa8"
+  "d3c6c659baa8",
+  "227208fe6a49",
+  "4d1ca0c2b7ba",
+  "cedb3520cce1",
+  "8f9bbf44904a"
  ],
  "news": [
   {
@@ -3989,6 +4000,18 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNXVZRWlFMFlYVmJzNW5HdzJicldsRVVMV1lsLTBkR0MtYkk0UUs0cG1saDVZZVpURHdHWUh1QUYyY3NHUFFLbi0zMkdOS3l5dW1oZGhjN0VCQUdMRGlJcUw0TFpmTkhpbVR6bV9xY2NKdWxpd09aaTZOLWx3N0RFTU9ESDBqT3FjMC1MNWVXd1EzT0NnR293WEhwSi11aTJnZ3RjSlV5UnlyV0QyemhMWXhfNlrSAbwBQVVfeXFMUDh0M1QyXzRNVzVNdXc0Zkk0NEJJWk1lQmVTZHE0R2xmRW9vbVZSMXdQb3FTTWtkT3o3Z1lFSWhIOFZIcXBqVmRqVENKMUdrX1pwekdwMUlodlhSZFlXQmlDa3JlcmdDSDItN0JlWGNWNXNSRmNOM2x6dERJdWZ6UC1LaUMyNFhaSGtYX1JvdjRmWnFFSkVaZGtUTHRDdlVvb0w2NnFZUDJqWVl4MHN0OWdCUG9lZ3JQZjdJNUw?oc=5",
    "published": "2026-12-08T14:13:50+00:00",
    "id": "ce2a261b50f4",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump administration moves to cut military ties with Canada as 50% auto tariffs loom",
+   "source": "Yahoo Finance",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2tOSWdHS3pWa0hBMzVuNEtIUFZreGNqUE40NFpMTHF6VG8yUW4yaUtyaC04RGYwVG5RUDRGbGppdDUtY3VsUzNjZEkxbF9pekJtbkdHeHNNTTdMUm9tbTNvTjFGOFp6c2laMU5SaEtLVnJ0dWN6YzAzQkhHNXM4RXhmaW1BcnpFWFhqWFdHd3N6TGVlbDNFdlVVMnNZRmREU1pOWG1jQ3o2NDZRZi1oN2JhcTBZSURZV3pfc0RGLWhqRFVUT3BEc1lrRzlDMDV1Tmtjb1hMbw?oc=5",
+   "published": "2026-12-08T14:06:58+00:00",
+   "id": "4d1ca0c2b7ba",
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
@@ -4028,6 +4051,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Mark Carney Strengthens Majority as Trump Trade War Continues",
+   "source": "Newsweek",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEZFdEhsbXBldkhvU1VXRjZjS2hsWDdfWnROVHFlaGQ2X2dpUFEyb2pnUVhfZkppQ0EzR3h0WkdBWGw0U2xJRzNCWW1pVzZJMVJkN1pyZlhrOVRVbUlZQmVRYUFZdF9YOVROSWFLamdFY2hmLWFGejRrRWNoRUhheEpFTjZhNXNS?oc=5",
+   "published": "2026-12-08T13:24:00+00:00",
+   "id": "cedb3520cce1",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (commerce, géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6345,38 +6380,9 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Middle East latest: US says F-16 fighter jet hit 'by friendly fire' in Strait of Hormuz",
-   "source": "The National",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakF5SDJhMkpCQ3MyUlA0TU9lRnVPYzlneEwtYm1IX001ZE14ellDd0pOcW50UEtXNFNMak9ObERNUHpvU3BJaVI4eDh0bjlyRWZoZDBQdTNlQy12WUNCMTZra1hZVmltbDB3eGhxNFNxQ2N5TEdUWFFnUFRqVWRfdjhWSUc1aTlULUFoQ25yWF9fQ08tMVE?oc=5",
-   "published": "2026-12-07T08:04:34+00:00",
-   "id": "8967aeb223de",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Hezbollah supporters renew protests in Beirut as President Aoun warns against escalation",
-   "source": "Middle East Monitor",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN2FLVzlCVEpDdk1RR3hFa1ljQzMza0ZvZENKb1BpeDRrUjYxeFFuRG5GUWVqYWNQSmluYUFlQkttbHZFRkhsQUxwdk9FV3ZfLXE3TTgwNDluVWRzWkZ0enk5dFBGS1B4M1R5bDJWbDRDTW55UmtkWm1UazdEMUItNFVPamFUQS1PXzY1MGZ3NXVXdlo2eEV3d0tXWWdmTHdnMHdYWGNsQzNYMUZza0ZReVVWMEtBcDR3SW53M2R5QjJxWEpDRGg5OFFhN3XSAdIBQVVfeXFMT0tib1JZMktNM0VtVGlrQ2dLeVYxX2wzUXJCd2VDakhTYWNkYkJqVE0wNzllWjlBUFF0bEgtU1dyRDZNRVBxSjc1TDhaNFMycFBGLWJoY3lkeURMM19TLVhKcGc1eDQtT25RaVpVcEpRd3BiVlhSeTFjdU41Tk5JU1lmVmEtZ3NwYS1RTG0xZVBDODlrdUw2ZG5GdUdSSWloYl93VVpGbklfc20tbmZUenVxZ2JCdzJMU3pmZDZrbUEtQVBqZ09IRHdXLUx6ZjRQejhR?oc=5",
-   "published": "2026-12-07T07:56:00+00:00",
-   "id": "ea40fec26d99",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|905e13482c41": 1794926768.752426,
-  "news|789667ee2acd": 1794926771.4554522,
-  "post|2026-11-17T09:10:00-05:00": 1794926773.7836316,
-  "news|0297b36f6f3a": 1794927706.3546677,
-  "post|2026-11-17T09:30:00-05:00": 1794927707.5494943,
   "news|8781c7dca405": 1794929523.0277226,
   "news|6a63a6b1d60c": 1794929526.196941,
   "news|8ff6a7352360": 1794930403.4100099,
@@ -8048,7 +8054,8 @@
   "news|2922d09c5744": 1796735960.3897996,
   "news|0ee3a1410cea": 1796739378.6144447,
   "news|45542c9c7c97": 1796740297.0031831,
-  "brk|US10Y|pdh|dn|2026-12-08": 1796740298.1209035
+  "brk|US10Y|pdh|dn|2026-12-08": 1796740298.1209035,
+  "news|cedb3520cce1": 1796742111.1145744
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8536,6 +8543,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-08T15:01:51.114691+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Mark Carney Strengthens Majority as Trump Trade War Continues</b>\n📰 Newsweek · Mar 08/12 14:24\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEZFdEhsbXBldkhvU1VXRjZjS2hsWDdfWnROVHFlaGQ2X2dpUFEyb2pnUVhfZkppQ0EzR3h0WkdBWGw0U2xJRzNCWW1pVzZJMVJkN1pyZlhrOVRVbUlZQmVRYUFZdF9YOVROSWFLamdFY2hmLWFGejRrRWNoRUhheEpFTjZhNXNS?oc=5"
+  },
+  {
    "ts": "2026-12-08T14:31:38.120976+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Taux US 10 ans</b> casse le plus bas de la VEILLE\nNiveau : 4.996 → prix : <b>4.993</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.2 | 60j 0.02"
@@ -8829,11 +8841,6 @@
    "ts": "2026-12-07T19:46:20.058962+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Carlson speaks with Iran’s Araghchi about war, nuclear program</b>\n📰 The Hill · Lun 07/12 20:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTW5yNjNibnhfdWROclRWQmtTOGx6WDRVYUo4bkdWYXIteE4xaVMyWlM3bFIyc0tLR2RaM3Ayd1U5V1lOWHoxNHNRclA3NExETXRScHhKeFo0SVdnSVZfZFBVUE82WHdqbEN0Um01TzJaNFRjX00weU01MW5KbmF4NjJPRDVOZW5WYTF6OWhsZTNDVE1zbWhGY0IxVkZSZHNsakR1dnB1M1BwQdIBrwFBVV95cUxQT2FuN01QUzVSX3JrSmlVbDhhRjJLckNNNVhXWUN6RUpLWUUyQXhvNEhlV0trRjVnVF9YQVZBd3BRbjRxOEQtR1RNVUNpVUxGSzVVWlh4UnMzNVBCOHJHSUJGc2NfNHNnMmx4SHRwMHlPd1J0TDFpanl4TWZobkY0elF5U2hrVzE0bTJCVGRjOTBPcDJmODZxd2g0OVRLMUJzdGcyNnpqZ2U1UDVvM0Rj?oc=5"
-  },
-  {
-   "ts": "2026-12-07T18:31:35.462975+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike</b>\n📰 Reuters · Lun 07/12 13:26\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5"
   }
  ],
  "daily_forecast": {
