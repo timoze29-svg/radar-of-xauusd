@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796733073.6225512,
+   "ts": 1796737553.8841813,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -968,11 +968,6 @@
   }
  },
  "seen_news": [
-  "580c766d6106",
-  "b0b756d5c50f",
-  "271c62188335",
-  "3e4bbd997525",
-  "05efcc8443e2",
   "76e7a2c3785d",
   "2950ce770b1a",
   "c2b3ee286b2a",
@@ -3967,7 +3962,12 @@
   "70f5ea164db1",
   "2799ad91d65b",
   "fc00fbd740ee",
-  "b1344e38afde"
+  "b1344e38afde",
+  "30844b4f8360",
+  "14b572d2ad8b",
+  "3b5ba38355af",
+  "fac477aa1734",
+  "46ccc0e6f3fc"
  ],
  "news": [
   {
@@ -8055,7 +8055,7 @@
   "rep|update|2026-12-08": 1796734914.5369718,
   "news|2922d09c5744": 1796735960.3897996
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-10-28": {
@@ -8541,6 +8541,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-08T13:46:14.598922+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -11)\nMoteurs principaux : Sentiment news 24h (+17), Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-13)"
+  },
+  {
    "ts": "2026-12-08T13:19:20.389876+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>COMMENTARY: New Israeli leadership may temper Iran war, not its path</b>\n📰 Reuters · Mar 08/12 12:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5"
@@ -8834,11 +8839,6 @@
    "ts": "2026-12-07T17:47:06.885354+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>VIX (indice peur)</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 24.08 → prix : <b>24.16</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j -0.54 | 60j -0.32"
-  },
-  {
-   "ts": "2026-12-07T17:16:13.465977+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Katz: Eisenkot ‘rushed’ to form government to stave off Iran strike; Yashar: ‘Outright lie’</b>\n📰 The Times of Israel · Lun 07/12 16:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzFyUzVzWEdKQ0ZTcWNLYWZfV3QtOVhFTENlTVZTSURtcGVxUUJjeDhrV2VHeDBZdmRkcVZwU2NOWjEzazd4eloxeE9lS1E1d1BkOFpMRjVLZTJ1dkVPdm5FM1JMa3k3UEpPdW1leDd1VXdGRk9sMXVucXBHT2hYRWdVMGVSSE5HUmM1SThJRWVmWVZhU1JYOGk3UXF5YXRXdmg0eGJzR2llVUxRdmpxRFVwLUNfQdIBuwFBVV95cUxNOU9rX0RCX1JTeTlWT1ZBSU9GMzZSRkRfTm1aanI5NHBYSnFWdWpmbjZwX2duSktQV1NOTWJTY0JQSmJRblBxcTFFbzJycjkyM3VRWGtTYThUd25MZEl1MHhORTFXSDdGdHBaV0U2bHQwdUJwb0hPTmJjLWlrQjE2VF9HZWNIS2RVRlFIbTFJLWpPZW5fdlhhN2otR2NpcFNTaERoaDNtQ3k4eDFpYWhBVTFWakxIem1ybWJn?oc=5"
   }
  ],
  "daily_forecast": {
