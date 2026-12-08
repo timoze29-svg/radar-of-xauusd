@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796690749.9168162,
+   "ts": 1796694352.8268518,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -968,11 +968,6 @@
   }
  },
  "seen_news": [
-  "29d5d0c2ba53",
-  "164d7d672237",
-  "3e1feb8acdde",
-  "d5ea487bb3bc",
-  "e3bfaec97f35",
   "667cd142161b",
   "86d9eb59648c",
   "88c8a6014e5b",
@@ -3967,9 +3962,26 @@
   "f17b2a8f8f57",
   "87397753fdbc",
   "2b31eb0b3011",
-  "efc095be826c"
+  "efc095be826c",
+  "84714c2c0fdb",
+  "8f24acc6e7f8",
+  "24ccc151dbad",
+  "0e2704531250",
+  "d77f7e1045ab"
  ],
  "news": [
+  {
+   "title": "Texas Rep. Al Green moves to impeach President Trump over Iran war",
+   "source": "USA Today",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnoxYzU2ZGdqcGdTbmNJSHFMeHIyNzZXSEJDbzJtcEZxLVNzdVFVM2I3M2RXbU1qTWxub01CVkVXNjFlUUhBNXpqb3dSV180LVM0SWpleTZJeFcyS0h2dkpoY1VxWEJSQV9UODJvVGtrNVV0aWhwTGp4bmVRckpYWWN4MEZpMlg2LWc1S3YwY1dLelU2Q1VfdFFXQ1E5bjdaWVI1SXVDTQ?oc=5",
+   "published": "2026-12-08T01:38:00+00:00",
+   "id": "d77f7e1045ab",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’",
    "source": "The Guardian",
@@ -6357,18 +6369,6 @@
    "cat": "géopolitique",
    "raison": "Frictions régionales entre puissances nucléaires apportant un très léger soutien refuge.",
    "method": "IA"
-  },
-  {
-   "title": "ðŸŽ¥U . S . forces destroy another Iranian sea drone in Straight of Hormuz",
-   "source": "hayspost.com",
-   "theme": "Géopolitique",
-   "link": "https://hayspost.com/posts/8ccd3727-a6ce-4199-ad37-9f18f7c73fbe",
-   "published": "2026-12-06T16:00:00+00:00",
-   "id": "d20790356aee",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Accrochage militaire direct dans le détroit d'Ormuz augmentant les craintes d'escalade ouverte.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8051,7 +8051,8 @@
   "news|4021bdd4e5d5": 1796683570.7551906,
   "news|b01416bc55fd": 1796684498.6272182,
   "news|7aa7871a413d": 1796688973.572237,
-  "news|531866298cdf": 1796693487.8721116
+  "news|531866298cdf": 1796693487.8721116,
+  "news|d77f7e1045ab": 1796694375.3565292
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8539,6 +8540,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-08T01:46:15.356605+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Texas Rep. Al Green moves to impeach President Trump over Iran war</b>\n📰 USA Today · Mar 08/12 02:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnoxYzU2ZGdqcGdTbmNJSHFMeHIyNzZXSEJDbzJtcEZxLVNzdVFVM2I3M2RXbU1qTWxub01CVkVXNjFlUUhBNXpqb3dSV180LVM0SWpleTZJeFcyS0h2dkpoY1VxWEJSQV9UODJvVGtrNVV0aWhwTGp4bmVRckpYWWN4MEZpMlg2LWc1S3YwY1dLelU2Q1VfdFFXQ1E5bjdaWVI1SXVDTQ?oc=5"
+  },
+  {
    "ts": "2026-12-08T01:31:27.872214+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's Iran war in strategic limbo: US military still figuring what 'victory' means</b>\n📰 The Times of India · Mar 08/12 01:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdUZUWXRwTVRqU05kbXJaTXJJSjFXOFc2dTk5UTMydlBKUzNtZEFHc2hUSHlNXzV4dF93NXFqOUFJekE5XzRiLW1YYUR0ZXlhaE5ubFV0eW9xRzM1V0J2Wm1VT1llc3E4TEtvcTJwMlpCT3VWNXJodGUtTk1DYl96RVpSUl9oRzZEcHpvYmF0cmljeF9SZTdaZlJyUzMyMWU0djA5ZnZKM292UnRySEtXQUJLZTdHQ3lTdGFZUFhCOUsydzJOb2Jfc1piX2dqb0lwenhjaW1MWldQck1PTVVhNC1ZQ1pTQdIB6wFBVV95cUxPWllrRVduVlR4dlVUV2d0RVhnTlJ2aGlZTnVoNUNINFNpTmtuY0NvY09oV0Ixc2tEbGd5S0xnZERfbVgxaDN6UkE3NnNYbHFPNUN1ZnBjVGZ2TnFfa0dGdld0UzBmbWZjVDRNazF3cF9Ha3FCQmlENGJxUTNGTUJKZFc5TEIzT3o3MlpKSU1lRERjRHI2NHE4VXpRRk03M3FVNl95QVl1dWVQT1REZ2VaeUNield4ZUFvLWd5RFdZYTBhY1d1dzNsZjY5bWdFbFBqZW9UUTgydmZmb3loNVJ6RmVWNXF5Zmc3VE9N?oc=5"
@@ -8832,11 +8838,6 @@
    "ts": "2026-12-07T04:16:09.472206+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Next Congress will work immediately to end Trump's Iran war, Democrats say</b>\n📰 Middle East Eye · Lun 07/12 04:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxNREhjR25PdUJidVBfNHlyeGx3dFJCbkMzdzFrRW44TkUwZlREWVcxdk83dm9lWEIyenc1bmtwbl81RlRhMDFzUUFXdm9ZbFhhOGN0czdkSHBsYnJSTGJ6bFlfb3dSdmo1OXRLXzI0b2N2WUV0RDVRcnowZVJvUWJNT2k4MU1kQVFoQTZhbEVEUmVkcXBvSjZkWHJYVkZZUG5OX1FSbm5BNXVXN1lPMUxQSUxub1FaVEFheVZlWjk3NUZaWU9y?oc=5"
-  },
-  {
-   "ts": "2026-12-07T03:31:26.328228+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes</b>\n📰 Bloomberg · Lun 07/12 03:15\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5"
   }
  ],
  "daily_forecast": {
