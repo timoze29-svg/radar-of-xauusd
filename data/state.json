@@ -979,12 +979,6 @@
   }
  },
  "seen_news": [
-  "1e9bc8bc7ef6",
-  "425cceecd2cb",
-  "95d0586353ce",
-  "3885cd0764cd",
-  "238e1abcf942",
-  "d8a6f2d9d261",
   "0ee7b3763f27",
   "7572486ec750",
   "bdb126f32805",
@@ -3978,7 +3972,13 @@
   "d2a4d65693f7",
   "5f1b0ebcc219",
   "6f506ea1c5c6",
-  "8993ffd7a2a2"
+  "8993ffd7a2a2",
+  "59d79d5b7b2e",
+  "ebcf47ed114e",
+  "782559cde8e4",
+  "692a1f830ddc",
+  "9bbd30b0ec2a",
+  "56134522591e"
  ],
  "news": [
   {
@@ -5578,6 +5578,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+   "source": "AP News",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXJ3ZVdGZ2s3MG15UzJSUWt4M3h2WnBZVnZ1d2ZLeVRvWUtaVzlaR1h0OHhLTjFicXRTN2hrN3JWcWFsbHhzbjBiSFJWNmpjbVVhbDgzenpOZEhTckpMamRPMzRlYnV4RkNYdnRGUFNwZENQaHRvR3VoTU5nb3UzaFhIaFFDaGstbzRyYVpsLWFFN3owYXBkQnBXdFZhbFpsNm9KRFZfYw?oc=5",
+   "published": "2026-12-07T21:39:00+00:00",
+   "id": "ebcf47ed114e",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "US commander in the Pacific says China is confident it can seize Taiwan — The War Zone",
    "source": "UA.NEWS",
    "theme": "Chine/Taïwan",
@@ -6368,24 +6380,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Tariffs Announced for Other Countries - Tariff Southeast AgNET",
-   "source": "southeastagnet.com",
-   "theme": "Géopolitique",
-   "link": "https://southeastagnet.com/2026/12/07/tariffs-announced-other-countries/",
-   "published": "2026-12-07T11:45:00+00:00",
-   "id": "cf5160b6ab7c",
-   "impact": 4,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|7da464b2dab4": 1794946589.6816473,
-  "news|b358aaafecd4": 1794946590.4382405,
-  "news|4fff6b69d551": 1794947552.3333602,
   "news|d0bdbffcaf11": 1794948442.6513624,
   "news|e293012ecbdd": 1794948443.593544,
   "news|5b3505fcb278": 1794949297.475538,
@@ -8037,7 +8034,8 @@
   "news|f52f2f0f175d": 1796751982.7996466,
   "news|a198b36e9b53": 1796753777.1930983,
   "news|9cd5b6db04d6": 1796754683.2521021,
-  "news|5f1b0ebcc219": 1796760971.3910375
+  "news|5f1b0ebcc219": 1796760971.3910375,
+  "news|ebcf47ed114e": 1796762069.4751112
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8525,6 +8523,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-08T20:34:29.475302+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news</b>\n📰 AP News · Lun 07/12 22:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXJ3ZVdGZ2s3MG15UzJSUWt4M3h2WnBZVnZ1d2ZLeVRvWUtaVzlaR1h0OHhLTjFicXRTN2hrN3JWcWFsbHhzbjBiSFJWNmpjbVVhbDgzenpOZEhTckpMamRPMzRlYnV4RkNYdnRGUFNwZENQaHRvR3VoTU5nb3UzaFhIaFFDaGstbzRyYVpsLWFFN3owYXBkQnBXdFZhbFpsNm9KRFZfYw?oc=5"
+  },
+  {
    "ts": "2026-12-08T20:16:11.391104+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Duckworth says Senate ‘very close’ to deal on Iran war language to avoid shutdown</b>\n📰 The Hill · Mar 08/12 19:52\n🧠 haussier or (géopolitique, politique US) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxORFlMR2FZTktYXy1PVWYzcGswRnRNR2hTcXdzdUoxYVMwRzQwWE1VOGhfV2R0X2s2MlNyME1nM092aXNhOWZHOUMzZnFBejI2RG1taGhLRmJ3TlFzRDVuTE9MbXUyZUtBam5MNWliZGlVNEIyc2Q5akk5c3F0eHl2Y2diaU16a0dQUUE4ZHpZZllPUdIBlwFBVV95cUxQcTVJbVp6d3J0VVBZeEh1Rl9yYmZpa1g5ZEYxb3FlRUtNWVBPcFBoYkVjbWVlNjVJRVRGQW10bmZYOFlfRGhsYXlLOF82MkVLVmdmOUoxdlpxTjM4bFNPel9EUWhrSkNaeXdweFpiRV9LVDZwX0R5a2NZbzdwb1llUGZUSlhDWXZ1QUxOdUd3SHZVQ2V5bWlJ?oc=5"
@@ -8818,11 +8821,6 @@
    "ts": "2026-12-07T22:46:09.910616+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu minister falsely claims imminent Iran strike amid government struggle</b>\n📰 Axios · Lun 07/12 23:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmYzMllONHlQc2xjWHkwc2xSdDRYNEZYbUtaN1MwekpzNzFMSEZuV3VSdnZUNWtJZEkwQWNjX2VnQkdOMTA4ZlFDLVgwQzFzV2JUMnd1XzIwTlRGd3QzR0hVb3hpQmZxZFdkbU9ieDJBV2txVnFyc3dkTUlXUEUxZkVwN3I3akRYVnlBZUk5cw?oc=5"
-  },
-  {
-   "ts": "2026-12-07T22:46:09.059325+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Expert: War’s Absence From Headlines Doesn’t Mean It Stopped</b>\n📰 The Media Line · Lun 07/12 23:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOalVmSkRWUkFudUdpYmdkWGRRbk9rX1gtV3lCdU9lZHZEcGJTQzVaZFNsQms1UWdQT2tibWpQLWFWZENGdWt5X1I0Y3g3eHliTy0wcUdqck5lOHJNaW9IT3RfbHJySE9PMkE3NU9zY3d0eDFieEp2N2dOYXducFh3NkgzRmRDSUViM3VvUEhiUXhFdFl6OWJMNVl0aml5Mko5bXc?oc=5"
   }
  ],
  "daily_forecast": {
