@@ -979,14 +979,6 @@
   }
  },
  "seen_news": [
-  "4dde8647e127",
-  "41bd26911fdf",
-  "0330cdeb9c2f",
-  "11821a2e7d3a",
-  "439fb0a49c7c",
-  "f6e491f43e17",
-  "0745dff79fa7",
-  "6ff4bda9ec4c",
   "ade8b0acbbe9",
   "b4181470caea",
   "758b5717ce8e",
@@ -3978,7 +3970,15 @@
   "227208fe6a49",
   "4d1ca0c2b7ba",
   "cedb3520cce1",
-  "8f9bbf44904a"
+  "8f9bbf44904a",
+  "38f76b6843fa",
+  "34ca03e45343",
+  "498ff05cdef8",
+  "f3517f31fbb3",
+  "9cfc0f9c2a50",
+  "fa36789e7ec6",
+  "8475281c4bae",
+  "b37b5bfc2f52"
  ],
  "news": [
   {
@@ -3989,6 +3989,18 @@
    "published": "2026-12-08T14:43:35+00:00",
    "id": "6f593e3b0626",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "PUK leader, Turkish FM urge regional de-escalation in Erbil meeting",
+   "source": "The New Region",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ULXFfSDhWZUwtbmNucUJaZE56c2xSSER0OUJ5bFdyYnh3RjdUeGJvYjNBN3cwcElDSmlhMEhuSE9xUlhQMUEtMzYwaw?oc=5",
+   "published": "2026-12-08T14:25:52+00:00",
+   "id": "34ca03e45343",
+   "impact": 1,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -4099,6 +4111,18 @@
    "impact": 5,
    "cat": "dollar",
    "raison": "haussier or (dollar)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "# Israel reviews the readiness of its air defenses amid concerns over escalation with Iran",
+   "source": "شبكة يافا الإخبارية",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XRHZBaVhpTVNhdVJtUm9hczVManJ0cWRUZ1FBZmxaRjlablhNREhSS0c1YTJFcy1nTWNoMEZlaGtlamx6cklEYkRHWU5PZXU1?oc=5",
+   "published": "2026-12-08T12:24:38+00:00",
+   "id": "498ff05cdef8",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6356,30 +6380,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump’s European wine tariffs create a prosecco storm in Italy",
-   "source": "The Times",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjVMN0J6WGFRelZGRTkzZHN0LTZES3NqV2JILV9ldXZhcGFsTlR2QnhoLWJDX2RsSXBucVpDYnlTRHdMTWdsZ2hGSUFadUE0NUx6S3NMX2taNnVRbDU2R0NqMjVCUlNhZGJ6RTZjQk81c0l1dElqUndvdkFncFV5RUluUzc3ZHVORzNtS1VzVlBockZ2bnBUVVV5a3lGVHEzd3ZjX2xmZTZRc05MWWc?oc=5",
-   "published": "2026-12-07T08:05:00+00:00",
-   "id": "a3c1c37f48b8",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Trump’s European wine tariffs threaten the sparkle of Italy’s prosecco",
-   "source": "The Times",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjVMN0J6WGFRelZGRTkzZHN0LTZES3NqV2JILV9ldXZhcGFsTlR2QnhoLWJDX2RsSXBucVpDYnlTRHdMTWdsZ2hGSUFadUE0NUx6S3NMX2taNnVRbDU2R0NqMjVCUlNhZGJ6RTZjQk81c0l1dElqUndvdkFncFV5RUluUzc3ZHVORzNtS1VzVlBockZ2bnBUVVV5a3lGVHEzd3ZjX2xmZTZRc05MWWc?oc=5",
-   "published": "2026-12-07T08:05:00+00:00",
-   "id": "ea2ce25e686c",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8055,7 +8055,8 @@
   "news|0ee3a1410cea": 1796739378.6144447,
   "news|45542c9c7c97": 1796740297.0031831,
   "brk|US10Y|pdh|dn|2026-12-08": 1796740298.1209035,
-  "news|cedb3520cce1": 1796742111.1145744
+  "news|cedb3520cce1": 1796742111.1145744,
+  "news|498ff05cdef8": 1796742982.477894
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8543,6 +8544,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-08T15:16:22.478028+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b># Israel reviews the readiness of its air defenses amid concerns over escalation with Iran</b>\n📰 شبكة يافا الإخبارية · Mar 08/12 13:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XRHZBaVhpTVNhdVJtUm9hczVManJ0cWRUZ1FBZmxaRjlablhNREhSS0c1YTJFcy1nTWNoMEZlaGtlamx6cklEYkRHWU5PZXU1?oc=5"
+  },
+  {
    "ts": "2026-12-08T15:01:51.114691+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Mark Carney Strengthens Majority as Trump Trade War Continues</b>\n📰 Newsweek · Mar 08/12 14:24\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEZFdEhsbXBldkhvU1VXRjZjS2hsWDdfWnROVHFlaGQ2X2dpUFEyb2pnUVhfZkppQ0EzR3h0WkdBWGw0U2xJRzNCWW1pVzZJMVJkN1pyZlhrOVRVbUlZQmVRYUFZdF9YOVROSWFLamdFY2hmLWFGejRrRWNoRUhheEpFTjZhNXNS?oc=5"
@@ -8836,11 +8842,6 @@
    "ts": "2026-12-07T19:46:24.793383+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>Pétrole WTI</b> casse le plus bas de la SEMAINE PASSÉE\nNiveau : 81.65 → prix : <b>81.45</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.45 | 60j -0.39"
-  },
-  {
-   "ts": "2026-12-07T19:46:20.058962+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Carlson speaks with Iran’s Araghchi about war, nuclear program</b>\n📰 The Hill · Lun 07/12 20:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTW5yNjNibnhfdWROclRWQmtTOGx6WDRVYUo4bkdWYXIteE4xaVMyWlM3bFIyc0tLR2RaM3Ayd1U5V1lOWHoxNHNRclA3NExETXRScHhKeFo0SVdnSVZfZFBVUE82WHdqbEN0Um01TzJaNFRjX00weU01MW5KbmF4NjJPRDVOZW5WYTF6OWhsZTNDVE1zbWhGY0IxVkZSZHNsakR1dnB1M1BwQdIBrwFBVV95cUxQT2FuN01QUzVSX3JrSmlVbDhhRjJLckNNNVhXWUN6RUpLWUUyQXhvNEhlV0trRjVnVF9YQVZBd3BRbjRxOEQtR1RNVUNpVUxGSzVVWlh4UnMzNVBCOHJHSUJGc2NfNHNnMmx4SHRwMHlPd1J0TDFpanl4TWZobkY0elF5U2hrVzE0bTJCVGRjOTBPcDJmODZxd2g0OVRLMUJzdGcyNnpqZ2U1UDVvM0Rj?oc=5"
   }
  ],
  "daily_forecast": {
