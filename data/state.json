@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796750150.0095124,
+   "ts": 1796754661.3769631,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "a6260636975b",
-  "2c10722b58a1",
-  "c6fffa514e77",
   "552fed319a28",
   "bdd452e544fb",
   "58553f94cb6c",
@@ -3978,7 +3975,10 @@
   "04281216dddf",
   "1eacbb2d2724",
   "a198b36e9b53",
-  "ff7cd40261ee"
+  "ff7cd40261ee",
+  "b82d65e43d8d",
+  "9cd5b6db04d6",
+  "20efce5f8356"
  ],
  "news": [
   {
@@ -4061,6 +4061,18 @@
    "published": "2026-12-08T16:30:00+00:00",
    "id": "e8ddb0311c34",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Benjamin Netanyahu attempting to 'manufacture war' with Iran, US officials say",
+   "source": "The Jerusalem Post",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQdXE1RngtUGE0YzZEc21nckFtWFhHbmxkaU5WZjRNc1hsWGZwS1hET1JUdXFLZ0l0aXNUSlBOQjRXdEtDTXJYRGRuT2pYZGFfamk5X2xKNi1FSzNFZEYxMFltSmY3MlF4N1E?oc=5",
+   "published": "2026-12-08T16:20:49+00:00",
+   "id": "9cd5b6db04d6",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6368,24 +6380,9 @@
    "cat": "emploi",
    "raison": "haussier or (emploi)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Britain Calls For Iran De-Escalation, Backs Saudi Arabia Against Houthi Threat",
-   "source": "The Times of India",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQU5YVEJKMDNXbF9taFpMVGwyUGZJbFhRV1Qtb1oySzRxNG1ObTRDNEc4SWtoeElPN2dwY3hfUTZGam5zNmZuZHF1M1gxVnZMM2s4eF9CNnVya1ctN0J6QVpXUHh3Y1pVY2JsN05wQzRxQ01XbjRLWThxUkwyMkJoODJlN1ZQa1Vkdk5IdzJpMjlnSlpPQjhfU3NETFRTbFZCS0htenRNbXF1TW04aWFleGdMa2tlNzYtTmJ5Q2RjSEJ3MU5yR3NEeXJyMnF2TTdzaEtXMmZfQnkzTWhFeDRQM05FdnVrLUpuMkt2ZUNRSdIB9AFBVV95cUxQOWdha3d5aDJldmxzMWZUVGNPZGljTHVzX3QwR1V3VEdTaGFaOWVwc2lJbnlzdkswVzRJZDRZSlVLWDktVVBtd2otMW9RNTI4Q29IUU03UDNwcHZLR0wxZ1d1My0tZmtYQlg1Skl5ektrZlQ1YmR1LWJXY1BfRW1OLVowblVsS2JHQXVibzNydDhZWkZFX0t3MW14eUQtQ1AzNnlFbUFqZHc0dmgxOHo5eVIzNEtPNkliaXplcy16MnA1aDdiQU9HUE0wdXA3WlNudEdZZzJiakhRc0xvanVldmc0Vkt2cW1yUlRUa2pNSlB5QnNI?oc=5",
-   "published": "2026-12-07T10:58:01+00:00",
-   "id": "0446b20c0c86",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|09f1072e7623": 1794939411.9639506,
-  "news|83b903c1da78": 1794939412.8001542,
-  "pre1h|2026-11-17T14:25:00-05:00": 1794939413.8593931,
   "news|fa13ac0807a8": 1794940287.1186738,
   "news|54f361287ea7": 1794940288.1047153,
   "news|d4c39263ea4c": 1794942278.6848207,
@@ -8047,7 +8044,8 @@
   "news|6c3c102fad71": 1796750173.1209054,
   "news|969f39b92057": 1796751978.7961535,
   "news|f52f2f0f175d": 1796751982.7996466,
-  "news|a198b36e9b53": 1796753777.1930983
+  "news|a198b36e9b53": 1796753777.1930983,
+  "news|9cd5b6db04d6": 1796754683.2521021
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8535,6 +8533,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-08T18:31:23.252173+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Benjamin Netanyahu attempting to 'manufacture war' with Iran, US officials say</b>\n📰 The Jerusalem Post · Mar 08/12 17:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiakFVX3lxTFBQdXE1RngtUGE0YzZEc21nckFtWFhHbmxkaU5WZjRNc1hsWGZwS1hET1JUdXFLZ0l0aXNUSlBOQjRXdEtDTXJYRGRuT2pYZGFfamk5X2xKNi1FSzNFZEYxMFltSmY3MlF4N1E?oc=5"
+  },
+  {
    "ts": "2026-12-08T18:16:17.193169+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>US-Iran war not over, experts say, as Hormuz attacks continue</b>\n📰 The Jerusalem Post · Mar 08/12 16:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiakFVX3lxTFBqM3NBNjVrM19ZeG5JNWFZX09aUlF1dGpjc1Y1OE1mWThWYUlYUXJPS3EyZnJFdXp5UVk5NHVMd3J3Y2tiY0FfWVM3QUJsdEVUelE3VmtvVE5hVW1kOWxUTXc1TVRFQUw5blE?oc=5"
@@ -8828,11 +8831,6 @@
    "ts": "2026-12-07T22:16:10.551094+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Factbox-Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown</b>\n📰 Fresno Bee · Lun 07/12 21:06\n🧠 haussier or (géopolitique, politique US) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMif0FVX3lxTFBPUEYtbFpTcWRjUkFEd3lTZTRrVDJOSXQ3UzdwbkVPdVVaQWd2eWZmTGdFbmw4dW5qc3NnSzlTVTkwc1Y2c2c3NDhteHBOcGtCTWl3TTFueVc4TmNaM0NBMVpnVEhjaERqdVNCc1B4STB3bEZiZzNkSkkycEhLZXc?oc=5"
-  },
-  {
-   "ts": "2026-12-07T21:16:18.971001+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump declined Netanyahu call, has no immediate plans to strike Iran: Israeli media</b>\n📰 Anadolu Ajansı · Lun 07/12 22:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0JIaE16eTYyZ0NubDhYVjFhNWhYeUtacGxQSnRWS1F1RDVwVEktSkY0S1FiUnlSaFVzY1RTNVE0cFJVdzNIYndoRFlGYUJmTmVzREY3VXlWaXpoUGp2a2EybjJxX3FJTElVUTh6TUh0TGhOakllWGdwcGlHcVV2SVk5OTJQb2dTeS1pRnVaU3oxMDFGQjd1WndFLUZxTUJ2RXVrS0lqc0wwQ3VYYm4tUmVTcXJITmdicTlZ?oc=5"
   }
  ],
  "daily_forecast": {
