@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1796702473.0774958,
+   "ts": 1796724075.4753175,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -968,12 +968,6 @@
   }
  },
  "seen_news": [
-  "2a9fb53aa9c8",
-  "b591a3dcb8c5",
-  "56f784f22f97",
-  "a93213e0d2ac",
-  "e9c571581634",
-  "be5ef38ae9cf",
   "663211211c8a",
   "61fd74fa713a",
   "3cab94253d21",
@@ -3967,9 +3961,27 @@
   "74b00dcfeace",
   "b58f445f1d33",
   "67fb37296e9d",
-  "a16e4dbff798"
+  "a16e4dbff798",
+  "ab22edf4feaf",
+  "774db31e3082",
+  "366872f1b15e",
+  "6ca5010a7b7b",
+  "28eabb4149bd",
+  "f1f6f39e82af"
  ],
  "news": [
+  {
+   "title": "Top US commander in Middle East seeks to define victory in Iran war: CNN",
+   "source": "Yeni Safak English",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHgyNzBLVDE5d3pQRlZXc1JvRmtTdTI3TWlSRWpFRjY5QmFzVjdxVkJTZUxfZnNGSlQ3Ny1QT1BEUnZPM2UxX3I1aXdJNUExaEFZOVRBR200dnR2czh0emZpVUl2RFpfOVJhNVlFekdPcVM4SlJwNUowNjdZUW5qWjNnZE54TlFUN01uWm1GeEN4SUNZUGJBZGt2WFBWR1Y5M0s5Y1ZDWjF4dWs2R3dB?oc=5",
+   "published": "2026-12-08T09:53:12+00:00",
+   "id": "366872f1b15e",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Benjamin Netanyahu attempts to 'manufacture war' with Iran, US officials say",
    "source": "The Jerusalem Post",
@@ -6357,18 +6369,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump demands 'giant' Fed rate cut as markets put hike odds above 95%",
-   "source": "Inquisitr",
-   "theme": "Fed",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SZFlxaGxmUXpWbXpKV2gtSFMyOFl1b0Q1N3pGWm1zU2FxSUNqeEhNMnFYWktBWXdUSHdnbXFYWDlWNE9naGZMeURYcGpFMkExalI4MTdiN3c3RWpTUFViUUZzQnJ2MF9feVE?oc=5",
-   "published": "2026-12-07T00:51:34+00:00",
-   "id": "44ddd594a57a",
-   "impact": 8,
-   "cat": "fed",
-   "raison": "haussier or (fed)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8067,7 +8067,8 @@
   "news|b8555d063b96": 1796721456.0914516,
   "news|67fb37296e9d": 1796723187.4228811,
   "news|a16e4dbff798": 1796723191.0463412,
-  "news|b58f445f1d33": 1796723191.9510517
+  "news|b58f445f1d33": 1796723191.9510517,
+  "news|366872f1b15e": 1796724280.9325123
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8555,6 +8556,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-08T10:04:40.932642+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Top US commander in Middle East seeks to define victory in Iran war: CNN</b>\n📰 Yeni Safak English · Mar 08/12 10:53\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHgyNzBLVDE5d3pQRlZXc1JvRmtTdTI3TWlSRWpFRjY5QmFzVjdxVkJTZUxfZnNGSlQ3Ny1QT1BEUnZPM2UxX3I1aXdJNUExaEFZOVRBR200dnR2czh0emZpVUl2RFpfOVJhNVlFekdPcVM4SlJwNUowNjdZUW5qWjNnZE54TlFUN01uWm1GeEN4SUNZUGJBZGt2WFBWR1Y5M0s5Y1ZDWjF4dWs2R3dB?oc=5"
+  },
+  {
    "ts": "2026-12-08T09:46:31.951172+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>'Brazen Strikes On Nuclear...': Xi's Diplomat Unleashes Fury On US &amp; Israel Over Attacks On Iran</b>\n📰 The Times of India · Mar 08/12 09:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTzlIZW1KUDJIbjB0NFFrZGJ2VUR0a043c242WHlZTTcxQW5PNXV4R3RRWlplMlhPc0s2aFRKQkN6emNjeDJsWWhXemZTWmFPUno0T2swWmdDTWpMemRmbUc2Z2NiU2VscmF2QTJYbW9JeGU5MDVWRHhPV0lONkhmcnN6UXFBNHAxNkR4aVQ1cTFLcl9iR2hBZXdSYkhUWmNBVUE4Nm1CSXU5ZHJTMmg0anFoMUQ4V1kxZWdRQWRfUVYzb3BtbGZOa1l4MGxtS3BfTGF2RlRaTkswd193aTEzWGtfVXFHT2pYQk9VVXhycUV1QzdHVlFMYlBPb1fSAYICQVVfeXFMTks4b1ZoZ2hXQjdGenRZMldIcVJVSzV0UVBOSE85UkM0bTlsSTdTNTgzbjVMbWl0U1VDeDN2N2hpck1PTHM0RVE0aXV2ZFE5blo2MGpMd1RNU3ZNemFPUDJ2REd6bUNzZUIwSk8xN3ptcHY2M2RyVkluNGNPcFZaaWIybkNaNTgxVGZOVy0tdWZDdF9lYXZGNFFMME1jY2RqMTZndlVaNFBkSVdlVjZHal8wODJHY1IxeFQ0bUQ2Tl9xeVduejk3bllvQ3I2bUppUGd2bUZTQUZYb1hqUkVNY0RReWZlR0s4b3dTaVhsVnAtMkVTS3pNN3VTSFZ1VHRCeEJB?oc=5"
@@ -8848,11 +8854,6 @@
    "ts": "2026-12-07T13:16:07.597478+00:00",
    "kind": "pre_event",
    "text": "⏰ <b>14 MIN — ZONE DANGEREUSE</b>\n\n🇪🇺 <b>ECB President-Designate Hernandez de Cos Speaks</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
-  },
-  {
-   "ts": "2026-12-07T13:16:06.532443+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eisenkot’s party says he is open to new Israeli-US attack on Iran</b>\n📰 Al Jazeera · Lun 07/12 13:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ3pwejNXR2FJNTBrc2pzekNRYXdlMUZodFpfOUt2Q29fQXpoNkpzOWhMeFg0a2pMRzZ5OEQtV1dpeDhXcHl6OElkMVBiNEVIUGdJRV9NaHROU0JzUGhVM2NvZlZjNUhsTW5EV19lUzkyZVpKLWVLdUMtekhDME8yNDJxWTh5RjUzTHN6RGtIM3k4ZF9Rcl9QaFN5b3RidnpSZFZRN190RFLSAa4BQVVfeXFMTUZ2NXhTX2V3d3g5d0FobU56aUkzMG95bm5IeHRsaFo3dXBQSWFwYy1USHktT1BjNlhXdmY1NlN5N2F5TVJOTnNNekJCRnlOTUFDRVo2Z1J5ajI3NnpMMndGeXFFRG5xSnNSQWdlZlhjWk5yMU5VVVlBdVRrZUJienNqZkxDX0ZtMVljRFpielJfdnp1TENpd3JaMTNvWmRBMVhqNU82cVBGRUxFdGt3?oc=5"
   }
  ],
  "daily_forecast": {
