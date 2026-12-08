@@ -968,13 +968,6 @@
   }
  },
  "seen_news": [
-  "5a4710e56134",
-  "58d05f118730",
-  "978025afb7ae",
-  "8dbc53074c8a",
-  "1e3deac05a57",
-  "ce8d452ee81e",
-  "4115167c13e6",
   "29d5d0c2ba53",
   "164d7d672237",
   "3e1feb8acdde",
@@ -3967,7 +3960,14 @@
   "04476ad041e3",
   "f59c8e840c09",
   "98a27a1b7784",
-  "7b28c06dab8e"
+  "7b28c06dab8e",
+  "8b8b20b5968b",
+  "531866298cdf",
+  "4ed308f8c2cb",
+  "f17b2a8f8f57",
+  "87397753fdbc",
+  "2b31eb0b3011",
+  "efc095be826c"
  ],
  "news": [
   {
@@ -3978,6 +3978,18 @@
    "published": "2026-12-08T01:05:00+00:00",
    "id": "7b28c06dab8e",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump's Iran war in strategic limbo: US military still figuring what 'victory' means",
+   "source": "The Times of India",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdUZUWXRwTVRqU05kbXJaTXJJSjFXOFc2dTk5UTMydlBKUzNtZEFHc2hUSHlNXzV4dF93NXFqOUFJekE5XzRiLW1YYUR0ZXlhaE5ubFV0eW9xRzM1V0J2Wm1VT1llc3E4TEtvcTJwMlpCT3VWNXJodGUtTk1DYl96RVpSUl9oRzZEcHpvYmF0cmljeF9SZTdaZlJyUzMyMWU0djA5ZnZKM292UnRySEtXQUJLZTdHQ3lTdGFZUFhCOUsydzJOb2Jfc1piX2dqb0lwenhjaW1MWldQck1PTVVhNC1ZQ1pTQdIB6wFBVV95cUxPWllrRVduVlR4dlVUV2d0RVhnTlJ2aGlZTnVoNUNINFNpTmtuY0NvY09oV0Ixc2tEbGd5S0xnZERfbVgxaDN6UkE3NnNYbHFPNUN1ZnBjVGZ2TnFfa0dGdld0UzBmbWZjVDRNazF3cF9Ha3FCQmlENGJxUTNGTUJKZFc5TEIzT3o3MlpKSU1lRERjRHI2NHE4VXpRRk03M3FVNl95QVl1dWVQT1REZ2VaeUNield4ZUFvLWd5RFdZYTBhY1d1dzNsZjY5bWdFbFBqZW9UUTgydmZmb3loNVJ6RmVWNXF5Zmc3VE9N?oc=5",
+   "published": "2026-12-08T00:59:00+00:00",
+   "id": "531866298cdf",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6357,26 +6369,9 @@
    "cat": "géopolitique",
    "raison": "Accrochage militaire direct dans le détroit d'Ormuz augmentant les craintes d'escalade ouverte.",
    "method": "IA"
-  },
-  {
-   "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
-   "source": "cinaradio.com",
-   "theme": "Géopolitique",
-   "link": "https://www.cinaradio.com/2026/12/06/barrick-suspends-operations-at-pakistan-mining-project-after-militant-attack/",
-   "published": "2026-12-06T16:00:00+00:00",
-   "id": "71de763cac08",
-   "impact": 2,
-   "cat": "or",
-   "raison": "Suspension d'un projet minier majeur pouvant peser sur l'offre future d'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|b6d40bb6df33": 1794874762.1460292,
-  "news|9cd92ea667e3": 1794874762.9532344,
-  "news|943aa2224abe": 1794875507.2962606,
-  "news|711277df66d2": 1794876559.7545705,
-  "news|58cc2d2b674c": 1794877299.3736937,
   "news|22afb07109a5": 1794880896.6703906,
   "news|5734be0f2b7f": 1794880899.5609794,
   "news|4fcdb6875af4": 1794881771.0459137,
@@ -8055,7 +8050,8 @@
   "news|884858adbd5d": 1796683569.9105258,
   "news|4021bdd4e5d5": 1796683570.7551906,
   "news|b01416bc55fd": 1796684498.6272182,
-  "news|7aa7871a413d": 1796688973.572237
+  "news|7aa7871a413d": 1796688973.572237,
+  "news|531866298cdf": 1796693487.8721116
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8543,6 +8539,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-08T01:31:27.872214+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's Iran war in strategic limbo: US military still figuring what 'victory' means</b>\n📰 The Times of India · Mar 08/12 01:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdUZUWXRwTVRqU05kbXJaTXJJSjFXOFc2dTk5UTMydlBKUzNtZEFHc2hUSHlNXzV4dF93NXFqOUFJekE5XzRiLW1YYUR0ZXlhaE5ubFV0eW9xRzM1V0J2Wm1VT1llc3E4TEtvcTJwMlpCT3VWNXJodGUtTk1DYl96RVpSUl9oRzZEcHpvYmF0cmljeF9SZTdaZlJyUzMyMWU0djA5ZnZKM292UnRySEtXQUJLZTdHQ3lTdGFZUFhCOUsydzJOb2Jfc1piX2dqb0lwenhjaW1MWldQck1PTVVhNC1ZQ1pTQdIB6wFBVV95cUxPWllrRVduVlR4dlVUV2d0RVhnTlJ2aGlZTnVoNUNINFNpTmtuY0NvY09oV0Ixc2tEbGd5S0xnZERfbVgxaDN6UkE3NnNYbHFPNUN1ZnBjVGZ2TnFfa0dGdld0UzBmbWZjVDRNazF3cF9Ha3FCQmlENGJxUTNGTUJKZFc5TEIzT3o3MlpKSU1lRERjRHI2NHE4VXpRRk03M3FVNl95QVl1dWVQT1REZ2VaeUNield4ZUFvLWd5RFdZYTBhY1d1dzNsZjY5bWdFbFBqZW9UUTgydmZmb3loNVJ6RmVWNXF5Zmc3VE9N?oc=5"
+  },
+  {
    "ts": "2026-12-08T00:16:13.572366+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US jobs report fuels speculation on January 2027 Fed rate cut</b>\n📰 Crypto Briefing · Lun 07/12 23:53\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG96T251NTZiSTVYTHI2WTZTX29Gelo5Z2t4VFg5cWUtckhIaWNvOWVWOU9TcEtwVnQtWUxBeXItTEdhQzRVa0Jvd2prZDFCS21peEEydHNtX04zNW00WU5rWVg0QU01VjdWdkYyZzhOcDc3S0hkOFlkOEpNMmVKNnlEVnpIM1pRdjgwZVB4cXJhZ2c?oc=5"
@@ -8836,11 +8837,6 @@
    "ts": "2026-12-07T03:31:26.328228+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes</b>\n📰 Bloomberg · Lun 07/12 03:15\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5"
-  },
-  {
-   "ts": "2026-12-07T03:31:25.229275+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall</b>\n📰 CNBC · Lun 07/12 03:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMib0FVX3lxTE5sS0trY3d4UW5Yd3ZPdTRwck94cVkwY1djMkV1ODF4cGtsMDU4TGNMcllrdFNUdk45UVpydjFYUllxVVVnemFHNFRPTTloRTd4UktvUTU0ajhyVkh2T1pySzVGZk5rS2tFVG8weGdEZ9IBdEFVX3lxTE1iSEZLaTZYZFFLQnFIVFB1aW1lbWZ4VEl6ZUhMOE5NQ28waktKR1Bqc0l4aC1ieUFRUHVfejdhSkc2S3dqUjVhUkQzV2lxMndXTUNwOVg2akNXa1RwNzRKUGRJcEs3QUwya0xpZTY5QV84ellJ?oc=5"
   }
  ],
  "daily_forecast": {
