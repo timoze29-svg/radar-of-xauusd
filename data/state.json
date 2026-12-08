@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1796745685.473355,
+   "ts": 1796768153.6961088,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.9,
-     "date": "2026-12-04",
+     "last": 2.89,
+     "date": "2026-12-07",
      "chg5": 0.11,
-     "chg20": 0.26,
+     "chg20": 0.29,
      "hist": [
-      2.17,
       2.15,
       2.14,
       2.23,
@@ -129,18 +128,18 @@
       2.88,
       2.91,
       2.95,
-      2.9
+      2.9,
+      2.89
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.12,
-     "date": "2026-12-07",
-     "chg5": -0.03,
-     "chg20": -0.12,
+     "last": 2.13,
+     "date": "2026-12-08",
+     "chg5": -0.05,
+     "chg20": -0.1,
      "hist": [
-      2.32,
       2.29,
       2.26,
       2.25,
@@ -259,18 +258,18 @@
       2.16,
       2.13,
       2.11,
-      2.12
+      2.12,
+      2.13
      ],
      "gold_rel": 1
     },
     "US2Y": {
      "name": "Taux US 2 ans",
      "last": 4.79,
-     "date": "2026-12-04",
-     "chg5": 0.1,
-     "chg20": 0.21,
+     "date": "2026-12-07",
+     "chg5": 0.05,
+     "chg20": 0.33,
      "hist": [
-      4.09,
       4.07,
       4.05,
       4.2,
@@ -389,6 +388,7 @@
       4.84,
       4.86,
       4.86,
+      4.79,
       4.79
      ],
      "gold_rel": -1
@@ -396,8 +396,8 @@
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 3.89,
-     "date": "2026-12-04",
-     "chg5": 0.01,
+     "date": "2026-12-07",
+     "chg5": 0.0,
      "chg20": 0.01,
      "hist": [
       3.63,
@@ -438,9 +438,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
-      3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -515,6 +512,9 @@
       3.88,
       3.88,
       3.88,
+      3.89,
+      3.89,
+      3.89,
       3.89,
       3.89,
       3.89,
@@ -979,12 +979,6 @@
   }
  },
  "seen_news": [
-  "b0b69df4f099",
-  "6a8d7ebf2a55",
-  "6a1d0e238e69",
-  "60ecfbb5f4c2",
-  "84d6ab8b30e5",
-  "3bce9d0569e8",
   "abd781f3c709",
   "713d08308a55",
   "ca70441678d7",
@@ -3978,9 +3972,27 @@
   "6d7f98a69554",
   "cd01d31c03f5",
   "8e68c16ce40b",
-  "4d6159b74124"
+  "4d6159b74124",
+  "b813c156e2f1",
+  "92f204b5a599",
+  "9db80a175bfa",
+  "626cf8afdb46",
+  "92bfa592c54c",
+  "bae805279a29"
  ],
  "news": [
+  {
+   "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
+   "source": "The Washington Post",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjNWRzJXQVpFWTNJRkFHMkZnMklIa2Y5MlhKMHlYX2I5TGhPb21aUzVRZHd6dXBxdm9oYkZBRTdlYXRGUnJ6ZVNETW92ZjlEY1I3eUFnUDNvd0dYMDhPSGliNktJQ0NVWFFzUG9YTVBHT3NfTXc2dC1lRzgxTVVWLW5VaVIyX1ZMN2tadExLRHBpMWZxcE9EdElxOXBFV0paTXlmZTdBTGsyV1lydEpMOA?oc=5",
+   "published": "2026-12-08T21:52:58+00:00",
+   "id": "b813c156e2f1",
+   "impact": 5,
+   "cat": "politique US",
+   "raison": "haussier or (politique US)",
+   "method": "mots-clés"
+  },
   {
    "title": "U.S. Pacific Commander Warns China's Taiwan Invasion Confidence Grows",
    "source": "조선일보",
@@ -6367,18 +6379,6 @@
    "impact": -5,
    "cat": "géopolitique",
    "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
-   "source": "Reuters",
-   "theme": "Emploi US",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5",
-   "published": "2026-12-07T12:26:29+00:00",
-   "id": "d13b87d70e71",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
    "method": "mots-clés"
   }
  ],
