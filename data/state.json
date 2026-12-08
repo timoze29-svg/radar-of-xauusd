@@ -968,15 +968,6 @@
   }
  },
  "seen_news": [
-  "7d82843f0adf",
-  "32e90f606d18",
-  "b0fcbcfcfef3",
-  "a39340525bd3",
-  "53c40f504ccd",
-  "cde2293acc4d",
-  "b685b09cf7c4",
-  "7d144f2cc2c3",
-  "b0c66025bf94",
   "c793d836b092",
   "c82eb1bb1505",
   "1454c0ba76d2",
@@ -3967,7 +3958,16 @@
   "e06b1310a29d",
   "3f25f5a1041b",
   "d8b594c690c1",
-  "910f802ba5f9"
+  "910f802ba5f9",
+  "bf6efd5debed",
+  "ac6dd705f84e",
+  "c2134ca3d628",
+  "f2b659aa3dce",
+  "cf0f68cffbe6",
+  "e9c7c5668973",
+  "75dc0595c210",
+  "372ae6e222ea",
+  "6e14a5e809d8"
  ],
  "news": [
   {
@@ -4160,6 +4160,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Vietnam plans to make £700m Trump Tower Hanoi’s tallest building as tariff negotiations continue",
+   "source": "Yahoo News Singapore",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53NjFGWWZPYXZwN2dkVUtSZ0dBN0ZrM2ItakdzV29nckZEckRMNjNFZV95REVWNkZHVjNlcDBrS0tYQWJiZ2lCM3o0bWpTX1dGdm1QbUdyd2RZSmtPTHVCQmJ1bHkzcXFrQllrTlVFOTNuZlBaSll5eFMwQQ?oc=5",
+   "published": "2026-12-08T09:35:23+00:00",
+   "id": "f2b659aa3dce",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
    "method": "mots-clés"
   },
   {
@@ -6357,24 +6369,9 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Poll: American voters don't want to go to war over Taiwan",
-   "source": "Responsible Statecraft",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14Z2hiWnREYkwwWllxV2dMdnl2U0FpU2paakZ1elkxMzNCX1o0RDc3azVlVmNEcjRNaTV2aEpFYjYyc01fYzRlbE0xT3k4V3BYdHAtY3h6NkVGY1VTZlVSRUkwQXRfVGZPVGc?oc=5",
-   "published": "2026-12-07T05:06:30+00:00",
-   "id": "d5a9f2ce31be",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|b9731f941f1a": 1794920113.7448058,
-  "post|2026-11-17T07:30:00-05:00": 1794920116.5979187,
-  "pre1h|2026-11-17T09:10:00-05:00": 1794920117.3605995,
   "news|497bdbf955da": 1794920569.8202782,
   "news|98c0d356e83f": 1794920570.5928242,
   "rep|update|2026-11-17": 1794920572.6812613,
@@ -8061,7 +8058,8 @@
   "news|a106eb84f4a1": 1796730366.360511,
   "news|958ed6be3337": 1796732169.6960373,
   "news|bf6c28625b33": 1796732170.5150766,
-  "news|d4fa43061fc8": 1796733970.6463473
+  "news|d4fa43061fc8": 1796733970.6463473,
+  "rep|update|2026-12-08": 1796734914.5369718
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8549,6 +8547,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-08T13:01:50.942301+00:00",
+   "kind": "ny_update",
+   "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3791.90</b>  (-16.2$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-18) → maintenant -22 (Baissier)\n✅ Le scénario baissier TIENT\n📏 Range fait : 34$ sur ~120$ attendus (29%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Australian PM hits Trump over tariffs and Iran war oil spike — but not Putin invite\n🟢 (+10) Qatar slams Iran attack on LNG tanker as 'dangerous escalation' | Daily Sabah\n🟢 (+10) 'Brazen Strikes On Nuclear...': Xi's Diplomat Unleashes Fury On US &amp; Israel Over Attacks On Iran\n🟢 (+10) Qatar Condemns Iranian Attack on LNG Tanker as ‘Dangerous Escalation’"
+  },
+  {
    "ts": "2026-12-08T12:46:10.646473+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>A Netanyahu Minister Said Opposition Leader Rushed to Form Govt to Thwart Israel-U.S. Strike on Iran. Washington Denied It.</b>\n📰 International Business Times · Mar 08/12 13:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijwFBVV95cUxPLU9RR2gwNWZWdW5sT25Sa3hlUi0yZ2VHb2ZHRW1wbV9ZX2lOMHd0RmxuLVQ0V1k1Nm5yWkQ2RjkySGJGS3hLMW5zUUFGUExzSldtMGlrVjQtZGdoYmhWWHktQTgzc08xbkxFeEJxNWt5QzdCa2M5NWV3a3hucTdGYnM1N2kzOG1heUxFVGZ2Zw?oc=5"
@@ -8842,11 +8845,6 @@
    "ts": "2026-12-07T17:01:53.415094+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Eisenkot would back joint US-Israeli attack on Iran, party says</b>\n📰 Iran International · Lun 07/12 14:03\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E?oc=5"
-  },
-  {
-   "ts": "2026-12-07T17:01:50.112401+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran, Emboldened by Trump’s Midterm Defeat, Takes a Hard Line on Hormuz</b>\n📰 World Politics Review · Lun 07/12 15:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE50OHpHLTNBZnRhQVNjcWdDRUQ1c0dlNGJLSHJFajM5T0VQQzZHMW9SMnl0eXBjYWdHWC15TFNoTi16b1dmQ2s0OTJWRW5DTm9Sam5xeWxXXzd6N055WjFHMFUwNkxSUy0zMGcyal9QQXVMYmFra0dTS01R?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8860,8 +8858,8 @@
   "ai": false
  },
  "ny_update": {
-  "date": "2026-12-07T13:01:44.251648+00:00",
-  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3782.30</b>  (-1.4$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-37) → maintenant -29 (Baissier)\n⏳ En zone de vente (entre pivot et R1) : attendre une confirmation\n📏 Range fait : 70$ sur ~126$ attendus (56%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇪🇺 ECB President-Designate Hernandez de Cos Speaks\n    🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n    🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+8) Katz doubles down on claim Eisenkot rushed to form government to thwart Iran strike\n🟢 (+8) Katz says Eisenkot rushed to form Israel coalition to stop Iran strike\n🟢 (+8) US-Israeli differences over Iran deepen as Trump seeks to avoid wider conflict and Israel sees opportunity for escalation\n🟢 (+8) Israel's PM Hopeful Eisenkot Will Support Strike On Iran, His Party Says",
+  "date": "2026-12-08T13:01:54.536939+00:00",
+  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3791.90</b>  (-16.2$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-18) → maintenant -22 (Baissier)\n✅ Le scénario baissier TIENT\n📏 Range fait : 34$ sur ~120$ attendus (29%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Australian PM hits Trump over tariffs and Iran war oil spike — but not Putin invite\n🟢 (+10) Qatar slams Iran attack on LNG tanker as 'dangerous escalation' | Daily Sabah\n🟢 (+10) 'Brazen Strikes On Nuclear...': Xi's Diplomat Unleashes Fury On US &amp; Israel Over Attacks On Iran\n🟢 (+10) Qatar Condemns Iranian Attack on LNG Tanker as ‘Dangerous Escalation’",
   "ai": false
  },
  "track": [
