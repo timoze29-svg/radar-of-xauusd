@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "2313ca29e8df",
-  "ff111b513c9f",
-  "103d337e47e8",
-  "1ef12c4919ad",
   "d86d591fa582",
   "af91f008dd94",
   "632a73c2ad8b",
@@ -3978,9 +3974,25 @@
   "f1ef2cc1136e",
   "e593d220fc81",
   "9f93331b0dc0",
-  "cbd9864aed4a"
+  "cbd9864aed4a",
+  "29cb5b60cf8e",
+  "b5c4e2f0b56d",
+  "be0594dd8598",
+  "4e876c03ef01"
  ],
  "news": [
+  {
+   "title": "Warsh Criticized Powell's Christmas Rate Hike; Now He's Facing a December Dilemma of His Own",
+   "source": "Benzinga",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTEZHQXpHQml1aWdHS1hCSDhkb2pWV0hTZnY4el9LcEVPdS1OQm5rU2NyejFIQzBEOGc0d0ppY1Y4dHVlcHVLR0tGRnRLZkZnd0hiT05QZnQ4eGhmOXdBNGtVM1BaRlQ2WGppQk0zOFlia1B5X3oxNENTNUw5a0l3NTZiR2wtRWxLZmtyb2pLN0JTMFNGR21MY3NYZkxkTTM0SU56OXZGSHF4cGdQZVJBREFETDh4NTcydGp3dFFMeHgzOXQwQnBsbnR4b3pLOHJ1Y1JOMXFGaDVyZGc?oc=5",
+   "published": "2026-12-09T13:15:20+00:00",
+   "id": "be0594dd8598",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Bond Investors Are Already Looking Ahead to a Fed Pivot",
    "source": "Bloomberg.com",
@@ -6368,18 +6380,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike",
-   "source": "FXStreet",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkY1V0tyMlpHZVRIbjhNY0hGSWxubXBRcTV3eEhSUU40TzdveldmdlplRlNMZkctdlYySjdpbUtIM1ZNUVpFZUhyT2VIaGZFbVZvbkFNMkdZNnFSUFJSeENRSGMtVGg3T1RpQy0wLUQ3UlFvY0lKZHluV05FTkU4cVVnT0VpeFo4Q1lNZnpEdUQ5S0pwN1o4UzVfazg2RUtDUEtEa2dHRkQxTmFkVUVRN2Z0TGtqUDNCQkRMQnJfNmpvbkE?oc=5",
-   "published": "2026-12-08T07:40:03+00:00",
-   "id": "9031c1580a78",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8028,9 +8028,10 @@
   "news|17ffb018fc1d": 1796819492.7819242,
   "news|fef7ce77cd70": 1796821384.6653857,
   "rep|update|2026-12-09": 1796821389.3209145,
-  "news|39741aa7edfa": 1796822177.0792248
+  "news|39741aa7edfa": 1796822177.0792248,
+  "news|be0594dd8598": 1796823968.2197165
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-10-29": {
@@ -8516,6 +8517,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T13:46:11.951107+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Taux réels 10 ans (20j) (-13), Momentum or (vs MM50) (-13), Fed (2 ans vs taux Fed) (-10)"
+  },
+  {
+   "ts": "2026-12-09T13:46:08.219792+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Warsh Criticized Powell's Christmas Rate Hike; Now He's Facing a December Dilemma of His Own</b>\n📰 Benzinga · Mer 09/12 14:15\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTEZHQXpHQml1aWdHS1hCSDhkb2pWV0hTZnY4el9LcEVPdS1OQm5rU2NyejFIQzBEOGc0d0ppY1Y4dHVlcHVLR0tGRnRLZkZnd0hiT05QZnQ4eGhmOXdBNGtVM1BaRlQ2WGppQk0zOFlia1B5X3oxNENTNUw5a0l3NTZiR2wtRWxLZmtyb2pLN0JTMFNGR21MY3NYZkxkTTM0SU56OXZGSHF4cGdQZVJBREFETDh4NTcydGp3dFFMeHgzOXQwQnBsbnR4b3pLOHJ1Y1JOMXFGaDVyZGc?oc=5"
+  },
+  {
    "ts": "2026-12-09T13:16:17.079327+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran shuts government offices and businesses to save fuel as war strains energy supplies</b>\n📰 The Guardian · Mer 09/12 09:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaEtqMlhheURWMnZSaVEtZ3lKNHloQmVDUjJYSnNKQjB6SXZPT0JsWDE0a1hLdldYTGtPRG40UGVtcjF4TXJvQlp4Z2o3bTk1MGNSUzVJUndZWmdnOEgzSTM3UUJxRlllLTVWNksyWWs2SUVfdHBIMmttZUk3X2pPQy1pVGZpNlZQaDVvdHdYSURtRms2YUtoN1dNVFB3bEk0TTkwUVY3U3hXWDdUM3RCZDNLLW9KTXZ3WUhMTzZuSTNlMlRzdFY4blFkMlB4TGJBdDM2Zi11U2lobFJw?oc=5"
@@ -8804,16 +8815,6 @@
    "ts": "2026-12-08T15:46:18.836829+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war</b>\n📰 WFIW · Mar 08/12 01:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxQYlN1ZXlHZlRuU18xZkhvRXVkOWMtemE2Nzg3RnQwVzVlVW8zSVd0MjVfbF94eExjRUFLb0dySWMwQWtHUklCYjFCVXJ0YWZycExzTXR0ay1CM056NjFpb0k3dGZVa0xaYUZJZWNhNUMtdUwyanhsUW5VeFBjT0NfOFBIajdKRkVQWTVaSlJaS1VZTVNpMTlDMUtoZXhaLVB3NkVueEFmZU9KME9GRUNxSmJRT29BalFPM0Y0M2Q0aVE4bWhpX2g5czBR?oc=5"
-  },
-  {
-   "ts": "2026-12-08T15:46:14.994015+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>New Israeli leadership may temper Iran war, not its path</b>\n📰 Middle East Online · Mar 08/12 14:56\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxOdHFYNEpud2x3MGpmanZEUWhveVhLX2FVNEZYZ21CbWFRMW01NW5GaFhhVG9mUDRVTmFtVGNKUnlma2tDUktrbnJFZGVGeEtLcEp2Vlhwb3R5YllHeHlpMjMyRTdrNmRGQ1IxaTZKV0dsS3lGaFNrblF2RnQzeU4yeTdFcEdvX3NsUFBEUGNRamxqWVU?oc=5"
-  },
-  {
-   "ts": "2026-12-08T15:16:22.478028+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b># Israel reviews the readiness of its air defenses amid concerns over escalation with Iran</b>\n📰 شبكة يافا الإخبارية · Mar 08/12 13:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XRHZBaVhpTVNhdVJtUm9hczVManJ0cWRUZ1FBZmxaRjlablhNREhSS0c1YTJFcy1nTWNoMEZlaGtlamx6cklEYkRHWU5PZXU1?oc=5"
   }
  ],
  "daily_forecast": {
