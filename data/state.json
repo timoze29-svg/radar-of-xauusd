@@ -979,12 +979,6 @@
   }
  },
  "seen_news": [
-  "4096e18dd55a",
-  "871ac332c9ab",
-  "d064d8a20e18",
-  "91d832a310bc",
-  "98806ebad60e",
-  "fd44bd3a6c8e",
   "0f4c6b3ee0fe",
   "0c69d10234b8",
   "8de02a9959ed",
@@ -3978,9 +3972,27 @@
   "7ca6f8f2793b",
   "2e43156aa5ab",
   "8ef63bc48df3",
-  "4a47f94173ed"
+  "4a47f94173ed",
+  "0f1c4fb54fde",
+  "ed56b9d7cc70",
+  "693d415ab7d9",
+  "ac577996391f",
+  "022e75745c53",
+  "17ffb018fc1d"
  ],
  "news": [
+  {
+   "title": "Bond Investors Are Already Looking Ahead to a Fed Pivot",
+   "source": "Bloomberg.com",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmZTOFhHa2pRYzc3OWJqVW45bWxyNEh5RW9PRUVSWjR0SWFQOTZlWklCLUk3UjBOckpHMGJFUVlFTGh5MzBqbV9DYVU0VmFEYWZCbGgtWi16a1NuVHpobjIta0N2dnczUThEbFpBOXZNeTR0bFFYR1BNbjRKSXZNblVfOGNyZ1otYlp4TnJOdlk4bDRBWFNfVFROYnNwWmZ1YUh1RmYzZ05TZkJYMUE?oc=5",
+   "published": "2026-12-09T12:27:08+00:00",
+   "id": "17ffb018fc1d",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Ukraine’s children: How to protect their rights and advance accountability in a total war",
    "source": "Chatham House",
@@ -6368,24 +6380,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Tuesday briefing: As Russia’s aggression escalates, Zelenskyy is bidding for a breakthrough",
-   "source": "The Guardian",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNanpQOTlKWDdZaHZfcjVzVVVOZXI1ZVRZdUJSMmxrZ2FrRWRRU1YtVTJRdkkwbGJfMjQ4MXJZcF93bjVvTGdRS2VXb0REWWN4YzliWHAwY3pyTDVBNjExajJUNUFyRFNjUzJtUnAtVV9pOEtyLTZBVEc4UzlZbmVMMlJtR0Y2eTRXRUJ3X3NDNzY1M3hrZFotLWp0Z2YzQkpHTGRlNkN1SWdZZUVvdHVUUDFMOWpsTUxlSWppNFI4RHUtcEgxUE53UDRtejdhQkU?oc=5",
-   "published": "2026-12-08T06:54:59+00:00",
-   "id": "386e05f0017e",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Escalade des tensions en Ukraine ravivant modérément la demande pour la valeur refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|dfce9086323d": 1795003310.1295083,
-  "news|cc1896f50496": 1795004167.325522,
-  "news|91aafa8b42a2": 1795004168.2537162,
   "news|ddff507d92cb": 1795005982.1664674,
   "rep|update|2026-11-18": 1795006902.9873,
   "news|98cb69836eec": 1795009585.411028,
@@ -8029,7 +8026,8 @@
   "news|80d6442f5ecb": 1796811522.7837255,
   "news|0d4049c75618": 1796814111.3123934,
   "news|0feb223d9265": 1796815031.2902122,
-  "news|1194b86c66bd": 1796817703.9236596
+  "news|1194b86c66bd": 1796817703.9236596,
+  "news|17ffb018fc1d": 1796819492.7819242
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8517,6 +8515,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T12:31:32.781995+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Bond Investors Are Already Looking Ahead to a Fed Pivot</b>\n📰 Bloomberg.com · Mer 09/12 13:27\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmZTOFhHa2pRYzc3OWJqVW45bWxyNEh5RW9PRUVSWjR0SWFQOTZlWklCLUk3UjBOckpHMGJFUVlFTGh5MzBqbV9DYVU0VmFEYWZCbGgtWi16a1NuVHpobjIta0N2dnczUThEbFpBOXZNeTR0bFFYR1BNbjRKSXZNblVfOGNyZ1otYlp4TnJOdlk4bDRBWFNfVFROYnNwWmZ1YUh1RmYzZ05TZkJYMUE?oc=5"
+  },
+  {
    "ts": "2026-12-09T12:01:43.923749+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's administration does not want Ukraine to win, Zelenskyy says. It fears what Russia's defeat would bring and sees helping Kyiv as escalation</b>\n📰 Euromaidan Press · Mer 09/12 12:35\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijwJBVV95cUxQTWhVNzlVbkNZYmc5VjFLOHJINnZjVlRfLUlmVG1nWm9jREJ4MG8xQi02dW9tV1phQ1pPQkp4Y3V5VDVvaURueXozd1hDX0xwNUxVbzN0dThuaEFxV2lfLW1faTN6UWVLZk5RR0JnUXNkQ2FFLUFETkdqbDBPVzNaS2JOUHYyVzVnUTQyVHhUYzNPejZ4NVBldFBHZGRZTHZpa2lGbU9QaE5NVVQ4VzNWcm9KVExHZlc1OHdiNU5ocDdVUmxNbnREeEplaUJJNWJzQ19PVHRsaEt4QWg4X3Ewc25WLXByVzNKemNnUnV3R0M2bGdHRHp6OWFmN1pvVXdjUDlWOU9QZFl0b2lUWFE0?oc=5"
@@ -8810,11 +8813,6 @@
    "ts": "2026-12-08T14:31:37.003281+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran to strike US bases, Israel and targets beyond region if war resumes, army chief says</b>\n📰 Iran International · Mar 08/12 09:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoY3RvT0NTRzIzeXZCWG1taktOYU1wV25weDR4SGRHSDdQTEZaZGwwNDRjaGZ2U21NRDVTZkNSSXpDSmU2NkVqWi11T3hra0FNc2c?oc=5"
-  },
-  {
-   "ts": "2026-12-08T14:16:18.614530+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Egypt urges resumption of US-Iran talks to avert renewed military escalation</b>\n📰 Daily News Egypt · Mar 08/12 14:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNalNnRVpwZEphNkxwMnVwMXI3SGpLUzY2Y1c1ei1JU3J4U0dIaWlfeENvNFdNVXhfUmdKcHlGR3BtV3NJMVpCSU4tdExOR3psNDgtYXJjN0NNbHhyNGM4WTFJNEdnblpYYm9iTzZZbUtnclpwa2JOaWxrT2I0TkNoOWZZVmtHMEVqd1JxOUdwYlEwekNFaVlwVnJFUnFqa3FldzQySXNab3FMZnBKOWNWUUtlZElsZw?oc=5"
   }
  ],
  "daily_forecast": {
