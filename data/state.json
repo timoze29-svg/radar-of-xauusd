@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "d86d591fa582",
-  "af91f008dd94",
-  "632a73c2ad8b",
   "c9cf576d5d70",
   "01de5ece9b11",
   "3db6ddfd8891",
@@ -3978,7 +3975,10 @@
   "29cb5b60cf8e",
   "b5c4e2f0b56d",
   "be0594dd8598",
-  "4e876c03ef01"
+  "4e876c03ef01",
+  "25539e7dd6e8",
+  "945490cf17ea",
+  "50aab0cb62f9"
  ],
  "news": [
   {
@@ -3988,6 +3988,18 @@
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTEZHQXpHQml1aWdHS1hCSDhkb2pWV0hTZnY4el9LcEVPdS1OQm5rU2NyejFIQzBEOGc0d0ppY1Y4dHVlcHVLR0tGRnRLZkZnd0hiT05QZnQ4eGhmOXdBNGtVM1BaRlQ2WGppQk0zOFlia1B5X3oxNENTNUw5a0l3NTZiR2wtRWxLZmtyb2pLN0JTMFNGR21MY3NYZkxkTTM0SU56OXZGSHF4cGdQZVJBREFETDh4NTcydGp3dFFMeHgzOXQwQnBsbnR4b3pLOHJ1Y1JOMXFGaDVyZGc?oc=5",
    "published": "2026-12-09T13:15:20+00:00",
    "id": "be0594dd8598",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "DXY price forecast: dollar holds near 21-Month high ahead of fed rate hike",
+   "source": "Equiti Global",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkNQdGYxc19hcGNiMWhTOU5zakJMdmNwd1hQQURRQVBLdURubk5PMHlqV2pxcS1FQ25wSmp4RUtITGZmUGE1NHR0YTJyX3hyaUZoSzNrUWEzci1OODRENmVURTJMZVI3SVdVOVc0ZmNXM1NObzFsY0hHaHVHX1BtejFHMXpEWlF2d0YzY0QtVjZtZ0kyTGExaFZ3?oc=5",
+   "published": "2026-12-09T13:11:19+00:00",
+   "id": "945490cf17ea",
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
@@ -6368,29 +6380,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth",
-   "source": "Reuters",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc24tRFJPaDVwY2dBLW5iWXR6bGFEdk9YOUxBUVRVNW9Ud3A5Z1ZMTFNXWnpSWTkwR0RwY1hJQlREd1c0UHRQMjF2dWJCdExUa25QbHJHTjNmQWdIYkpTU2hUdEF4ZXhWSWhvdmhRaWF5Nk53bDJoODl3MnZ5N2IzVlVOTjdlbVlmdlFJdXFTZGhHaHFfd0JQLUFUeDNXNk9XZURydHBJbENsTXRUb1BwTEhzeG5iemxKVUdRRW43SHQ3ZmRReUgxekJ4U3h1WGtOaXlDZDNB?oc=5",
-   "published": "2026-12-08T07:40:14+00:00",
-   "id": "87ab3a2bb7e2",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|98cb69836eec": 1795009585.411028,
-  "news|db11474ffc66": 1795009587.9555688,
-  "news|dfb87121068c": 1795009588.7350986,
-  "news|3130cc0c2ddd": 1795009589.5231142,
-  "news|ca1cb0e06623": 1795009590.3041542,
-  "news|a4898cfd3d77": 1795010498.0017295,
-  "news|057d83dd82af": 1795010498.9136312,
-  "news|e741a2c8f276": 1795010499.799823,
   "news|e1b55e1e0f82": 1795011368.672469,
   "news|2e75c0e95273": 1795011369.6847894,
   "news|0af8bdb30ee3": 1795011370.7070556,
@@ -8029,9 +8021,11 @@
   "news|fef7ce77cd70": 1796821384.6653857,
   "rep|update|2026-12-09": 1796821389.3209145,
   "news|39741aa7edfa": 1796822177.0792248,
-  "news|be0594dd8598": 1796823968.2197165
+  "news|be0594dd8598": 1796823968.2197165,
+  "news|945490cf17ea": 1796824903.557404,
+  "brk|DXY|pdh|dn|2026-12-09": 1796824906.011425
  },
- "last_bias_label": "Neutre",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-10-29": {
@@ -8517,6 +8511,21 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T14:01:47.017884+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Taux réels 10 ans (20j) (-13), Momentum or (vs MM50) (-13), Fed (2 ans vs taux Fed) (-10)"
+  },
+  {
+   "ts": "2026-12-09T14:01:46.011490+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Dollar Index DXY</b> casse le plus bas de la VEILLE\nNiveau : 104.61 → prix : <b>104.58</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.29 | 60j -0.07"
+  },
+  {
+   "ts": "2026-12-09T14:01:43.557489+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>DXY price forecast: dollar holds near 21-Month high ahead of fed rate hike</b>\n📰 Equiti Global · Mer 09/12 14:11\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkNQdGYxc19hcGNiMWhTOU5zakJMdmNwd1hQQURRQVBLdURubk5PMHlqV2pxcS1FQ25wSmp4RUtITGZmUGE1NHR0YTJyX3hyaUZoSzNrUWEzci1OODRENmVURTJMZVI3SVdVOVc0ZmNXM1NObzFsY0hHaHVHX1BtejFHMXpEWlF2d0YzY0QtVjZtZ0kyTGExaFZ3?oc=5"
+  },
+  {
    "ts": "2026-12-09T13:46:11.951107+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Taux réels 10 ans (20j) (-13), Momentum or (vs MM50) (-13), Fed (2 ans vs taux Fed) (-10)"
@@ -8800,21 +8809,6 @@
    "ts": "2026-12-08T17:16:13.121085+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran reaffirms nuclear red lines amid calls for diplomacy</b>\n📰 Al Jazeera · Mar 08/12 15:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3hLN21WNjhxTW5Ham85d2ExWUhMMWRDazlWSVpyN2d5eS1BOHFIQ0JtM0QwazJmVE5VZlBRTjhiUUpnY1NwcGRpbmpldnd2aDBGdDBhazNtSWQ0RHZia0lnRjNhNEs0czRkTVJrWEVabS0yTUZrWlUtZTFOUmhtNEwtMmNxQ0FoTEs0ZGoxSFMzMkhHYXROVnVSTEhqNkXSAaQBQVVfeXFMTmtFLTVPUVl0cHgxamUyNEx1MGt4Zm8wSXZnUU9nUHUybjBHYVR2X3BKQWJDVkRaVFdqSUk2b0w3dVNnNDl1RkN5enpucmpaTzFhMEZBRzh5WktlN2w0bld5ZTlFclRPdHVKd211RVlKQ1NrN2ZzeFZSNEZLME1WM1p4Ymk1cW1nRF8wQXlCdU9FNVVtUUpFMktDTzdHUnpEMnNoSDQ?oc=5"
-  },
-  {
-   "ts": "2026-12-08T17:16:09.118734+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Watch live: Senate Dems take aim at Iran war funding as shutdown deadline looms</b>\n📰 The Hill · Mar 08/12 16:28\n🧠 haussier or (géopolitique, politique US) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbnhHX3ZGOGFzSnQtdk9PbnhpN19rbTJLZUZQcUQwN0JkcWdkZmVVSVpUN1RVTEsza1Y1TW9wX012V2lfdGZIUVhsek9pS0Z0YlhOWFoxNHRSQ0RhVHhIa20tTm11ZjFwQ0hUWDYtNkdJVERpa3c3SmpobFpVemtBdTFRaktQTE5naHVtLU9lS3NNcFB1TFh1S0FtdEpqVjNxOHVuemJIWWNwZGtNYzFDY0UyTkxSRWlOeHd5NGN3Y1kyeHPSAcgBQVVfeXFMT2xXMXpPSlI2U3l2MFFIdElhaFptSERhZ2pNZmw3Sm8ta0ZBOHBsSFZJSEYzbTZkZ1NaV2JpMUZnNjFQM3ptZlNncEhyLWVNRGV2dm1PbGM4cTJiaHk5OHd1OXhQMXRRM0liS3J1dmJrZzhuVjdtSjB6OEwxWEpjRURKX2lJdk5KOGVkNXFOWm1Bb0Vqb28xRTNFQkN2RGhoZ3l3cWdHNDVPRGtHQmpBaWtsWWtEUHhZRU91Zm9LeGlZNC04VmhvNEc?oc=5"
-  },
-  {
-   "ts": "2026-12-08T16:33:26.592474+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump refuses Netanyahu’s call as Israel pushes for fresh Iran strikes: Report</b>\n📰 The Indian Express · Mar 08/12 17:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcmprUmh3U3B0RURIcmZfb3FPajZYaUMwVXpFeFNVXzNkdW51RXVtU3NTM2djcW9sQ2pjQWN6M3dRX1FQM09BRFg5b3M2anhmQkY4R3h1NVZzM1dBZlh5ZFVWMEd1ejVhdHZ6QXVUU1QyWjl3X0xIcjZFNXhYT0xDX2h2UDgtUzd4VkQxUkRZY1pNVjI1cE5tVk5PbmtGV3dLQ04xV2JwR2s3NG1EUnNPVkppRjFMQjJq0gG_AUFVX3lxTE9VRkFKZm8wLVlYV0pGbjkyTmFEWFBFV1BfWnJxTkhDaUM3T0VOdnJTRlIzdG1JMjRZaTcxTFVrZWRXTS0wRFZGLXlhTjA3d0llNnIwbktYX29yaktjbmVaX3RJbkFxNzBIOWVTV0pZc1RWWENrd3FqQWlldUlBUU14VWo3SGd4NlVoVlp2enQzVEZtR0sxRmZmdng5TXFXcmJCbC16LUN4UElJN1ZCdm9mRmRhaHR2cklianhXOTJ3?oc=5"
-  },
-  {
-   "ts": "2026-12-08T15:46:18.836829+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war</b>\n📰 WFIW · Mar 08/12 01:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxQYlN1ZXlHZlRuU18xZkhvRXVkOWMtemE2Nzg3RnQwVzVlVW8zSVd0MjVfbF94eExjRUFLb0dySWMwQWtHUklCYjFCVXJ0YWZycExzTXR0ay1CM056NjFpb0k3dGZVa0xaYUZJZWNhNUMtdUwyanhsUW5VeFBjT0NfOFBIajdKRkVQWTVaSlJaS1VZTVNpMTlDMUtoZXhaLVB3NkVueEFmZU9KME9GRUNxSmJRT29BalFPM0Y0M2Q0aVE4bWhpX2g5czBR?oc=5"
   }
  ],
  "daily_forecast": {
