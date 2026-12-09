@@ -979,11 +979,6 @@
   }
  },
  "seen_news": [
-  "89dd9ca28a7d",
-  "d923c3036584",
-  "4819651eb09e",
-  "8c236cf905dd",
-  "0c1b9967e62f",
   "99f40751d98f",
   "cfe01b89bec4",
   "7bf56d811ed0",
@@ -3978,7 +3973,12 @@
   "47c180af2ca7",
   "0fb6a01e5dea",
   "f3b56f38cf20",
-  "5c802dc7d0c5"
+  "5c802dc7d0c5",
+  "b2e4952b45eb",
+  "681c73997718",
+  "d71203c16659",
+  "2184533d831b",
+  "f03875bb5ddb"
  ],
  "news": [
   {
@@ -4036,6 +4036,18 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5",
    "published": "2026-12-08T23:55:00+00:00",
    "id": "3d5d0e264cc7",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran war live: Houthis issue evacuation warning for Kingdom Tower in Riyadh",
+   "source": "Arabian Business",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+   "published": "2026-12-08T23:51:15+00:00",
+   "id": "d71203c16659",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6368,18 +6380,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Did This Trump Ambassador Insider Trade Over Iran War?",
-   "source": "The New Republic",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3lpdy1TTzhGOXE1VnZKTTk3WGVOZDJ2a1UxbDc5MkhmZ1BZYmhtbC1vSDJOYmpGdzhCU2VSRmpJWm1IZjdXdmMxY2dZeW9Pc1J3QjlQZlY3M0xzOUoxLXVrOXFRTkVadF8yUF9hWXJnUnZBaFVxMGJhMHdVVzZXRTBfbUhvdUk0Zzd6V0otSFVETlluOWo0?oc=5",
-   "published": "2026-12-07T17:38:46+00:00",
-   "id": "dca7034369d1",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8028,7 +8028,9 @@
   "news|18debd4c045c": 1796776289.353629,
   "news|87cc97eca94b": 1796778974.3533227,
   "news|2a5361196b10": 1796778978.0067847,
-  "news|1113ce420517": 1796779884.5894527
+  "news|1113ce420517": 1796779884.5894527,
+  "news|d71203c16659": 1796781711.3183534,
+  "brk|GOLD|pdh|dn|2026-12-08": 1796781715.1002145
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8516,6 +8518,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T02:01:55.100273+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Or (XAUUSD)</b> casse le plus bas de la VEILLE\nNiveau : 3 771.60 → prix : <b>3 769.70</b>\nATR jour : 130.1$ | Pivot hebdo : 3733.3\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE en dessous dans <b>46%</b> des cas (extension médiane 12$, 685 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
+  },
+  {
+   "ts": "2026-12-09T02:01:51.318440+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Houthis issue evacuation warning for Kingdom Tower in Riyadh</b>\n📰 Arabian Business · Mer 09/12 00:51\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
+  },
+  {
    "ts": "2026-12-09T01:31:24.589528+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Here's how much Trump's Iran war has cost American households</b>\n📰 CBS News · Mer 09/12 00:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzNDTUY1NGNhY2hyaDVZcVJ2Ql81VEE3RE8tVjVfY0ZTSDlTTW9QQlJDeGMteDNHZXU1Q0U5ci14eXR4WGd5RG9na1l3MklMMU42Ukk1Qndydk9FU0dYZTFNQzlzZmpzc2FrYXlWdktZX0hrMElFY3BsTFN1NF9Kakk3Wko1S24tZG5OZVRFbnVTZEly?oc=5"
@@ -8804,16 +8816,6 @@
    "ts": "2026-12-08T06:01:51.763684+00:00",
    "kind": "daily",
    "text": "☀️ <b>PRÉVISION OR — MARDI 08/12</b>\nPrix : <b>3808.10</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-18/100)\n\n<b>Pourquoi :</b>\n🟢 Sentiment news 24h : 142 news notées, moyenne +0.59\n🔴 Momentum or (vs MM50) : prix 3808 vs MM20 3749 / MM50 3966\n🔴 Taux réels 10 ans (20j) : 2.90% (+0.26 sur 20j)\n\n🌏 <b>Session Asie</b> (depuis minuit) : +3.2$ · plus haut 3820.9 / plus bas 3786.6 (range 34$)\nDXY +0.04% sur la nuit\n\n📏 <b>Range attendu aujourd'hui : ~120$</b> (ATR 130$ × profil du mardi)\nDéjà fait en Asie : 34$ (29% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3877.6 | R1 3831.2 | <b>Pivot 3801.4</b> | S1 3755.0 | S2 3725.2\nVeille : PDH 3847.8 / PDL 3771.6  ·  Semaine passée : 3822 / 3595\n\n📅 <b>Annonces du jour</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📊 <b>Stats réelles</b>\n• Le mardi, l'or a fini en hausse <b>55%</b> du temps (311 jours, ~6.0 ans)\n• Hier : +0.04% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1047 cas)\n🕐 Le mardi, plus HAUT du jour souvent vers 22h (12%), 2h (10%) · plus BAS vers 0h (12%), 16h (11%) (heure de Paris)\n🔄 Phase 1 (lun→mer) en cours : -17.5$ depuis l'ouverture de la semaine\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3801 → R1 3831\nObjectifs : PDL 3772 → S1 3755 → S2 3725\n❌ Invalidation : clôture H1 au-dessus de R1 3831\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3848 → R2 3878\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
-  },
-  {
-   "ts": "2026-12-08T06:01:47.535464+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eisenkot Backs Potential Joint US-Israel Military Strike on Iran</b>\n📰 RTV News · Mar 08/12 05:31\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJNmhhd2hsdjlGMzRlS1pRS25WM1FaLXZNMUtGcUc3MUlpaFY1bVVXN1l5X0hzeFlXU1RGTEp2WjhOVmVvVG1qWUVpN2d3dkNsUC1yOXQwS2tYU21sMXpR?oc=5"
-  },
-  {
-   "ts": "2026-12-08T05:16:05.494263+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>US Democrats vow to end Iran war, Trump tariffs</b>\n📰 MorungExpress · Mar 08/12 06:04\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxOWmtQRFV5MEltRWpjUTFxbHBLbllCUnVpdDlqcW0tMlRVbFF1dXFlVlRqOFRQaUZWTzFoYW15WlNUV3ZFV2hVcEpwR2hXMWdVd3JMdXpXWDZnZ0EzSGtHSzE4b2M2QkExb3dkUFU3V1hORmdJdEhITFhtSWZiY0xrdkhn?oc=5"
   }
  ],
  "daily_forecast": {
