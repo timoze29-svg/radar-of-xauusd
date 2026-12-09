@@ -979,21 +979,6 @@
   }
  },
  "seen_news": [
-  "26d1ae1c583e",
-  "77c985a5ca7b",
-  "a2c64af5b234",
-  "b649b517f50d",
-  "796c8a757cad",
-  "1a4a52a661d6",
-  "b443e825ae50",
-  "d05b03caed08",
-  "542cd0f717d8",
-  "bd4c59df7a12",
-  "97ee74b17e6a",
-  "bd88c7bc8864",
-  "6a5dddbf5d0e",
-  "690b7750d6af",
-  "d96983db5f0c",
   "28930cee98d2",
   "691edf3bbbb4",
   "9cb56e283caa",
@@ -3978,7 +3963,22 @@
   "03d883429dda",
   "2f45a47beb1b",
   "3b4a373c3838",
-  "95bd5f7455fe"
+  "95bd5f7455fe",
+  "4f432739c029",
+  "fa726cf8c92c",
+  "495b8e91a8bc",
+  "b2736631ae4f",
+  "d3c58639d3c8",
+  "0011f1f7fb19",
+  "f74cd4de440c",
+  "fb9fccc39e89",
+  "21cab3760d51",
+  "a007b929cdab",
+  "50d93fbd688d",
+  "7c13471cc5f0",
+  "753d45c52eb4",
+  "bcd539842782",
+  "45f4dd5c4cf1"
  ],
  "news": [
   {
@@ -4048,6 +4048,18 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHk4WFJtbVFxWjJ1djU3OFB3aDlxZXFtcVdRanBySy0zalhCM29qSV83YVZzRFBGWkZleXRZY3lRRW5sSTd6VVBkMWsxaFdER244WVp4ZmJfLVhrZ04zaFpqYXYtX0xCaG9ZbmE5RGhRdl83dVlnZHg4RU9zRjM3Sy1Ib19ZanM?oc=5",
    "published": "2026-12-09T15:15:53+00:00",
    "id": "e453117b8ce2",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "2028 ambitions , Iran war , Nvidia row : Marco Rubio faces grilling at year - end briefing",
+   "source": "timesofindia.indiatimes.com",
+   "theme": "Géopolitique",
+   "link": "https://timesofindia.indiatimes.com/world/us/2028-ambitions-iran-war-nvidia-row-marco-rubio-faces-grilling-at-year-end-briefing/articleshow/136596309.cms",
+   "published": "2026-12-09T15:15:00+00:00",
+   "id": "d3c58639d3c8",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6368,25 +6380,9 @@
    "cat": "politique US",
    "raison": "Menace de shutdown et désengagement militaire générant de l'incertitude politique favorable à l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Benjamin Netanyahu attempts to 'manufacture war' with Iran, US officials say",
-   "source": "The Jerusalem Post",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQdXE1RngtUGE0YzZEc21nckFtWFhHbmxkaU5WZjRNc1hsWGZwS1hET1JUdXFLZ0l0aXNUSlBOQjRXdEtDTXJYRGRuT2pYZGFfamk5X2xKNi1FSzNFZEYxMFltSmY3MlF4N1E?oc=5",
-   "published": "2026-12-08T09:38:55+00:00",
-   "id": "67fb37296e9d",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Risque accru d'embrasement militaire régional soutenant l'or à court terme.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "pre1h|2026-11-18T12:15:00-05:00": 1795017832.4658372,
-  "news|026f2d82a5c7": 1795018575.0861666,
-  "news|300f757d9659": 1795018575.8339317,
-  "news|8664ca20db28": 1795018576.5841622,
   "news|888f976fcc2a": 1795019490.7457457,
   "news|e735dd023a9d": 1795020363.6243567,
   "pre15m|2026-11-18T12:15:00-05:00": 1795021297.895555,
@@ -8025,7 +8021,8 @@
   "brk|GOLD|pdh|up|2026-12-09": 1796830303.8074062,
   "brk|GOLD|pwh|up|2026-12-07/2026-12-13": 1796830304.7995074,
   "brk|SILVER|pwh|up|2026-12-07/2026-12-13": 1796830305.7923944,
-  "news|0df0bab1c442": 1796832109.162877
+  "news|0df0bab1c442": 1796832109.162877,
+  "news|d3c58639d3c8": 1796833150.0985963
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8513,6 +8510,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T16:19:10.098684+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>2028 ambitions , Iran war , Nvidia row : Marco Rubio faces grilling at year - end briefing</b>\n📰 timesofindia.indiatimes.com · Mer 09/12 16:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://timesofindia.indiatimes.com/world/us/2028-ambitions-iran-war-nvidia-row-marco-rubio-faces-grilling-at-year-end-briefing/articleshow/136596309.cms"
+  },
+  {
    "ts": "2026-12-09T16:01:49.162953+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Rubio faces questions amid 2028 Vance chatter as Iran war, shutdown loom over Trump agenda</b>\n📰 Fox News · Mer 09/12 15:50\n🧠 haussier or (géopolitique, politique US) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxOQzJodGhpV0pXSEhZNjYxN0JtenhVdHlfUFBfSm9PZzU3UkhpV1p5TnZaVk1xRGktSUZjRkgxa0wySGRDZ0otbWlMWno2OEdRT1BXeHlzN1d5a1NIazZlb2FWcFhHaTB1NXdaTzRKbFVoaU1JZXZMOFE2cUhqUm80R3E5VW5HWVRIdTMyNHBfNk1ub3g4ZllFWWtiR1c1NUMxZ0tVeUFOWHpEdHZlRkNXUTBHNFPSAboBQVVfeXFMUFJFVDdhVVhUaDZpVmNMZk9rNGFBNUotU2FfeWxZdUJ2N3V2dW80dXFuc19RbW9oMEkxamExQ09naUs0ZERSVlFheXVRUW9sTEJMdFdOdzRoTGFfREpFZkFCV28tVllDZHJ0RTByN2Y1bE80a2loMGpZTHl6VzJzdHFqNko3c2w3TFlNYlU0c3AxSXJnNVRIaUVTRlZYU2hMa0pzY0VIUE44UTZZYVVOVmN3bmRNRnd0QzhR?oc=5"
@@ -8806,11 +8808,6 @@
    "ts": "2026-12-09T00:31:29.353805+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Bessent threatens ‘devastating’ US response if Iran attacks US forces, allies</b>\n📰 Al Arabiya English · Mar 08/12 15:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNQWFzdUdMQXdhYWZsNXBjNzMwQXNNYzZFTmhuNWNfc0RGaWFjRkdHZFNHLVR2cDFKdmZFckdaT2xiZkw0ZkxUUi1vMjhJOEpIbUQ0bVhPV0JlVmE5TGI4US02NWxOMmJpUUZ4NnBodl8zaVh1R0d5WU5XTVpQWmdzcDd0R2k5VkxtNlhNZXFTbElmY3NKU09uRHlmRnIycjBqMU8xSnZKR0Y5ZlBhTlhNS3g4aEFmUnFnSEdSX0lIaWVMQUtkVk1Td2U1ZTfSAdIBQVVfeXFMTmdhR0JoaTJoUWZKczU5cVVCUlBFMTVQMFJJM3VLRXhWeEx1NUlCRWFfSjVHVEQ1cTltcUhtckZZdlBYcEgyZzNIRFZzSlpjTWkwSGdZWExSTU5OQXA1TDRObjBaSzd5Vy16WVozbFB5UHhWRVNPZUV4OGpISjFFNmgxekl2VDlnd2liWGRfODVpcjk1cDFfckhMV3I2dW0wa1FJdVJiSEE2YWhuaDJBdTJLb1gwTnBocC1XMThiNjBVZ2FCckNoQW16MHoxbHpodnhB?oc=5"
-  },
-  {
-   "ts": "2026-12-09T00:31:28.560816+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails</b>\n📰 The Guardian · Mer 09/12 00:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5"
   }
  ],
  "daily_forecast": {
