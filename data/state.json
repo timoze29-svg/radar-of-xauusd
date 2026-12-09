@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "e47d5b8c1395",
-  "e73f89d05bae",
-  "a827f1cf4ba2",
   "0c762c519001",
   "06d518a8d018",
   "638cf94135fb",
@@ -3978,7 +3975,10 @@
   "346b4296fcfd",
   "8f7b63a55fb8",
   "7ee7e74bc788",
-  "eb34035e300e"
+  "eb34035e300e",
+  "2a0b44bd7b22",
+  "7b085b79545c",
+  "5f1d5d348371"
  ],
  "news": [
   {
@@ -4075,6 +4075,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Fed poised to unveil rate hike, updated policymakers' projections",
+   "source": "Reuters",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+   "published": "2026-12-09T16:59:44+00:00",
+   "id": "2a0b44bd7b22",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6368,24 +6380,9 @@
    "cat": "inflation",
    "raison": "Hausse du pétrole liée à l'Iran et tarifs douaniers renforçant les anticipations inflationnistes.",
    "method": "IA"
-  },
-  {
-   "title": "UPDATES: US War on Iran, Day 285 — Trump Administration Split Over Next Move",
-   "source": "EA WorldView",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUUpxQmVJMldzZ2Z3SDNzNkhRU1RVdG12WUs5UHpoRVhEYlB2V3ZXaG5nUFZPdGtKYzk2QWx6SkwtMmVEcGJoaHEzNUhnN1JrY2trRS1sYXN0SlJmU3VuMXNCQjFsZmU4UHFDVmdlWlAteGJudHozN2Z5V0w0ZlU?oc=5",
-   "published": "2026-12-08T11:51:01+00:00",
-   "id": "bf6c28625b33",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Guerre active impliquant les États-Unis et l'Iran maintenant une prime géopolitique très forte.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|403aab5aacc9": 1795025953.5271373,
-  "pre15m|2026-11-18T13:35:00-05:00": 1795025956.2349064,
-  "pre1h|2026-11-18T14:30:00-05:00": 1795025957.1675916,
   "news|a6a6fa37c657": 1795027762.4449763,
   "pre15m|2026-11-18T14:00:00-05:00": 1795027765.0157628,
   "news|d32488f90990": 1795028496.9981284,
@@ -8022,7 +8019,9 @@
   "news|a1716a6ca9f5": 1796839295.3665953,
   "news|7d169975f271": 1796839296.3216002,
   "news|0c3f7dd9b294": 1796840173.0277855,
-  "pre1h|2026-12-09T14:30:00-05:00": 1796840174.2729928
+  "pre1h|2026-12-09T14:30:00-05:00": 1796840174.2729928,
+  "news|2a0b44bd7b22": 1796841974.953924,
+  "pre15m|2026-12-09T14:00:00-05:00": 1796841978.9848986
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8510,6 +8509,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T18:46:18.984954+00:00",
+   "kind": "pre_event",
+   "text": "⏰ <b>14 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>Federal Funds Rate</b>  prév. 4.25% | préc. 4.00%\n🇺🇸 <b>FOMC Economic Projections</b>  prév. — | préc. —\n🇺🇸 <b>FOMC Statement</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
+  },
+  {
+   "ts": "2026-12-09T18:46:14.953999+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed poised to unveil rate hike, updated policymakers' projections</b>\n📰 Reuters · Mer 09/12 17:59\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
+  },
+  {
    "ts": "2026-12-09T18:16:14.273309+00:00",
    "kind": "pre_event",
    "text": "⏳ <b>DANS 74 MIN — 20:30</b>\n\n🇺🇸 <b>FOMC Press Conference</b>  prév. — | préc. —\n🥇 Fed — décision / discours\n\n<b>Scénarios pour l'or :</b>\n🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📌 Contexte : DXY -0.02% aujourd'hui · taux 10 ans -4 pb · biais or -9 (Neutre)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 130$ → attends-toi à des mèches rapides."
@@ -8798,16 +8807,6 @@
    "ts": "2026-12-09T05:16:14.533470+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold prices face US Fed test tonight: What a 25 or 50 bps rate hike could mean for Indian buyers</b>\n📰 Moneycontrol.com · Mer 09/12 04:33\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeldUa2k1VTFUOXc1RWVyT1laNFdRZlZlLWgxNlJYZEFkVmwxRUE5RkpOM1lKUFEtdlpUUklLblpZSndjZk0wRGNBREdtdUxzTmUySUdieTBfekRKUzZ5aDZDRW5Kc2w5ZlhjSjI3a2dLcFhXVTVjUmd6bUdBcEFVZUhLOC1wMnUwdF9YTFAwV3RVdWUxYTZFQUNUQjQzNGlZQjVzcU9JdmJ6aTdyam1lSE1ieGU2UVQ4RFdXcnExRVNMM2dOdHI0dkF0TWFDMHBNekxRUU9uOUlSdkxJMWV4ZGhOWGdjVlk1Ry1LQ285d21WVWtvaFRZYXVFaXpJd9IBgwJBVV95cUxPLV8yUG1QX2tCejduR29IVGFLY0tacUVUR1dRTVRvSVFwbTZTcVZ6REEyaTEwelJndzVSbFRXbTU0WG1hejdXT1J5Mm1KclBDTnRIT3pPTkpPM2l1VkJnVUN2ZDV1akthbnhsTVgzZDhUbzlvbDFwcFlIRUhaMHpGTHRXTmxGXzdxU3hlUUlieEVqLURoalg2VjkxS1RiYW5lN1BkakRXemNqMWh0VHg5ZWZRM3Z0eGpuR0diSTV6RjByZUcydDJ3b0M0S3B4QUVpdVhqbFk1UkVGbE5xZHRHNGEtUEZGeEV6YkNfYkVQMERnaE1RYlZvOWVDVHpYY3JMNmZn?oc=5"
-  },
-  {
-   "ts": "2026-12-09T04:46:09.070670+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ahead of the Federal Reserve's decision, Trump is \"anxious\"! An aide directly emailed board members requesting rate cuts.</b>\n📰 富途牛牛 · Mer 09/12 05:41\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxPckxjMDk4SzdrUHNCNVlzU3ZVNmxqR21MUF91NDZuNDgxSmpXbVVWa1VJQTYzaUJXa2RESF81UUh4T1FMSFVPaUxRSk11YXJTYVJUUXFJM0tzLUpRSElCZkJLdFNpeWkwU0trVjN4cVZCaFozMTNURXZFYldySklDQXZqR3kzWnBlTzhPM3ViTTAtREQyRWwtQU1mMlhENW53?oc=5"
-  },
-  {
-   "ts": "2026-12-09T04:31:25.877314+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia</b>\n📰 PBS · Mer 09/12 01:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEUxTTdqdy1CYVA4ekw2RUg0VENZbnlwanhfSmNlRDdveDJWWEZqeGF2VHI0MDNDemV5NlM4ZC1aOVhZTVViTWNVVThvSGI3a3luekJlanNkdC1VV2tsV2xHYUFLV0kyNUZhaDVVYUFTUGxuZFVGX1NOY2J4OTBidzU5djdIQXB6UEtFcFFPQktQODg5WUVvSWxIaDctREFzZFI5YnZWVUE2OFpBSGs4c2NKUErSAboBQVVfeXFMUHVFVVctT2x2UnZBUnVROFdtOTZpN21YUktLMUdvVzdHbXNBWnlROWMwaUxDX0ZrR1ZUYUtjZzMxNzJMR2pWQWs4TmRlbnBoaTFlYjVrd3gyV3Z1YVJUVlhVTlhKSDQ5RzBXaGJGNU9aR3U0QW1Fa1hQVXlKQU1adWxZaWJsOEllVVFUTnFDZ1ptbnBZQW9MQjdueGZWRU92SHNvN0o5T25Sbzl6WmpLWmdQV3lNZWtTbkl3?oc=5"
   }
  ],
  "daily_forecast": {
