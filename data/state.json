@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "66e12ec4b960",
-  "5b899b580033",
-  "022d9b47da18",
-  "abe92f3de5c0",
   "bbf9a5583f1c",
   "57b5751a9ff1",
   "d7312709f9e0",
@@ -3978,9 +3974,25 @@
   "c1865a7fa92b",
   "e44426f3467a",
   "90a2470e7e85",
-  "458530486f8c"
+  "458530486f8c",
+  "3c6938763a66",
+  "0404f324bf80",
+  "1194b86c66bd",
+  "a4dbcd4e7fd3"
  ],
  "news": [
+  {
+   "title": "Trump's administration does not want Ukraine to win, Zelenskyy says. It fears what Russia's defeat would bring and sees helping Kyiv as escalation",
+   "source": "Euromaidan Press",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTWhVNzlVbkNZYmc5VjFLOHJINnZjVlRfLUlmVG1nWm9jREJ4MG8xQi02dW9tV1phQ1pPQkp4Y3V5VDVvaURueXozd1hDX0xwNUxVbzN0dThuaEFxV2lfLW1faTN6UWVLZk5RR0JnUXNkQ2FFLUFETkdqbDBPVzNaS2JOUHYyVzVnUTQyVHhUYzNPejZ4NVBldFBHZGRZTHZpa2lGbU9QaE5NVVQ4VzNWcm9KVExHZlc1OHdiNU5ocDdVUmxNbnREeEplaUJJNWJzQ19PVHRsaEt4QWg4X3Ewc25WLXByVzNKemNnUnV3R0M2bGdHRHp6OWFmN1pvVXdjUDlWOU9QZFl0b2lUWFE0?oc=5",
+   "published": "2026-12-09T11:35:28+00:00",
+   "id": "1194b86c66bd",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "There’s Still No Endgame for the War in Iran",
    "source": "The New Yorker",
@@ -6368,18 +6380,6 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Fed December Decision: David Rosenberg Warns Rate Hike Would Come Amid Weakest Job Growth In 30 Years, While James Thorne Backs Trump’s Call For A Cut",
-   "source": "TradingView",
-   "theme": "Emploi US",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPOHFIZ2N1TklCNEhscENXamdqRlRhTWtfN2hLc3FxVjRHNFVKNlR5aEUxay15XzN1YmVjR19vZXZPSXpESS1zSEp5YW5TcG80MGRWeTVXbmdFZjZYc3MzbVA4WGNwN0xlZlk3NDRSRTRyWURoZGFyek00S3NDdFJxUkZXTGxkWEFSMjc1YVpBRFlTQ2t0VzBucm5nNTBEUng3NUsycFdhYk9WdFdFLVgxbTFOSjFSVXRHR0NyX3hISTlOb0ZJc3dhODVDT245WmZaek9vX3gxd2s1SHhmUVVrRnRudEZhSWh1NlVKYks5dktjbTRfbTNMVkhPZXlQZXZsYlV5cFB1aTdCOTlaSlNpR2xTekI2bjlUejZ2d2ROV244a3VRU3A0b1Bpcm9sMFJRMDRz?oc=5",
-   "published": "2026-12-08T06:33:00+00:00",
-   "id": "75c9f4ab810a",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8028,7 +8028,8 @@
   "news|72c8456d3fc6": 1796802368.411978,
   "news|80d6442f5ecb": 1796811522.7837255,
   "news|0d4049c75618": 1796814111.3123934,
-  "news|0feb223d9265": 1796815031.2902122
+  "news|0feb223d9265": 1796815031.2902122,
+  "news|1194b86c66bd": 1796817703.9236596
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8516,6 +8517,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T12:01:43.923749+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's administration does not want Ukraine to win, Zelenskyy says. It fears what Russia's defeat would bring and sees helping Kyiv as escalation</b>\n📰 Euromaidan Press · Mer 09/12 12:35\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijwJBVV95cUxQTWhVNzlVbkNZYmc5VjFLOHJINnZjVlRfLUlmVG1nWm9jREJ4MG8xQi02dW9tV1phQ1pPQkp4Y3V5VDVvaURueXozd1hDX0xwNUxVbzN0dThuaEFxV2lfLW1faTN6UWVLZk5RR0JnUXNkQ2FFLUFETkdqbDBPVzNaS2JOUHYyVzVnUTQyVHhUYzNPejZ4NVBldFBHZGRZTHZpa2lGbU9QaE5NVVQ4VzNWcm9KVExHZlc1OHdiNU5ocDdVUmxNbnREeEplaUJJNWJzQ19PVHRsaEt4QWg4X3Ewc25WLXByVzNKemNnUnV3R0M2bGdHRHp6OWFmN1pvVXdjUDlWOU9QZFl0b2lUWFE0?oc=5"
+  },
+  {
    "ts": "2026-12-09T11:17:11.290295+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>There’s Still No Endgame for the War in Iran</b>\n📰 The New Yorker · Mer 09/12 12:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxQR25qOU9oMlQ2RG5kVGNxT1hzbXpwTXd6eDhqbXZ2RTI4M2YtWUtkSm55RHM1N1B1Yk9RWExQQlVXalJOUXFMYzJ6VUxRUzQ1VHFBbnpWOWxjRHdlY3BWaU13Umo2R0RoUkpCR1ZndTVCZ09seDVlU0daMVBDbEdUUzVrQkZGUVh0QmhYcVJSM0c?oc=5"
@@ -8809,11 +8815,6 @@
    "ts": "2026-12-08T14:16:18.614530+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Egypt urges resumption of US-Iran talks to avert renewed military escalation</b>\n📰 Daily News Egypt · Mar 08/12 14:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNalNnRVpwZEphNkxwMnVwMXI3SGpLUzY2Y1c1ei1JU3J4U0dIaWlfeENvNFdNVXhfUmdKcHlGR3BtV3NJMVpCSU4tdExOR3psNDgtYXJjN0NNbHhyNGM4WTFJNEdnblpYYm9iTzZZbUtnclpwa2JOaWxrT2I0TkNoOWZZVmtHMEVqd1JxOUdwYlEwekNFaVlwVnJFUnFqa3FldzQySXNab3FMZnBKOWNWUUtlZElsZw?oc=5"
-  },
-  {
-   "ts": "2026-12-08T13:46:14.598922+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -11)\nMoteurs principaux : Sentiment news 24h (+17), Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-13)"
   }
  ],
  "daily_forecast": {
