@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1796768153.6961088,
+   "ts": 1796790664.0885515,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "ad2fd6a9db90",
-  "e230b1edb4aa",
-  "f17f138ec8c8",
   "9dc21ba5b9b6",
   "950d1c807922",
   "ad34d7d8f1a5",
@@ -3978,7 +3975,10 @@
   "156d6b8ed1b9",
   "4f9defaae3dd",
   "75f5dfcd2ac7",
-  "f7a3a13f7d28"
+  "f7a3a13f7d28",
+  "8fdd20442ee7",
+  "aa9d08384b21",
+  "434341951d06"
  ],
  "news": [
   {
@@ -4003,6 +4003,18 @@
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
+   "source": "The National",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUYxcHFySVd4MkgtbDVMeDFNOWhMR09NdVpURHdPVXdvTDhmVnNvc1BHc1daeFFPQWdiUmh1M2VqTjFCVEpkQS0zTE8xT0k5LXVNYXpDNnh2bjNBazJOWlg3Y0oyOU8wa0gxRzZDNGdPRmhKVlZrN2IwQmxkbXBYaVM5a0ZORl9PeUY2ZU5Fb2lWaXBFNXU0?oc=5",
+   "published": "2026-12-09T03:12:13+00:00",
+   "id": "aa9d08384b21",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -4102,6 +4114,18 @@
    "method": "IA"
   },
   {
+   "title": "Cross-Strait economic ties on upswing",
+   "source": "China Daily",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByNVJJaUQyUmMwOF9iRTVYTkxQMEhvNzFqNUM0VFdSUHRTWWpET1FnMnoxYV9yemZxdjduWlhGSER2UTVnb0lYdnNtTHZaS2o5TDhFa0JhWUtBcUZoRmtXdGtjWDMzSFJoS2tSTTRSUUVCT2stam1FMTFDUC1Rdw?oc=5",
+   "published": "2026-12-09T01:03:33+00:00",
+   "id": "434341951d06",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Trump says he thinks Israel should ‘hit’ Iran nuclear facilities",
    "source": "Sydney Times",
    "theme": "Iran / Israël",
@@ -4133,6 +4157,18 @@
    "published": "2026-12-09T00:53:23+00:00",
    "id": "072054582ada",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
+   "source": "PBS",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEUxTTdqdy1CYVA4ekw2RUg0VENZbnlwanhfSmNlRDdveDJWWEZqeGF2VHI0MDNDemV5NlM4ZC1aOVhZTVViTWNVVThvSGI3a3luekJlanNkdC1VV2tsV2xHYUFLV0kyNUZhaDVVYUFTUGxuZFVGX1NOY2J4OTBidzU5djdIQXB6UEtFcFFPQktQODg5WUVvSWxIaDctREFzZFI5YnZWVUE2OFpBSGs4c2NKUErSAboBQVVfeXFMUHVFVVctT2x2UnZBUnVROFdtOTZpN21YUktLMUdvVzdHbXNBWnlROWMwaUxDX0ZrR1ZUYUtjZzMxNzJMR2pWQWs4TmRlbnBoaTFlYjVrd3gyV3Z1YVJUVlhVTlhKSDQ5RzBXaGJGNU9aR3U0QW1Fa1hQVXlKQU1adWxZaWJsOEllVVFUTnFDZ1ptbnBZQW9MQjdueGZWRU92SHNvN0o5T25Sbzl6WmpLWmdQV3lNZWtTbkl3?oc=5",
+   "published": "2026-12-09T00:29:17+00:00",
+   "id": "8fdd20442ee7",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6344,46 +6380,9 @@
    "cat": "politique US",
    "raison": "haussier or (politique US)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump went to war in Iran. Then his company went into business in an Iran-friendly nation.",
-   "source": "MS NOW",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XT0J1dG5NR1VEWjVzZTRxNjByTXdYMzhEdmU5RzZwOXdhaTRicXgzWDAwVkNTanVSZy1lczhwc2gtRkZocjFlS3B3dnk5cUxtM3dmbGhWYk9kR0hOQ193Z1JHR1pDZlE?oc=5",
-   "published": "2026-12-07T20:34:17+00:00",
-   "id": "658654f3099e",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Factbox-Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown",
-   "source": "Fresno Bee",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPUEYtbFpTcWRjUkFEd3lTZTRrVDJOSXQ3UzdwbkVPdVVaQWd2eWZmTGdFbmw4dW5qc3NnSzlTVTkwc1Y2c2c3NDhteHBOcGtCTWl3TTFueVc4TmNaM0NBMVpnVEhjaERqdVNCc1B4STB3bEZiZzNkSkkycEhLZXc?oc=5",
-   "published": "2026-12-07T20:06:09+00:00",
-   "id": "e049a9455d1c",
-   "impact": 10,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique, politique US)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown",
-   "source": "Reuters",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcEtoT0xsb0RyNy1qQV9zZVJpME1fTmxBNHpCWEZKRzBQbDJUbkdGQVNhTWIxZjR2WURfYlpna0hXY3RWSzBaV0dhQTItM3puS2x2dVkyOENrVFhLMDRHTm9qcTlQNXVEckdGU2lHMmE2Mm9xczZrNHVOb1dGN3dqQU5MOGg0NUx1Q0lfOWpETEdtcktnRnZFSXRfN3FQSHNaVVA3Mzg5ZzkyZ2dKMWRpM3A0MTZmZTBhS2dsWUR3U1lMRnotN25CakROd18?oc=5",
-   "published": "2026-12-07T19:42:12+00:00",
-   "id": "78b65e266f13",
-   "impact": 10,
-   "cat": "politique US",
-   "raison": "haussier or (géopolitique, politique US)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|0930394f3bbf": 1794976282.825018,
   "news|cd83aa56bf7e": 1794977174.9558413,
   "brk|GOLD|pdh|dn|2026-11-18": 1794979179.6215715,
   "news|c572cd3621e5": 1794979894.636602,
@@ -8028,7 +8027,8 @@
   "news|958b7448148c": 1796786178.149983,
   "news|da630eed67e1": 1796787088.8157322,
   "news|65d4aa7e2f11": 1796787988.6817944,
-  "news|fba0670964d8": 1796788895.4306931
+  "news|fba0670964d8": 1796788895.4306931,
+  "news|8fdd20442ee7": 1796790685.8772392
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8516,6 +8516,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T04:31:25.877314+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia</b>\n📰 PBS · Mer 09/12 01:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEUxTTdqdy1CYVA4ekw2RUg0VENZbnlwanhfSmNlRDdveDJWWEZqeGF2VHI0MDNDemV5NlM4ZC1aOVhZTVViTWNVVThvSGI3a3luekJlanNkdC1VV2tsV2xHYUFLV0kyNUZhaDVVYUFTUGxuZFVGX1NOY2J4OTBidzU5djdIQXB6UEtFcFFPQktQODg5WUVvSWxIaDctREFzZFI5YnZWVUE2OFpBSGs4c2NKUErSAboBQVVfeXFMUHVFVVctT2x2UnZBUnVROFdtOTZpN21YUktLMUdvVzdHbXNBWnlROWMwaUxDX0ZrR1ZUYUtjZzMxNzJMR2pWQWs4TmRlbnBoaTFlYjVrd3gyV3Z1YVJUVlhVTlhKSDQ5RzBXaGJGNU9aR3U0QW1Fa1hQVXlKQU1adWxZaWJsOEllVVFUTnFDZ1ptbnBZQW9MQjdueGZWRU92SHNvN0o5T25Sbzl6WmpLWmdQV3lNZWtTbkl3?oc=5"
+  },
+  {
    "ts": "2026-12-09T04:01:35.430771+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>'Next War Will Be Hell': Iran Army Chief's Fiery Warning To Trump &amp; Israel; 'US Bases Will Burn'</b>\n📰 The Times of India · Mer 09/12 04:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM3h0ZWJmSDYySkhXTTA1NEtybFBvSDd6eVZFX3FVS0FlTVFlcXRpb1djdVdMTXNnLWZaWjVqdm5ncGdqX01iaHQwVS1SdGhFSEo2Nk16cFptR0lrTG90X1dvNE1hWEstZXhOajE4OEZJWkE5YkhaOUJSODVHd3FoQm9uTFdYZzRqUWNhM1BUVm9uN1NUZlhCVzBVdEh2QVVyT1NlUWtJZVNlaW9MSngzM3N6RXAtdHRZVnNJOF9sdXdiZFdHSHBDSm1JSVlRTzZaLUZaMlNveTFVTjVQbkJwRWt1TkNKQmlqY2VrWHZxdDZSXzBoSF9IZFlJV1nSAYICQVVfeXFMT0VpaXQwYTlueGpOLW5CVE9wMFd3eFhUdzNIdHZkMmVzOEN3RXNYYlI5NThYVFFIc3l1c2RHOXZSMk9Mbktrb3ppWHh6XzNfRUhyZXhmbXp2UVhLajktQmw3YlZEa2M5aXlsZWxaOGFwUHNNR3NtS2dTclM2T1lORC1LYVdqMHpTNXVmZ01RVUxKQXdpOWY2b1BxMllDaUFta0xxUDdieUVoSjlwaXFzel90RmdTSU95RFpXUENzT1JSYzNiLXVoUFJPemt1UmhUamI5MzJ5cUhYWXBlZHVEN0JxdzAybGZraUNTREQwbk15RTBPXzR4ay1CZklXemZEQ0NB?oc=5"
@@ -8809,11 +8814,6 @@
    "ts": "2026-12-08T08:20:17.642941+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike | FXStreet</b>\n📰 شبكة تواصل الإخبارية · Mar 08/12 09:03\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nUGdXcmlJN3lDeU1BQVVBV3pvRkhMNVJDNUFIUEVWcnpSV2JDc2t1TWh2U2ZXVC1oTHZ3RUMtQU1ZN0lvYURzOXVtM2t6Ry1CVE9V?oc=5"
-  },
-  {
-   "ts": "2026-12-08T07:46:17.947624+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike</b>\n📰 FXStreet · Mar 08/12 08:40\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkY1V0tyMlpHZVRIbjhNY0hGSWxubXBRcTV3eEhSUU40TzdveldmdlplRlNMZkctdlYySjdpbUtIM1ZNUVpFZUhyT2VIaGZFbVZvbkFNMkdZNnFSUFJSeENRSGMtVGg3T1RpQy0wLUQ3UlFvY0lKZHluV05FTkU4cVVnT0VpeFo4Q1lNZnpEdUQ5S0pwN1o4UzVfazg2RUtDUEtEa2dHRkQxTmFkVUVRN2Z0TGtqUDNCQkRMQnJfNmpvbkE?oc=5"
   }
  ],
  "daily_forecast": {
