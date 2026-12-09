@@ -979,8 +979,6 @@
   }
  },
  "seen_news": [
-  "21820a16b169",
-  "65266302f5fa",
   "ef3a9ef2ab37",
   "0ea516c14110",
   "692b938cdaad",
@@ -3978,7 +3976,9 @@
   "117f6e90ac20",
   "85b9e4a118fd",
   "10159b98de43",
-  "1955ef6be0ce"
+  "1955ef6be0ce",
+  "c428f268c5c1",
+  "dc800458c470"
  ],
  "news": [
   {
@@ -3991,6 +3991,18 @@
    "impact": 2,
    "cat": "banques centrales",
    "raison": "haussier or (banques centrales)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Putin pledges to take Donetsk, Zaporizhia; US-Europe-Ukraine to discuss war",
+   "source": "Al Jazeera",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3UyNTJaUmlpbmxpY09uSGg3MHRrbVZFX3A1eDNZRk5OYU0zR2JkeGliYU1Oa21nOEZvTXBEQWhUZDNuX3VsVG5oWnYwTmZHNjJwa3N5UF80SXJmWkpyV0pTRDNEOGtYVkNBZEFDNG9MUDRLS0RyYkVwQ3JiVGlUanV2eWZHM0NTVEdZaENGaXRIS0U3SGRtQmZTNTNkbWtRVGdtRi1uc9IBrAFBVV95cUxOaUFkcUV6M2ozc3lfUWtxbTBaZENHNlkyclNmOENvRkNKQmhFdHdkQTRQYWhJdGpjMDVVUGJ6MXpBZWd3UnpEd2JJbWFreXdRM0NaM3VxWkVYdzNYV0hWM1BOOWN4dHRhbkFRclItUGl0T2lFakcyNWNOaDBHM1E3czBpZ1NHWkt1MEJYQlZaRFA3c1hLYkU1NldZZDYwa3c5cFZNTDZmRGRUNHZH?oc=5",
+   "published": "2026-12-09T14:17:11+00:00",
+   "id": "dc800458c470",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6368,23 +6380,9 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike | FXStreet",
-   "source": "شبكة تواصل الإخبارية",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nUGdXcmlJN3lDeU1BQVVBV3pvRkhMNVJDNUFIUEVWcnpSV2JDc2t1TWh2U2ZXVC1oTHZ3RUMtQU1ZN0lvYURzOXVtM2t6Ry1CVE9V?oc=5",
-   "published": "2026-12-08T08:03:05+00:00",
-   "id": "450e942f1e49",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|e7a80b9db45a": 1795013174.9791303,
-  "news|da757914dbe0": 1795013177.5530655,
   "brk|US10Y|pdh|dn|2026-11-18": 1795014143.3532407,
   "news|5f00d632c2cd": 1795014981.6993332,
   "news|ba806a41ebb0": 1795014983.999236,
@@ -8022,9 +8020,10 @@
   "news|945490cf17ea": 1796824903.557404,
   "brk|DXY|pdh|dn|2026-12-09": 1796824906.011425,
   "news|965ba4368007": 1796825772.2113283,
-  "news|f5d7bfcd1b9f": 1796827572.9147875
+  "news|f5d7bfcd1b9f": 1796827572.9147875,
+  "news|dc800458c470": 1796828501.5240855
  },
- "last_bias_label": "Neutre",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-10-29": {
@@ -8510,6 +8509,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T15:01:46.025468+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Taux réels 10 ans (20j) (-13), Momentum or (vs MM50) (-12), Fed (2 ans vs taux Fed) (-10)"
+  },
+  {
+   "ts": "2026-12-09T15:01:41.524161+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin pledges to take Donetsk, Zaporizhia; US-Europe-Ukraine to discuss war</b>\n📰 Al Jazeera · Mer 09/12 15:17\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3UyNTJaUmlpbmxpY09uSGg3MHRrbVZFX3A1eDNZRk5OYU0zR2JkeGliYU1Oa21nOEZvTXBEQWhUZDNuX3VsVG5oWnYwTmZHNjJwa3N5UF80SXJmWkpyV0pTRDNEOGtYVkNBZEFDNG9MUDRLS0RyYkVwQ3JiVGlUanV2eWZHM0NTVEdZaENGaXRIS0U3SGRtQmZTNTNkbWtRVGdtRi1uc9IBrAFBVV95cUxOaUFkcUV6M2ozc3lfUWtxbTBaZENHNlkyclNmOENvRkNKQmhFdHdkQTRQYWhJdGpjMDVVUGJ6MXpBZWd3UnpEd2JJbWFreXdRM0NaM3VxWkVYdzNYV0hWM1BOOWN4dHRhbkFRclItUGl0T2lFakcyNWNOaDBHM1E3czBpZ1NHWkt1MEJYQlZaRFA3c1hLYkU1NldZZDYwa3c5cFZNTDZmRGRUNHZH?oc=5"
+  },
+  {
    "ts": "2026-12-09T14:46:14.141769+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Taux réels 10 ans (20j) (-13), Momentum or (vs MM50) (-13), Fed (2 ans vs taux Fed) (-10)"
@@ -8798,16 +8807,6 @@
    "ts": "2026-12-08T20:16:11.391104+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Duckworth says Senate ‘very close’ to deal on Iran war language to avoid shutdown</b>\n📰 The Hill · Mar 08/12 19:52\n🧠 haussier or (géopolitique, politique US) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxORFlMR2FZTktYXy1PVWYzcGswRnRNR2hTcXdzdUoxYVMwRzQwWE1VOGhfV2R0X2s2MlNyME1nM092aXNhOWZHOUMzZnFBejI2RG1taGhLRmJ3TlFzRDVuTE9MbXUyZUtBam5MNWliZGlVNEIyc2Q5akk5c3F0eHl2Y2diaU16a0dQUUE4ZHpZZllPUdIBlwFBVV95cUxQcTVJbVp6d3J0VVBZeEh1Rl9yYmZpa1g5ZEYxb3FlRUtNWVBPcFBoYkVjbWVlNjVJRVRGQW10bmZYOFlfRGhsYXlLOF82MkVLVmdmOUoxdlpxTjM4bFNPel9EUWhrSkNaeXdweFpiRV9LVDZwX0R5a2NZbzdwb1llUGZUSlhDWXZ1QUxOdUd3SHZVQ2V5bWlJ?oc=5"
-  },
-  {
-   "ts": "2026-12-08T18:31:23.252173+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Benjamin Netanyahu attempting to 'manufacture war' with Iran, US officials say</b>\n📰 The Jerusalem Post · Mar 08/12 17:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiakFVX3lxTFBQdXE1RngtUGE0YzZEc21nckFtWFhHbmxkaU5WZjRNc1hsWGZwS1hET1JUdXFLZ0l0aXNUSlBOQjRXdEtDTXJYRGRuT2pYZGFfamk5X2xKNi1FSzNFZEYxMFltSmY3MlF4N1E?oc=5"
-  },
-  {
-   "ts": "2026-12-08T18:16:17.193169+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>US-Iran war not over, experts say, as Hormuz attacks continue</b>\n📰 The Jerusalem Post · Mar 08/12 16:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiakFVX3lxTFBqM3NBNjVrM19ZeG5JNWFZX09aUlF1dGpjc1Y1OE1mWThWYUlYUXJPS3EyZnJFdXp5UVk5NHVMd3J3Y2tiY0FfWVM3QUJsdEVUelE3VmtvVE5hVW1kOWxUTXc1TVRFQUw5blE?oc=5"
   }
  ],
  "daily_forecast": {
