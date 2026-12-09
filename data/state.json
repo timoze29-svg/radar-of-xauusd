@@ -979,12 +979,6 @@
   }
  },
  "seen_news": [
-  "cc3756e3f48b",
-  "db62279be6ff",
-  "d81b14270824",
-  "3a27b41093ac",
-  "c49c09c4b24d",
-  "97b243f6c00e",
   "1fc8aae20075",
   "cb12d6f16523",
   "0e0101d35aae",
@@ -3978,7 +3972,13 @@
   "e848bd37403b",
   "eaa8ae9c63de",
   "01da5e6c879e",
-  "6943102e7701"
+  "6943102e7701",
+  "8b9489073474",
+  "39741aa7edfa",
+  "cb0c879b8348",
+  "76a4b9504f5b",
+  "c67dc0c85a8d",
+  "925d8bff6415"
  ],
  "news": [
   {
@@ -4244,6 +4244,18 @@
    "cat": "géopolitique",
    "raison": "Micro-friction diplomatique entre Taïwan et Pékin sans risque militaire immédiat avéré.",
    "method": "IA"
+  },
+  {
+   "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+   "source": "The Guardian",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaEtqMlhheURWMnZSaVEtZ3lKNHloQmVDUjJYSnNKQjB6SXZPT0JsWDE0a1hLdldYTGtPRG40UGVtcjF4TXJvQlp4Z2o3bTk1MGNSUzVJUndZWmdnOEgzSTM3UUJxRlllLTVWNksyWWs2SUVfdHBIMmttZUk3X2pPQy1pVGZpNlZQaDVvdHdYSURtRms2YUtoN1dNVFB3bEk0TTkwUVY3U3hXWDdUM3RCZDNLLW9KTXZ3WUhMTzZuSTNlMlRzdFY4blFkMlB4TGJBdDM2Zi11U2lobFJw?oc=5",
+   "published": "2026-12-09T08:59:00+00:00",
+   "id": "39741aa7edfa",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Near 105.00: US Dollar Index climbs ahead of Fed policy decision | Price forecast",
@@ -6368,18 +6380,6 @@
    "cat": "fed",
    "raison": "baissier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Brent: Escalation risks undermine 2027 glut outlook - Rabobank",
-   "source": "FXStreet",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbEdMV0FydDd0bHpZcU43cE5FY3VDT3dPQ18zT3E2UVNjUmpjUXN1X2VUNFlPd2NYalBodGpvaklRalNsa3M0RTF2TDhhZTFKQnBMMHFjLUdkOHI2cC1PQjZkNTluMTNDSU9wVlhIUVJFVHVVS0dHWlhBQ2ZCUlVmVHZ6ZU15QzhMNUMwMEdZMV9zVUduekYwU3M3SEs3ZjZmcnc2VQ?oc=5",
-   "published": "2026-12-08T07:39:25+00:00",
-   "id": "ffa744e030d2",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8027,7 +8027,8 @@
   "news|1194b86c66bd": 1796817703.9236596,
   "news|17ffb018fc1d": 1796819492.7819242,
   "news|fef7ce77cd70": 1796821384.6653857,
-  "rep|update|2026-12-09": 1796821389.3209145
+  "rep|update|2026-12-09": 1796821389.3209145,
+  "news|39741aa7edfa": 1796822177.0792248
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8515,6 +8516,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T13:16:17.079327+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran shuts government offices and businesses to save fuel as war strains energy supplies</b>\n📰 The Guardian · Mer 09/12 09:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaEtqMlhheURWMnZSaVEtZ3lKNHloQmVDUjJYSnNKQjB6SXZPT0JsWDE0a1hLdldYTGtPRG40UGVtcjF4TXJvQlp4Z2o3bTk1MGNSUzVJUndZWmdnOEgzSTM3UUJxRlllLTVWNksyWWs2SUVfdHBIMmttZUk3X2pPQy1pVGZpNlZQaDVvdHdYSURtRms2YUtoN1dNVFB3bEk0TTkwUVY3U3hXWDdUM3RCZDNLLW9KTXZ3WUhMTzZuSTNlMlRzdFY4blFkMlB4TGJBdDM2Zi11U2lobFJw?oc=5"
+  },
+  {
    "ts": "2026-12-09T13:03:08.541423+00:00",
    "kind": "ny_update",
    "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:03</b>\nPrix : <b>3802.30</b>  (+21.9$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-11) → maintenant -18 (Baissier)\n✅ Le range TIENT\n📏 Range fait : 52$ sur ~139$ attendus (38%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>20:00</b> 🇺🇸 Federal Funds Rate (prév. 4.25%)\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n🔥 <b>20:00</b> 🇺🇸 FOMC Economic Projections\n🔥 <b>20:00</b> 🇺🇸 FOMC Statement\n🔥 <b>20:30</b> 🇺🇸 FOMC Press Conference\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+5) CBO: US Treasury ran a deficit of $588 billion in October, November, tariffs don't cover interest\n🟢 (+5) Iran-backed Houthi rebels strike skyscraper in Saudi capital\n🟢 (+4) Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week\n🟢 (+4) Iran war escalation raises concern over civilian death toll"
@@ -8808,11 +8814,6 @@
    "ts": "2026-12-08T15:16:22.478028+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b># Israel reviews the readiness of its air defenses amid concerns over escalation with Iran</b>\n📰 شبكة يافا الإخبارية · Mar 08/12 13:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XRHZBaVhpTVNhdVJtUm9hczVManJ0cWRUZ1FBZmxaRjlablhNREhSS0c1YTJFcy1nTWNoMEZlaGtlamx6cklEYkRHWU5PZXU1?oc=5"
-  },
-  {
-   "ts": "2026-12-08T15:01:51.114691+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Mark Carney Strengthens Majority as Trump Trade War Continues</b>\n📰 Newsweek · Mar 08/12 14:24\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEZFdEhsbXBldkhvU1VXRjZjS2hsWDdfWnROVHFlaGQ2X2dpUFEyb2pnUVhfZkppQ0EzR3h0WkdBWGw0U2xJRzNCWW1pVzZJMVJkN1pyZlhrOVRVbUlZQmVRYUFZdF9YOVROSWFLamdFY2hmLWFGejRrRWNoRUhheEpFTjZhNXNS?oc=5"
   }
  ],
  "daily_forecast": {
