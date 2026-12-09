@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "f42ab6f595c7",
-  "a996ad195330",
-  "42d3701fb809",
-  "b95a0b0734d7",
   "972deaaa614a",
   "2ba7bc56adf8",
   "39e42e0c6c4e",
@@ -3978,7 +3974,11 @@
   "33de5a09c8f7",
   "17b97a3a13fa",
   "0f17f4585832",
-  "bcd663598a8d"
+  "bcd663598a8d",
+  "4f3efa2d3619",
+  "0df0bab1c442",
+  "f13810ae6c99",
+  "f13ca72e2161"
  ],
  "news": [
   {
@@ -4039,6 +4039,18 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Rubio faces questions amid 2028 Vance chatter as Iran war, shutdown loom over Trump agenda",
+   "source": "Fox News",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQzJodGhpV0pXSEhZNjYxN0JtenhVdHlfUFBfSm9PZzU3UkhpV1p5TnZaVk1xRGktSUZjRkgxa0wySGRDZ0otbWlMWno2OEdRT1BXeHlzN1d5a1NIazZlb2FWcFhHaTB1NXdaTzRKbFVoaU1JZXZMOFE2cUhqUm80R3E5VW5HWVRIdTMyNHBfNk1ub3g4ZllFWWtiR1c1NUMxZ0tVeUFOWHpEdHZlRkNXUTBHNFPSAboBQVVfeXFMUFJFVDdhVVhUaDZpVmNMZk9rNGFBNUotU2FfeWxZdUJ2N3V2dW80dXFuc19RbW9oMEkxamExQ09naUs0ZERSVlFheXVRUW9sTEJMdFdOdzRoTGFfREpFZkFCV28tVllDZHJ0RTByN2Y1bE80a2loMGpZTHl6VzJzdHFqNko3c2w3TFlNYlU0c3AxSXJnNVRIaUVTRlZYU2hMa0pzY0VIUE44UTZZYVVOVmN3bmRNRnd0QzhR?oc=5",
+   "published": "2026-12-09T14:50:04+00:00",
+   "id": "0df0bab1c442",
+   "impact": 10,
+   "cat": "politique US",
+   "raison": "haussier or (géopolitique, politique US)",
    "method": "mots-clés"
   },
   {
@@ -6368,22 +6380,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Egypt warns Sudan border escalation threatens regional, international peace",
-   "source": "Yeni Safak English",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeWtzTW1ZWnpBLUJVNlNPWVNGa1oyMUxFZmJZVFZ0bkp6clNLaWhNdUI3dlhLQVVXUGtoQWlnem9Ea0V1WVd3a09iXzdtN2NsU0FkQlhXOEQwOHBvLWs3ZHBSYlduQXJmNEhmQVl0QWZyR0FTbDNNWWdKOUxaV1B2LTlIU0dTTV9yYjI3bXhON0ZiU01VNEdGUWZSekFNWnZuUEJDYW04X1dyZVVMTEtBa1QzYw?oc=5",
-   "published": "2026-12-08T09:23:06+00:00",
-   "id": "13d3ab658c11",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|2b266fa1453f": 1795016774.477494,
   "pre1h|2026-11-18T12:15:00-05:00": 1795017832.4658372,
   "news|026f2d82a5c7": 1795018575.0861666,
   "news|300f757d9659": 1795018575.8339317,
@@ -8025,7 +8024,8 @@
   "news|e453117b8ce2": 1796830302.6567895,
   "brk|GOLD|pdh|up|2026-12-09": 1796830303.8074062,
   "brk|GOLD|pwh|up|2026-12-07/2026-12-13": 1796830304.7995074,
-  "brk|SILVER|pwh|up|2026-12-07/2026-12-13": 1796830305.7923944
+  "brk|SILVER|pwh|up|2026-12-07/2026-12-13": 1796830305.7923944,
+  "news|0df0bab1c442": 1796832109.162877
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8513,6 +8513,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T16:01:49.162953+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Rubio faces questions amid 2028 Vance chatter as Iran war, shutdown loom over Trump agenda</b>\n📰 Fox News · Mer 09/12 15:50\n🧠 haussier or (géopolitique, politique US) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxOQzJodGhpV0pXSEhZNjYxN0JtenhVdHlfUFBfSm9PZzU3UkhpV1p5TnZaVk1xRGktSUZjRkgxa0wySGRDZ0otbWlMWno2OEdRT1BXeHlzN1d5a1NIazZlb2FWcFhHaTB1NXdaTzRKbFVoaU1JZXZMOFE2cUhqUm80R3E5VW5HWVRIdTMyNHBfNk1ub3g4ZllFWWtiR1c1NUMxZ0tVeUFOWHpEdHZlRkNXUTBHNFPSAboBQVVfeXFMUFJFVDdhVVhUaDZpVmNMZk9rNGFBNUotU2FfeWxZdUJ2N3V2dW80dXFuc19RbW9oMEkxamExQ09naUs0ZERSVlFheXVRUW9sTEJMdFdOdzRoTGFfREpFZkFCV28tVllDZHJ0RTByN2Y1bE80a2loMGpZTHl6VzJzdHFqNko3c2w3TFlNYlU0c3AxSXJnNVRIaUVTRlZYU2hMa0pzY0VIUE44UTZZYVVOVmN3bmRNRnd0QzhR?oc=5"
+  },
+  {
    "ts": "2026-12-09T15:31:45.792476+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Argent (XAG)</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 46.415 → prix : <b>46.420</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.9 | 60j 0.9"
@@ -8806,11 +8811,6 @@
    "ts": "2026-12-09T00:31:28.560816+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails</b>\n📰 The Guardian · Mer 09/12 00:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5"
-  },
-  {
-   "ts": "2026-12-09T00:01:39.177890+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'</b>\n📰 Fox News · Mar 08/12 23:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0xybXN5d1RxSGwzYjNfSG9hUmRhdTkwUWdKVHlyOFJubnlwT29sTldkbEZHVkNKQjFDSWpfdDZUd01EdGd6S2ttY2hCU2c3YXpjbFJfd0owVlpLakwzVlNyOVRHeGlOdlZWNzgteWhqdUdxZEtOd053c2lZX0lwbFhoV1ZvSjI3WC14WGx6cFNnLTRRUkMxSG8teWtHdVA0VllnM2xHelp5eWvSAbABQVVfeXFMTU1iUVMtMzc3WkpGWDdUcU81QXRYenRiV3dVWHV1d0RWSVZjaXl3YUg0QkVwd29qRHlKS1FsWEVRZEtQS3FsUlkzWjg5MUFBLVRrUDM2UDh0cDc4SnlpYzBpM1M0dUdCdkVKY3o4T2xhaC1ZU1ZNSTBTQWFRZ19uaXJGNlBmM0xDZnBZcjBGNlRHNWp4N3B0akp4dzRocnJMZFNWVnh1enlLZGhuMWNPeHY?oc=5"
   }
  ],
  "daily_forecast": {
