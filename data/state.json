@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796791550.5244877,
+   "ts": 1796795152.5551755,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -782,19 +782,19 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1796722377.1899788,
+   "ts": 1796795173.8997552,
    "data": {
     "gold_hours": {
      "0": {
-      "n": 116,
+      "n": 115,
       "high": [
        [
         0,
-        15.5
+        14.8
        ],
        [
         15,
-        10.3
+        10.4
        ],
        [
         22,
@@ -804,15 +804,15 @@
       "low": [
        [
         0,
-        19.8
+        20.0
        ],
        [
         2,
-        11.2
+        11.3
        ],
        [
         16,
-        10.3
+        10.4
        ]
       ]
      },
@@ -828,7 +828,7 @@
         9.8
        ],
        [
-        14,
+        15,
         9.0
        ]
       ],
@@ -848,64 +848,64 @@
       ]
      },
      "2": {
-      "n": 121,
+      "n": 120,
       "high": [
        [
         16,
-        10.7
+        10.8
        ],
        [
         2,
-        10.7
+        10.8
        ],
        [
         14,
-        7.4
+        7.5
        ]
       ],
       "low": [
        [
         0,
-        13.2
+        13.3
        ],
        [
         14,
-        7.4
+        7.5
        ],
        [
         21,
-        7.4
+        7.5
        ]
       ]
      },
      "3": {
-      "n": 119,
+      "n": 118,
       "high": [
        [
         2,
-        11.8
+        11.9
        ],
        [
         0,
-        11.8
+        11.9
        ],
        [
         22,
-        9.2
+        9.3
        ]
       ],
       "low": [
        [
         0,
-        14.3
+        14.4
        ],
        [
         16,
-        10.9
+        11.0
        ],
        [
         15,
-        10.1
+        10.2
        ]
       ]
      },
@@ -932,26 +932,26 @@
        ],
        [
         15,
-        7.7
+        8.5
        ],
        [
-        16,
-        7.7
+        2,
+        6.8
        ]
       ]
      }
     },
     "dollar": {
-     "n_hours": 5960,
+     "n_hours": 5936,
      "horizon_h": 2,
-     "base_gold_up": 52.7,
-     "base_dxy_down": 47.6,
+     "base_gold_up": 52.8,
+     "base_dxy_down": 47.8,
      "down": {
       "3": {
-       "n": 246,
-       "p_dxy": 51.6,
+       "n": 244,
+       "p_dxy": 52.0,
        "p_gold": 55.3,
-       "gold_avg": 1.3
+       "gold_avg": 1.4
       },
       "4": {
        "n": 58,
@@ -962,15 +962,15 @@
      },
      "up": {
       "3": {
-       "n": 273,
-       "p_dxy": 55.3,
+       "n": 271,
+       "p_dxy": 55.0,
        "p_gold": 48.7,
-       "gold_avg": -0.7
+       "gold_avg": -0.8
       },
       "4": {
-       "n": 76,
-       "p_dxy": 57.9,
-       "p_gold": 51.3,
+       "n": 75,
+       "p_dxy": 57.3,
+       "p_gold": 50.7,
        "gold_avg": 0.1
       }
      }
@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "b3d59d736c88",
-  "c051f79a8369",
-  "81119e1e7751",
   "7006d1c1c39e",
   "8bf95c08b8eb",
   "0f5f6137a310",
@@ -3978,9 +3975,24 @@
   "3fdede49af17",
   "c51c40417672",
   "3ecb2471b9d0",
-  "97378a58d76a"
+  "97378a58d76a",
+  "7f629729c1e1",
+  "cdde3e626d4d",
+  "94f12437113d"
  ],
  "news": [
+  {
+   "title": "On the eve of the Federal Reserve's decision, Trump \"panicked\"! An aide sent an email directly to a board member demanding a rate cut.",
+   "source": "富途牛牛",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDJYZUhMdUJyUVY5aTVvRHdOWkJldFo3LU9kNmJPckJYbnhhWk9ONzdKV1lxM2MzcXZiaEY3N3FMLUlWc0Y2b21kb2xGMDgzeVo4YkdOWXZUNzJsM3ZGUUNWZDZ6VGFqMDBoeWhhLTkwTzV3V2xRaDk1TF9EcFlKN1NCOTB4ZEVkOGM4Vmp1MHBqOTBkR2JkRw?oc=5",
+   "published": "2026-12-09T05:30:08+00:00",
+   "id": "7f629729c1e1",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Does a One-Point Rate Cut Save the US $660 Billion?",
    "source": "Phemex",
@@ -6368,23 +6380,9 @@
    "cat": "géopolitique",
    "raison": "Absence de frappe immédiate en Iran, ce qui atténue la prime de risque géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "Dollar Weakens as Traders Await Fed Decision and U.S. CPI Data",
-   "source": "TradingView",
-   "theme": "Inflation US",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOGtESXJpcGEzNU5LcTMxaGJDcElhMGJMQ1RoX1JBOXk3YmFHa3hFc25tTjg0WGhYS1FxbGt5M2J5OWtPLWhJZkNISUNrSVd4a2hYcEV6eVlGa20tTlNjQUxzWmU0c2VGeUc1U0lHdG1WQzFDeWhkS2dGZU9LT21QeHBtTmZVX2RZWDExVlNKaXh6TGpfR1JuR1VzRndaRmh0ejVpaHV5LVpOUVZuNW1MaU1SalZJSllvZkZiRGNoNERMQQ?oc=5",
-   "published": "2026-12-07T21:09:55+00:00",
-   "id": "9c014b9bbe9e",
-   "impact": 6,
-   "cat": "dollar",
-   "raison": "haussier or (dollar)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "brk|GOLD|pdh|dn|2026-11-18": 1794979179.6215715,
-  "news|c572cd3621e5": 1794979894.636602,
   "news|fb87dbe48fe9": 1794981706.9657273,
   "rep|daily|2026-11-18": 1794981711.1373055,
   "news|9d7b5ff91d71": 1794982614.0025902,
@@ -8029,7 +8027,8 @@
   "news|fba0670964d8": 1796788895.4306931,
   "news|8fdd20442ee7": 1796790685.8772392,
   "news|977bd7700436": 1796791569.0705945,
-  "news|fb301543ae44": 1796793374.5333717
+  "news|fb301543ae44": 1796793374.5333717,
+  "news|7f629729c1e1": 1796795171.5162942
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8517,6 +8516,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T05:46:11.516387+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>On the eve of the Federal Reserve's decision, Trump \"panicked\"! An aide sent an email directly to a board member demanding a rate cut.</b>\n📰 富途牛牛 · Mer 09/12 06:30\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDJYZUhMdUJyUVY5aTVvRHdOWkJldFo3LU9kNmJPckJYbnhhWk9ONzdKV1lxM2MzcXZiaEY3N3FMLUlWc0Y2b21kb2xGMDgzeVo4YkdOWXZUNzJsM3ZGUUNWZDZ6VGFqMDBoeWhhLTkwTzV3V2xRaDk1TF9EcFlKN1NCOTB4ZEVkOGM4Vmp1MHBqOTBkR2JkRw?oc=5"
+  },
+  {
    "ts": "2026-12-09T05:16:14.533470+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold prices face US Fed test tonight: What a 25 or 50 bps rate hike could mean for Indian buyers</b>\n📰 Moneycontrol.com · Mer 09/12 04:33\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeldUa2k1VTFUOXc1RWVyT1laNFdRZlZlLWgxNlJYZEFkVmwxRUE5RkpOM1lKUFEtdlpUUklLblpZSndjZk0wRGNBREdtdUxzTmUySUdieTBfekRKUzZ5aDZDRW5Kc2w5ZlhjSjI3a2dLcFhXVTVjUmd6bUdBcEFVZUhLOC1wMnUwdF9YTFAwV3RVdWUxYTZFQUNUQjQzNGlZQjVzcU9JdmJ6aTdyam1lSE1ieGU2UVQ4RFdXcnExRVNMM2dOdHI0dkF0TWFDMHBNekxRUU9uOUlSdkxJMWV4ZGhOWGdjVlk1Ry1LQ285d21WVWtvaFRZYXVFaXpJd9IBgwJBVV95cUxPLV8yUG1QX2tCejduR29IVGFLY0tacUVUR1dRTVRvSVFwbTZTcVZ6REEyaTEwelJndzVSbFRXbTU0WG1hejdXT1J5Mm1KclBDTnRIT3pPTkpPM2l1VkJnVUN2ZDV1akthbnhsTVgzZDhUbzlvbDFwcFlIRUhaMHpGTHRXTmxGXzdxU3hlUUlieEVqLURoalg2VjkxS1RiYW5lN1BkakRXemNqMWh0VHg5ZWZRM3Z0eGpuR0diSTV6RjByZUcydDJ3b0M0S3B4QUVpdVhqbFk1UkVGbE5xZHRHNGEtUEZGeEV6YkNfYkVQMERnaE1RYlZvOWVDVHpYY3JMNmZn?oc=5"
@@ -8810,11 +8814,6 @@
    "ts": "2026-12-08T08:31:50.137705+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>104.50 in focus: United States Dollar Index trades steadily nearby ahead of expected Fed rate hike</b>\n📰 www.tmgm.com · Mar 08/12 09:22\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU3V5ZUhNNXYzenU5NW5EZmtkQVNUN2VMMEhmRlg2Y0RLSm94T1BCMVpOOHd3eFNtYXJvV1dxeU1heWhMd3ZoeWVQRFJzckhydVdzZmZSTGZVdnB2T2xzT2xhNHgzTHZXZk5ob0NMcU9PWDV4NmZNczBuZWI2N1RzR3MyNS0zSm45RkwxYlBmREVDSTlwS0E1SDZDN1ktWk9rWWtsTWp3UEVRemI4cDFZMGNVQ0N5SmdWM3IwRFZaY2VBUUw0RTNyYzZ0QkE3TThLXzB0SzRGZ3BBenBiV05HZGN1cw?oc=5"
-  },
-  {
-   "ts": "2026-12-08T08:20:21.770513+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Qatar condemns Iranian attack on LNG tanker, warns of ‘dangerous escalation’</b>\n📰 Al Arabiya English · Mar 08/12 08:52\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmRaOWt3UWZYaGp0bzQzajZzTVJKcE1lTm5RcTYzWHAtVjhpMmdYc1NWSHpJQlNROERENVV5bEFoYkVyVWlDdk16VFhKeU1tVXExQU9qdjN0bkxFTXhEclFvUnpTbEVQSG9kZWwtQUJYSS1oRFdGMnVQa2VSdFVVWTFzQ3dpY2dRTnZfaC1UN2pGSTh2NGZxU1ZjcFBmeWJELTZFQWdVSzVFaExrUjlXeUtZbFhrdE5VYU9uNlBWZ2ZjSW1CYXFxVjJfVG4?oc=5"
   }
  ],
  "daily_forecast": {
