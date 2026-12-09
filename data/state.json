@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "0ca61310b9a8",
-  "a18a873a6e97",
-  "444ae9552c51",
-  "deb20f013cf7",
   "2f03645b9eb3",
   "a43394dcc1dd",
   "1227e41878e5",
@@ -3978,7 +3974,11 @@
   "a0b69f35e2bf",
   "9d085f2bd28f",
   "dfa8d2cf99e2",
-  "334e4adde11d"
+  "334e4adde11d",
+  "a1a37aa053fb",
+  "cbdd72b4177f",
+  "f226c05bc19f",
+  "31679282d40b"
  ],
  "news": [
   {
@@ -4000,6 +4000,18 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVE15SHlMSXI4N3ZZbWdUOU5QcGsteWViMm5tc0UwWWQ2U3d3eFVwUkJIVmZVUFlzcFA2U1AzLWY1SjFLbFRTZ3R6LTV3R2xjSmFEX3I3bHBXZ3d4V2xYLVVNN1pIZm9VNmxvQ09YVzFqdm9UNHhEeHJ1WkY5cU1OYlJBbS1FOHE3b3NKWHowSnlUR00?oc=5",
    "published": "2026-12-09T20:06:18+00:00",
    "id": "a9a23f94692b",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes",
+   "source": "Forbes",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5",
+   "published": "2026-12-09T20:06:00+00:00",
+   "id": "a1a37aa053fb",
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
@@ -6368,18 +6380,6 @@
    "cat": "commerce",
    "raison": "Escalade tarifaire et tensions diplomatiques avec le Canada renforçant l'attrait pour l'or refuge.",
    "method": "IA"
-  },
-  {
-   "title": "New Israeli leadership may temper Iran war, not its path",
-   "source": "Middle East Online",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdHFYNEpud2x3MGpmanZEUWhveVhLX2FVNEZYZ21CbWFRMW01NW5GaFhhVG9mUDRVTmFtVGNKUnlma2tDUktrbnJFZGVGeEtLcEp2Vlhwb3R5YllHeHlpMjMyRTdrNmRGQ1IxaTZKV0dsS3lGaFNrblF2RnQzeU4yeTdFcEdvX3NsUFBEUGNRamxqWVU?oc=5",
-   "published": "2026-12-08T13:56:59+00:00",
-   "id": "6805175bd90d",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Perspective de modération du conflit avec l'Iran diminuant marginalement la prime de risque.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8016,9 +8016,10 @@
   "post|2026-12-09T14:30:00-05:00": 1796846507.131199,
   "news|8bfe747243dc": 1796847382.1681979,
   "news|a9a23f94692b": 1796847382.9876692,
-  "news|a0b69f35e2bf": 1796847383.7752407
+  "news|a0b69f35e2bf": 1796847383.7752407,
+  "news|a1a37aa053fb": 1796848287.786152
  },
- "last_bias_label": "Neutre",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-10-29": {
@@ -8504,6 +8505,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-09T20:31:28.807470+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-13), Fed (2 ans vs taux Fed) (-10)"
+  },
+  {
+   "ts": "2026-12-09T20:31:27.786226+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes</b>\n📰 Forbes · Mer 09/12 21:06\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5"
+  },
+  {
    "ts": "2026-12-09T20:16:26.037470+00:00",
    "kind": "dollar_pressure",
    "text": "⚠️ <b>DOLLAR SOUS PRESSION — risque de baisse</b>\n🥇 Lecture : <b>HAUSSIER pour l'or</b>\n\n<b>Sur les 60 dernières minutes :</b>\n✅ DXY -0.45%\n✅ Taux US 10 ans -3.4 pb\n▫️ Pétrole -0.38%\n✅ EUR/USD +0.52%\n▫️ News dollar/Fed : 3 (impact moyen or -3.7)\n   • Gold Rally Unlikely After Fed Signals Even More Rate Hikes\n   • Gold price slips as Fed signals more rate hikes ahead in 2027\n\n📊 <b>Historique (≈2 ans en H1)</b> : quand on a eu au moins 3 signaux sur 4 dans ce sens,\nle dollar a continué à baisser dans <b>52%</b> des cas sur 2h,\net l'or a monté dans <b>55%</b> des cas (moyenne +1.4$, sur 244 cas).\n<i>Pour comparer : l'or monte 53% du temps sur 2h en général.</i>"
@@ -8792,16 +8803,6 @@
    "ts": "2026-12-09T11:01:51.312569+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week</b>\n📰 The Tribune-Democrat · Mer 09/12 11:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQ0p3VHhWc2FaV1QtdUFPYlBRMFdKU1U4aUdsYVFpTkpiQnVFUjI4WFV3dUNjTTBSaHdrQTZ5X0ZkSjVQUDhaUDJybUdRMHQ4Nkg2ZjJ1UDRET0h4Vy1aNFdseERWVlVGMHJrZnJBV3lUMFEtcW02NWNLUzBMdHJybXdFOWEycVVBcWdsN2J6UGREU3Breml5MXA4MUQtdWIzZm4zdnJJTDdFMDkzbld4cERtNnBsQXlaTng1RHdJd1V5UzBtQlNwOVJaTXFhODVMSEJMajYyV182ajNvc0p0NmxDQVRfcUp0dkw3WUx1SERRNVltRlVKdA?oc=5"
-  },
-  {
-   "ts": "2026-12-09T10:18:42.783817+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Warsh risks Trump’s wrath with Fed poised for another rate hike</b>\n📰 Politico · Mer 09/12 11:00\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXdtVzFZbEdzQ1hvOU4yNlVkZDVQUUpLWnYyR21EV18xVUhGd2pBVWRxY2pfZ2Y0aFlLbFJjekxXUmRLWEFkaFlyVGlfZWRKNzFYUTU4cUM0UF9jbllKMmFyZ1UtblR6NDN6RWNweUM0TGYzaVpkeFR3M0l0SXNXbGJGdTRWZXBnZzdWNWxpZUxQZFFoS2RhX0ZrNC1lMFYtQmpaLVEydWJINVViVXI4YmRR?oc=5"
-  },
-  {
-   "ts": "2026-12-09T08:35:57.218858+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Taux réels 10 ans (20j) (-13), Momentum or (vs MM50) (-13), Sentiment news 24h (+11)"
   }
  ],
  "daily_forecast": {
