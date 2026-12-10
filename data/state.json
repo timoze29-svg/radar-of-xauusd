@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "bb432cefea6d",
-  "de32d6cf7933",
-  "606b2e238cab",
-  "5d965405b292",
   "6dc26a08ff0c",
   "ec6d8ccab3ed",
   "82b8ed5c61be",
@@ -3978,7 +3974,11 @@
   "cf1e578ae00c",
   "b461a463df5a",
   "35d000f53cff",
-  "a5e598e4b0a1"
+  "a5e598e4b0a1",
+  "e5ed164e0227",
+  "d64482e0061b",
+  "0b8e944ab2df",
+  "ad3ebb0eb36e"
  ],
  "news": [
   {
@@ -3989,6 +3989,18 @@
    "published": "2026-12-10T06:37:06+00:00",
    "id": "a5e598e4b0a1",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Top US commander warned Trump aides of 'Israeli-touted' Iran war plan",
+   "source": "Israel Hayom",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMZmlNeFQ0RUhOTW9oeXo2dTlIZm5lb1JYLVRkS1cxZUhESTJYakZjd2xKX3hUSXBZZzBMQU9PMzB2ZWtLb2pqdnEtMUVQR0cyS3JRMHM4MmVHUWx2SE5IcHE3cmViWmJCalFCMTdiejEyWXZYcFdTZF9xVElSUQ?oc=5",
+   "published": "2026-12-10T06:21:59+00:00",
+   "id": "e5ed164e0227",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6368,28 +6380,9 @@
    "cat": "géopolitique",
    "raison": "Poursuite du conflit en Ukraine sans choc immédiat majeur pour les marchés financiers.",
    "method": "IA"
-  },
-  {
-   "title": "Fears grow new Israeli leaders may not change Iran war course",
-   "source": "Dawn",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pUzFkdmN1QkdoQTdRcFgzTGgtc1JhUWFwSkNIa19rZ3hObS1UakZPLTd2WGFkaGtTTmM2dXZmUWxFS1pvbElaTw?oc=5",
-   "published": "2026-12-09T01:46:20+00:00",
-   "id": "c36844b0f229",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Craintes d'une poursuite de l'escalade militaire Israël-Iran soutenant la demande d'or refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "rep|daily|2026-11-19": 1795068105.5637894,
-  "news|b68c61a74bfc": 1795070004.8286684,
-  "news|0531513aaff1": 1795070007.2705262,
-  "news|0938946fc2c1": 1795070008.015759,
-  "news|b9dc19c558ff": 1795070008.7644641,
-  "news|247ad4bc9792": 1795070771.8351495,
-  "news|6ebcae33991a": 1795070772.6175656,
   "news|08a1aee59f86": 1795071916.874651,
   "news|8e58cee2a720": 1795072567.1329954,
   "news|ed3fb040a603": 1795079775.4769924,
@@ -8012,7 +8005,8 @@
   "cyc_end|2026-12-07/2026-12-13": 1796879769.6673086,
   "cyc_rev|2026-12-07/2026-12-13": 1796879770.5475821,
   "news|f8b39b474142": 1796880687.594448,
-  "rep|daily|2026-12-10": 1796882503.7068152
+  "rep|daily|2026-12-10": 1796882503.7068152,
+  "news|e5ed164e0227": 1796886101.2480168
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8500,6 +8494,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T07:01:41.248137+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Top US commander warned Trump aides of 'Israeli-touted' Iran war plan</b>\n📰 Israel Hayom · Jeu 10/12 07:21\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMifkFVX3lxTFBMZmlNeFQ0RUhOTW9oeXo2dTlIZm5lb1JYLVRkS1cxZUhESTJYakZjd2xKX3hUSXBZZzBMQU9PMzB2ZWtLb2pqdnEtMUVQR0cyS3JRMHM4MmVHUWx2SE5IcHE3cmViWmJCalFCMTdiejEyWXZYcFdTZF9xVElSUQ?oc=5"
+  },
+  {
    "ts": "2026-12-10T06:01:40.261834+00:00",
    "kind": "daily",
    "text": "☀️ <b>PRÉVISION OR — JEUDI 10/12</b>\nPrix : <b>3801.80</b>  ·  Biais du jour : <b>↔️ RANGE / NEUTRE</b> (-9/100)\n\n<b>Pourquoi :</b>\n🔴 Taux réels 10 ans (20j) : 2.88% (+0.25 sur 20j)\n🔴 Momentum or (vs MM50) : prix 3802 vs MM20 3727 / MM50 3950\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.83% vs Fed 3.89% → hausses anticipées\n\n🌏 <b>Session Asie</b> (depuis minuit) : -60.6$ · plus haut 3867.1 / plus bas 3800.8 (range 66$)\nDXY +0.08% sur la nuit\n\n📏 <b>Range attendu aujourd'hui : ~124$</b> (ATR 129$ × profil du jeudi)\nDéjà fait en Asie : 66$ (53% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3948.9 | R1 3875.3 | <b>Pivot 3807.7</b> | S1 3734.1 | S2 3666.5\nVeille : PDH 3881.2 / PDL 3740.0  ·  Semaine passée : 3822 / 3595\n\n📅 <b>Annonces du jour</b>\n🔥 <b>14:30</b> 🇺🇸 Core CPI m/m (prév. 0.2%)\n    🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Core CPI y/y (prév. 2.9%)\n🔥 <b>14:30</b> 🇺🇸 CPI m/m (prév. -0.1%)\n🔥 <b>14:30</b> 🇺🇸 CPI y/y (prév. 3.7%)\n\n📊 <b>Stats réelles</b>\n• Le jeudi, l'or a fini en hausse <b>52%</b> du temps (303 jours, ~6.0 ans)\n• Hier : +0.12% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1048 cas)\n🕐 Le jeudi, plus HAUT du jour souvent vers 2h (12%), 0h (12%) · plus BAS vers 0h (14%), 16h (11%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -23.8$, depuis mercredi +0.0$ → en attente\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — range</b> entre S1 3734 et R1 3875\nJouer les extrêmes, pas le milieu (pivot 3808). Range attendu ~124$.\n\n🔁 <b>Alternatif</b> : cassure franche de PDH 3881 ou PDL 3740 (souvent sur une annonce) → suivre la cassure\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
@@ -8793,11 +8792,6 @@
    "ts": "2026-12-09T19:16:16.912069+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 104.94 → prix : <b>105.12</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.29 | 60j -0.07"
-  },
-  {
-   "ts": "2026-12-09T19:16:15.990674+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says</b>\n📰 Reuters · Mer 09/12 05:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWt3Q01BamhHUXc3Q1d5TFFxRTJxSWljYUtLSDlPSEU0UkhqcVFRczA5cFRjalNPMlNRV3V1RnRhMC1CSFFrVjVKY0hWYmZyalhDY2JzT1JaODdSQlp6TmRNNTJrdURiNHdwcVJSSmotak1jZHRITHJEUVJXaFpRR3FNWTNENGJEQmNNaF9IckRBM2FvMmN5VXI5ako5Ykl1UmtzbmthVUNNM3JQcl91RzYtWUVlZk1lUk1NSVRoR3lwTVQzMlNvZ0ZpWQ?oc=5"
   }
  ],
  "daily_forecast": {
