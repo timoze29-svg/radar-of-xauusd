@@ -979,12 +979,6 @@
   }
  },
  "seen_news": [
-  "fac8d052b068",
-  "46bbd4172461",
-  "d5ce988e33f5",
-  "70be71ca6373",
-  "7b9d60871182",
-  "59870e6b3612",
   "774f1b22fcbd",
   "28e6308e6765",
   "754371322d51",
@@ -3978,7 +3972,13 @@
   "d8fda94fa102",
   "c57344a7c162",
   "8e0176df7f1c",
-  "598b7b00c5da"
+  "598b7b00c5da",
+  "ecfc554769ca",
+  "e1379d1ba5ce",
+  "3bf33475cf1a",
+  "a81620aefc9b",
+  "df265b691e08",
+  "257ac4b385c1"
  ],
  "news": [
   {
@@ -4012,6 +4012,18 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGRDQ0JGcVJxb0N3Mmd5MmROaldOMlh3Vy16MndPTmFuTVpBb0dRa29PWVNqS3h2Njg5Snk1SXVsTVFHY29UYm9oak11TzUyemgxR3JwR25uTHhySTA4OGJvR2hSblo1UXVjcTVtUmxISjk3cFJqLUJiVm5Yc0pWbVFBUWVoN3JrWjZmUm9B?oc=5",
    "published": "2026-12-10T09:57:41+00:00",
    "id": "8e0176df7f1c",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "As War Weighs on Russians, Putin Holds Marathon Question Session",
+   "source": "The New York Times",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGRDQ0JGcVJxb0N3Mmd5MmROaldOMlh3Vy16MndPTmFuTVpBb0dRa29PWVNqS3h2Njg5Snk1SXVsTVFHY29UYm9oak11TzUyemgxR3JwR25uTHhySTA4OGJvR2hSblo1UXVjcTVtUmxISjk3cFJqLUJiVm5Yc0pWbVFBUWVoN3JrWjZmUm9B?oc=5",
+   "published": "2026-12-10T09:57:41+00:00",
+   "id": "df265b691e08",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6368,25 +6380,9 @@
    "cat": "fed",
    "raison": "haussier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "On the eve of the Federal Reserve's decision, Trump \"panicked\"! An aide sent an email directly to a board member demanding a rate cut.",
-   "source": "富途牛牛",
-   "theme": "Fed",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDJYZUhMdUJyUVY5aTVvRHdOWkJldFo3LU9kNmJPckJYbnhhWk9ONzdKV1lxM2MzcXZiaEY3N3FMLUlWc0Y2b21kb2xGMDgzeVo4YkdOWXZUNzJsM3ZGUUNWZDZ6VGFqMDBoeWhhLTkwTzV3V2xRaDk1TF9EcFlKN1NCOTB4ZEVkOGM4Vmp1MHBqOTBkR2JkRw?oc=5",
-   "published": "2026-12-09T05:30:08+00:00",
-   "id": "7f629729c1e1",
-   "impact": 2,
-   "cat": "fed",
-   "raison": "Pressions sur la Fed alimentant les anticipations de baisse des taux et affaiblissant le dollar.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|718418196a1b": 1795083378.3613703,
-  "news|00a02bf34256": 1795083379.372778,
-  "news|c5eabfcd6d3f": 1795083380.444655,
-  "news|d6ef6b2f4e4e": 1795083381.3806505,
   "news|ad1d44acb98d": 1795084655.0801368,
   "news|3adeab04059d": 1795085176.382667,
   "news|610d8a00d0fa": 1795086128.609686,
@@ -8014,7 +8010,8 @@
   "news|7f16b3dc9ee3": 1796895976.1514206,
   "news|973798b64717": 1796896903.091357,
   "news|8e0176df7f1c": 1796897776.4370453,
-  "news|598b7b00c5da": 1796897777.319513
+  "news|598b7b00c5da": 1796897777.319513,
+  "news|df265b691e08": 1796898697.325989
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8502,6 +8499,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T10:31:37.326107+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>As War Weighs on Russians, Putin Holds Marathon Question Session</b>\n📰 The New York Times · Jeu 10/12 10:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGRDQ0JGcVJxb0N3Mmd5MmROaldOMlh3Vy16MndPTmFuTVpBb0dRa29PWVNqS3h2Njg5Snk1SXVsTVFHY29UYm9oak11TzUyemgxR3JwR25uTHhySTA4OGJvR2hSblo1UXVjcTVtUmxISjk3cFJqLUJiVm5Yc0pWbVFBUWVoN3JrWjZmUm9B?oc=5"
+  },
+  {
    "ts": "2026-12-10T10:16:17.319617+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed’s Hawkish Shift</b>\n📰 WSJ · Jeu 10/12 10:18\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5"
@@ -8795,11 +8797,6 @@
    "ts": "2026-12-09T20:31:27.786226+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes</b>\n📰 Forbes · Mer 09/12 21:06\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5"
-  },
-  {
-   "ts": "2026-12-09T20:16:26.037470+00:00",
-   "kind": "dollar_pressure",
-   "text": "⚠️ <b>DOLLAR SOUS PRESSION — risque de baisse</b>\n🥇 Lecture : <b>HAUSSIER pour l'or</b>\n\n<b>Sur les 60 dernières minutes :</b>\n✅ DXY -0.45%\n✅ Taux US 10 ans -3.4 pb\n▫️ Pétrole -0.38%\n✅ EUR/USD +0.52%\n▫️ News dollar/Fed : 3 (impact moyen or -3.7)\n   • Gold Rally Unlikely After Fed Signals Even More Rate Hikes\n   • Gold price slips as Fed signals more rate hikes ahead in 2027\n\n📊 <b>Historique (≈2 ans en H1)</b> : quand on a eu au moins 3 signaux sur 4 dans ce sens,\nle dollar a continué à baisser dans <b>52%</b> des cas sur 2h,\net l'or a monté dans <b>55%</b> des cas (moyenne +1.4$, sur 244 cas).\n<i>Pour comparer : l'or monte 53% du temps sur 2h en général.</i>"
   }
  ],
  "daily_forecast": {
