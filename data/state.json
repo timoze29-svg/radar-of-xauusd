@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "447c7b3eb92f",
-  "3f2fbaf2d14d",
-  "df198664c143",
-  "ad9ade3581dd",
   "bd1317c50b2e",
   "90120a819245",
   "d02d2bfc7b44",
@@ -3978,9 +3974,25 @@
   "0ba69cb54664",
   "ca4fb6cba118",
   "c7f639c7bbeb",
-  "2a841dcc7049"
+  "2a841dcc7049",
+  "141b1dae04c8",
+  "3c7d5624c877",
+  "13e39b1e7127",
+  "1d0a80c035d0"
  ],
  "news": [
+  {
+   "title": "To End the Iran War, Congress Needs to Cut Funding for Trump’s Blockade",
+   "source": "Foreign Policy",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tTUM3TEpLX2J2UlZYcnZRYlBKZUJMXzdzLU8xS2lnRk9RMVhqazhpeFFYbFhOX2dzbS1xNDZJVE96RHZVWXVQeGNkSUp3THNZYjdhaC1UTnc4RzdyeWFDb0k0ejVHVWlfX2luUEZpVmFvYXRPOVFnQlBB?oc=5",
+   "published": "2026-12-10T19:22:56+00:00",
+   "id": "141b1dae04c8",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Mexico's Carmakers Wave The White Flag On Trump's Tariffs - Now They Just Want The 15% Deal Japan And Europe Got - AutoSpies Auto News",
    "source": "Auto Spies",
@@ -6368,22 +6380,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine is pushing for full ceasefire with Russia, Lubinets tells Euronews",
-   "source": "Euronews.com",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUcyTzRFdWJrNlNKM0praE9zWnA0NWQxMnBmODYwQXlfcXZaVFZrMy1zbTEtcUtEbDBXa01MUnJQOFZrVFBGMWxyWXFIcW9ucUNEc2ZjczhNUkZyTE52TlEyVUV6V3RMaWx3Y1pNNFNpSDZGVy1lRmM3T2hvZkMtN190VVZWUkVmZWJOTFhSX19zTG4zVXFhLVZ1blBmWEN0dDdBSVVYYTN3RlRTd2c?oc=5",
-   "published": "2026-12-09T15:20:03+00:00",
-   "id": "bcd663598a8d",
-   "impact": -5,
-   "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|8b27bac42824": 1795115769.0911393,
   "news|f3fb2bb6daf2": 1795116880.9050977,
   "post|2026-11-19T14:15:00-05:00": 1795117755.0101516,
   "pre1h|2026-11-19T16:00:00-05:00": 1795117759.4631646,
@@ -8020,7 +8019,8 @@
   "news|2ef8e17d2721": 1796924778.310834,
   "news|dd31a767ee1b": 1796926725.0239477,
   "brk|GOLD|pdh|dn|2026-12-10": 1796928373.809103,
-  "news|2a841dcc7049": 1796930168.7180395
+  "news|2a841dcc7049": 1796930168.7180395,
+  "news|141b1dae04c8": 1796931094.738728
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8508,6 +8508,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T19:31:34.738807+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>To End the Iran War, Congress Needs to Cut Funding for Trump’s Blockade</b>\n📰 Foreign Policy · Jeu 10/12 20:22\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE0tTUM3TEpLX2J2UlZYcnZRYlBKZUJMXzdzLU8xS2lnRk9RMVhqazhpeFFYbFhOX2dzbS1xNDZJVE96RHZVWXVQeGNkSUp3THNZYjdhaC1UTnc4RzdyeWFDb0k0ejVHVWlfX2luUEZpVmFvYXRPOVFnQlBB?oc=5"
+  },
+  {
    "ts": "2026-12-10T19:16:08.718136+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>The Fed's December rate hike follows a year of rising mortgage rates</b>\n📰 qz.com · Jeu 10/12 17:43\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxQbVdUa1ppUlE4eVNfWG9aeDVGNnZ1S2pNakQ5UEN4Q0ptLUZ3TFkwR01sTzBLeUlJd3R2cFd2a29sQ0YwZVFEU2wwdWQyQnIwM29GMXlQV2pNVndDbUVrbXdSMDdEWnpFUC1LQ0NtVDIyYVkwQ29ZSHlfMUVod1poZ0w4VTFuWF9pMXU3WGJfNzdzZw?oc=5"
@@ -8801,11 +8806,6 @@
    "ts": "2026-12-10T10:16:16.437114+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference</b>\n📰 The New York Times · Jeu 10/12 10:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGRDQ0JGcVJxb0N3Mmd5MmROaldOMlh3Vy16MndPTmFuTVpBb0dRa29PWVNqS3h2Njg5Snk1SXVsTVFHY29UYm9oak11TzUyemgxR3JwR25uTHhySTA4OGJvR2hSblo1UXVjcTVtUmxISjk3cFJqLUJiVm5Yc0pWbVFBUWVoN3JrWjZmUm9B?oc=5"
-  },
-  {
-   "ts": "2026-12-10T10:01:43.091421+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>CENTCOM Chief Warns Iran War Could Produce 'More Radical Regime'</b>\n📰 Tempo.co English · Jeu 10/12 10:26\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxQbExXOUc2MXY0TDVwMXR4X2FKQTZjRkN3MTdqeVBLOGpDaGI3R09DTkJwbHluR0RWWkFpR05mNmYyeUxTaFB0blBBT1E4eGJpeXBzNXpVcHlpM0tIM3J2cGFtY3dDaW1Vb3NCS0FlaVNLM1ZfMmhieHowWERTSkQ1Z3VFYzNqYnhOZlVSM09pRkFmenYyak9RVGlJZw?oc=5"
   }
  ],
  "daily_forecast": {
