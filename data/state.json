@@ -979,11 +979,6 @@
   }
  },
  "seen_news": [
-  "e9bd3300c22e",
-  "95cf5754fcb4",
-  "a711265fee67",
-  "d18996b63bcf",
-  "1c822cd77a28",
   "f455bc85331b",
   "53ef70568625",
   "e2db3f191ceb",
@@ -3978,7 +3973,12 @@
   "87c6993fb2d9",
   "20693b2fb9e4",
   "4df1b0888858",
-  "39e36c7518d7"
+  "39e36c7518d7",
+  "a46a28b2e8f6",
+  "7b4701abf114",
+  "a747bb2c3633",
+  "8241e572775c",
+  "36bd807e4307"
  ],
  "news": [
   {
@@ -4013,6 +4013,30 @@
    "published": "2026-12-10T11:00:01+00:00",
    "id": "e309a32fca71",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Gold falls after 3-week peak as Fed's hawkish outlook dents appeal",
+   "source": "Reuters",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
+   "published": "2026-12-10T10:39:33+00:00",
+   "id": "a46a28b2e8f6",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Support for Ukraine in war with Russia falls to 55% in Poland",
+   "source": "Notes From Poland",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM1RuWElmTGhzNEZ1NS1jcFZ2R0NlMklZM2pHcmRRYVRaN1BJc09BcVFFQlZwcUJSN2VESTFoMXYzTGk1OXBwSDZCM1RLYjN4ZWhSZEhzeldUTnNOTnJvN3hiNEJBazdJYzlwY3VzZzNLYXBjYkFCOWZld29lSWY3LWo2cDdGMXQwSzhDQzZLU3BoTXgySDBLV0FTRjl2UVNJT2c?oc=5",
+   "published": "2026-12-10T10:32:47+00:00",
+   "id": "8241e572775c",
+   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -4061,6 +4085,18 @@
    "published": "2026-12-10T09:59:00+00:00",
    "id": "2bac2c2dd150",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Putin boasts of nuclear might and Ukraine advances at annual press conference",
+   "source": "NBC News",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
+   "published": "2026-12-10T09:58:00+00:00",
+   "id": "a747bb2c3633",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6344,48 +6380,9 @@
    "cat": "géopolitique",
    "raison": "Attaque sur les flux énergétiques au Golfe, poussée inflationniste et demande refuge accrue.",
    "method": "IA"
-  },
-  {
-   "title": "Houthi missile attack on Riyadh Kingdom Tower in Saudi Arabia injures 13 | Houthis News",
-   "source": "aljazeera.com",
-   "theme": "Géopolitique",
-   "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-   "published": "2026-12-09T06:30:00+00:00",
-   "id": "086ee99301aa",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Frappe d'envergure sur Riyad, escalade régionale accentuant l'attrait de valeur refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump demands rate cut in reported email appeal to Fed governors",
-   "source": "thehindubusinessline.com",
-   "theme": "Géopolitique",
-   "link": "https://www.thehindubusinessline.com/news/world/trump-demands-rate-cut-in-reported-email-appeal-to-fed-governors/article71794160.ece",
-   "published": "2026-12-09T06:30:00+00:00",
-   "id": "874cbfda8b62",
-   "impact": 3,
-   "cat": "fed",
-   "raison": "Pression politique en faveur d'un assouplissement monétaire, pesant sur le dollar.",
-   "method": "IA"
-  },
-  {
-   "title": "EU set to unveil  kill switch  in case of trade war with China | Trade War News",
-   "source": "aljazeera.com",
-   "theme": "Géopolitique",
-   "link": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
-   "published": "2026-12-09T06:30:00+00:00",
-   "id": "08b97174436b",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Menace d'escalade protectionniste UE-Chine, climat d'incertitude économique favorable au métal précieux.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|a1afca4e6a17": 1795088002.3049395,
-  "news|ef38af0c5c3e": 1795088003.1364675,
-  "news|e544c65fbf80": 1795088003.9179347,
   "brk|GOLD|pdh|dn|2026-11-19": 1795091669.2169054,
   "pre1h|2026-11-19T08:50:00-05:00": 1795091671.9630287,
   "rep|update|2026-11-19": 1795093501.7171054,
@@ -8013,7 +8010,9 @@
   "news|59c9c19aee22": 1796901382.7096252,
   "news|a89089257e58": 1796901383.5510948,
   "news|d36134b0ceee": 1796902307.0245938,
-  "news|87c6993fb2d9": 1796902308.0127804
+  "news|87c6993fb2d9": 1796902308.0127804,
+  "news|a46a28b2e8f6": 1796903172.7501576,
+  "news|a747bb2c3633": 1796903173.7015655
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8501,6 +8500,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T11:46:13.701669+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin boasts of nuclear might and Ukraine advances at annual press conference</b>\n📰 NBC News · Jeu 10/12 10:58\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5"
+  },
+  {
+   "ts": "2026-12-10T11:46:12.750231+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold falls after 3-week peak as Fed's hawkish outlook dents appeal</b>\n📰 Reuters · Jeu 10/12 11:39\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5"
+  },
+  {
    "ts": "2026-12-10T11:31:48.012909+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>US CPI set to cool as markets look beyond Fed’s December rate hike</b>\n📰 www.tmgm.com · Jeu 10/12 10:36\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxPeVdwY2NIRWxidVlwNm03OFJTQ2xzcjQ1RklLNVF1SG11a3A0Z3lWa3dHQk41eUtTclp6Snk4bVcwR3oyTGY2MnFtbm8wVEhEbE9Rd0VkVm1zRU5oUEtHRENfSVM2aWI2Y0ZrZ205dTNPMW1QdU5xdHF1bTN4bVZUN1lSSzkzN1BGU0RFSUhwOXI0MThyYWxJQmNUcmw2TzdvdGhRV0hEVWM4Rl94cVE2ZUdTVEtNY3RsdE9jWm4yR1VjSDFZMjFXWTZlVncxRHc?oc=5"
@@ -8789,16 +8798,6 @@
    "ts": "2026-12-09T22:31:29.856556+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Trump Says Fed Has Inflation ‘Yips’ After Defying Him On Interest Rate Hike</b>\n📰 Forbes · Mer 09/12 22:47\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGNWNnN3RVJlYXdxcFYtcnlBcHVIQmhpdmFuWmxjOEdFQkp1VmJON2pRdUtpSlpVS1B4R2JtcTF2c1FTOTV5eFUzMEthTXlOcXRpY240am1wUU5Rd3pTR1lzZFZjdHhfRDhDUkxRelY4Yl9BRmRCQUhIZTEzR0UyZHJmdmRiTzlWTi1fVHdNcV9jZS1oSVpnenh2Uk94RXRIUVVYbUVaMzNIU1V1RXB5WE5NcVIxb1dUa2I5SVlpOHdfTU8t?oc=5"
-  },
-  {
-   "ts": "2026-12-09T22:31:29.009789+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Three Good Reasons Why the War in Iran Might End Soon</b>\n📰 Slate · Mer 09/12 23:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxQeGRFNW9pbnFoUG9fRWk0MDltTkxGc1NleHd0eFF2cjhpT0tDRDJjaXNHaEFkSXJFbFUxOS1vN3pZN2xQZmVGcUdpU0xnckhoMGYtMF9vNnVzbEk0WXBrOTAwN3RsTGQ0c0lTem02bjZsQUtQbk1mQzhXVHBRdUMtbkt1N3VGWmlpM1FQaVBVVDU4QQ?oc=5"
-  },
-  {
-   "ts": "2026-12-09T22:16:14.324656+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Donald Trump says US could continue Iran strikes at Hanukkah reception</b>\n📰 The Jerusalem Post · Mer 09/12 23:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GSTlYdmJRNVJhbU5qS08tQkc2a3BMelBsNzJ5TnNsMmpCam4xUEFydm96a3phRktrOFh4eGRWYlFUUXZvWG8xczVRYXMweUJpMER4V0pqRWVPdHFqSW04?oc=5"
   }
  ],
  "daily_forecast": {
