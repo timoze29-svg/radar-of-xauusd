@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1796922085.7503622,
+   "ts": 1796944593.7494698,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.88,
-     "date": "2026-12-08",
-     "chg5": 0.0,
-     "chg20": 0.25,
+     "last": 2.81,
+     "date": "2026-12-09",
+     "chg5": -0.1,
+     "chg20": 0.15,
      "hist": [
-      2.14,
       2.23,
       2.21,
       2.28,
@@ -129,18 +128,18 @@
       2.95,
       2.9,
       2.89,
-      2.88
+      2.88,
+      2.81
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.11,
-     "date": "2026-12-09",
-     "chg5": -0.05,
-     "chg20": -0.11,
+     "last": 2.13,
+     "date": "2026-12-10",
+     "chg5": 0.0,
+     "chg20": -0.07,
      "hist": [
-      2.26,
       2.25,
       2.23,
       2.21,
@@ -259,18 +258,18 @@
       2.11,
       2.12,
       2.13,
-      2.11
+      2.11,
+      2.13
      ],
      "gold_rel": 1
     },
     "US2Y": {
      "name": "Taux US 2 ans",
-     "last": 4.83,
-     "date": "2026-12-08",
-     "chg5": -0.01,
-     "chg20": 0.32,
+     "last": 4.78,
+     "date": "2026-12-09",
+     "chg5": -0.08,
+     "chg20": 0.22,
      "hist": [
-      4.05,
       4.2,
       4.19,
       4.24,
@@ -389,14 +388,15 @@
       4.86,
       4.79,
       4.79,
-      4.83
+      4.83,
+      4.78
      ],
      "gold_rel": -1
     },
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 3.89,
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "chg5": 0.0,
      "chg20": 0.01,
      "hist": [
@@ -436,7 +436,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -511,6 +510,7 @@
       3.88,
       3.88,
       3.88,
+      3.89,
       3.89,
       3.89,
       3.89,
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796940081.8951328,
+   "ts": 1796944593.81726,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -979,8 +979,6 @@
   }
  },
  "seen_news": [
-  "dac9038048c9",
-  "3d24cd7af130",
   "672b5b69b210",
   "1c5989300904",
   "1b1b32492b60",
@@ -3978,7 +3976,9 @@
   "42f75fedbe02",
   "7f8427e968e5",
   "47e6a0b64f4d",
-  "152fc4e85a63"
+  "152fc4e85a63",
+  "8da5990957b9",
+  "486474926eae"
  ],
  "news": [
   {
@@ -4412,6 +4412,18 @@
    "cat": "commerce",
    "raison": "Accalmie tarifaire sino-américaine atténuant le besoin de couverture sur les métaux précieux.",
    "method": "IA"
+  },
+  {
+   "title": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike",
+   "source": "24/7 Wall St.",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaWgtQ2dqczFhSy0tai1HUFdvOHN5MmxvVjA0T20tWWhXZUN3c211RGJXVWZpb0ktTXN6VmdXR1JoR3Zxa2JTMnlnNVlQcGFJMk1vTlRUU1JxSVdoNnMyY1MzdGlCczRHREp4QmNEcGFmQ25ETTJ3TnlqSUkyVEN0MlpOWkVwTFMzMlowaTlfVkVFTnF4UkpZTVZucXBCT1dmYTVMSi1TSlA3Zw?oc=5",
+   "published": "2026-12-10T14:52:00+00:00",
+   "id": "8da5990957b9",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
   },
   {
    "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
@@ -6368,28 +6380,9 @@
    "cat": "géopolitique",
    "raison": "Tensions latentes USA-Iran maintenant une prime de risque, tempérée par le statut d'opinion.",
    "method": "IA"
-  },
-  {
-   "title": "Trump berates Fed governors ahead of likely interest-rate hike",
-   "source": "The Washington Post",
-   "theme": "Trump",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVhYM2RORUxRQXN1SHotZUF0MndpQWZ1bGU5MWtWOE5JaVFpN0VWOF96bmxsOWpzTzBYN2NkTl9IVjJZUnFVc29ZRUNYWXIxczhHdjl4YjBMZkFIVDBuQ2pINmdKSE5QNnNRQXBRVGlQVjdDclg4M2dyc1FuQzdhZ1JyTWNUc25DSno3WUdqWmdwTzJ0QkhUZndQUTY3ODdQWTVSM0p3Q2tLcVR4OWtrQg?oc=5",
-   "published": "2026-12-09T18:55:49+00:00",
-   "id": "bb47b3c31d0a",
-   "impact": 2,
-   "cat": "politique US",
-   "raison": "Pressions politiques contre la hausse des taux, créant du désordre institutionnel porteur pour l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "pre1h|2026-11-19T18:30:00-05:00": 1795126643.4575646,
-  "news|9061e00c18fc": 1795127618.2678378,
-  "news|33da5816691d": 1795127619.2130537,
-  "news|190ef15cbbcf": 1795128550.269925,
-  "news|f93e56f868ba": 1795130164.6474073,
-  "news|e7a00fae6e20": 1795130165.5142493,
-  "pre15m|2026-11-19T18:30:00-05:00": 1795130166.5101058,
   "news|f8118b1041c6": 1795131272.9558601,
   "news|47497a003ed2": 1795131275.524993,
   "news|46cb9631a7d8": 1795131276.5131662,
@@ -8007,7 +8000,8 @@
   "news|9c848317a324": 1796938295.176193,
   "news|131eebb260ca": 1796939171.4509947,
   "news|2e25c270e554": 1796940102.0426502,
-  "news|672b81a7cdf3": 1796940969.4204512
+  "news|672b81a7cdf3": 1796940969.4204512,
+  "news|8da5990957b9": 1796944610.7965794
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8495,6 +8489,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T23:16:50.796727+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike</b>\n📰 24/7 Wall St. · Jeu 10/12 15:52\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaWgtQ2dqczFhSy0tai1HUFdvOHN5MmxvVjA0T20tWWhXZUN3c211RGJXVWZpb0ktTXN6VmdXR1JoR3Zxa2JTMnlnNVlQcGFJMk1vTlRUU1JxSVdoNnMyY1MzdGlCczRHREp4QmNEcGFmQ25ETTJ3TnlqSUkyVEN0MlpOWkVwTFMzMlowaTlfVkVFTnF4UkpZTVZucXBCT1dmYTVMSi1TSlA3Zw?oc=5"
+  },
+  {
    "ts": "2026-12-10T22:16:09.420523+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump's 50% tariffs on Canada take effect as Carney vows to retaliate - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 10/12 11:15\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5"
@@ -8788,11 +8787,6 @@
    "ts": "2026-12-10T11:31:48.012909+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>US CPI set to cool as markets look beyond Fed’s December rate hike</b>\n📰 www.tmgm.com · Jeu 10/12 10:36\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxPeVdwY2NIRWxidVlwNm03OFJTQ2xzcjQ1RklLNVF1SG11a3A0Z3lWa3dHQk41eUtTclp6Snk4bVcwR3oyTGY2MnFtbm8wVEhEbE9Rd0VkVm1zRU5oUEtHRENfSVM2aWI2Y0ZrZ205dTNPMW1QdU5xdHF1bTN4bVZUN1lSSzkzN1BGU0RFSUhwOXI0MThyYWxJQmNUcmw2TzdvdGhRV0hEVWM4Rl94cVE2ZUdTVEtNY3RsdE9jWm4yR1VjSDFZMjFXWTZlVncxRHc?oc=5"
-  },
-  {
-   "ts": "2026-12-10T11:31:47.024693+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US General Warned Trump of Iran War Risks Before Strikes – Report</b>\n📰 Opinion Nigeria · Jeu 10/12 12:17\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgJBVV95cUxPdEtPWHRKSDI0YjhtemRQVFh1LVQ0cXVQV0xYUlBwV0xJUkFOQ2tCSTJuQi1fMFlhWnIxdmtNeVprZWxJSGdORkNReEtQaUduRXdRTGxtdnljaUxDNTBQeHFCdUh4NVI5RjRxd3h2LXItNXB6ZXRFOWNmaG8wSW1XaWpKX0VnM1hTZ3Btak5LUHFYZDdQbDhBaGQyRGstYXlNTGR5ejRncmVLaVc1aklVTlQwc3ExSWZzZ1Y5Z05CWEZqdm9tbDlucEN5S2RtSi1hR3pqQ04yUGoxS0ZPTjZnUEVfNnFWT195Z1RyX1R4YjE1cDlOUkkwUUZnbmZXVS1oZGc2RW4zVk5rZFVUV0FtcGlHRWRkNzdMcWpDRWp4SXZVYlZ3VHlyRGNhcFMtbkRQcEE?oc=5"
   }
  ],
  "daily_forecast": {
