@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "76ee1558ba9a",
-  "af073eb11a5c",
-  "532bbc942286",
   "764679d594c8",
   "bcf40b096797",
   "1c9078b9e4a2",
@@ -3978,9 +3975,24 @@
   "71ef2debb2ff",
   "a9f17ee53b76",
   "e165bb5af01f",
-  "1de839a83403"
+  "1de839a83403",
+  "40b4dbae6619",
+  "61e3a1d96c7e",
+  "3b38ee074dff"
  ],
  "news": [
+  {
+   "title": "Trump in Simi: President’s defense forum address included sweeping claims about Iran, praise for John Wayne and renaming a California forest",
+   "source": "VC Reporter",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVlQwUFZ5UlpNN3FWTzl1LVZSb3k5b2VLWDVsZ1B1V1VtY1d1X0YtMEZNMWI0UnJVbFQybXJnanFDWnN5X0FnVnVWbHFfeGRLRV9qRnpRRTdubjRkcl96UUdsMUx0OE5GcUliRnZORi1FUjh0UjRBVmRjNlZpUmZId2hCbl94dzhCbWVqOERPSzN2NFhNTGlRMnhTbmVKSlh4b2pZd19CVTVReWV3LUw5XzdEZWNZZDNibU9iMFVaa00wTDh0cHVYSEU5UVUzbDBVNVFqWlJEVU5qV19HN0U2ZEd4WXdndHRFYkkwc3pRcnBwT1NzaVdwWnhkTkhlS2lDMjF4SGNXQQ?oc=5",
+   "published": "2026-12-10T08:00:00+00:00",
+   "id": "40b4dbae6619",
+   "impact": 1,
+   "cat": "géopolitique",
+   "raison": "Rhétorique ferme sur l'Iran soutenant très légèrement la prime de risque géopolitique.",
+   "method": "IA"
+  },
   {
    "title": "Putin to hold annual press conference with Ukraine war among topics, Kremlin says - ABC News",
    "source": "Breaking News, Latest News and Videos",
@@ -6368,18 +6380,6 @@
    "cat": "taux",
    "raison": "Dette record favorisant à terme la dépréciation monétaire au profit de l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Taiwan clears deputy Shanghai mayor to visit for annual city forum",
-   "source": "Reuters",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUotOWUzWG9UOWJwekc3NjV1Tkh6S2xBNTUzbTF1MDgxMWpRWHJEd2o0am52YWxIMlk0S0hRaldVdkZ2MmNfVC1PdmViSFpod1FyQUNBWWN0dmRzMVR3VTZlZjBZQXltRU1iazdkSmNIX20wYy03Q2k5S0RrcTNsNlU3N0FRYklIOFBUbTdRRUthNlpENW4xWGV5MEhtSkFiLWFONlg0MV8wejQ?oc=5",
-   "published": "2026-12-09T02:36:20+00:00",
-   "id": "317e5d157adf",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Légère désescalade diplomatique sino-taïwanaise réduisant marginalement la prime de risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8007,7 +8007,8 @@
   "news|e5ed164e0227": 1796886101.2480168,
   "news|6d1cd4cd264d": 1796886969.8757236,
   "news|99e953743522": 1796887886.493074,
-  "news|e165bb5af01f": 1796889703.5946128
+  "news|e165bb5af01f": 1796889703.5946128,
+  "cyc_fail|2026-12-07/2026-12-13": 1796890690.5344026
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8495,6 +8496,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T08:18:10.534447+00:00",
+   "kind": "cycle",
+   "text": "⚠️ <b>CYCLE HEBDO : PAS D'INVERSION CETTE SEMAINE</b>\nPhase 2 (jeu→ven) : lun→mer = -23.8$, depuis mercredi -13.3$ → le pattern ÉCHOUE (continuation) ⚠️\nLe marché continue dans le sens lun→mer — ne pas forcer le contre-trend."
+  },
+  {
    "ts": "2026-12-10T08:01:43.594681+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin to hold annual press conference with Ukraine war among topics, Kremlin says - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 10/12 08:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDkwSXNlaUpseHBHN0dFTlBRUml1MWV1S2VVeDA3Q3A0MFd5Mk12bDhjMjUzMWlsbVJaM0dDVzYzcGdHSnlOdzVCT2std09LU002SjJ4dEJpUHg5Wmg5M2RGYjhzMnRMOW5fU3V3ald3aHpraVZwR095ZXV2R2E3N19PTjEtZUhURi0xUnZsY2c0RFNXS1UyMV9XWGxvZldnWEdKaHJKSGN0QdIBrwFBVV95cUxQT0VUQ2FXLThLZDZoNEVxdXV4MzdQemI0Y2h5cVJ0VlMwWW43MWRtZzZJQ21MV25JX2N1WTl1QXRfV0tmbzZIZjZmRVU2LWNTWkY2X3l0WnNIUVFMbVBLOFpSWjZ6TS1UNWZkUGxKdUlWWG4waUJiaTZNYmpEaU5ScU9IOXNPbEJZUnM1TjdrTDdmOUlJbmZ3M0NzQVJnVmxpTGdmcUNPN3BOaERxZGZ3?oc=5"
@@ -8788,11 +8794,6 @@
    "ts": "2026-12-09T19:16:22.563851+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -17)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-13), Sentiment news 24h (+12)"
-  },
-  {
-   "ts": "2026-12-09T19:16:21.799048+00:00",
-   "kind": "big_move",
-   "text": "🌋 <b>MOUVEMENT ANORMAL</b> — USD/JPY\n+1.327 aujourd'hui = 1.6× l'ATR\n🥇 🔴 baissier pour l'or"
   }
  ],
  "daily_forecast": {
