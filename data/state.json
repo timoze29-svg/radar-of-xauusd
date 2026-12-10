@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796864471.3785217,
+   "ts": 1796868076.7187586,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -782,7 +782,7 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1796795173.8997552,
+   "ts": 1796868104.1855443,
    "data": {
     "gold_hours": {
      "0": {
@@ -848,33 +848,33 @@
       ]
      },
      "2": {
-      "n": 120,
+      "n": 121,
       "high": [
        [
         16,
-        10.8
+        10.7
        ],
        [
         2,
-        10.8
+        10.7
        ],
        [
         14,
-        7.5
+        7.4
        ]
       ],
       "low": [
        [
         0,
-        13.3
+        13.2
        ],
        [
         14,
-        7.5
+        7.4
        ],
        [
         21,
-        7.5
+        7.4
        ]
       ]
      },
@@ -942,15 +942,15 @@
      }
     },
     "dollar": {
-     "n_hours": 5936,
+     "n_hours": 5946,
      "horizon_h": 2,
      "base_gold_up": 52.8,
      "base_dxy_down": 47.8,
      "down": {
       "3": {
-       "n": 244,
-       "p_dxy": 52.0,
-       "p_gold": 55.3,
+       "n": 245,
+       "p_dxy": 51.8,
+       "p_gold": 55.5,
        "gold_avg": 1.4
       },
       "4": {
@@ -979,12 +979,6 @@
   }
  },
  "seen_news": [
-  "1ad477a0d0bf",
-  "9f829449be45",
-  "2d7cf91bd5a0",
-  "f08fe60302ae",
-  "8aca658afc39",
-  "d08bc98adf61",
   "a36b489571e6",
   "2466cb3d490a",
   "049152e4f39a",
@@ -3978,7 +3972,13 @@
   "2401e14c4842",
   "d8ba2bf85a03",
   "13ae71f2345a",
-  "6a617fc73a45"
+  "6a617fc73a45",
+  "15825ae9918d",
+  "f499410ec07c",
+  "dc0636025d42",
+  "dd1050b2e305",
+  "cc5020bd4c16",
+  "032d59abd51d"
  ],
  "news": [
   {
@@ -3991,6 +3991,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Top Democrats Abstain on Trump Impeachment Vote Over Iran War",
+   "source": "Newsweek",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZnZjMzFrV1ZMRkd4enlMSThiaThWM1Q2R2xHY0JVWTYyd2NJaDNRLUZLRk1PSy1lZlJzeDliLWx2aEhLblZqdE8zMzMyNWpoU2R3cW51MF9vTGdZdVdqcUFtZVM2UnBxZGVOWDdHa0dqS29OZGZqNnZfdjVVUVU2cjZKb1VtRms5S0RMR0tzaHhoUWNsT0taZzRWbw?oc=5",
+   "published": "2026-12-10T00:41:00+00:00",
+   "id": "15825ae9918d",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6368,27 +6380,9 @@
    "cat": "fed",
    "raison": "Le resserrement de la Fed maintient des taux réels élevés pénalisant l'or sans rendement.",
    "method": "IA"
-  },
-  {
-   "title": "U.S. Pacific Commander Warns China's Taiwan Invasion Window Nears",
-   "source": "Seoul Economic Daily",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2VlOGRBeVJBNkdaVEtvS2QtQTNTcTZodzlVVXVmSDVsc1lNVUVZLTR4QmFvV1NVVVJTWm5SeGRKbU0yTXNRaWs3Yzg3Q0c2V2M4WUZ4RG1PeGdsQXRvR3dObDh1WGlfVUl0TEFoWnd0ckFKVGRnbDVQQ0NRT3A3emFrVXFqcTBSaGlMNXAyaVptTlM4X0dOS3NpU3Y?oc=5",
-   "published": "2026-12-08T22:20:24+00:00",
-   "id": "1fc2fbc0050d",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Escalade du risque géopolitique Chine-Taïwan stimulant fortement la demande de valeur refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|ed77658bd8fc": 1795051153.351723,
-  "news|a9faad8ca5e0": 1795051154.1333425,
-  "news|c19f7235896f": 1795051892.9572914,
-  "news|d1c3187c9c0a": 1795052787.864171,
-  "news|463f061ec595": 1795052788.6552596,
-  "news|73a5b40ee169": 1795052789.4312534,
   "news|8edcdc69e193": 1795054769.5917962,
   "news|b110f7aafd70": 1795054771.9177651,
   "news|e1ac6d3a2745": 1795055512.5431619,
@@ -8021,7 +8015,8 @@
   "news|5c45fadb6777": 1796861808.1877537,
   "news|fc81df09b2a3": 1796861809.1891484,
   "news|9414d99be9a8": 1796863661.4625332,
-  "news|9332cc01b03f": 1796865365.3489423
+  "news|9332cc01b03f": 1796865365.3489423,
+  "news|15825ae9918d": 1796868097.9791787
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8509,6 +8504,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T02:01:37.979307+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Top Democrats Abstain on Trump Impeachment Vote Over Iran War</b>\n📰 Newsweek · Jeu 10/12 01:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxQZnZjMzFrV1ZMRkd4enlMSThiaThWM1Q2R2xHY0JVWTYyd2NJaDNRLUZLRk1PSy1lZlJzeDliLWx2aEhLblZqdE8zMzMyNWpoU2R3cW51MF9vTGdZdVdqcUFtZVM2UnBxZGVOWDdHa0dqS29OZGZqNnZfdjVVUVU2cjZKb1VtRms5S0RMR0tzaHhoUWNsT0taZzRWbw?oc=5"
+  },
+  {
    "ts": "2026-12-10T01:16:05.349041+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>The New York Times. . Supporters of Hezbollah, the Iran-backed militia in Lebanon, blocked major roads in the capital, Beirut, and called for a nationwide strike on Wednesday. It was part of a greater effort to pressure the government to pull back cracking down on the armed group. https://nytimes.visitlink.me/LwGuAv</b>\n📰 Facebook · Mer 09/12 19:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQzl1UjFhbG1yd0pCb0ZmcExQZzlOSkVkUkszcElhZzB5SlBLdElZdWU3ZmN4RDlPWklWUC11SGJlRFAzbTdJYTN0ckRac29tSFRRSHF2VDJUVl9lU19SMmN1VHpTM25kY3BJUnhVVUtrNWRYLVAwREVTNVRKSzNRWklfNW0xcXg1cmlMTTBVN2I2ZGxUY0JBS2l5N1hzQzhNVFczdkxneExOc3NWNnB1Y3VZWTM2OW5NaTZNUllocEd2R3Q0dWJrMkQtN3o3U180UXVLR0xR?oc=5"
@@ -8802,11 +8802,6 @@
    "ts": "2026-12-09T15:31:45.792476+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Argent (XAG)</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 46.415 → prix : <b>46.420</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.9 | 60j 0.9"
-  },
-  {
-   "ts": "2026-12-09T15:31:44.799584+00:00",
-   "kind": "breakout",
-   "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Or (XAUUSD)</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 3 821.80 → prix : <b>3 833.80</b>\nATR jour : 129.5$ | Pivot hebdo : 3733.3"
   }
  ],
  "daily_forecast": {
