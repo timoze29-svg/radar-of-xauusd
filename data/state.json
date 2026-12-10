@@ -979,7 +979,6 @@
   }
  },
  "seen_news": [
-  "53ef70568625",
   "e2db3f191ceb",
   "6532eb154ab1",
   "1cdcc4d701e0",
@@ -3978,7 +3977,8 @@
   "a747bb2c3633",
   "8241e572775c",
   "36bd807e4307",
-  "ff227e4f9e77"
+  "ff227e4f9e77",
+  "3fe5d8d8b8fa"
  ],
  "news": [
   {
@@ -8012,7 +8012,8 @@
   "news|d36134b0ceee": 1796902307.0245938,
   "news|87c6993fb2d9": 1796902308.0127804,
   "news|a46a28b2e8f6": 1796903172.7501576,
-  "news|a747bb2c3633": 1796903173.7015655
+  "news|a747bb2c3633": 1796903173.7015655,
+  "pre1h|2026-12-10T08:30:00-05:00": 1796904969.7593288
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8500,6 +8501,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T12:16:09.759595+00:00",
+   "kind": "pre_event",
+   "text": "⏳ <b>DANS 74 MIN — 14:30</b>\n\n🇺🇸 <b>Core CPI m/m</b>  prév. 0.2% | préc. 0.3%\n🇺🇸 <b>Core CPI y/y</b>  prév. 2.9% | préc. 2.6%\n🇺🇸 <b>CPI m/m</b>  prév. -0.1% | préc. 0.4%\n🇺🇸 <b>CPI y/y</b>  prév. 3.7% | préc. 3.7%\n🥇 Inflation (CPI) — gros impact via la Fed\n\n<b>Scénarios pour l'or :</b>\n🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n\n📌 Contexte : DXY +0.24% aujourd'hui · taux 10 ans +0 pb · biais or -9 (Neutre)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 129$ → attends-toi à des mèches rapides."
+  },
+  {
    "ts": "2026-12-10T11:46:13.701669+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin boasts of nuclear might and Ukraine advances at annual press conference</b>\n📰 NBC News · Jeu 10/12 10:58\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5"
@@ -8793,11 +8799,6 @@
    "ts": "2026-12-09T22:46:17.660771+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>U.S. Treasury Yields Choppy After Fed Rate Hike</b>\n📰 WSJ · Mer 09/12 21:22\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5"
-  },
-  {
-   "ts": "2026-12-09T22:31:29.856556+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Trump Says Fed Has Inflation ‘Yips’ After Defying Him On Interest Rate Hike</b>\n📰 Forbes · Mer 09/12 22:47\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGNWNnN3RVJlYXdxcFYtcnlBcHVIQmhpdmFuWmxjOEdFQkp1VmJON2pRdUtpSlpVS1B4R2JtcTF2c1FTOTV5eFUzMEthTXlOcXRpY240am1wUU5Rd3pTR1lzZFZjdHhfRDhDUkxRelY4Yl9BRmRCQUhIZTEzR0UyZHJmdmRiTzlWTi1fVHdNcV9jZS1oSVpnenh2Uk94RXRIUVVYbUVaMzNIU1V1RXB5WE5NcVIxb1dUa2I5SVlpOHdfTU8t?oc=5"
   }
  ],
  "daily_forecast": {
