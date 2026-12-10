@@ -979,11 +979,6 @@
   }
  },
  "seen_news": [
-  "ba7d68683e2c",
-  "fbab9b9cd01a",
-  "4ca546e7556b",
-  "2fafcdea31c2",
-  "0b0d7b78d8af",
   "3a0e9196606a",
   "bb461238a93d",
   "907d6f599048",
@@ -3978,9 +3973,26 @@
   "17722cbf692f",
   "ce792c3c3330",
   "a2861d314166",
-  "d8ecd7540763"
+  "d8ecd7540763",
+  "28fbd033f651",
+  "fa8c32a92ccd",
+  "4ae84fe7aad3",
+  "56587d06df72",
+  "20555305c04a"
  ],
  "news": [
+  {
+   "title": "Migrant caravans in Mexico break up after Donald Trump's tariff threat",
+   "source": "Fox Business",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2UmdvM01ua0ZEYV82a05Vcm5lMWFHczdKNURfQktCZXdnSjdISWtZUjhxODRLVXF5X2tCQXZ6ZFByUzdtX3VHSU5Zdldhd1VWZ3lJYnBtMF9jRFk?oc=5",
+   "published": "2026-12-10T12:36:29+00:00",
+   "id": "fa8c32a92ccd",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump's Man in Ottawa Says 50% Canadian Auto Tariffs Are a 'High Probability' for January",
    "source": "AutoSpies",
@@ -6368,23 +6380,9 @@
    "cat": "fed",
    "raison": "Atteinte perçue à l'indépendance de la Fed et biais dovish favorables à l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Trump touts US industrial revival, defends decision to attack Iran",
-   "source": "TRT World",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aWjNEUks5Y2c3ckVOMWdJTXRmLTFvUU93aWtSUFpiVU1STk1CMEZLeXUyWDRUaXQ2T0xUV0RpUnFXM0RndUNQeEZQOUdJRmhwSjJYUy1Kc08?oc=5",
-   "published": "2026-12-09T06:31:47+00:00",
-   "id": "c81f8ecd0316",
-   "impact": 5,
-   "cat": "géopolitique",
-   "raison": "Escalade militaire directe impliquant États-Unis et Iran, fort achat refuge d'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "brk|GOLD|pdh|dn|2026-11-19": 1795091669.2169054,
-  "pre1h|2026-11-19T08:50:00-05:00": 1795091671.9630287,
   "rep|update|2026-11-19": 1795093501.7171054,
   "news|1119cbf12bad": 1795094372.7025428,
   "news|cb555930307d": 1795094373.6901598,
@@ -8013,7 +8011,8 @@
   "news|87c6993fb2d9": 1796902308.0127804,
   "news|a46a28b2e8f6": 1796903172.7501576,
   "news|a747bb2c3633": 1796903173.7015655,
-  "pre1h|2026-12-10T08:30:00-05:00": 1796904969.7593288
+  "pre1h|2026-12-10T08:30:00-05:00": 1796904969.7593288,
+  "rep|update|2026-12-10": 1796907706.3990965
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8501,6 +8500,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T13:01:43.070151+00:00",
+   "kind": "ny_update",
+   "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3799.60</b>  (-2.2$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-9) → maintenant -9 (Neutre)\n✅ Le range TIENT\n📏 Range fait : 90$ sur ~124$ attendus (73%) → journée déjà bien remplie\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 Core CPI m/m (prév. 0.2%)\n    🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Core CPI y/y (prév. 2.9%)\n🔥 <b>14:30</b> 🇺🇸 CPI m/m (prév. -0.1%)\n🔥 <b>14:30</b> 🇺🇸 CPI y/y (prév. 3.7%)\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Iran Marches Toward Developing Nuclear Missile That Could Hit US\n🟢 (+8) US General Warned Trump of Iran War Risks Before Strikes – Report\n🟢 (+8) Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region - ABC News\n🟢 (+8) Utah poll: Iran war an issue that’s likely pushing Trump’s approval underwater"
+  },
+  {
    "ts": "2026-12-10T12:16:09.759595+00:00",
    "kind": "pre_event",
    "text": "⏳ <b>DANS 74 MIN — 14:30</b>\n\n🇺🇸 <b>Core CPI m/m</b>  prév. 0.2% | préc. 0.3%\n🇺🇸 <b>Core CPI y/y</b>  prév. 2.9% | préc. 2.6%\n🇺🇸 <b>CPI m/m</b>  prév. -0.1% | préc. 0.4%\n🇺🇸 <b>CPI y/y</b>  prév. 3.7% | préc. 3.7%\n🥇 Inflation (CPI) — gros impact via la Fed\n\n<b>Scénarios pour l'or :</b>\n🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n\n📌 Contexte : DXY +0.24% aujourd'hui · taux 10 ans +0 pb · biais or -9 (Neutre)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 129$ → attends-toi à des mèches rapides."
@@ -8794,11 +8798,6 @@
    "ts": "2026-12-09T23:16:11.546714+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>The latest rate hike goes directly against President Donald Trump's ongoing efforts to actively pressure the Federal Reserve to cut interest rates. See link below ⬇️\n\n📸 Evelyn Hockstein, REUTERS</b>\n📰 Facebook · Jeu 10/12 00:00\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeTk2dDk2R1R2bDlCbDFoNlBMMUZrS2kxeWR4WHV6anNseWZZVHp2X052amRNWDVmaE1iMkd3YXVUc3lJTDVJOGNXTEdQakFSR2ZISWQ5eXc3OXRXMVZYZndRYml1VFVUazRtQ2dDLWQ4dV9VQjRzeVM1b1pySTNvZUZxWXFMZkJXZWxMb0E3ZDFGOVBkQ1NTN2tPYlpqNjlScThWOFNqTHY5N0NFb1BqUmxwQUI0SEpsM2J5dW5JaWg5cTFmdnktcGJ4UG00VkxVNWJORVlkWVBnYUlmQmIzdw?oc=5"
-  },
-  {
-   "ts": "2026-12-09T22:46:17.660771+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>U.S. Treasury Yields Choppy After Fed Rate Hike</b>\n📰 WSJ · Mer 09/12 21:22\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8812,8 +8811,8 @@
   "ai": false
  },
  "ny_update": {
-  "date": "2026-12-09T13:03:09.320876+00:00",
-  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:03</b>\nPrix : <b>3802.30</b>  (+21.9$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-11) → maintenant -18 (Baissier)\n✅ Le range TIENT\n📏 Range fait : 52$ sur ~139$ attendus (38%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>20:00</b> 🇺🇸 Federal Funds Rate (prév. 4.25%)\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n🔥 <b>20:00</b> 🇺🇸 FOMC Economic Projections\n🔥 <b>20:00</b> 🇺🇸 FOMC Statement\n🔥 <b>20:30</b> 🇺🇸 FOMC Press Conference\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+5) CBO: US Treasury ran a deficit of $588 billion in October, November, tariffs don't cover interest\n🟢 (+5) Iran-backed Houthi rebels strike skyscraper in Saudi capital\n🟢 (+4) Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week\n🟢 (+4) Iran war escalation raises concern over civilian death toll",
+  "date": "2026-12-10T13:01:46.399063+00:00",
+  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3799.60</b>  (-2.2$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-9) → maintenant -9 (Neutre)\n✅ Le range TIENT\n📏 Range fait : 90$ sur ~124$ attendus (73%) → journée déjà bien remplie\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 Core CPI m/m (prév. 0.2%)\n    🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Core CPI y/y (prév. 2.9%)\n🔥 <b>14:30</b> 🇺🇸 CPI m/m (prév. -0.1%)\n🔥 <b>14:30</b> 🇺🇸 CPI y/y (prév. 3.7%)\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Iran Marches Toward Developing Nuclear Missile That Could Hit US\n🟢 (+8) US General Warned Trump of Iran War Risks Before Strikes – Report\n🟢 (+8) Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region - ABC News\n🟢 (+8) Utah poll: Iran war an issue that’s likely pushing Trump’s approval underwater",
   "ai": false
  },
  "track": [
