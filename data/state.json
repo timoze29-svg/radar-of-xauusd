@@ -979,11 +979,6 @@
   }
  },
  "seen_news": [
-  "eef09f8b2ed9",
-  "2d6f5220b2cc",
-  "92981ed3d75e",
-  "db938be58c7f",
-  "adaec9ef82d7",
   "77ac3c93917d",
   "e2c4b94ede1e",
   "60419af21344",
@@ -3978,7 +3973,12 @@
   "8c139b5455c2",
   "22953871b1a4",
   "a57210a94fc3",
-  "27bf1c9c92d9"
+  "27bf1c9c92d9",
+  "370924c5ddea",
+  "9b22868c6c01",
+  "8a827316e4ed",
+  "2a83fe59bdeb",
+  "4296cf783f79"
  ],
  "news": [
   {
@@ -4051,6 +4051,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data By Investing.com",
+   "source": "Investing.com",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUEd0UXQyZjl2bHF2eURoYTE4cGVXbEFNYnZMNHRCVEpMSU1PTTJfaGJwR3FzM2lVTnEzR1NyYk5aREFxT1VOQ2lrd2RaZ1pRbW4yN1hLOEExRkdNM1pvZHRqQUZXZ09LcmFDN0NncUtoUldDUGJVOHV1Nnc1Q1RVcnBJVW5JSUtGVGllY1UwTEJoQ2duYl8wR0RQVHJRZFFiMGx5UVE1aHhnV29wSTBZUXlIY09qUzhZWmFUekVCWV9TWWRET3BVUDBZb29mZw?oc=5",
+   "published": "2026-12-10T03:13:28+00:00",
+   "id": "370924c5ddea",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6368,23 +6380,9 @@
    "cat": "commerce",
    "raison": "Menaces de tarifs douaniers créant de l'incertitude économique favorable à la valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Senate Democrats take on Trump tariffs",
-   "source": "FOX 13 Seattle",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jOW1VV2ZZSDFxdnluNFVYUFBqNU9wVnZIanFicmV6Q1RTNUNlLVVTRG9PWGhRcDVTS2lNODhtdmNQcWNsVUtmVjZMMVhaVFUwRzQzR1dWY21Oa1NKandjRzNDSXVUQdIBa0FVX3lxTFBzUE4teVc2Wkg4dkZVVGNlZ01sb0QwM0JUeXBWbFBGUk9sbWxod21mcEJGTWJlc1pPWmVtX1lWZHZxU2pBUl93ZFNMOTRYQldrTmxDZ0NnUEVQdTgxMWhwT0s0bDZ0UjdsWVpJ?oc=5",
-   "published": "2026-12-09T00:22:28+00:00",
-   "id": "496986c4ab19",
-   "impact": -1,
-   "cat": "commerce",
-   "raison": "Tentative de contrer les droits de douane, réduisant timidement les risques d'inflation tarifaire.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|7a4588b5c83b": 1795063753.3419518,
-  "news|98aa29e94864": 1795063755.7240899,
   "news|fed5721a3688": 1795065552.3720884,
   "cyc_end|2026-11-16/2026-11-22": 1795065553.512212,
   "news|e1b2171f720a": 1795067166.353394,
@@ -8015,7 +8013,8 @@
   "news|9bca74e36e2d": 1796873485.9363215,
   "news|9b3164f4fc7f": 1796876169.4170918,
   "news|4908b66858a6": 1796877091.0000315,
-  "news|d3e5121eb6df": 1796877091.972344
+  "news|d3e5121eb6df": 1796877091.972344,
+  "news|370924c5ddea": 1796878915.2318723
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8503,6 +8502,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T05:01:55.231959+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold prices mixed as Fed signals further rate hikes, investors await CPI data By Investing.com</b>\n📰 Investing.com · Jeu 10/12 04:13\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxNUEd0UXQyZjl2bHF2eURoYTE4cGVXbEFNYnZMNHRCVEpMSU1PTTJfaGJwR3FzM2lVTnEzR1NyYk5aREFxT1VOQ2lrd2RaZ1pRbW4yN1hLOEExRkdNM1pvZHRqQUZXZ09LcmFDN0NncUtoUldDUGJVOHV1Nnc1Q1RVcnBJVW5JSUtGVGllY1UwTEJoQ2duYl8wR0RQVHJRZFFiMGx5UVE1aHhnV29wSTBZUXlIY09qUzhZWmFUekVCWV9TWWRET3BVUDBZb29mZw?oc=5"
+  },
+  {
    "ts": "2026-12-10T04:31:31.972431+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Oil prices reverse gains as US crude and fuel inventories rise</b>\n📰 Arabian Business · Jeu 10/12 01:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
@@ -8796,11 +8800,6 @@
    "ts": "2026-12-09T18:16:14.273309+00:00",
    "kind": "pre_event",
    "text": "⏳ <b>DANS 74 MIN — 20:30</b>\n\n🇺🇸 <b>FOMC Press Conference</b>  prév. — | préc. —\n🥇 Fed — décision / discours\n\n<b>Scénarios pour l'or :</b>\n🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📌 Contexte : DXY -0.02% aujourd'hui · taux 10 ans -4 pb · biais or -9 (Neutre)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 130$ → attends-toi à des mèches rapides."
-  },
-  {
-   "ts": "2026-12-09T18:16:13.027866+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Russian bombardments continue in Ukraine as Trump threatens to pull U.S. support</b>\n📰 WBUR · Mer 09/12 18:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMicEFVX3lxTE1vNkE2azFYZWdvcUhXMU5EQVB0OW8zUHFjZThvSHV4VnJXaDVPSVNyVkhSNHpNU3JTT2poeXdseDVIc1gzX1NialhQWmRBRjkyLVpxRjlCRVZMVHF0WldSV1l3Z3lONVlTd0I4RFpqTl8?oc=5"
   }
  ],
  "daily_forecast": {
