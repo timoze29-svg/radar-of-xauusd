@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796931961.693129,
+   "ts": 1796936477.8404465,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -979,11 +979,6 @@
   }
  },
  "seen_news": [
-  "bd28b970c6b6",
-  "e9b30c8a8b56",
-  "36d7b2ad13cd",
-  "833f83c752ed",
-  "e68f1ecdf228",
   "80370eacc265",
   "c273cde9d3e6",
   "568be533e819",
@@ -3978,7 +3973,12 @@
   "91e73fc7e49a",
   "f3372e8a40c3",
   "e117c0cb9110",
-  "a188a88d276d"
+  "a188a88d276d",
+  "ad715145f14c",
+  "4bcf0e2edb28",
+  "e777da0aa96e",
+  "f388585da509",
+  "b6a9e5708503"
  ],
  "news": [
   {
@@ -6383,7 +6383,6 @@
   }
  ],
  "fired": {
-  "brk|VIX|h20|up|2026-11-16/2026-11-22": 1795121169.1498532,
   "rep|recap|2026-11-19": 1795122345.2941854,
   "post|2026-11-19T16:00:00-05:00": 1795123892.6310713,
   "news|4be256fce91e": 1795124776.2753162,
@@ -8008,7 +8007,8 @@
   "news|141b1dae04c8": 1796931094.738728,
   "news|f377c6b5df6b": 1796931981.3193128,
   "big|EURUSD|2026-12-10": 1796931985.1277137,
-  "news|91e73fc7e49a": 1796935568.9006872
+  "news|91e73fc7e49a": 1796935568.9006872,
+  "rep|recap|2026-12-10": 1796936499.938118
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8496,6 +8496,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T21:01:39.050364+00:00",
+   "kind": "recap",
+   "text": "🌙 <b>BILAN DU JOUR — JEUDI 10/12</b>\nOr : <b>-142.5$</b> depuis minuit · plus haut 3867.1 (00h35) / plus bas 3716.0 (20h40) · range 151$\n\n<b>❌ PRÉVISION FAUSSE</b>\nPrévu ce matin : ↔️ RANGE / NEUTRE (-9) à 3801.8 → maintenant 3719.4 (-82.4$)\nRange : 151$ réalisé vs ~124$ attendu (122%)\nNiveaux touchés : P, S1, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 59% de bonnes directions (24 ✅ / 17 ❌ / 3 ➖ sur 44 jours)\n20 derniers jours : 56%  ·  ❌✅✅❌❌❌❌➖❌❌\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +1.07% · Taux 10 ans -0.8 pb · Pétrole -0.88% · EUR/USD -1.25% · S&P 500 -2.92% · Argent -6.76%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Iran Marches Toward Developing Nuclear Missile That Could Hit US\n🟢 (+10) Flaunting Russia’s Nuclear Might, Putin Warns Europe of Risks of Wider War\n🟢 (+10) Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War\n🟢 (+8) Eisenkot sworn in as Israel's 15th ; Trump hints at further strikes on Iran TV7 Israel News 10 Dec.\n\n📅 <b>Demain (vendredi)</b>\n🔥 <b>15:40</b> 🇺🇸 FOMC Member Barkin Speaks\n🔥 <b>15:40</b> 🇺🇸 FOMC Member Goolsbee Speaks\n🔥 <b>20:00</b> 🇺🇸 FOMC Member Waller Speaks\n🔥 <b>20:15</b> 🇺🇸 FOMC Member Cook Speaks"
+  },
+  {
    "ts": "2026-12-10T20:46:08.900783+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold buying rebounds as Fed rate hike weighs on prices: Retailers rush to restock gold bars and coins amid</b>\n📰 The Economic Times · Jeu 10/12 20:06\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1AJBVV95cUxON3ZtdmF0NU0wN0tPN3ZEUFdoZmgzUnpTNy1vb1ZZSVVDRTFwdlgxMmR4bVYtQ2E2N0tCUjY0QW9TYmh6TEpDZGxQS2dETW5BQmNsblU1cHY2WG1QSFUxMXVlMlRmWVo1OW9leFRIWDFGV1pONXZZOXFZTlRlekFxTHVxNjRtakF5cmJKdWVSSXY1ei1BNFFGanA3OEJuTmpUU0pUUzh0aWVBSFRRcDZXaU14MnhQX3k3MjVnTjFxV0pmeHZNRENlR2wzUjBSOTl2dHNsbnVULUxueUFCRWNjWnIyMllGRmgtZk9LQkZ0OXo3NUNhYV8tS3NiN1k5elRrOXdGSVpHazk1dlotejZxd1YxLXY0YmtGN25vRzZxX0NGZFRmMDFBanZSRllIUy1RX0FJU0VNQkZhQnVyTnhvWFk2blZRb3cxWkVibTZVWDd0OFBN0gHaAkFVX3lxTE51bDBlSUN5ZUxQMXAwRldfNUxDbk1jUTh5Z3lkVGV1RUYyUFVEamhYOEhBX25JLTRDOFlRNVlnSTdxRHdjbExVdEg1QjFkbFBabjlTOVA0NTFxOHdWTWRNQjJYVlUzOGRHT2dvYjhNUGdsa2tVTWIxRHBlRHJEYVJiOUpjRzdLTlIzbVROdmFLY2xlNk5oaWhKUkxzeC1KblZTX0RDT2FpQUlDX19fOGVMNE4wNGJwTFVaN1pVcWdYUHV4eDUwVU43azFzUWVQYTFkd1F1Y3VTeDVoa0tYVEJTRW5ZQ2FySE80NEFMNWo3QnlpbkxzMU5iLXR5S0RkSWJoM21wWmZ6cDFuSmRJNkl4aS14Vnd4dkF4ZGtVaWQtTlRCNF9GWjNNMm1ZOE5MTjFuQUpDWEwtY3hsR0VvQmJBY0Y5VXVaY285ZkdTR3dYMzBpekJfZGE0M0E?oc=5"
@@ -8789,11 +8794,6 @@
    "ts": "2026-12-10T11:16:18.162887+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 10/12 12:03\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDkwSXNlaUpseHBHN0dFTlBRUml1MWV1S2VVeDA3Q3A0MFd5Mk12bDhjMjUzMWlsbVJaM0dDVzYzcGdHSnlOdzVCT2std09LU002SjJ4dEJpUHg5Wmg5M2RGYjhzMnRMOW5fU3V3ald3aHpraVZwR095ZXV2R2E3N19PTjEtZUhURi0xUnZsY2c0RFNXS1UyMV9XWGxvZldnWEdKaHJKSGN0QdIBrwFBVV95cUxQT0VUQ2FXLThLZDZoNEVxdXV4MzdQemI0Y2h5cVJ0VlMwWW43MWRtZzZJQ21MV25JX2N1WTl1QXRfV0tmbzZIZjZmRVU2LWNTWkY2X3l0WnNIUVFMbVBLOFpSWjZ6TS1UNWZkUGxKdUlWWG4waUJiaTZNYmpEaU5ScU9IOXNPbEJZUnM1TjdrTDdmOUlJbmZ3M0NzQVJnVmxpTGdmcUNPN3BOaERxZGZ3?oc=5"
-  },
-  {
-   "ts": "2026-12-10T10:46:15.507697+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Senior US commander warned Trump about Iran war plans</b>\n📰 The Telegraph · Jeu 10/12 10:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxPTlB5NS1sYnRGN2N3MklGSHEwQ1hZZm01T0dfclJfdTB2a3pVM0VpZDRTLVVENzJYRi1jN21adHg4elV0QWQ5Q25mMmo0S0wtS2xHZUhwYmYwRVZvMTNuX01aWldCWXlfSFFlSHRQdjlpb0pjVy1xX3pfZDgycVFYQy1zVEFZSTd2UjZaTDhTbVV2a3lmMmZrY2h0ak9JU0I3Y19yVU1NeUFjSS1Mb0dz?oc=5"
   }
  ],
  "daily_forecast": {
@@ -9155,11 +9155,19 @@
    "mv": 87.6,
    "range": 130.9,
    "exp": 138.6
+  },
+  {
+   "date": "2026-12-10",
+   "dir": "range",
+   "res": "miss",
+   "mv": -82.4,
+   "range": 151.1,
+   "exp": 124.3
   }
  ],
  "evening_recap": {
-  "date": "2026-12-09T21:01:43.090503+00:00",
-  "text": "🌙 <b>BILAN DU JOUR — MERCREDI 09/12</b>\nOr : <b>+83.1$</b> depuis minuit · plus haut 3870.9 (21h50) / plus bas 3740.0 (20h05) · range 131$\n\n<b>❌ PRÉVISION FAUSSE</b>\nPrévu ce matin : ↔️ RANGE / NEUTRE (-11) à 3780.4 → maintenant 3868.0 (+87.6$)\nRange : 131$ réalisé vs ~139$ attendu (94%)\nNiveaux touchés : P, R1, S1, R2, S2, PDH, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 60% de bonnes directions (24 ✅ / 16 ❌ / 3 ➖ sur 43 jours)\n20 derniers jours : 61%  ·  ✅❌✅✅❌❌❌❌➖❌\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.09% · Taux 10 ans -6.7 pb · Pétrole -0.06% · EUR/USD +0.27% · S&P 500 +0.01% · Argent +4.27%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Crude Oil Prices Gain on Escalation of Attacks on Tankers in the Persian Gulf\n🟢 (+10) Rubio faces questions amid 2028 Vance chatter as Iran war, shutdown loom over Trump agenda\n🔴 (-8) Gold Rally Unlikely After Fed Signals Even More Rate Hikes\n🔴 (-8) Gold price slips as Fed signals more rate hikes ahead in 2027\n\n📅 <b>Demain (jeudi)</b>\n🔥 <b>14:30</b> 🇺🇸 Core CPI m/m (prév. 0.2%)\n🔥 <b>14:30</b> 🇺🇸 Core CPI y/y (prév. 2.9%)\n🔥 <b>14:30</b> 🇺🇸 CPI m/m (prév. -0.1%)\n🔥 <b>14:30</b> 🇺🇸 CPI y/y (prév. 3.7%)",
+  "date": "2026-12-10T21:01:39.938075+00:00",
+  "text": "🌙 <b>BILAN DU JOUR — JEUDI 10/12</b>\nOr : <b>-142.5$</b> depuis minuit · plus haut 3867.1 (00h35) / plus bas 3716.0 (20h40) · range 151$\n\n<b>❌ PRÉVISION FAUSSE</b>\nPrévu ce matin : ↔️ RANGE / NEUTRE (-9) à 3801.8 → maintenant 3719.4 (-82.4$)\nRange : 151$ réalisé vs ~124$ attendu (122%)\nNiveaux touchés : P, S1, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 59% de bonnes directions (24 ✅ / 17 ❌ / 3 ➖ sur 44 jours)\n20 derniers jours : 56%  ·  ❌✅✅❌❌❌❌➖❌❌\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +1.07% · Taux 10 ans -0.8 pb · Pétrole -0.88% · EUR/USD -1.25% · S&P 500 -2.92% · Argent -6.76%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Iran Marches Toward Developing Nuclear Missile That Could Hit US\n🟢 (+10) Flaunting Russia’s Nuclear Might, Putin Warns Europe of Risks of Wider War\n🟢 (+10) Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War\n🟢 (+8) Eisenkot sworn in as Israel's 15th ; Trump hints at further strikes on Iran TV7 Israel News 10 Dec.\n\n📅 <b>Demain (vendredi)</b>\n🔥 <b>15:40</b> 🇺🇸 FOMC Member Barkin Speaks\n🔥 <b>15:40</b> 🇺🇸 FOMC Member Goolsbee Speaks\n🔥 <b>20:00</b> 🇺🇸 FOMC Member Waller Speaks\n🔥 <b>20:15</b> 🇺🇸 FOMC Member Cook Speaks",
   "ai": false
  },
  "dp_last": {
