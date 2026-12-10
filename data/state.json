@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "06ca0dc80f4b",
-  "7ad8d1a33ca4",
-  "7abed0fd56ec",
   "3c90f1569877",
   "886c37af79f9",
   "a7d894a80adf",
@@ -3978,7 +3975,10 @@
   "aeea070bafa0",
   "c32ef22b7c35",
   "4c14e6c47b67",
-  "21316ba0d040"
+  "21316ba0d040",
+  "31ae3d69bd1c",
+  "4bf662717375",
+  "0f5f6137a310"
  ],
  "news": [
   {
@@ -6383,7 +6383,6 @@
   }
  ],
  "fired": {
-  "brk|US10Y|pdh|dn|2026-11-19": 1795113422.5891798,
   "pre15m|2026-11-19T14:15:00-05:00": 1795115085.7321775,
   "news|8b27bac42824": 1795115769.0911393,
   "news|f3fb2bb6daf2": 1795116880.9050977,
@@ -8020,7 +8019,8 @@
   "brk|US10Y|pdh|dn|2026-12-10": 1796922108.3460076,
   "brk|US10Y|pwh|dn|2026-12-07/2026-12-13": 1796922109.1114688,
   "news|2ef8e17d2721": 1796924778.310834,
-  "news|dd31a767ee1b": 1796926725.0239477
+  "news|dd31a767ee1b": 1796926725.0239477,
+  "brk|GOLD|pdh|dn|2026-12-10": 1796928373.809103
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8508,6 +8508,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T18:46:13.809169+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Or (XAUUSD)</b> casse le plus bas de la VEILLE\nNiveau : 3 740.00 → prix : <b>3 739.20</b>\nATR jour : 129.5$ | Pivot hebdo : 3733.3\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE en dessous dans <b>45%</b> des cas (extension médiane 12$, 685 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
+  },
+  {
    "ts": "2026-12-10T18:18:45.024037+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>IDF operations officers discuss third Iran war, future threats against Israel</b>\n📰 The Jerusalem Post · Jeu 10/12 19:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMibkFVX3lxTE0zQTRPLXhiVDJ1Vm9EOXJXUGg0dW9JRzVXcmstWXRkSVd4WndXeWVrcXZTRXB4NTJkLVhjV2h6R3lldUd0ZkZjWmVvT0VKaWRhU2VPVFBZSGgtaEhBTzVnUERISjhxUk05MkhLM1Zn?oc=5"
@@ -8801,11 +8806,6 @@
    "ts": "2026-12-10T09:46:16.151573+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>US Consumer Price Index expected to ease in November following Fed rate hike</b>\n📰 FXStreet · Jeu 10/12 10:30\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxQbTRUeXBJdnRyMEtwTEN0YnFra1ZCanVYMXF1N19iSUlKWlYxQUktY2d1X012dDllVnRoSmdINURjSlo2N1JSbnU1R210ZTBXNWE3WFBweU5sMnBmdVZ4YWoxRUNLZUlyMkx1WnV1WUd4REEwT25UOGpTWWtWb2RhakNoaHNqcExUQ3BmQ3VHaU10NGNOMlBha0xmNU1vMjFhamNTZ0daMmJHbHR0?oc=5"
-  },
-  {
-   "ts": "2026-12-10T09:46:15.148631+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump floats Iran strike at Hanukkah reception as he honors Israeli Flydubai hero</b>\n📰 Israel Hayom · Jeu 10/12 10:35\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkZSaTdlTXd3NXZRSEdQYWczV0lLVkRSeWhQMzZFd05RWmFJSlNqVEo1NlYzdV9PYUdKWGZjX09pX1F4MFdzU0RSbnpMcHJBSnU3S0lwRlM4eFNXaHlHZ3F5SmVhdTlnRWx6dTVrQXBnYllIeHF3c0R3bGtfbVc1YzBvRWJfaEtUcGVSVQ?oc=5"
   }
  ],
  "daily_forecast": {
