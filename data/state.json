@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "0106b2b2019b",
-  "b9e64c27efd9",
-  "a26e463a8fd3",
-  "6c1c3017abea",
   "76bd115d76fd",
   "ed95484edfba",
   "6dbe66141e16",
@@ -3978,7 +3974,11 @@
   "9664299a16a8",
   "b4624631af1e",
   "9c848317a324",
-  "7c349385c76b"
+  "7c349385c76b",
+  "d258cd2811db",
+  "2499ae1a0dc3",
+  "131eebb260ca",
+  "0d88efe27d6b"
  ],
  "news": [
   {
@@ -4232,6 +4232,18 @@
    "cat": "géopolitique",
    "raison": "Rhétorique nucléaire russe maintenant une prime de risque favorable à l'or.",
    "method": "IA"
+  },
+  {
+   "title": "Fed rate hike exposes Trump’s dimming influence over US central bank",
+   "source": "Free Malaysia Today",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSXFmeEk2TjlRaE5XOEdpZ2JjLWV5SDdFZ1d0ZDdWeFJkS21DSHJseWtTR1BKYkNhT3FPandLREg5Ql9PcmVXQnJkUHNvS3N6anV3d1pyOWRmaEJGNFNGMi1rVWlaRThVZGNBa3J5RDZBQWc4MTBYMUFWNmRQck5XLXdqR28zdzhSRzZBZkpmMkltOHpfSTVPY3RnVFVfa0EtdEJaRWdKTE5GdFJtb0FyblNKcWpXLWYwZHQwQzJkRkhnVFk1NURiTGdQcw?oc=5",
+   "published": "2026-12-10T15:57:51+00:00",
+   "id": "131eebb260ca",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
   },
   {
    "title": "Trump says US will extend trade truce with China",
@@ -6368,18 +6380,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "'Fireworks season in Kuban has begun' — Ukraine strikes 2 oil depots in Russia's Krasnodar Krai, military confirms",
-   "source": "The Kyiv Independent",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVlTaVptbDIxTFN6LTNPWkpwQVBaeFhlTmVrZlItcnp0b0FveEozOHBsNnZQSTZOZTd0WGpZSlBVc25vbXNKdURqT3ZQR1ZlQS1lc09pVFpxMFM1MGZUQVRUUDQ1QjRTMW1SMHdELUhWYlFYcFdJX2VraE4tbmxwUjUzMkNjOG1QZDN0RkdMYTJHUQ?oc=5",
-   "published": "2026-12-09T17:19:44+00:00",
-   "id": "6a75ed166ad9",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8007,7 +8007,8 @@
   "big|EURUSD|2026-12-10": 1796931985.1277137,
   "news|91e73fc7e49a": 1796935568.9006872,
   "rep|recap|2026-12-10": 1796936499.938118,
-  "news|9c848317a324": 1796938295.176193
+  "news|9c848317a324": 1796938295.176193,
+  "news|131eebb260ca": 1796939171.4509947
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8495,6 +8496,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-10T21:46:11.451090+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed rate hike exposes Trump’s dimming influence over US central bank</b>\n📰 Free Malaysia Today · Jeu 10/12 16:57\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxOSXFmeEk2TjlRaE5XOEdpZ2JjLWV5SDdFZ1d0ZDdWeFJkS21DSHJseWtTR1BKYkNhT3FPandLREg5Ql9PcmVXQnJkUHNvS3N6anV3d1pyOWRmaEJGNFNGMi1rVWlaRThVZGNBa3J5RDZBQWc4MTBYMUFWNmRQck5XLXdqR28zdzhSRzZBZkpmMkltOHpfSTVPY3RnVFVfa0EtdEJaRWdKTE5GdFJtb0FyblNKcWpXLWYwZHQwQzJkRkhnVFk1NURiTGdQcw?oc=5"
+  },
+  {
    "ts": "2026-12-10T21:31:35.176283+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Resorts to Desperate Measures to Look Like He’s Winning Iran War</b>\n📰 The New Republic · Jeu 10/12 22:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTBGRnFnSWVXUFZSZkZmTjhrTHdndEZDOTZjT1dsUF9sbUM1Ukgybk5UODJORWdTNG9nMTB3eXY2SXNMUnlKdERTTmcyZkRIRWxsTG5mRXBhbmoxNzVKaW1zazd5SnhKQWFCMGk5cGRtVmRqWjJpOWxya1Z1OFF0VWNsX3dPTW5ubHQ2ZnVtRVhneW8?oc=5"
@@ -8788,11 +8794,6 @@
    "ts": "2026-12-10T11:16:22.709682+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran Marches Toward Developing Nuclear Missile That Could Hit US</b>\n📰 Newsweek · Jeu 10/12 11:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkhvbmhUNzN5U1pjcG5BNEd5bTE3Y3BvNkUxT2JXdUl2MnhqUEZJSnF3Z3dtUmlXeW9lSE5CUVAxd0FaLWdyc2pRQTk4ZXEza2dJcDdqdnlWRHBsdENUY2VWRnB2X1BlQUl4QUg5aVUzWWFCS283T2JtSFZWSWt2MHNkeUQ2ZExzeW5IbkVSbHRjWmhRWVhBaEdUUVRBREE?oc=5"
-  },
-  {
-   "ts": "2026-12-10T11:16:19.071255+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Utah poll: Iran war an issue that’s likely pushing Trump’s approval underwater</b>\n📰 Deseret News · Jeu 10/12 12:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE1zdng3XzQ1Z2NIM185cmJiVXhiWUlPYTYwQU9xaEJQdE00Zm4xWk1FbzRZU2hVMnJ1Q3JjNl9UOXhodF9XZkNhcVlkQ2M2U0JzV2w2bHppMmFlS1lpaDNBMkZHLUNYVVJxWjlQS01Cc2RMcXM?oc=5"
   }
  ],
  "daily_forecast": {
