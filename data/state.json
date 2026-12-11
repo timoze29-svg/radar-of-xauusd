@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1796967099.5033724,
+   "ts": 1796989583.9096868,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796985956.0027893,
+   "ts": 1796989583.944559,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "ae7335ace90e",
-  "2d7bb09fc653",
-  "4bd9dc4cdd62",
   "1311e9eaf8b9",
   "1f021b9769fa",
   "a22a2105528f",
@@ -3978,9 +3975,24 @@
   "96b5270953a3",
   "70a30aa8f5c6",
   "2476642ec9d9",
-  "4141c29f9b9a"
+  "4141c29f9b9a",
+  "30d9dfccbbcb",
+  "d30976857a1c",
+  "59081eb59029"
  ],
  "news": [
+  {
+   "title": "Iran threats loom over ex-Trump adviser John Bolton's impending prison term",
+   "source": "Reuters",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaFVzNDk4YlhwYk5hWkN4blU4Q2p4UXljZTJ2eTY1eHUydDJrU0lEVkxLTzk2blJDUHRoMXFkdm5zRVRrSFl6aDFTbV9OSDJSUWhnQnBYLVF1d28zVGtDcmFIQVJOdUh4YUNTWTR1ZFh2S1lkRG5XQmRsZjAwMjVoX21YS0VrelJYMDliakt5N1JOTnZ1Q3RqQl9NR3YzT0lTQk1ScUhXQ2ZBdjU0T1VhUVJMRnNJOS04VERhRWhXMjV0YWtHZjFr?oc=5",
+   "published": "2026-12-11T11:24:03+00:00",
+   "id": "30d9dfccbbcb",
+   "impact": 0,
+   "cat": "autre",
+   "raison": "aucun déclencheur",
+   "method": "mots-clés"
+  },
   {
    "title": "U.S. CPI Eases in November but Core Inflation Still Sticky",
    "source": "Briefs Finance",
@@ -3994,16 +4006,16 @@
    "method": "IA"
   },
   {
-   "title": "Five years into the Ukraine war, Putin’s meat grinder is losing more Russian troops than ever",
+   "title": "Five years into the Ukraine war, Putin’s meat grinder is losing more troops than ever",
    "source": "The Independent",
    "theme": "Russie/Ukraine",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMEhWeEg5MWE4NGdlc0lZUFI0YWFjN1FrMjBNWjNzSmVaMl8yTXc1SHZtMTdaTnFrM0tTc2lsdzJnWm9fb0xUejZvYkMzLVMxNzI5d2s2VGtOcF8tQnlXWjl4cUU5MFlCYWhZblNIZHlpZTZJRTJhalZwMTRKcTVwQkZsMVVEeGxWU2ZtZ0NLTDhfeXotNzBZd0pUVG9TTTF1TmJpZWtyN1B5aHFDcUxEemJxN0xQRkhqU1JkVnlTbVU4UQ?oc=5",
    "published": "2026-12-11T10:54:12+00:00",
-   "id": "2476642ec9d9",
-   "impact": 0,
+   "id": "59081eb59029",
+   "impact": 8,
    "cat": "géopolitique",
-   "raison": "Guerre prolongée déjà intégrée par le marché, impact marginal sur la prime de risque.",
-   "method": "IA"
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Oil Prices Dip As US Lawmakers Move Against Middle East War",
@@ -4015,18 +4027,6 @@
    "impact": -2,
    "cat": "géopolitique",
    "raison": "Désescalade géopolitique potentielle et baisse du pétrole réduisant la prime refuge de l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Resilient ETF demand and central bank buying could cushion gold price in 2027",
-   "source": "MiningMX",
-   "theme": "Banques centr.",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOWd2S1dKTHdKMGdFYjBNcDRIRWhsY2ZnSWJWU3dHTFVreU5UMWJ3X0k0TG1YaHkwQ0lMWld5c1EycGUwdVB0eGJHZU1fSE92QVBCbjllZEJGV3VGNURxTFZmSWJpbktEaXZUVUtGSGxPMzNrbFgzcHVxX3I5c0tVQzVsTQ?oc=5",
-   "published": "2026-12-11T10:30:56+00:00",
-   "id": "70a30aa8f5c6",
-   "impact": 0,
-   "cat": "banques centrales",
-   "raison": "Perspective lointaine sans effet direct sur les cours au comptant immédiats.",
    "method": "IA"
   },
   {
@@ -4112,6 +4112,18 @@
    "cat": "dollar",
    "raison": "Chute des rendements obligataires et affaiblissement du dollar très porteurs pour l'or.",
    "method": "IA"
+  },
+  {
+   "title": "Ukraine's Starshield Restrictions Near One Month As Kyiv Warns Of High Costs Amid Russian Strikes",
+   "source": "Radio Free Europe/Radio Liberty",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43YlB6ZEdaako3MktkdV9rN1Z3REZTMnF6cVN5a0xXZ01KaW11SUx4dVMxWUZVVXZDVzU3V0JEaVpWSUF4MFhmMzlPYUt4LWhwZFF4ZmRtcG90R3dqOGhJR3ZBUVpteEI5WExpSVZRcHJMa3UwUGI3cXR30gF8QVVfeXFMTjVzZE44WVMzbzBkSXpEakRKdVBIQl9abjVfWkp5MG1VZWhmSGVIYWRrZkJWY2JJNkRIXy1wWXpIaHY4Qi1FVkVWeFVKaEhadmZoZUtCSUtZdnZtQWQ2UUFkTXVHajN0bU13a0xJZWxIYThJZ1BiWWdqanFqTA?oc=5",
+   "published": "2026-12-11T09:46:24+00:00",
+   "id": "d30976857a1c",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "How Trump and Xi went from tariff war to trade truce By Reuters",
@@ -4291,18 +4303,6 @@
    "impact": 2,
    "cat": "or",
    "raison": "Forte demande physique en Inde qui limite la baisse des cours de l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "'Masha and the Bear': Ukraine sanctions Russian cartoon",
-   "source": "DW.com",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbjQxWmNvcnlhTmt3ZWV1d3h3cl81U2xNR3ByaUZ2dFhPLTNoUnZ2Z2VhYjdVREFNa1E5V0QyekxxR1lkNHJtV19mN3o1dmM2MGNva1hEZ0ZVTlFqdjJuc0dBeDc1b0JEM0NDR0FBQ1JLWDdYLTZ5UXpRR1VSX1J4dzY2RVh0akw5UkY4Y2xR0gGOAUFVX3lxTE05MWE0X0V2UDdvZFF0NmMxWnBpN3hPLWV3SnBRZVI5alg4NXBrcVJwa3pSdGRzT2lGVzV3QWZraVEzNWpvelphOFBxT2F1Q3VYcHJyUDFERExndzZfWkRFNXplT1ZWNklJQk1GTkhkUUNNbTQ1bk0xd3NVM09WYXh2b1p0dXpLMlhzaW1sd2c?oc=5",
-   "published": "2026-12-11T05:09:07+00:00",
-   "id": "d18b53ab0cf5",
-   "impact": 0,
-   "cat": "autre",
-   "raison": "Événement anecdotique sans aucun impact sur les marchés de capitaux ou l'or.",
    "method": "IA"
   },
   {
@@ -7998,7 +7998,8 @@
   "big|OIL|2026-12-11": 1796986896.9419513,
   "news|2476642ec9d9": 1796987769.6291072,
   "news|3ae2310d4a3c": 1796987770.409338,
-  "news|4141c29f9b9a": 1796988714.4311006
+  "news|4141c29f9b9a": 1796988714.4311006,
+  "news|59081eb59029": 1796989607.8139799
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8486,6 +8487,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-11T11:46:47.814092+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Five years into the Ukraine war, Putin’s meat grinder is losing more troops than ever</b>\n📰 The Independent · Ven 11/12 11:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMEhWeEg5MWE4NGdlc0lZUFI0YWFjN1FrMjBNWjNzSmVaMl8yTXc1SHZtMTdaTnFrM0tTc2lsdzJnWm9fb0xUejZvYkMzLVMxNzI5d2s2VGtOcF8tQnlXWjl4cUU5MFlCYWhZblNIZHlpZTZJRTJhalZwMTRKcTVwQkZsMVVEeGxWU2ZtZ0NLTDhfeXotNzBZd0pUVG9TTTF1TmJpZWtyN1B5aHFDcUxEemJxN0xQRkhqU1JkVnlTbVU4UQ?oc=5"
+  },
+  {
    "ts": "2026-12-11T11:31:57.998121+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -22)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-10), Fed (2 ans vs taux Fed) (-10)"
@@ -8779,11 +8785,6 @@
    "ts": "2026-12-10T18:18:45.024037+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>IDF operations officers discuss third Iran war, future threats against Israel</b>\n📰 The Jerusalem Post · Jeu 10/12 19:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMibkFVX3lxTE0zQTRPLXhiVDJ1Vm9EOXJXUGg0dW9JRzVXcmstWXRkSVd4WndXeWVrcXZTRXB4NTJkLVhjV2h6R3lldUd0ZkZjWmVvT0VKaWRhU2VPVFBZSGgtaEhBTzVnUERISjhxUk05MkhLM1Zn?oc=5"
-  },
-  {
-   "ts": "2026-12-10T17:46:18.310897+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>‘Blood on their hands’: Democrat slams Trump and Hegseth after report on Iran war warning</b>\n📰 MS NOW · Jeu 10/12 18:17\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjk3VHJVMUY2T09LcnJDNElibjNkSnFjeTFud0h4NV95RVA4QkcyQl9VVWJKc21Ea3RvUTMzcGg2V1c4eV81aDcwUG5QYUtvQk8zbXF5aXNEeHVzX1FTMFV0R1JKTnlWWlhfUUU2S0U1VFJzZGlXV1R2cUFkSF9NcFNVQXZZZVRrazVQcnM1NFBVRzNwT2s5VS0ydVRNVm1jNV9BbnQ3VDdiWm9sOG1V?oc=5"
   }
  ],
  "daily_forecast": {
