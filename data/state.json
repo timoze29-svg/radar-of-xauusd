@@ -979,8 +979,6 @@
   }
  },
  "seen_news": [
-  "55e56056ea97",
-  "c0b0391374d9",
   "61770142be56",
   "f0e06681017f",
   "63e7199ca6f8",
@@ -3978,7 +3976,9 @@
   "4dc67daeb756",
   "a73c88f05bfd",
   "2fafc2eac654",
-  "ac9e2a466c7f"
+  "ac9e2a466c7f",
+  "1c78325a3e5e",
+  "370318ab19ae"
  ],
  "news": [
   {
@@ -3989,6 +3989,18 @@
    "published": "2026-12-11T00:02:57+00:00",
    "id": "450cc568eae4",
    "impact": 2,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
+   "source": "WTOP News",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRHpFOVpRemVoczRzMnhuNEZ0YWxUUWlMNjdCV1JZWUszbDQtV0twWDItV0hkdXJhb1FOUFdGeUJSTm0zMFE3ckdvQVctcUZnbnhYSkIzMEFzYXlMazFTVzcwQ041SkVsREJNVVgzd3dvUExmekZEamNyQXJlYTMwVlVRZUNBdHRhTkxhWUJsaGpZSFRzS3lYZE5DUFAzaGc2UEw3ck1OaVhvakRHbFFiVTIyUS0xTE1veW45SEV2QnI4Rkl5Q2p4ZWg2WjBYVzQt?oc=5",
+   "published": "2026-12-11T00:02:26+00:00",
+   "id": "1c78325a3e5e",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6368,22 +6380,9 @@
    "cat": "géopolitique",
    "raison": "Tensions diplomatiques accrues et incertitude sur l'aide à l'Ukraine alimentant l'instabilité géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "US LNG Producers Eye Bonanza If Trump and Xi Can Ease Tariffs",
-   "source": "EnergyNow",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVZYY21XOFZvYkJSZkxRckJGMGQ0VDNpZU1UekcwMTV2eWxPdVBVNUVDNFVZeF8wSHNnenFLeGZJbjJIZ2dnUlhfWjVndHlwYXB2TGV1SXhQdGRCOEhIYkU0M0Q4Sjl5UG5wMU9NNGpNZ3VmampPNlhrVElGTEo1UUUtZ1NLOW5rMjU0UEpoVkN0UXpkbFE?oc=5",
-   "published": "2026-12-09T21:08:26+00:00",
-   "id": "2112e9d3a3b8",
-   "impact": -2,
-   "cat": "commerce",
-   "raison": "Désescalade commerciale sino-américaine diminuant l'attrait pour les valeurs refuges traditionnelles.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "big|SILVER|2026-11-19": 1795136562.6690927,
   "news|8aacc9347492": 1795137435.297885,
   "news|856b47e80683": 1795137436.1537235,
   "big|GOLD|2026-11-19": 1795137437.1365304,
@@ -8010,7 +8009,8 @@
   "news|9b7b50577345": 1796949970.5789087,
   "news|eab87fe87b6f": 1796949974.1769629,
   "news|9957664e3735": 1796949974.9517832,
-  "news|2fafc2eac654": 1796950897.5743892
+  "news|2fafc2eac654": 1796950897.5743892,
+  "news|1c78325a3e5e": 1796951778.5687783
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8498,6 +8498,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-11T01:16:18.568862+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details</b>\n📰 WTOP News · Ven 11/12 01:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRHpFOVpRemVoczRzMnhuNEZ0YWxUUWlMNjdCV1JZWUszbDQtV0twWDItV0hkdXJhb1FOUFdGeUJSTm0zMFE3ckdvQVctcUZnbnhYSkIzMEFzYXlMazFTVzcwQ041SkVsREJNVVgzd3dvUExmekZEamNyQXJlYTMwVlVRZUNBdHRhTkxhWUJsaGpZSFRzS3lYZE5DUFAzaGc2UEw3ck1OaVhvakRHbFFiVTIyUS0xTE1veW45SEV2QnI4Rkl5Q2p4ZWg2WjBYVzQt?oc=5"
+  },
+  {
    "ts": "2026-12-11T01:01:37.574504+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Israel PM Netanyahu ousted as Gadi Eisenkot takes power</b>\n📰 Arabian Business · Jeu 10/12 23:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
@@ -8791,11 +8796,6 @@
    "ts": "2026-12-10T14:16:19.240297+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War</b>\n📰 The New York Times · Jeu 10/12 10:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGRDQ0JGcVJxb0N3Mmd5MmROaldOMlh3Vy16MndPTmFuTVpBb0dRa29PWVNqS3h2Njg5Snk1SXVsTVFHY29UYm9oak11TzUyemgxR3JwR25uTHhySTA4OGJvR2hSblo1UXVjcTVtUmxISjk3cFJqLUJiVm5Yc0pWbVFBUWVoN3JrWjZmUm9B?oc=5"
-  },
-  {
-   "ts": "2026-12-10T14:16:18.399938+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump administration warned by top commander Iran war needed better plan weeks before strikes: report</b>\n📰 The Independent · Jeu 10/12 12:53\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3VLMUk1SjBwVHpHdlJZbHhiRlJEejFHOWZiNDJhUUxIMjUzbUdOSlYyMHBTaGFHeE9Vb01nWlJJZUxhckRUZHZXZ1ZtelhhWXZlMTBjNXIxMWpjakxwakx3YjB1Y19WQ2llRFZEcEJEM09BZVZWS2sxeS1oNld4U1FNVUxacWF4a1pTX1pVTTB0RHZIemNwT1k3VlpzS1BoQnFmbHY0Tm51WEdpVjhISQ?oc=5"
   }
  ],
  "daily_forecast": {
