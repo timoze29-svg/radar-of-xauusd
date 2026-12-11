@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1796961675.142931,
+   "ts": 1796965282.0878038,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "8c8bc84c0c50",
-  "9636116da2b1",
-  "43dfbb266644",
-  "f178ae6c2966",
   "dd60e13a55af",
   "a4f7d630b957",
   "39039d71c8f2",
@@ -3978,7 +3974,11 @@
   "377ccfc0168e",
   "e08a4d70dcae",
   "2e3df16c6620",
-  "1a41fdec67ac"
+  "1a41fdec67ac",
+  "7e25cdf279e7",
+  "01ad28d869b0",
+  "769fd9645508",
+  "0be0f20bafb5"
  ],
  "news": [
   {
@@ -4340,6 +4340,18 @@
    "cat": "fed",
    "raison": "Pressions politiques contre les hausses de taux, favorables à terme pour l'or.",
    "method": "IA"
+  },
+  {
+   "title": "Trump Pushes For Rate Cuts As Fed Signals More Hikes In 2027",
+   "source": "Forbes",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdHRET3p3SERFbVcwNXY1S29vRXdqUW9RRW83bzJKOVBfRGJ5NWVfX1V5WmtGZE0tVGJxelk5Z2xvRXVSNW9fVzFwZUlxbnh1QjJPOWxpUE9fR0NIRkRuYmxqTnk4M3lBdTkyRnlPTW1QbFVIQUJuUU1rSzQ3d1MyWDJfLTYyWWxIVFhVRTJydDlQSkdSUUlGQg?oc=5",
+   "published": "2026-12-10T19:12:57+00:00",
+   "id": "7e25cdf279e7",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
+   "method": "mots-clés"
   },
   {
    "title": "Gold buying rebounds as Fed rate hike weighs on prices: Retailers rush to restock gold bars and coins amid",
@@ -6368,18 +6380,6 @@
    "cat": "géopolitique",
    "raison": "Risque accru de frappes prolongées au Moyen-Orient alimentant les achats de précaution.",
    "method": "IA"
-  },
-  {
-   "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
-   "source": "Kitco",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnQzRGlwM1dndjBpb2lzWXJzMVRaWVNkVl80dlBtQmtIelNxYWh2N1lRRS1jVHVqUDVfSVV6RnpkNTBnMjUxMWNXaHowMVBHbnMyT3RoWHJ4ZEJXTUttOUhuZk9ISjRCYTZoMjJwRFgzcE5mUGNnOTZnUEdxRXFDV0w2ZldjQUhwVEFUQWh1ZHJUdkVVY0lWX3JIRkdMekhtdUpKbDU4MmZ3alFnOTB2WDdMM0Vfdw?oc=5",
-   "published": "2026-12-09T22:11:57+00:00",
-   "id": "5c14e999b47b",
-   "impact": 2,
-   "cat": "or",
-   "raison": "Fort momentum haussier d'éviction des shorts malgré le resserrement monétaire.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7996,7 +7996,8 @@
   "news|d61e2d853f65": 1796953573.0538404,
   "news|612bcc327423": 1796955365.5892556,
   "news|da3928a36fe7": 1796964378.1165018,
-  "news|e08a4d70dcae": 1796964381.5834856
+  "news|e08a4d70dcae": 1796964381.5834856,
+  "news|7e25cdf279e7": 1796965304.2919793
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8484,6 +8485,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-11T05:01:44.292067+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Pushes For Rate Cuts As Fed Signals More Hikes In 2027</b>\n📰 Forbes · Jeu 10/12 20:12\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxPdHRET3p3SERFbVcwNXY1S29vRXdqUW9RRW83bzJKOVBfRGJ5NWVfX1V5WmtGZE0tVGJxelk5Z2xvRXVSNW9fVzFwZUlxbnh1QjJPOWxpUE9fR0NIRkRuYmxqTnk4M3lBdTkyRnlPTW1QbFVIQUJuUU1rSzQ3d1MyWDJfLTYyWWxIVFhVRTJydDlQSkdSUUlGQg?oc=5"
+  },
+  {
    "ts": "2026-12-11T04:46:21.583590+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold heads for weekly loss on firm dollar, Fed tightening outlook</b>\n📰 Reuters · Ven 11/12 04:09\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5"
@@ -8777,11 +8783,6 @@
    "ts": "2026-12-10T14:46:13.492659+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 105.25 → prix : <b>105.26</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.34 | 60j -0.1"
-  },
-  {
-   "ts": "2026-12-10T14:46:12.495224+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says US is on course to win war with Iran, rejects troop withdrawal calls</b>\n📰 سانا · Jeu 10/12 11:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUEFVX3lxTE80SzlWUVhUeTRqUFpXUlpneWtMRFYtRHkxU04wMG9abWwtN1BCQXJJUVphRlVGOEVDYTl0ck0yRDZPRHgxR19xQURadU1DVGxS?oc=5"
   }
  ],
  "daily_forecast": {
