@@ -979,13 +979,6 @@
   }
  },
  "seen_news": [
-  "6e66e5594ef8",
-  "32c4bea237ef",
-  "4a34923c353a",
-  "af365bd9e24b",
-  "e9e34fb7b071",
-  "b9df94f46668",
-  "278df7bfa161",
   "01fa125ed778",
   "8e2af1f055e8",
   "bb550678fa48",
@@ -3978,9 +3971,28 @@
   "d7c497a4f6ce",
   "5e41e405531e",
   "feef25c70323",
-  "6c5ac48cfe13"
+  "6c5ac48cfe13",
+  "b8f83c82f612",
+  "2283ba88ccb0",
+  "28cafbcbc355",
+  "feb3f94652b9",
+  "fa457bb5fa78",
+  "cafa9fa0c62b",
+  "bc5a1aff65a1"
  ],
  "news": [
+  {
+   "title": "UAE residents' update: Saudi-Houthi escalation, Hormuz concerns and Dubai travel rush",
+   "source": "Gulf News",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlNNblJoRmRBLVkzYWZxQkNfZHV3UGc3SmFaNnYyWlh2TGY5cDY1VE9nWGdHZXFLdFQ2RWNwc3FoUEhjS2xrSDNRd0MtdGNSWnhSYk9Pc29DeEhPUzFBUFhVR3RrVkY1bGk0OWNQRkZ0ZGIwaXpRcEtBUnBmZkJvUmdoUlRfOE9ETTJMdXRQTTRyUXB6NUZKdVBuaWx1emx0SmZCX1lyRkZFUEt3VW0yOUVSTHp5amxxWGhn0gHLAUFVX3lxTE9kQ0FxQXF5N19hM3RSdVkwejBTQ1lrTmhQNFJucEVRVWhMX3pKdlVKelRvUVhPUzBST2JUcVF4Q2FFOUZ5WFY5S3RiUjFuRTh4NHU0ZmlZWUx1eV9mTS05U3M5MmJqWHprYVBvSlBnemMwOWhpVHlLUjBEcFhuSVZkU0ZrOVlQSmZEWjdvOGtUMGEwcWhsQVpBMmE0UWhkTmZyVEhQQi16eTAtNVUzV3lsOXRIT21DcmhpdDFmckd6OFQ3cm5tdFZaSndz?oc=5",
+   "published": "2026-12-11T15:32:16+00:00",
+   "id": "fa457bb5fa78",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers",
    "source": "Mining.com",
@@ -6368,22 +6380,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "U.S. Treasury Yields Turn Higher as Investors Absorb Fed’s Hawkish Shift",
-   "source": "WSJ",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5",
-   "published": "2026-12-10T07:11:00+00:00",
-   "id": "ca561f0a1ca1",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|7b74412fa9c6": 1795188690.4949687,
   "news|a0024d0aee63": 1795189758.8056295,
   "news|5ba62e404d17": 1795189759.554249,
   "news|b524874a0249": 1795189760.3016875,
@@ -7991,7 +7990,8 @@
   "pre15m|2026-12-11T09:40:00-05:00": 1796998575.7131245,
   "news|c5a42b624422": 1797001302.3826847,
   "news|435306874223": 1797002169.5908225,
-  "post|2026-12-11T09:40:00-05:00": 1797002170.5809782
+  "post|2026-12-11T09:40:00-05:00": 1797002170.5809782,
+  "news|fa457bb5fa78": 1797003972.1277163
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8479,6 +8479,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-11T15:46:12.127790+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>UAE residents' update: Saudi-Houthi escalation, Hormuz concerns and Dubai travel rush</b>\n📰 Gulf News · Ven 11/12 16:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlNNblJoRmRBLVkzYWZxQkNfZHV3UGc3SmFaNnYyWlh2TGY5cDY1VE9nWGdHZXFLdFQ2RWNwc3FoUEhjS2xrSDNRd0MtdGNSWnhSYk9Pc29DeEhPUzFBUFhVR3RrVkY1bGk0OWNQRkZ0ZGIwaXpRcEtBUnBmZkJvUmdoUlRfOE9ETTJMdXRQTTRyUXB6NUZKdVBuaWx1emx0SmZCX1lyRkZFUEt3VW0yOUVSTHp5amxxWGhn0gHLAUFVX3lxTE9kQ0FxQXF5N19hM3RSdVkwejBTQ1lrTmhQNFJucEVRVWhMX3pKdlVKelRvUVhPUzBST2JUcVF4Q2FFOUZ5WFY5S3RiUjFuRTh4NHU0ZmlZWUx1eV9mTS05U3M5MmJqWHprYVBvSlBnemMwOWhpVHlLUjBEcFhuSVZkU0ZrOVlQSmZEWjdvOGtUMGEwcWhsQVpBMmE0UWhkTmZyVEhQQi16eTAtNVUzV3lsOXRIT21DcmhpdDFmckd6OFQ3cm5tdFZaSndz?oc=5"
+  },
+  {
    "ts": "2026-12-11T15:16:10.581726+00:00",
    "kind": "post_event",
    "text": "📊 <b>RÉCAP 36 MIN APRÈS L'ANNONCE</b>\n\n🇺🇸 <b>FOMC Member Barkin Speaks</b> : prév. — (chiffre réel : voir ton calendrier)\n🇺🇸 <b>FOMC Member Goolsbee Speaks</b> : prév. — (chiffre réel : voir ton calendrier)\n\n<b>Réaction :</b>\nDXY +0.09%\nTaux 10 ans -1.6 pb\nOr -24.9$ (extrême -36.0$, range 37.0$)\n\n⚪ Réaction mitigée : pas de lecture claire du marché\n✅ Le mouvement TIENT (garde l'essentiel de son extension)"
@@ -8772,11 +8777,6 @@
    "ts": "2026-12-10T22:16:09.420523+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump's 50% tariffs on Canada take effect as Carney vows to retaliate - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 10/12 11:15\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5"
-  },
-  {
-   "ts": "2026-12-10T22:01:42.042769+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US lawmakers seek to choke off Iran war ahead of funding deadline</b>\n📰 Iran International · Jeu 10/12 20:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyQmZhVFR6aEpYUzhRMEtSRC1TSjMwODJzZ1prakZfa1phelVRS1hCN3RnNlo2MHhJR1lleWJuR2ZYTUdfYkp2Y2U4OXhIaEs2ckE?oc=5"
   }
  ],
  "daily_forecast": {
