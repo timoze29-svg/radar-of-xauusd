@@ -979,7 +979,6 @@
   }
  },
  "seen_news": [
-  "5ccb4b0367c2",
   "3065f84149c7",
   "b4463de5b006",
   "ff1dca78b638",
@@ -3978,7 +3977,8 @@
   "edfcfe53c56c",
   "0266419d22cc",
   "e5646a5a35af",
-  "aa24b52a75a3"
+  "aa24b52a75a3",
+  "ff1d87d87eab"
  ],
  "news": [
   {
@@ -6383,7 +6383,6 @@
   }
  ],
  "fired": {
-  "news|5400c1abf380": 1795200411.634144,
   "news|eeeffa038762": 1795201306.0933623,
   "news|1bf141480e06": 1795201306.977126,
   "news|8343e235166f": 1795202260.181216,
@@ -7984,7 +7983,8 @@
   "news|71e574577222": 1797012973.744608,
   "news|d6b183800d14": 1797012974.5387685,
   "news|e5646a5a35af": 1797014769.5378895,
-  "pre15m|2026-12-11T14:00:00-05:00": 1797014773.8946688
+  "pre15m|2026-12-11T14:00:00-05:00": 1797014773.8946688,
+  "pre15m|2026-12-11T14:15:00-05:00": 1797015702.0950317
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8472,6 +8472,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-11T19:01:42.095114+00:00",
+   "kind": "pre_event",
+   "text": "⏰ <b>13 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>FOMC Member Cook Speaks</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
+  },
+  {
    "ts": "2026-12-11T18:46:13.894723+00:00",
    "kind": "pre_event",
    "text": "⏰ <b>14 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>FOMC Member Waller Speaks</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
@@ -8765,11 +8770,6 @@
    "ts": "2026-12-11T01:01:37.574504+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Israel PM Netanyahu ousted as Gadi Eisenkot takes power</b>\n📰 Arabian Business · Jeu 10/12 23:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
-  },
-  {
-   "ts": "2026-12-11T00:46:14.951910+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran threatens to retaliate against region for US Kharg Island attack</b>\n📰 DD News · Jeu 10/12 10:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3NUMnBUOXAyU0RYTTlRcDVtaHZ5TDVhUDF6UUt2YU50eTN5TUFiT3BiUzhxak5QY1p6dk82eTgwbExZYkNTSm9lMzdMM0lOLU1mTTNDdGZJaHJBdkc0a3ZKcjhMZWR5cENIbGtRRTJSNkZlZjNENXhJdHFnMXlkTm9uSWQzbEFMRk81SVJSR2hKUzZ3eFBoaDdkNA?oc=5"
   }
  ],
  "daily_forecast": {
