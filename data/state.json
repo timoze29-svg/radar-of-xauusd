@@ -979,7 +979,6 @@
   }
  },
  "seen_news": [
-  "a7a6a9a35e60",
   "ddca6e6c2009",
   "78eca54ebe4b",
   "1bb1ceecb351",
@@ -3978,7 +3977,8 @@
   "982dd22d4570",
   "2c2d00e01278",
   "2da5b2b9ce40",
-  "f5e5a5b7003a"
+  "f5e5a5b7003a",
+  "abc224acad9d"
  ],
  "news": [
   {
@@ -4747,6 +4747,18 @@
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Significant storm heading toward Middle East amid Iran war, forecasts show - ABC News",
+   "source": "Breaking News, Latest News and Videos",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGVuZmI2Sjh5TjRhZXdKdk4xOGNyNV9oQ3lfQ0ttWmtfbFJWUnRaQUVld2JwTzNNSzI4dksxcXZ1VUVlMUpNT09ibTVLUm1kanhicWZJbzh2cEdGMFhTbU0tdk5zVGRBcFJJUUtqNHA3NmNrYmgxUE1Va0ZmaHRlMnVyYjNyaDhWWHJxRzAybFpBVk00ODlLODBiM0ZHWlVBSHhBbFNmY9IBrAFBVV95cUxNS0ZKYVVBS0R5Z1RsZGtFaDFocGNIS1pwSTRhYTRqb2pMRnZLZnhOelZRVmo1clJuZzFpZlI2YnVwMHQyMnphY21wc0dDR1NCVVRXUjQxbUJiNlNJSV8wRW1Gc3dwQ1cya19NY0xyX2VJakJ5dFBJWDAycmx3YV9FNGV0WHNFSDEwSng5cGhYbzNudTFYVVo3aW9QYXhMajI4dkE2eDhUT1Rjb2cw?oc=5",
+   "published": "2026-12-10T12:08:13+00:00",
+   "id": "abc224acad9d",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6368,18 +6380,6 @@
    "cat": "politique US",
    "raison": "Accord budgétaire temporaire écartant le risque immédiat de paralysie de l'administration américaine.",
    "method": "IA"
-  },
-  {
-   "title": "Cost of presidential tariffs on Texas since March 2025 hits $47 billion",
-   "source": "Texas Public Radio | TPR",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaTN1SFIyZzM5UnZkN2dKSURmOXppRU5zNHhCcE9JUFZhdUFGelhiandwX2Frb0FoVGludjNIUmpkT0s2SzBHV09RNWs3SHNTWGNBNFVtalhpRzFHM0ZmVnNxZ1NGTzhkY0w2UEZabGFVUDB3N3pqdzNldi14MVpKYU14M3lzY185VEJhdlBuQUNKa0sxRmJvX3RkMzF6M2N3a2Z2dVVXTWNQNUJmZnNqUng4X3R1QlFvNEVn?oc=5",
-   "published": "2026-12-09T19:50:43+00:00",
-   "id": "4f590f1dd005",
-   "impact": 4,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8004,7 +8004,9 @@
   "news|1d0a46cd1081": 1796945579.1504688,
   "news|e2cde30543c2": 1796946374.8074224,
   "news|2da5b2b9ce40": 1796946997.2061653,
-  "news|f5e5a5b7003a": 1796947000.8141642
+  "news|f5e5a5b7003a": 1796947000.8141642,
+  "news|abc224acad9d": 1796947300.8915873,
+  "big|EURUSD|2026-12-11": 1796947302.0225255
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8492,6 +8494,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-11T00:01:42.022585+00:00",
+   "kind": "big_move",
+   "text": "🌋 <b>MOUVEMENT ANORMAL</b> — EUR/USD\n-0.01220 aujourd'hui = 1.7× l'ATR\n🥇 🔴 baissier pour l'or"
+  },
+  {
+   "ts": "2026-12-11T00:01:40.891664+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Significant storm heading toward Middle East amid Iran war, forecasts show - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 10/12 13:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGVuZmI2Sjh5TjRhZXdKdk4xOGNyNV9oQ3lfQ0ttWmtfbFJWUnRaQUVld2JwTzNNSzI4dksxcXZ1VUVlMUpNT09ibTVLUm1kanhicWZJbzh2cEdGMFhTbU0tdk5zVGRBcFJJUUtqNHA3NmNrYmgxUE1Va0ZmaHRlMnVyYjNyaDhWWHJxRzAybFpBVk00ODlLODBiM0ZHWlVBSHhBbFNmY9IBrAFBVV95cUxNS0ZKYVVBS0R5Z1RsZGtFaDFocGNIS1pwSTRhYTRqb2pMRnZLZnhOelZRVmo1clJuZzFpZlI2YnVwMHQyMnphY21wc0dDR1NCVVRXUjQxbUJiNlNJSV8wRW1Gc3dwQ1cya19NY0xyX2VJakJ5dFBJWDAycmx3YV9FNGV0WHNFSDEwSng5cGhYbzNudTFYVVo3aW9QYXhMajI4dkE2eDhUT1Rjb2cw?oc=5"
+  },
+  {
    "ts": "2026-12-10T23:56:40.814279+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>House passes war powers resolution directing Trump to pull out of Iran</b>\n📰 New York Post · Jeu 10/12 23:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQeHlNQkc2OUZOeThodXozd2R3ZGVHanF6TW1ZTndNNjZVVWhVbng4TWpxR21QeHQySlc1OFczRkRBN3JoU2cxOVNZSGVSZlhUa0lfTWFycFBTcGZzQzhacnE1a0dXcW10bk1iMUNiMkp3eW51RHpKcjF0ZUpDWkxwX1hZc0NqMVRrbkRIU2RuaTk0VDBOXzRkUjJYbzlUczRIY2FVU2pvT09YM0tPWHc?oc=5"
@@ -8780,16 +8792,6 @@
    "ts": "2026-12-10T13:31:34.863979+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference</b>\n📰 NPR · Jeu 10/12 14:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3ZuQW0yRkNTT2Q0blZJZnR0WnZtaXotRzlEZEpCbFl4d1ZjUVlDcHRHN0VkR0ZRVTdoMzJJTDZnMjJ3SVFWZUZLMVI0aHVEeHF6WG4yd2RzOFNoWnhUTHhXMzdoNjlyMVZSM3FjRXI2WXA4YmpCRTVwdi1JZGxybG9abE4tMEUtMFJZ?oc=5"
-  },
-  {
-   "ts": "2026-12-10T13:16:11.108797+00:00",
-   "kind": "pre_event",
-   "text": "⏰ <b>14 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>Core CPI m/m</b>  prév. 0.2% | préc. 0.3%\n🇺🇸 <b>Core CPI y/y</b>  prév. 2.9% | préc. 2.6%\n🇺🇸 <b>CPI m/m</b>  prév. -0.1% | préc. 0.4%\n🇺🇸 <b>CPI y/y</b>  prév. 3.7% | préc. 3.7%\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
-  },
-  {
-   "ts": "2026-12-10T13:16:10.045276+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Flaunting Russia’s Nuclear Might, Putin Warns Europe of Risks of Wider War</b>\n📰 The New York Times · Jeu 10/12 10:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGRDQ0JGcVJxb0N3Mmd5MmROaldOMlh3Vy16MndPTmFuTVpBb0dRa29PWVNqS3h2Njg5Snk1SXVsTVFHY29UYm9oak11TzUyemgxR3JwR25uTHhySTA4OGJvR2hSblo1UXVjcTVtUmxISjk3cFJqLUJiVm5Yc0pWbVFBUWVoN3JrWjZmUm9B?oc=5"
   }
  ],
  "daily_forecast": {
