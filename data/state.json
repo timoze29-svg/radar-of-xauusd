@@ -979,11 +979,6 @@
   }
  },
  "seen_news": [
-  "a49efb244ef0",
-  "5151f75f8758",
-  "b8ac03d4d82a",
-  "2c32752fe26c",
-  "a7777196e0dc",
   "3f747c7bb520",
   "cb3f18da58b1",
   "2476642ec9d9",
@@ -3978,7 +3973,12 @@
   "213d86778e70",
   "d5676a190f29",
   "47be836f018a",
-  "8f6fd689c77f"
+  "8f6fd689c77f",
+  "8ba208293403",
+  "6822fb718c18",
+  "fa88a85bc315",
+  "76091fcac7cc",
+  "a680f7a5ca30"
  ],
  "news": [
   {
@@ -4051,6 +4051,18 @@
    "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique, politique US)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "source": "CNBC",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
+   "published": "2026-12-11T04:22:00+00:00",
+   "id": "fa88a85bc315",
+   "impact": 9,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6368,22 +6380,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Rubio calls Zelenskyy ‘ungrateful’ and offers grim view on Russia-Ukraine peace talks",
-   "source": "Anchorage Daily News",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeWNSYmRqNWZMaVlfQ2dGbGhmV2JMc1JGaVp5cVE5S0FiY3pwcGpaeG5rSzQwNVU4R2QtaFpLOV9hSDRleXUtanVfT2pKNk01T1FaUVMtTHMxcW4wOUE1OFdjekpOSHV4bnNRanVrTkFRN2pobmVIQUU3NTBSWmpzNmdEbm9tWjZzME15LXhLZlVVYWd0cHFBOFZvb19KRHBLVll4dTVNNVJDcFdGNlc0Z3owZy04Y2gzSEpCaVVERG5YSU5FMkZF?oc=5",
-   "published": "2026-12-09T23:05:13+00:00",
-   "id": "0e5fa7487938",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Incertitude diplomatique prolongée en Ukraine maintenant une prime de risque favorable à l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|e3f5021cbf27": 1795156359.2262745,
   "news|246bf351ed6f": 1795159883.3459392,
   "news|0f2716eb9608": 1795160949.633806,
   "news|b9339b958b6a": 1795162762.3813205,
@@ -7997,7 +7996,8 @@
   "news|29df0be10e0e": 1796967975.3442662,
   "news|cb6d780cf2bb": 1796968898.4558823,
   "rep|daily|2026-12-11": 1796968905.3263333,
-  "news|47be836f018a": 1796969774.1272538
+  "news|47be836f018a": 1796969774.1272538,
+  "news|fa88a85bc315": 1796971564.921927
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8485,6 +8485,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-11T06:46:04.922022+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+9/10)\n\n<b>Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation</b>\n📰 CNBC · Ven 11/12 05:22\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5"
+  },
+  {
    "ts": "2026-12-11T06:16:14.127348+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Indian buyers snap up gold coins and bars as Fed rate hike lowers prices</b>\n📰 Industry Odisha · Ven 11/12 07:00\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQZnpiY2RaOFBRbjRVdG9faU5Kb2p6SllXaU1SbG5KZ043NkhFcFJmU2FrWWxjSHp2b19JWlVfTnJjajJrYzcxUXhjMEt6U25KU25mX21vUUMwWnVGa3RfcGZuN3BndVNFMW1KMDFjWW81Q1ZPWk9QREF2d0FyVmhYaW1hOTZONER1U01ES1BXWEFSMkJnQnk5UUxRNzgtSDY5a3c3YWNybTZ5UUxMQkZ2VmZB?oc=5"
@@ -8778,11 +8783,6 @@
    "ts": "2026-12-10T15:31:30.171622+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Days before Iran war, CENTCOM chief said it needed ‘more rigorous planning’ — NYT</b>\n📰 The Times of Israel · Jeu 10/12 10:58\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3BTUUtQcGxmVmFla1FrWk9IRUV6UU0wZUVqQWxKSFFmWWUtUlljcVk5Z3N0WW5OLXVrTXZTYTYteFFUWnBBdnJ0SkRCVG81ZU9iQXpDUExZMVJrS3FWTmRjcGZPMlhYRG1XXzUteXltT1BCRnBBOTlWa1B6Zk1ZYjdlUEs2eVVQYlhmSzZ0eGh6dXNvbTM5SHFvMzBIWnBrZDZRZGRfdkVRYWvSAbABQVVfeXFMTlNONHNBUWJyelFaSnpDd1lUR2xmaHc2X2JzamRQV3g1RzJINjVSNzdvNkFsSmRRWTRGQW4xMmVNaDFQSFg4VlppRTVpdzF0ZTFoS0kzZU5ESkVROUNtaDBnQVJvMERyYmhaN0h6cUdhY1d2dlVsZWV4NDBsMmFZOFVvSlRncnJEa1BpTi1BWE5aOXFLdW5xSmRwYW96UnpKb2xqTkoxZkhObnllcnZ6dDc?oc=5"
-  },
-  {
-   "ts": "2026-12-10T15:31:29.119615+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>Short-dated Treasury yields rise as CPI powers January Fed rate hike bets</b>\n📰 Investing.com · Jeu 10/12 15:08\n🧠 baissier or (fed, taux) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkZkRWU0dnEzS2wtZjRvalBZcmV5cndVd2k2RVJqaU1zWlkyODM4UXZVUUpjMXFzN2R3UXNGbnJ3eldOZll5TThDd2k0cUlWOHNjWV95emdNaDJOOXNlMG5YVW5HdzctNXBkU2wyWFhXb3g0anJJc00yU2NHcy1kNTZNR0o3NkNydlBoakpDNkg0MTdvS1RhSVFjT280QjZReHdvdTJIZkdBdW9SZkx4LWhvVUE0WTJjNGFB?oc=5"
   }
  ],
  "daily_forecast": {
