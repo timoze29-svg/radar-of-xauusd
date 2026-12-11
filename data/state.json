@@ -979,11 +979,6 @@
   }
  },
  "seen_news": [
-  "dd60e13a55af",
-  "a4f7d630b957",
-  "39039d71c8f2",
-  "6f8b8fcf4e9b",
-  "60cc342c5ee6",
   "e926eea5d7ea",
   "71f9b0a2162b",
   "060f57f77c1d",
@@ -3978,9 +3973,26 @@
   "7e25cdf279e7",
   "01ad28d869b0",
   "769fd9645508",
-  "0be0f20bafb5"
+  "0be0f20bafb5",
+  "f416388288e2",
+  "b16668abf632",
+  "59e69c733cf5",
+  "32e7e71b9678",
+  "042352dd4cd7"
  ],
  "news": [
+  {
+   "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+   "source": "CNBC",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5",
+   "published": "2026-12-11T04:27:00+00:00",
+   "id": "32e7e71b9678",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique, politique US)",
+   "method": "mots-clés"
+  },
   {
    "title": "US House votes again to end war on Iran, with support of four Republicans",
    "source": "Al Jazeera",
@@ -6368,18 +6380,6 @@
    "cat": "géopolitique",
    "raison": "Perspective de désescalade militaire avec l'Iran érodant la prime de risque géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "Donald Trump says US could continue Iran strikes at Hanukkah reception",
-   "source": "The Jerusalem Post",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GSTlYdmJRNVJhbU5qS08tQkc2a3BMelBsNzJ5TnNsMmpCam4xUEFydm96a3phRktrOFh4eGRWYlFUUXZvWG8xczVRYXMweUJpMER4V0pqRWVPdHFqSW04?oc=5",
-   "published": "2026-12-09T22:12:26+00:00",
-   "id": "87fbe41b4b13",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Risque accru de frappes prolongées au Moyen-Orient alimentant les achats de précaution.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7997,7 +7997,9 @@
   "news|612bcc327423": 1796955365.5892556,
   "news|da3928a36fe7": 1796964378.1165018,
   "news|e08a4d70dcae": 1796964381.5834856,
-  "news|7e25cdf279e7": 1796965304.2919793
+  "news|7e25cdf279e7": 1796965304.2919793,
+  "news|32e7e71b9678": 1796966181.650581,
+  "brk|GOLD|pdh|dn|2026-12-11": 1796966186.0103953
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8485,6 +8487,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-11T05:16:26.010455+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Or (XAUUSD)</b> casse le plus bas de la VEILLE\nNiveau : 3 702.90 → prix : <b>3 677.30</b>\nATR jour : 131.3$ | Pivot hebdo : 3733.3\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE en dessous dans <b>45%</b> des cas (extension médiane 12$, 685 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
+  },
+  {
+   "ts": "2026-12-11T05:16:21.650664+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>U.S. House advances resolution to halt Iran war as government shutdown looms</b>\n📰 CNBC · Ven 11/12 05:27\n🧠 haussier or (géopolitique, politique US) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5"
+  },
+  {
    "ts": "2026-12-11T05:01:44.292067+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Pushes For Rate Cuts As Fed Signals More Hikes In 2027</b>\n📰 Forbes · Jeu 10/12 20:12\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxPdHRET3p3SERFbVcwNXY1S29vRXdqUW9RRW83bzJKOVBfRGJ5NWVfX1V5WmtGZE0tVGJxelk5Z2xvRXVSNW9fVzFwZUlxbnh1QjJPOWxpUE9fR0NIRkRuYmxqTnk4M3lBdTkyRnlPTW1QbFVIQUJuUU1rSzQ3d1MyWDJfLTYyWWxIVFhVRTJydDlQSkdSUUlGQg?oc=5"
@@ -8773,16 +8785,6 @@
    "ts": "2026-12-10T14:46:15.192476+00:00",
    "kind": "dollar_pressure",
    "text": "⚠️ <b>DOLLAR EN FORCE — risque de hausse</b>\n🥇 Lecture : <b>BAISSIER pour l'or</b>\n\n<b>Sur les 60 dernières minutes :</b>\n✅ DXY +0.27%\n▫️ Taux US 10 ans +0.2 pb\n▫️ Pétrole +0.06%\n✅ EUR/USD -0.36%\n✅ News dollar/Fed : 3 (impact moyen or -5.7)\n   • Gold remains under pressure as US CPI data backs Fed’s hawkish stance\n   • U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike\n\n<i>Pas assez d'historique pour chiffrer cette configuration : à confirmer avec ta technique.</i>"
-  },
-  {
-   "ts": "2026-12-10T14:46:14.352386+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -16)\nMoteurs principaux : Momentum or (vs MM50) (-13), Taux réels 10 ans (20j) (-13), Sentiment news 24h (+10)"
-  },
-  {
-   "ts": "2026-12-10T14:46:13.492659+00:00",
-   "kind": "breakout",
-   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 105.25 → prix : <b>105.26</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.34 | 60j -0.1"
   }
  ],
  "daily_forecast": {
