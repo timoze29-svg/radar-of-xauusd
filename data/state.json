@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1797012121.823237,
+   "ts": 1797034585.1774738,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.81,
-     "date": "2026-12-09",
-     "chg5": -0.1,
-     "chg20": 0.15,
+     "last": 2.8,
+     "date": "2026-12-10",
+     "chg5": -0.15,
+     "chg20": 0.02,
      "hist": [
-      2.23,
       2.21,
       2.28,
       2.29,
@@ -129,18 +128,18 @@
       2.9,
       2.89,
       2.88,
-      2.81
+      2.81,
+      2.8
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.13,
-     "date": "2026-12-10",
-     "chg5": 0.0,
-     "chg20": -0.07,
+     "last": 2.09,
+     "date": "2026-12-11",
+     "chg5": -0.02,
+     "chg20": -0.15,
      "hist": [
-      2.25,
       2.23,
       2.21,
       2.18,
@@ -259,18 +258,18 @@
       2.12,
       2.13,
       2.11,
-      2.13
+      2.13,
+      2.09
      ],
      "gold_rel": 1
     },
     "US2Y": {
      "name": "Taux US 2 ans",
      "last": 4.78,
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "chg5": -0.08,
-     "chg20": 0.22,
+     "chg20": 0.05,
      "hist": [
-      4.2,
       4.19,
       4.24,
       4.16,
@@ -389,16 +388,17 @@
       4.79,
       4.79,
       4.83,
+      4.78,
       4.78
      ],
      "gold_rel": -1
     },
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
-     "last": 3.89,
-     "date": "2026-12-09",
-     "chg5": 0.0,
-     "chg20": 0.01,
+     "last": 4.14,
+     "date": "2026-12-10",
+     "chg5": 0.25,
+     "chg20": 0.26,
      "hist": [
       3.63,
       3.63,
@@ -435,7 +435,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -519,7 +518,8 @@
       3.89,
       3.89,
       3.89,
-      3.89
+      3.89,
+      4.14
      ],
      "gold_rel": -1
     }
@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "d55b34fce212",
-  "ffc6bb735ee9",
-  "a2079a9bbb54",
   "a555bdace5eb",
   "93b7a7d68a69",
   "735fcb4af667",
@@ -3978,7 +3975,10 @@
   "ba16bca939fd",
   "182906654f56",
   "14aebb999162",
-  "759f1beeeb69"
+  "759f1beeeb69",
+  "33666d3ea0fe",
+  "dc1ffeea4abb",
+  "db84bbff1b60"
  ],
  "news": [
   {
@@ -7980,7 +7980,7 @@
   "news|b5675ae68a53": 1797030100.0938957,
   "news|538330020254": 1797032773.1730287
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-02": {
@@ -8466,6 +8466,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-12T00:16:42.347333+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -11)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-9), Taux US 10 ans (5j) (+9)"
+  },
+  {
    "ts": "2026-12-11T23:46:13.173106+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know</b>\n📰 Al Jazeera · Ven 11/12 12:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWF6cmtXZHVxWW93bkVPSTNtekF3Z0hCMF9TTlJoQ2drNjNlY0tEUi1DRmQ4ZWc4dExHTndFV2xEdE1CMm80Q0JOOGVpd2lPV3NnT1VzbDVIYXRDeTN5YW9aQ3V6RlJ0cmxTQkdQM0hIR2xPZ0xQYmFhZmY0SFZVU1lhSlprQ1pmWHo2SE1sWGRWenVxdjQ0QmhFR0x1QlRWVDNpLVVha0pzRFBlN1RmX09B0gG3AUFVX3lxTFBseTFwN2l3Q0hIbFJaLWM4SmZwWFpmQmdiZUJERG82Wm9jU3dpMl9oX1hWV2VwMzF6eWIyMEU2U3FMeWEzMnhVU3VXT2ZvNVJIN0VORFpUa0xlNHdaRGxqZ1R0ZkpuTUhBRUh5a1NxbFJ4Yy1oeGZSa0VwU1BRcXBPVlVyUXNTM1R0QWhrR2QxSUhOVE9RcVRlMmNSOFRuZGxkWnBNT2RKcURGTF9xX1hoSW15NVBtQQ?oc=5"
@@ -8759,11 +8764,6 @@
    "ts": "2026-12-11T06:46:04.922022+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+9/10)\n\n<b>Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation</b>\n📰 CNBC · Ven 11/12 05:22\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5"
-  },
-  {
-   "ts": "2026-12-11T06:16:14.127348+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Indian buyers snap up gold coins and bars as Fed rate hike lowers prices</b>\n📰 Industry Odisha · Ven 11/12 07:00\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQZnpiY2RaOFBRbjRVdG9faU5Kb2p6SllXaU1SbG5KZ043NkhFcFJmU2FrWWxjSHp2b19JWlVfTnJjajJrYzcxUXhjMEt6U25KU25mX21vUUMwWnVGa3RfcGZuN3BndVNFMW1KMDFjWW81Q1ZPWk9QREF2d0FyVmhYaW1hOTZONER1U01ES1BXWEFSMkJnQnk5UUxRNzgtSDY5a3c3YWNybTZ5UUxMQkZ2VmZB?oc=5"
   }
  ],
  "daily_forecast": {
