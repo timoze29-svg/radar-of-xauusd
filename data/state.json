@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "3fd6057deb05",
-  "23614ce3a7d8",
-  "2c6f8ebfc8fa",
   "2bb2a8a99982",
   "38803efd3c49",
   "01c1235e4be8",
@@ -3978,7 +3975,10 @@
   "ac540f70c862",
   "91b4e8eb12e3",
   "b7970c260f48",
-  "390d35748592"
+  "390d35748592",
+  "341c5b523b4b",
+  "f561284494b6",
+  "8d4f71c0e75d"
  ],
  "news": [
   {
@@ -4890,6 +4890,18 @@
    "id": "13476c69854a",
    "impact": 10,
    "cat": "géopolitique",
+   "raison": "haussier or (commerce, géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump’s trade war is hurting Canada, but Carney’s privatization agenda is turning the screws",
+   "source": "CUPE",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjJWUWt6M0VNT20xbjR6THU5SlFIX2FvUUV1VEVucll4MUk5SVR3Nkk4N0RSS010dk4xM25nazM5dWt6SnhsbmsyeUJaNkR1TTk1cGl5cGx6eUpoSlFGbk9CUktvSjdlZlM1T3FwUFhCM2cwUW10eXAxMTlzS2t4VEJlR0ttdVR6cFhRWGlxY0hvTHlsaVJ2Vk1yZkk?oc=5",
+   "published": "2026-12-11T16:00:55+00:00",
+   "id": "f561284494b6",
+   "impact": 10,
+   "cat": "commerce",
    "raison": "haussier or (commerce, géopolitique)",
    "method": "mots-clés"
   },
@@ -6368,22 +6380,9 @@
    "cat": "géopolitique",
    "raison": "La détente diplomatique avec l'Iran érode la prime de risque géopolitique sur l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Eisenkot sworn in as Israel's 15th ; Trump hints at further strikes on Iran TV7 Israel News 10 Dec.",
-   "source": "TV7 Israel News",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13eURUZm5CZ3dzajFYcFZqaDhqWTJsZXlwc01senV4UTA5aTVlRThuUDhxbmZ0SDJwTUZyaVlOMG44amlnZEp3S05LcXc1cE53UDFNMnh5SGdtSno2cEdrWFloY29ZeXRXTVVPWldQTlNnYWREdWRR?oc=5",
-   "published": "2026-12-10T19:33:04+00:00",
-   "id": "f377c6b5df6b",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "Menaces de frappes directes sur l'Iran dopant fortement la demande de valeur refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "big|BTC|2026-11-21": 1795231884.6482108,
   "news|b576a8c191ac": 1795232953.1970816,
   "brk|BTC|h250|dn|2026-11-16/2026-11-22": 1795232954.3273444,
   "news|c7bedd730f97": 1795235673.3941712,
@@ -7978,7 +7977,8 @@
   "news|f0c665d62166": 1797042684.984505,
   "news|b059f9710a5c": 1797043567.343968,
   "news|ba3b7f68e8ec": 1797043571.0663416,
-  "news|390d35748592": 1797046281.3157156
+  "news|390d35748592": 1797046281.3157156,
+  "news|f561284494b6": 1797047164.7344213
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8466,6 +8466,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-12T03:46:04.734508+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump’s trade war is hurting Canada, but Carney’s privatization agenda is turning the screws</b>\n📰 CUPE · Ven 11/12 17:00\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjJWUWt6M0VNT20xbjR6THU5SlFIX2FvUUV1VEVucll4MUk5SVR3Nkk4N0RSS010dk4xM25nazM5dWt6SnhsbmsyeUJaNkR1TTk1cGl5cGx6eUpoSlFGbk9CUktvSjdlZlM1T3FwUFhCM2cwUW10eXAxMTlzS2t4VEJlR0ttdVR6cFhRWGlxY0hvTHlsaVJ2Vk1yZkk?oc=5"
+  },
+  {
    "ts": "2026-12-12T03:31:21.315855+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Oil prices plunge more than 6% to lowest levels since August</b>\n📰 Arabian Business · Sam 12/12 01:56\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
@@ -8759,11 +8764,6 @@
    "ts": "2026-12-11T10:46:18.597156+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>Dollar Rallies on Fed Rate Hike Prospects</b>\n📰 TradingView · Jeu 10/12 21:33\n🧠 baissier or (dollar, fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFRfVUlKY29OMUM5dS1yNWxQT1hSU1hqNWtzSDNrMkdhMVZqVzVKQ2E2WlllUDM0OTd1NEFNcDdkb1hBeVd0ZHVtU1E3Wlg5U3FqMjBkd3c0SExRaXF0ODNzcmpsTU5aTU1hTE93SWdHWEhELXliS2xnVUFRQXh5SF9UZ1VwQUpHdVVyOV85bWYwd0RvWUtnMmh2dWVLdG5KNUE?oc=5"
-  },
-  {
-   "ts": "2026-12-11T10:16:28.044798+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -12)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-10), Fed (2 ans vs taux Fed) (-10)"
   }
  ],
  "daily_forecast": {
