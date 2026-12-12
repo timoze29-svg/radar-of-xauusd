@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1797034585.1774738,
+   "ts": 1797057103.117175,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797053461.4423692,
+   "ts": 1797057103.161418,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "09b09d0897a6",
-  "9288a1d0932b",
-  "d5d3ee473540",
-  "dd4604ba28c4",
   "c70d52fe98d0",
   "cc7ac029351c",
   "bcf1fcb1501e",
@@ -3978,7 +3974,11 @@
   "af52a6d6fe8c",
   "0c71cbf53f08",
   "4dba42b9554e",
-  "614e370bbfd6"
+  "614e370bbfd6",
+  "38d85fa466f9",
+  "6a95bcfd284a",
+  "f0572c9518c4",
+  "fa3badd2196b"
  ],
  "news": [
   {
@@ -4951,6 +4951,18 @@
    "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (commerce, géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Dollar Fades As T-note Yields Drop on Oil Plunge",
+   "source": "TradingView",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTjVzbWZBckRURjNyZjNtQUpHdXlpVmRraF96Q2FpVUdUQ0dvbXZzZk05WDExdFNHcVo1RkprMUNIWXFoQTRpeDJyNktuQjVuNUdudlAwTjQ2N25oXzhEWW9WTDRtX3ZPSlFJWWRpRkNLSVhnZnBQQ1JXYmZvS1Z6WjFjT2phTjd6N0hCYWRoWGxYYkNQMHd1U2g5ZENHcDdxWmJ5WExKTW9Ya2c?oc=5",
+   "published": "2026-12-11T16:05:04+00:00",
+   "id": "f0572c9518c4",
+   "impact": 4,
+   "cat": "taux",
+   "raison": "haussier or (taux)",
    "method": "mots-clés"
   },
   {
@@ -6367,18 +6379,6 @@
    "impact": 3,
    "cat": "géopolitique",
    "raison": "Tensions énergétiques et risques de guerre soutenant l'or via l'inflation et refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "AI is burning a hole in Trump’s tariff agenda",
-   "source": "Lowy Institute",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjhRcnpsTFhrZXQxWUpES3g1YVhyS0NvRXRZVGFuOFpDWTBLYVlXV05ueWpZR0RZdllVUkZPbWV4YmdPWkR2bHVxVlBMaWg0enRBUy1qWFI0N1BKdUp6N2p2dGlhaVBha0pWZlVTTXRzOFdpVUU0MVJGYUNQQUkyMzNhVWx5Z2I3ZzJUNWF5LXNBaS16U0E?oc=5",
-   "published": "2026-12-10T22:00:00+00:00",
-   "id": "2f3c6d2b6bdb",
-   "impact": -1,
-   "cat": "commerce",
-   "raison": "Frein potentiel aux tarifs douaniers inflationnistes de Trump, impact marginal direct sur l'or.",
    "method": "IA"
   }
  ],
