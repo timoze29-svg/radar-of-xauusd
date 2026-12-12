@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "d347e96d0418",
-  "928e8be2bea8",
-  "71728da35920",
-  "53b437f85908",
   "7754942727b4",
   "4b236217d7e6",
   "f977c69d0dde",
@@ -3978,7 +3974,11 @@
   "b86c552bde96",
   "1e83b46b902d",
   "be7a804172ef",
-  "ef8d45a3f37d"
+  "ef8d45a3f37d",
+  "e7fe5f6aaa2c",
+  "2173c744c73a",
+  "e033b0ec2c09",
+  "720b7de91c0b"
  ],
  "news": [
   {
@@ -5626,6 +5626,18 @@
    "method": "IA"
   },
   {
+   "title": "Hawkish Fed outlook leaves euro facing seventh straight weekly loss",
+   "source": "www.tmgm.com",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWkc4dy14R1RwRThidDlvYTdtdndJUlZxR2U4ODdoMGZydUdaZllpWjBIMnNlamxvUkQyYlI3VDZWZ2l2WTF6TUs1S0xiQkJwVXBtLTR4ekZuTUQyX3E5aW1rMGplMDh1YU9GQzNOcDNUb3pySFlsV3RvdmNEZkVobkd6S0R4MzhOZ05YaFN5ajJZVnhWQXFjczBrR3lEX2xVNV9RMGRUV1FiOERMN2R2UGYtZkVPNmFVT3V2dTMyODNZUHY4YXJkNVlQbExJWF83?oc=5",
+   "published": "2026-12-11T15:20:36+00:00",
+   "id": "2173c744c73a",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Can the euro avoid a seventh consecutive weekly loss amid a hawkish Fed outlook?",
    "source": "www.tmgm.com",
    "theme": "Dollar",
@@ -6368,24 +6380,9 @@
    "cat": "inflation",
    "raison": "Inflation persistante incitant la Fed à maintenir des taux élevés, renforçant les rendements réels.",
    "method": "IA"
-  },
-  {
-   "title": "USD/JPY Price Forecast: Pulls back to around 161.00 as US Dollar weakens",
-   "source": "www.tmgm.com",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMms0dUkyRG1hejNkYXpKU25SS25EUW5OUUs2TG9yZGhDajNqMk9vaFZCZF9jVkVhaEMzUEwwcHZnSTV1Wm1UWTBIaXEwZ3JVOE1iV3MxdWhjM083b3NReXUtOFUwSnpRbWU2amFlS1lmQW5nZjVRbTk0NTZQYm0tVkhpVnpZOG4ybHdQZW1SRGh4VlFsaUFUX0pxaklEQ3N5RHhEcV9ZS20wX2x5djYzRktGZ2d1bHpMalVfSjVkT0pKbWJZY2JveVI1TVB5dDlMU3c?oc=5",
-   "published": "2026-12-11T09:27:46+00:00",
-   "id": "d1bdc1098fe9",
-   "impact": 2,
-   "cat": "dollar",
-   "raison": "Faiblesse du dollar américain qui soutient mécaniquement le prix de l'once d'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|cf4b8a1f923e": 1795266107.837459,
-  "news|7fab656508ef": 1795266975.33503,
-  "news|fe27c7ddbd43": 1795268773.7942023,
   "news|15578d5bcb91": 1795275973.7147193,
   "news|07b22771a2de": 1795277119.1553075,
   "news|dde313d296fb": 1795277119.9606438,
@@ -7974,7 +7971,8 @@
   "news|78badf83d1a7": 1797059768.6646018,
   "news|3d3cf4ca6274": 1797072446.3416624,
   "news|bef685729ea1": 1797077770.4050906,
-  "news|0e3269ee9b15": 1797077774.0817254
+  "news|0e3269ee9b15": 1797077774.0817254,
+  "news|2173c744c73a": 1797088568.5267525
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8462,6 +8460,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-12T15:16:08.526839+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Hawkish Fed outlook leaves euro facing seventh straight weekly loss</b>\n📰 www.tmgm.com · Ven 11/12 16:20\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWkc4dy14R1RwRThidDlvYTdtdndJUlZxR2U4ODdoMGZydUdaZllpWjBIMnNlamxvUkQyYlI3VDZWZ2l2WTF6TUs1S0xiQkJwVXBtLTR4ekZuTUQyX3E5aW1rMGplMDh1YU9GQzNOcDNUb3pySFlsV3RvdmNEZkVobkd6S0R4MzhOZ05YaFN5ajJZVnhWQXFjczBrR3lEX2xVNV9RMGRUV1FiOERMN2R2UGYtZkVPNmFVT3V2dTMyODNZUHY4YXJkNVlQbExJWF83?oc=5"
+  },
+  {
    "ts": "2026-12-12T12:16:14.081839+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Euro eyes seventh consecutive weekly loss amid hawkish Fed outlook</b>\n📰 FXStreet · Ven 11/12 16:07\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUE3S2VIVUZXUWZLU1VlRG1xWmF6aEtwZUN4WDU4ekZlOTVmaEQyRHdpdkFRNmkteERHc3JBdnF0ZFRvLTVDbUplTkk1ZXJEQXpqaXRxSHNBVXhGSVIxa3Z4WTA5bk1EalZWSVJ3NkNpZU4xelowVGFMbnhkVm54Yks4VGl6eDhKLXV6TTJKcHo3cGNNd1VGYnUyWmhPcWtrSW5BTE1XUWxVTC10Q0E?oc=5"
@@ -8755,11 +8758,6 @@
    "ts": "2026-12-11T15:01:42.382770+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+9/10)\n\n<b>Oil Prices Fall 6% On Hopes For Iran War De-Escalation</b>\n📰 The Globe and Mail · Ven 11/12 15:26\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUTBKWUNRRWN1TXhpbndqTFI5OG9fRmQ4T1dUa1ljeDA2Mlk4Y1BNVGFKUGVKcWhjRkJNaHpBeDI4SVhxSGJkdUtzRDVJWlpuNEY5aFhvSDU1aEdleEItQl9kRGR6UWNUYUVNUFd5c1U5bkFGd3NxallfTXRWM3JtanNYV1M3bzRZWWxCVGxpQkczbVJWMjJVdGJQVEtLSXNrUG9mS0lEWmRZWjRKQlY5eHlnbXl4REQ2WHNPVW91X1E1Y2xwN1A2S0s4UGc5T3lmOVRB?oc=5"
-  },
-  {
-   "ts": "2026-12-11T14:16:15.713178+00:00",
-   "kind": "pre_event",
-   "text": "⏰ <b>24 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>FOMC Member Barkin Speaks</b>  prév. — | préc. —\n🇺🇸 <b>FOMC Member Goolsbee Speaks</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
   }
  ],
  "daily_forecast": {
