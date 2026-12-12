@@ -526,14 +526,13 @@
    }
   },
   "cot": {
-   "ts": 1797004892.5803127,
+   "ts": 1797048947.0630858,
    "data": {
-    "date": "2026-12-01",
-    "net": 151238,
-    "chg_week": -6111,
-    "percentile_3y": 3,
+    "date": "2026-12-08",
+    "net": 160260,
+    "chg_week": 9022,
+    "percentile_3y": 10,
     "hist": [
-     223886,
      233978,
      240700,
      231173,
@@ -584,7 +583,8 @@
      190107,
      166132,
      157349,
-     151238
+     151238,
+     160260
     ],
     "lecture": "Spéculateurs peu positionnés → carburant haussier dispo"
    }
@@ -979,11 +979,6 @@
   }
  },
  "seen_news": [
-  "38803efd3c49",
-  "01c1235e4be8",
-  "d33bc85309d8",
-  "937d193f3493",
-  "7770d434c51d",
   "dee7be44b6ec",
   "967382da0d2e",
   "ba9d32477c70",
@@ -3978,9 +3973,26 @@
   "341c5b523b4b",
   "f561284494b6",
   "8d4f71c0e75d",
-  "2195b995db13"
+  "2195b995db13",
+  "1929264b9430",
+  "dff38e3ab611",
+  "803913bef669",
+  "5f5e8cddcabe",
+  "2eb2460e3cb9"
  ],
  "news": [
+  {
+   "title": "Treasury Rates Today: December 11, 2026",
+   "source": "Forbes",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
+   "published": "2026-12-12T03:06:09+00:00",
+   "id": "2eb2460e3cb9",
+   "impact": 0,
+   "cat": "autre",
+   "raison": "aucun déclencheur",
+   "method": "mots-clés"
+  },
   {
    "title": "Iran is running out of money as Trump's sanctions squeeze the regime",
    "source": "The Jerusalem Post",
@@ -3988,7 +4000,19 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6UkVOUS1uY21SMWwycTIyWUlYTkJYUHNlc2d1eW9ua0ZVNFVWczktT3gzT1RLYmpBTC1lcEtRNTA5M0RPbEtDR3FkMGlMd2hvLXNZS2RNbw?oc=5",
    "published": "2026-12-12T02:56:38+00:00",
    "id": "5a9165c7c7f8",
-   "impact": 5,
+   "impact": 1,
+   "cat": "géopolitique",
+   "raison": "Pressions financières accrues sur Téhéran maintenant un risque géopolitique latent au Moyen-Orient.",
+   "method": "IA"
+  },
+  {
+   "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+   "source": "The Guardian",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
+   "published": "2026-12-12T02:56:00+00:00",
+   "id": "5f5e8cddcabe",
+   "impact": 1,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -4000,10 +4024,10 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmpNVkktRkNBSEMyakt0cWpvYWZ4aDNiS3BUYlRBVTdWWXp5cFJrVktOV2JsUlZtU0diWWRDMmxad2pYRzU0QVBRUEd6ZmNMS1UzazdFUzFSQnhJajhvZWk1bThjdzRCUTFmakNfcFdzX0lzc3RRRkU0dERNY3lTM0hRUlpLelhXcHZKcGtJbTl5X0FKLVR6OVJwdw?oc=5",
    "published": "2026-12-12T02:30:21+00:00",
    "id": "b059f9710a5c",
-   "impact": 8,
+   "impact": -2,
    "cat": "fed",
-   "raison": "haussier or (fed)",
-   "method": "mots-clés"
+   "raison": "La Fed réaffirme son indépendance face aux pressions politiques, limitant l'anticipation de baisses agressives.",
+   "method": "IA"
   },
   {
    "title": "In handover meeting, Netanyahu urges Eisenkot to attack Iran immediately",
@@ -4012,10 +4036,10 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGtSajNtV2t6Vjd2LTVYNlJMTVRYVVhBUlViZTF1UFpWTXhRcERxMGd2eEIyYnQwaUFxZTdmSkR0Mm1PQklaaTVfVnM0cXdwYk5KRWJCUHpTSkpXUDhnY3ZvYUtwMTBMUVpDUk4xMW52RTc2cVZPdW9pSG1CRVBrYW9oeUNMeFNLWU5nellpN2dzb2VBN2JkQ2tQVjhydU9EbVpWNWNMcTVOZF9EUC1GT2R3QmVRWnV1Z1F3ZTNIMA?oc=5",
    "published": "2026-12-12T02:15:00+00:00",
    "id": "f0c665d62166",
-   "impact": 8,
+   "impact": 4,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Menace d'attaque immédiate contre l'Iran ravivant fortement la prime de risque géopolitique.",
+   "method": "IA"
   },
   {
    "title": "Labor Market Weakness? Not So Fast",
@@ -4030,52 +4054,16 @@
    "method": "IA"
   },
   {
-   "title": "Trump covering up Iran war deaths and injuries is deplorable",
-   "source": "San Diego Union-Tribune",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlNiRFVYWk54MFZEeW5UQTVmRDhVWG1PTjJ6eFQ4UGxyWUd6bS1MVTAzc2JESHdLLU1RTmpua2NpWmdxcW1OWGNjaGFZX2puUlUyQ2hpSTM2VDRJUng4UjAzOVd2U21oNkRrMWdnSHlCbFRrV2xsckNEMUt1emFmOVU1RHZUYVFiLV8xb2lZYnlBY3NFOENVdThVSTlyeUZRdkVRV3FUUXdPd1htWEE?oc=5",
-   "published": "2026-12-12T01:38:12+00:00",
-   "id": "53071111f28c",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
    "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
    "source": "wvgazettemail.com",
    "theme": "Géopolitique",
    "link": "https://www.wvgazettemail.com/ap/international/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-an/article_79090ca4-6d9c-5bae-8253-21e6522d786f.html",
    "published": "2026-12-12T01:30:00+00:00",
    "id": "d7e050200262",
-   "impact": 6,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Distractions from war in Iran contributed to mid - air collision at Idaho air show",
-   "source": "ktvh.com",
-   "theme": "Géopolitique",
-   "link": "https://www.ktvh.com/scripps-news-investigates/aftermath/military-report-finds-distractions-from-war-in-iran-contributed-to-mid-air-collision-at-idaho-air-show",
-   "published": "2026-12-12T01:30:00+00:00",
-   "id": "ba3b7f68e8ec",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "CME Gets Provincial Funding For Technology Grants To Tariff - hit SMEs",
-   "source": "canplastics.com",
-   "theme": "Géopolitique",
-   "link": "https://www.canplastics.com/news/cme-gets-provincial-funding-for-technology-grants-to-tariff-hit-smes/1003471800/",
-   "published": "2026-12-12T01:30:00+00:00",
-   "id": "e8ca1c673821",
-   "impact": 4,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
+   "raison": "Attentat ciblé à Kyiv confirmant l'absence de réelle désescalade sur le terrain.",
+   "method": "IA"
   },
   {
    "title": "Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point",
@@ -4084,10 +4072,10 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsTWhqd0s0RzFIZ2hJbTFkRGRtQ1Y5aEh4Sk1tQ0JnNGNSNFg0REcwUjJsZjZ0OGZxZjhUSVRWRm1qQndYLXBHWUh4czcxX2ozc1ZvV3hlMTdNdXpGY2RyMEVxNlNIb3Rza3UxNjNPYkFMYnhVR1ZqeUcwOA?oc=5",
    "published": "2026-12-12T01:29:08+00:00",
    "id": "b7970c260f48",
-   "impact": -6,
+   "impact": -1,
    "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Pourparlers d'une trêve temporaire en Ukraine réduisant marginalement la prime de risque.",
+   "method": "IA"
   },
   {
    "title": "Zelenskyy Agrees to Trump's Year-End Ceasefire Proposal",
@@ -4096,10 +4084,10 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSi1nenRENFZnN2w1cjZHVklZLXpFLTRYNEtUOHlfdkZkb01qV2FQLWJJQjd1eU80VGRydWNBVnN3bzIycF9faWpKQUFHNHZzelRGWlZwSzJZSjVBOURiTmRfT2NBRHNTdUhUdjhjZWd5TTRfLW5WVENoVFl6aVVYZDl2M2U?oc=5",
    "published": "2026-12-12T01:18:26+00:00",
    "id": "eb628d528bcb",
-   "impact": -6,
+   "impact": -3,
    "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Accord de Zelensky sur une trêve érodant temporairement la demande de valeur refuge.",
+   "method": "IA"
   },
   {
    "title": "Zelenskyy Agrees to Trump's Year-End and New Year Ceasefire",
@@ -4108,10 +4096,10 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSi1nenRENFZnN2w1cjZHVklZLXpFLTRYNEtUOHlfdkZkb01qV2FQLWJJQjd1eU80VGRydWNBVnN3bzIycF9faWpKQUFHNHZzelRGWlZwSzJZSjVBOURiTmRfT2NBRHNTdUhUdjhjZWd5TTRfLW5WVENoVFl6aVVYZDl2M2U?oc=5",
    "published": "2026-12-12T01:08:04+00:00",
    "id": "b4fce896e038",
-   "impact": -6,
+   "impact": -3,
    "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Confirmation d'un cessez-le-feu de fin d'année apaisant la prime géopolitique sur l'or.",
+   "method": "IA"
   },
   {
    "title": "Iran war live: Oil prices plunge more than 6% to lowest levels since August",
@@ -4120,10 +4108,10 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
    "published": "2026-12-12T00:56:42+00:00",
    "id": "390d35748592",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "impact": -3,
+   "cat": "inflation",
+   "raison": "Chute brutale du pétrole affaiblissant les anticipations d'inflation et la demande de couverture.",
+   "method": "IA"
   },
   {
    "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
@@ -4132,10 +4120,10 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZTBsNThHdEw5dHhSUkxpUWJXZ2xzZUtQNHIxRG9NSUh2dWR4WVRPcVhRRGx1Q3dxR1pBZkVCbE9qZWd1Y3dWU0xMN3BQU2tYUC1zWEhfdmR4OVJwMGhpS3ZjNVNlaDRsc3BGcEJCWnZoaG5UUkE3eTFBVkl3TjFVb01lUXctTmNzWnhYejV5WGVwVmZhMUJ5dTdkTUVpRFhsbFh2eTY5bmhrUkRaTFk5bdIBtgFBVV95cUxOWDFraEJwRERPTjRKR21INkpURC1Na2Zab05JNWt2OVBzMVNEcEx6b0Z2ZGRpS29EM0NOQ0lYWFBKeTlSQThHUTZ0R3kzRTNXaTNfdklmbGtIclh5WFpCdkltazRZb2J6SF9zWTFreHAyZEItQW11VHBSVnYtWW5MekVOZXpENDdXNnVBaHRhZlpXSVNvUzA0bU9relVpbUNHNml1TFJNeGZOTThGenh3T1NrSVZJUQ?oc=5",
    "published": "2026-12-12T00:53:12+00:00",
    "id": "76063d98cc0d",
-   "impact": 5,
-   "cat": "politique US",
-   "raison": "haussier or (politique US)",
-   "method": "mots-clés"
+   "impact": -1,
+   "cat": "géopolitique",
+   "raison": "Ouverture humanitaire américaine envers l'Iran signalant un léger assouplissement diplomatique à court terme.",
+   "method": "IA"
   },
   {
    "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
@@ -4144,10 +4132,10 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zT2dXT3BVQURENzN1V3J6ZW5aTVFpZE83QmVhdGZHOW85NkhxZHR3akNjTFpsMEVQQlV4WXl6UDRiQnF2QWFzYmZtWGRWdnBfaTJxWUI3LVE4b0E?oc=5",
    "published": "2026-12-11T22:21:56+00:00",
    "id": "14aebb999162",
-   "impact": 6,
+   "impact": 2,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Frappes meurtrières en Ukraine illustrant la brutalité continue du conflit malgré les discussions.",
+   "method": "IA"
   },
   {
    "title": "Trump says Putin agreed to holiday ceasefire in Ukraine - ABC News",
@@ -4156,10 +4144,10 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbTlIM3Y2b2g2VlNmQXo2QkZ2UlFodUZEM09KY3lNZmVyV1RBSUY4cGtwVGVaRi1IczBnNGZfQ0FqUGFUSjM2YXNKdHdZTVBlbWdWeFBWM1ZvcktRQ1MxcTY1Q0N3MmFVS3B6YjlFek1MemF1azdPS2hHX0tXSkN5YlR1VkpRLUVhMF83S3N2UHIzVUcwN2Nr0gGcAUFVX3lxTFBkNVhCeEo5M0VyQWZsaTdXa2tnLVgzUXNRUlF0ZDhxRkdDM3RueHc3OUtpblY0bzRrSzlGdnA5QlBJc3M4US11cFV0TVR0ZnBmLUMxQ3haZzJnbFFpbHhuNFdGQVNYUVVzbC05WVIybWtSMGlQVXFOaGM1MXNOQWdUeVduWDExTG1pSVN3MmxQRXU1UjFTRENhNHFTUw?oc=5",
    "published": "2026-12-11T22:15:52+00:00",
    "id": "2546126448e4",
-   "impact": -6,
+   "impact": -3,
    "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Accord bilatéral de cessez-le-feu pour les fêtes diminuant la prime de risque globale.",
+   "method": "IA"
   },
   {
    "title": "Democrats ducked a shutdown brawl over Iran. They insist the fight is just beginning.",
@@ -4168,10 +4156,10 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMmphMGY2WlJ4QUxHTTJUSjB1aVJIYkEtUEkxRk5IclBEay1pbWNGYU8wc2JEdHJ6WUdIc09yVFNMdTNuSGtGdFhMWWxjdS1IXzNIYUp5aVJkOHVtYzkyN2FRVnRSclJYXzBueGZaQVpORVFrYWp5b0xndmJBYmZ4OVZOdE5Bdw?oc=5",
    "published": "2026-12-11T22:05:00+00:00",
    "id": "54d8f98ef411",
-   "impact": 5,
+   "impact": -1,
    "cat": "politique US",
-   "raison": "haussier or (politique US)",
-   "method": "mots-clés"
+   "raison": "Risque immédiat de shutdown écarté à Washington, limitant la prime d'incertitude budgétaire.",
+   "method": "IA"
   },
   {
    "title": "Why Democrats chose to duck a shutdown fight over Iran — for now",
@@ -4180,10 +4168,10 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMmphMGY2WlJ4QUxHTTJUSjB1aVJIYkEtUEkxRk5IclBEay1pbWNGYU8wc2JEdHJ6WUdIc09yVFNMdTNuSGtGdFhMWWxjdS1IXzNIYUp5aVJkOHVtYzkyN2FRVnRSclJYXzBueGZaQVpORVFrYWp5b0xndmJBYmZ4OVZOdE5Bdw?oc=5",
    "published": "2026-12-11T22:05:00+00:00",
    "id": "08ea95ef2f10",
-   "impact": 2,
+   "impact": -1,
    "cat": "politique US",
-   "raison": "haussier or (politique US)",
-   "method": "mots-clés"
+   "raison": "Stabilité gouvernementale préservée à court terme, défavorable aux réflexes d'achat de panique.",
+   "method": "IA"
   },
   {
    "title": "Trump Puts Off Threat to Bomb Iran Power Grid, Iranian Agency Denies Report of Talks to End War",
@@ -4192,10 +4180,10 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjNuNUdVb1BYMEYydmludWlfdURzckNpdXlDZHBnazY5b0ZjYkRVZHowZVFEa3pFY2kwMVM3MU52SEdnSnRFZFN1eGRmbXBQc1pIRGF1YlNLOFFiMXhFR0RNTTNUQTZKVVU2d1pDZ2VQTW9iTDRDQVRRelRjZGU5VHUzQVBwX3JaRS00SXpFMXBEM3k1blQ3WW1MNjk1V2NvdzZwY1dmOTdCWmxqMWFMTXhKUF81a1M2NVcwbEw4OVphZw?oc=5",
    "published": "2026-12-11T21:59:45+00:00",
    "id": "53c40f504ccd",
-   "impact": 8,
+   "impact": -2,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Report des menaces de bombardements américains réduisant le risque imminent d'embrasement régional.",
+   "method": "IA"
   },
   {
    "title": "Congressional Democrats are preparing proposals to revoke some Trump tariffs",
@@ -4204,10 +4192,10 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3OVNhUm11d0VYLUs5YnZ5S01EVThYMTlLbkxFaEswdnJIbENVQzJtSHU1OGdIX0g4Q05hTm5NWTR2cE1SdHlfZGt5akhSaXMxbTZTZDJsMkdrbHk4VjliVURBaEdMRHpTT0E1MExUdlhySmtMeVdpMUlFWlQ?oc=5",
    "published": "2026-12-11T21:56:35+00:00",
    "id": "30df0fd6368b",
-   "impact": 5,
+   "impact": -1,
    "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
+   "raison": "Tentative parlementaire de modérer les tarifs douaniers, calmant un peu les craintes stagflationnistes.",
+   "method": "IA"
   },
   {
    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
@@ -4216,10 +4204,10 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZWgwY2pwUWlkd0dkWldmajNjSGE0OGFNT2IxdHZvMDU1a21OZHlfRU5iWDZUclJYdjlsQVpjcVY3d3h0a1ZJeHliNGY0M1p6SjRDcHRITGhKaVk?oc=5",
    "published": "2026-12-11T21:30:05+00:00",
    "id": "f4eccfa3d418",
-   "impact": -6,
+   "impact": -3,
    "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Soutien conjoint à un cessez-le-feu temporaire entraînant des prises de bénéfices sécuritaires.",
+   "method": "IA"
   },
   {
    "title": "Duckworth blasts Trump and Hegseth after talks collapse on Iran war restrictions",
@@ -4228,10 +4216,10 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVlLNTF0eEg5a3NDZko0LTY1YUNMVWVodl83WWYxaENNbVNvcnpRTlZZZTQ5ZkRLY29JZi1Wbk91NE5Zd1JpOF8ydElOaC16bEhvT2pHME1uRl8yWkJfaVp1anNkenBud1lIYVV1aUN1dlhIbU5oaFE2REdZcUs0Mm83cUZOU2E1?oc=5",
    "published": "2026-12-11T21:28:00+00:00",
    "id": "df0138d236fa",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "impact": 2,
+   "cat": "politique US",
+   "raison": "Échec des restrictions parlementaires sur la guerre, maintenant entier le risque d'intervention militaire.",
+   "method": "IA"
   },
   {
    "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
@@ -4240,10 +4228,10 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSEpDMXYtZS11dDhkcDhiOVZYWVZwVG9aRVVfSkNGRlNxVTBobnBzWERQem9VZFlVZXlDMkFZQVJOUTVYWWdmbGtJbjQ3dTlVM3czV29XSVg4RFhmTFI5aXRCUGhrSkN5elZzSkZrSm9sYVlNaWxRWVBGcUt5NWFQWjBPYmc5NlRPUGpQZnZlZGk0alBNQ3l5aklseDFKdGtwb3VqNXNCdWJDcXcza3VTMUxzbG9zZ9IBuwFBVV95cUxNcDdNYmI1OU1aUnVwcUJPOUU0RWVZN0hwdlBZTWhYVS1SdjhTVjdudG5ZaU9MUGdPeW9IeU40Qk96ZGNkRzZWV1NMT1BPMEhVV1d6TE5WNTI5Wk5nS09TdWNvc3RNOWo0UTNFanRaVGlfb20xMnRTREdoUzVZdkhWZmFsS080eUtobW5LNm0xZFBOSVNnTFVYTWV0VV9MTl9UWkZKR0wySU1rUEY5a0xiRkxJUjFrZTdqczEw?oc=5",
    "published": "2026-12-11T21:27:06+00:00",
    "id": "e420fd7c5067",
-   "impact": -6,
+   "impact": -3,
    "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Alignement inédit sur une trêve hivernale détendant substantiellement la prime refuge.",
+   "method": "IA"
   },
   {
    "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
@@ -4252,10 +4240,10 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3UxR3ByNVNjaVFFQ09qaHJyWFg1MDJQZjB4cTFjZXZna3RWV3hlcmVTbk5DaVpjTDZxc0NmLTdFX1VRbWtiLVJVWVZZMTdHdWlkYWFDa1BlUWI2QXRCaHBacjhlZno2SFI2NENQTlZIRnNVeHpvZzBFQXo2VlE4djVwNDlkMVFtQS1UWXpmcXBoZTNIeGdKMg?oc=5",
    "published": "2026-12-11T21:05:26+00:00",
    "id": "f9359d19ce5e",
-   "impact": 1,
+   "impact": -4,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Annonce au sommet d'une trêve réduisant fortement la prime de guerre immédiate.",
+   "method": "IA"
   },
   {
    "title": "Brace for AI to Reignite the US-China Trade War, Morgan Stanley Says",
@@ -4264,10 +4252,10 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkFlWDM5V01JQmtYX2NlMUpXaXdLQ19FNy1QZDhEejhkNm9GdUM2UmRJS1piRm1JVVRrTS02VmdlUDREUVBBZ291X0xTLXB1cElza2JhMGlfSEx5WWRCV3RMRDhSaTNva0ZlRU0tMmRIYjVRb2R4NHpvOURWaUJqR2dfODdmaU0?oc=5",
    "published": "2026-12-11T20:50:00+00:00",
    "id": "36804d2854bf",
-   "impact": 10,
-   "cat": "géopolitique",
-   "raison": "haussier or (commerce, géopolitique)",
-   "method": "mots-clés"
+   "impact": 2,
+   "cat": "commerce",
+   "raison": "Menaces de guerre technologique et commerciale sino-américaine soutenant la demande d'actifs défensifs.",
+   "method": "IA"
   },
   {
    "title": "Morgan Stanley says brace for AI to reignite the US-China trade war",
@@ -4276,10 +4264,10 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkFlWDM5V01JQmtYX2NlMUpXaXdLQ19FNy1QZDhEejhkNm9GdUM2UmRJS1piRm1JVVRrTS02VmdlUDREUVBBZ291X0xTLXB1cElza2JhMGlfSEx5WWRCV3RMRDhSaTNva0ZlRU0tMmRIYjVRb2R4NHpvOURWaUJqR2dfODdmaU0?oc=5",
    "published": "2026-12-11T20:50:00+00:00",
    "id": "f89d98fc566a",
-   "impact": 10,
-   "cat": "géopolitique",
-   "raison": "haussier or (commerce, géopolitique)",
-   "method": "mots-clés"
+   "impact": 2,
+   "cat": "commerce",
+   "raison": "Risque accru de tensions commerciales stimulant les achats stratégiques de réserve hors dollar.",
+   "method": "IA"
   },
   {
    "title": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call",
@@ -4288,10 +4276,10 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBnT1F6NlF5Nko1QnZqSkxEd1RGZFBBcWJLVFpXbG5oNUE3R1c2M0laZ3R3UkNBNHpLZ2N2S1BSQS1pZGVEM0FJbmlDMTM0QmZ6VC1IdXNjbVdrZDgtMjJTU0ZKWm00WEYtLWV6WUEwVDFRNUthZVB1WUd6c3VXZjhiTm9ELV81d1VKamtXalRLSk4yNHB0WERyaUh1dkhCb2VzZ3B6TVIzNWJNVXdGWQ?oc=5",
    "published": "2026-12-11T20:48:08+00:00",
    "id": "432176c1a4e2",
-   "impact": -6,
+   "impact": -3,
    "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Accord formel de Moscou pour la trêve provoquant un dégonflement de la prime sécuritaire.",
+   "method": "IA"
   },
   {
    "title": "Congress Should Repeal the President’s Unjustified Section 338 Tariffs on Canada",
@@ -4700,6 +4688,18 @@
    "cat": "géopolitique",
    "raison": "Cessez-le-feu de fin d'année apaisant temporairement les tensions régionales.",
    "method": "IA"
+  },
+  {
+   "title": "Modi Hails ‘New Era’ With Canada as Trump’s Tariffs Drive Trade Shift",
+   "source": "Newsweek",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcU9VNlZWeWVHWHZMQ2IycDlQaWVfSWhUOE1Kckc2bS11YmpVclBBX01wRkIzWkxHOXJRU1RQeHlwR2t2UVhiNUYyLXZRTVBiTDBvQmdpc3M2QmhuRW13clUycmkxM2Q2Y25sMVBOeDJ0dV80QUduZDE3eFkzRTVwU3BVVm5mSTdHQzF0R25n?oc=5",
+   "published": "2026-12-11T17:35:00+00:00",
+   "id": "1929264b9430",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
   },
   {
    "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
@@ -7980,7 +7980,7 @@
   "news|390d35748592": 1797046281.3157156,
   "news|f561284494b6": 1797047164.7344213
  },
- "last_bias_label": "Neutre",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-11-02": {
@@ -8466,6 +8466,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-12T04:17:00.364434+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-11), Taux US 10 ans (5j) (+9)"
+  },
+  {
    "ts": "2026-12-12T03:46:04.734508+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump’s trade war is hurting Canada, but Carney’s privatization agenda is turning the screws</b>\n📰 CUPE · Ven 11/12 17:00\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjJWUWt6M0VNT20xbjR6THU5SlFIX2FvUUV1VEVucll4MUk5SVR3Nkk4N0RSS010dk4xM25nazM5dWt6SnhsbmsyeUJaNkR1TTk1cGl5cGx6eUpoSlFGbk9CUktvSjdlZlM1T3FwUFhCM2cwUW10eXAxMTlzS2t4VEJlR0ttdVR6cFhRWGlxY0hvTHlsaVJ2Vk1yZkk?oc=5"
@@ -8759,11 +8764,6 @@
    "ts": "2026-12-11T11:01:36.942005+00:00",
    "kind": "big_move",
    "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Pétrole WTI\n-4.84 aujourd'hui = 1.6× l'ATR\n🥇 🔴 baissier pour l'or"
-  },
-  {
-   "ts": "2026-12-11T10:46:18.597156+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>Dollar Rallies on Fed Rate Hike Prospects</b>\n📰 TradingView · Jeu 10/12 21:33\n🧠 baissier or (dollar, fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFRfVUlKY29OMUM5dS1yNWxQT1hSU1hqNWtzSDNrMkdhMVZqVzVKQ2E2WlllUDM0OTd1NEFNcDdkb1hBeVd0ZHVtU1E3Wlg5U3FqMjBkd3c0SExRaXF0ODNzcmpsTU5aTU1hTE93SWdHWEhELXliS2xnVUFRQXh5SF9UZ1VwQUpHdVVyOV85bWYwd0RvWUtnMmh2dWVLdG5KNUE?oc=5"
   }
  ],
  "daily_forecast": {
