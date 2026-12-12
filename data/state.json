@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "b891c4d54e22",
-  "9bf9a144ebba",
-  "35e598353097",
   "8a252cb4cfe5",
   "5d9a52707c6c",
   "28e4b2a9c46e",
@@ -3978,7 +3975,10 @@
   "007a2234604a",
   "65f851fb7d2c",
   "f1f023e78087",
-  "86f60e6dafe6"
+  "86f60e6dafe6",
+  "39d2542b2fd9",
+  "ac1daed68dda",
+  "ad14332fb443"
  ],
  "news": [
   {
@@ -4013,6 +4013,18 @@
    "published": "2026-12-12T18:53:56+00:00",
    "id": "6ace5e12ce5d",
    "impact": 3,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "War and US blockade batter Iran's trade with major partners",
+   "source": "Iran International",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sMHl6eGFQb1ViSVAzQUhfUUo4SWhveVpUZlR1SGFmTVNvVnBERUVZZDlLQi1GanRNT1otUlY3THdHQ0R4ZWNuelE1Mlg1NUJzTFE?oc=5",
+   "published": "2026-12-12T18:32:35+00:00",
+   "id": "39d2542b2fd9",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6368,22 +6380,9 @@
    "cat": "géopolitique",
    "raison": "Tragédie humaine soulignant la poursuite de la guerre sans basculement systémique macro.",
    "method": "IA"
-  },
-  {
-   "title": "Israel DICTATING Trump's Iran War? Araghchi Unleashes 'FANTASIES' Jibe To Rip Apart POTUS Claims",
-   "source": "The Times of India",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZmFjNzVwbEo5eUhnMWFMQUV4ZDFWdUlZbGtyUWdjUHJrZ3J3bS1vTjZONTI2QlFmS1F0cHQzQk0xVHF1d0xsNzh6MW9TZ3lEVWxfdmhCV2RTT0FBSHRhVkRGeU1qXzRZeVQ4RV9mNGxYaUNDWDM2anl1N0xkLW1aOFhuOEtOeDFGXzFHREZjREpxeEMwdHZFaGJkWTUtUDY4ZXc3NFJtUm81d0dEQnBCVzllMHRHVFhKZTlNbDNKcFAyTUNNZ1hVbEdHNHMxUDZZV1dpM2oxY2ZKajJjTTdlT2IyVHQ2MUIzMmpMYmhHamgwd0NRRVNRbFg4d2dxemhDMUhr0gGIAkFVX3lxTE0wd2xqYW4xZWdMUGtFeUxneUtUNldtMjhvZTFib0t6UHNQQzFfZ2IyQ1NyZmlMWllFWjhUZjA4bml4ZllZY0kxN3ppOS1Jd2FkQnVrMUU5MmY0ZmFHbUNMZXhucXFIQmFqd3RtdmxBaWlZTUhpWFNVRXdUSWxrVzhWZUQ3N2J4UmttYWxtMGhyeVdSYXRwTzlMbzBVdVFNbUhOcmRVX1piSnA1MXRoQkY5TXZLTEl0MDZLQkx6LWY1Qi04eWRXUXAtUjRhUVY3S2paRjd1X3pZc3Vmdjh6M25zN0R3TnAxek1KU28xQ3M3c1hzWmJES2RSWktKUWlZMi02MnRmZGtTVA?oc=5",
-   "published": "2026-12-11T12:45:00+00:00",
-   "id": "7b4aa36fa356",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Tensions verbales persistantes au Moyen-Orient apportant un très léger soutien refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|d2015da42d07": 1795290508.6612399,
   "news|5aaf0a80e4f2": 1795292293.3988013,
   "news|31967596c0d9": 1795293221.801468,
   "news|5268f8dea428": 1795294902.8872197,
@@ -7968,7 +7967,8 @@
   "news|bea1ab03640d": 1797099368.2180882,
   "news|4f1ae7c2a4dd": 1797102135.8847187,
   "news|0951fb19d3e0": 1797102969.6359737,
-  "news|65f851fb7d2c": 1797104765.1472409
+  "news|65f851fb7d2c": 1797104765.1472409,
+  "news|39d2542b2fd9": 1797105688.7139344
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8456,6 +8456,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-12T20:01:28.714002+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>War and US blockade batter Iran's trade with major partners</b>\n📰 Iran International · Sam 12/12 19:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sMHl6eGFQb1ViSVAzQUhfUUo4SWhveVpUZlR1SGFmTVNvVnBERUVZZDlLQi1GanRNT1otUlY3THdHQ0R4ZWNuelE1Mlg1NUJzTFE?oc=5"
+  },
+  {
    "ts": "2026-12-12T19:46:05.147314+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Hamas accuses new Israeli government of escalating Gaza attacks 'significantly'</b>\n📰 Middle East Eye · Sam 12/12 07:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM19RTjN6NWFhb2M2TmZSVVU4NlBnWmJMTi1aTWl3NjkzZHBHTnBXRlIzLWZObHBXb2xRaXRLdlprbzREYndTMHdHYnBlUUFQcWdSMU5nbGMyRkw1aW9UTkZiREZzaDVVTUl4aHRTY0Qyc2pYSV84UDNMdHFBbUFFS2VPT3duUVdyek83ZktIQ0FTVWJSZkZjTXBnUFZicENNaXFNWE1WbFZZUnZaRFdqVThDa0M2Rlkx?oc=5"
@@ -8749,11 +8754,6 @@
    "ts": "2026-12-11T18:16:13.744693+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran War Strategy Woes</b>\n📰 Progressive Policy Institute · Ven 11/12 17:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NRmluOTV4ekp4bktlVUMxMFNxX0FQSDdTa3AyZ2NKYVktaWdNSm1Eb2lHTkpTSWdaU1VuYm5iVW9hdWdnM0xBZ0k1TVR2bVJMdFZBYWFqa2xDMnljSTdmVUdIRWM5c2dU?oc=5"
-  },
-  {
-   "ts": "2026-12-11T18:04:05.737942+00:00",
-   "kind": "pre_event",
-   "text": "⏳ <b>DANS 71 MIN — 20:15</b>\n\n🇺🇸 <b>FOMC Member Cook Speaks</b>  prév. — | préc. —\n🥇 Fed — décision / discours\n\n<b>Scénarios pour l'or :</b>\n🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📌 Contexte : DXY -0.14% aujourd'hui · taux 10 ans -5 pb · biais or -19 (Baissier)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 131$ → attends-toi à des mèches rapides."
   }
  ],
  "daily_forecast": {
