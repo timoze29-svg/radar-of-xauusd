@@ -979,9 +979,6 @@
   }
  },
  "seen_news": [
-  "fbe4bb9ebc69",
-  "c19796e31d24",
-  "641f78defd94",
   "0a637f9f27fb",
   "8fd4dc7cc2cd",
   "dca769bec2d7",
@@ -3978,9 +3975,24 @@
   "9f43c189fa5d",
   "6e5e767e1459",
   "bac12e2acbd3",
-  "812993f26adf"
+  "812993f26adf",
+  "789ecd20d9d3",
+  "f771ffd00acd",
+  "879b67f6ec77"
  ],
  "news": [
+  {
+   "title": "Trump says war in Ukraine needs to end, confident Putin will stop escalations",
+   "source": "CBS News",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM?oc=5",
+   "published": "2026-12-12T20:18:37+00:00",
+   "id": "879b67f6ec77",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "AI Debt Bonds Face Pressure After Federal Reserve Rate Hike",
    "source": "Peradaban.id",
@@ -6368,24 +6380,9 @@
    "cat": "géopolitique",
    "raison": "La détente sur le dossier iranien réduit la prime de risque géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "Stocks tumble as investors fret over stubborn inflation and rising interest rates",
-   "source": "CBS News",
-   "theme": "Inflation US",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkdySjZGMTc5eG0wdWRodEZKa3h3ek4xMFlldzlvWDFNYm5ILWUxZHdTT1ptSGJTVnFhQ2REeWR5Sl85VnJOYTZiVGFNSkloTHZYZWMtYnZ2S3BZblZrWHJiSHo5eUxLRWdsUDBfZWRRNVFodzJxZDBaYXNReGt5OXN2TTA?oc=5",
-   "published": "2026-12-11T12:51:14+00:00",
-   "id": "1b8c934782b0",
-   "impact": -2,
-   "cat": "taux",
-   "raison": "La hausse des taux d'intérêt augmente le coût d'opportunité de détenir l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|5aaf0a80e4f2": 1795292293.3988013,
-  "news|31967596c0d9": 1795293221.801468,
-  "news|5268f8dea428": 1795294902.8872197,
   "news|6c68fa3d6a97": 1795297580.6499634,
   "news|6442ff0c338d": 1795302037.8686628,
   "news|10fd9a016295": 1795302038.7853363,
@@ -7969,9 +7966,10 @@
   "news|0951fb19d3e0": 1797102969.6359737,
   "news|65f851fb7d2c": 1797104765.1472409,
   "news|39d2542b2fd9": 1797105688.7139344,
-  "news|6ffdaeae2c0a": 1797106565.5291677
+  "news|6ffdaeae2c0a": 1797106565.5291677,
+  "news|879b67f6ec77": 1797110169.8179426
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-02": {
@@ -8457,6 +8455,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-12T21:16:10.992385+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-9), Taux US 10 ans (5j) (+9)"
+  },
+  {
+   "ts": "2026-12-12T21:16:09.818021+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump says war in Ukraine needs to end, confident Putin will stop escalations</b>\n📰 CBS News · Sam 12/12 21:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM?oc=5"
+  },
+  {
    "ts": "2026-12-12T20:47:18.050750+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -17)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-9), Taux US 10 ans (5j) (+9)"
@@ -8745,16 +8753,6 @@
    "ts": "2026-12-11T19:01:42.095114+00:00",
    "kind": "pre_event",
    "text": "⏰ <b>13 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>FOMC Member Cook Speaks</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
-  },
-  {
-   "ts": "2026-12-11T18:46:13.894723+00:00",
-   "kind": "pre_event",
-   "text": "⏰ <b>14 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>FOMC Member Waller Speaks</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
-  },
-  {
-   "ts": "2026-12-11T18:46:09.538001+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold heads for weekly loss amid hawkish Fed outlook</b>\n📰 FXStreet · Ven 11/12 16:36\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS20zMHdmb09UcU5LVkJ6NWR0azQ1bXNkNDhSVjlMVXR3VEdXcEVTOTFLQm9SaW5wVDVHdlVReXc0N01aS2ZTRGE5V1dvM0dWUFpOR2Vta1lsWVFUYjZocTZzUEhVeFlyOVk2Z3RlQzdxN3VBZkhCbkZTb2NDMHEyYUk4QUpIYlhNeE51SmFYcjU3aGFWY2c3TGstN01PYUsyelQ0UUZOMXJuanU3SlgxcTU0WEV6QUVuX212TEt4OVRSQjQ?oc=5"
   }
  ],
  "daily_forecast": {
