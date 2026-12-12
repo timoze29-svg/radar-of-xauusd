@@ -979,12 +979,6 @@
   }
  },
  "seen_news": [
-  "8a3d667ee47b",
-  "74b0d39a92b2",
-  "2e873904258c",
-  "835db8cbf01d",
-  "e84e128adfba",
-  "9191d5d4438d",
   "4fa35a5fa1df",
   "d1554ec84f2a",
   "e935caa1a603",
@@ -3978,7 +3972,13 @@
   "a2ccd7f8376b",
   "502ca48c5f18",
   "3da8cfb3ff79",
-  "d247e0c075cb"
+  "d247e0c075cb",
+  "161c4a0cdb1d",
+  "32fd0a460fd9",
+  "8913353282ee",
+  "4862349d0b8f",
+  "805fe32d610b",
+  "4f5a64b04f26"
  ],
  "news": [
   {
@@ -4018,18 +4018,6 @@
    "method": "IA"
   },
   {
-   "title": "Walmart Faces Fresh Lawsuit Over $2.9 Billion in Trump Tariff Refunds",
-   "source": "Newsweek",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
-   "published": "2026-12-12T15:35:00+00:00",
-   "id": "698f1c94c9bb",
-   "impact": 0,
-   "cat": "commerce",
-   "raison": "Litige juridique d'entreprise sans impact macroéconomique sur les devises ou l'inflation.",
-   "method": "IA"
-  },
-  {
    "title": "Death toll from strike on Houthi-run prison climbs to 57, and more Mideast news",
    "source": "The Globe and Mail",
    "theme": "Dollar",
@@ -4042,16 +4030,16 @@
    "method": "IA"
   },
   {
-   "title": "Gold prices up but still lacking earlier luster",
-   "source": "Elko Daily Free Press",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYmJmcE5ScnFFTG1KR1hYQnVKallieTBSbVItRXFDMUxkUnVBYUlJOVFwc2tpOXlHVVBRVnFmSHJuTndldnlEb2hYeVo3OTNBMWZDcTlpNUc3Y01rM2k2UVBQWHFPSmJpMUROTFJmNXBlSUF6ckt6N1RxNnFDWXVvR00xV3E5dVpQR1NXRWdfckdDT2F2RExYNkRiZTJCV0E?oc=5",
-   "published": "2026-12-12T15:00:00+00:00",
-   "id": "2a5ba3582261",
-   "impact": 0,
-   "cat": "or",
-   "raison": "Simple constat descriptif du cours de l'or, sans nouveau catalyseur fondamental.",
-   "method": "IA"
+   "title": "Global Economy Defies Iran War Energy Shock, OECD Says, But Warns Buffers Are Wearing Thin As Inflation Bites",
+   "source": "International Business Times Australia",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaldpQ1JxZUJIUm8zRXRleW5hZGFGZXppWTkwNzI5ZjloblROU2NtbVhQek9LWjlqZmJKbGJZRDNodVJBRVdLZHRJVVFCVjFTcU1LQTNrZnpaeWJoWGJibDdaM2t6UnA4SWZ4R0pJSzNGUUV5Y1JPOE9rXy1GaEM1SmowbFVrYTJK?oc=5",
+   "published": "2026-12-12T15:03:23+00:00",
+   "id": "161c4a0cdb1d",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "10-year Treasury yield falls below September level, suggesting potential peak",
@@ -4400,6 +4388,18 @@
    "cat": "inflation",
    "raison": "La baisse du pétrole modère les anticipations d'inflation, pesant légèrement sur l'or.",
    "method": "IA"
+  },
+  {
+   "title": "Gold Rebounds Above 3700 as Fed Rate Hike Divides Analysts",
+   "source": "Limapagi",
+   "theme": "Banques centr.",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03OFE0dE1hMWtTUVRib1RMeml6d0M0dEtfV0lrOFBiQlRsX0hncGEwMUF0NHZBWTM2MGI5NkltQ2VHQVRBejJWbTRSb0psejhLVWdDN2xjLWh3VWtyeVdvRWNvZVY?oc=5",
+   "published": "2026-12-12T07:43:09+00:00",
+   "id": "4862349d0b8f",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
   },
   {
    "title": "Video examines Netanyahu’s efforts to persuade U.S. presidents to strike Iran",
@@ -6383,15 +6383,6 @@
   }
  ],
  "fired": {
-  "news|07b22771a2de": 1795277119.1553075,
-  "news|dde313d296fb": 1795277119.9606438,
-  "news|5d1652fa8477": 1795277769.823922,
-  "news|c067c384ea65": 1795279569.1662788,
-  "news|38058d223b5c": 1795279572.212817,
-  "news|4bc6325c5a3d": 1795279572.9942398,
-  "news|8025e9b9eec0": 1795281899.5317407,
-  "news|f367eaae19d7": 1795281901.9980345,
-  "news|6aaf6471266a": 1795282285.1584404,
   "news|45a8df1847ac": 1795284118.7876742,
   "news|dfe2f04b217c": 1795285160.087682,
   "news|9de5f994a53e": 1795285161.145977,
@@ -7975,7 +7966,9 @@
   "news|14bb60b394ce": 1797089489.2472363,
   "news|d5796f8cb65b": 1797090366.0687792,
   "news|006fea5e70c7": 1797090367.074318,
-  "news|27d426dc048c": 1797091329.179583
+  "news|27d426dc048c": 1797091329.179583,
+  "news|161c4a0cdb1d": 1797097566.764148,
+  "news|4862349d0b8f": 1797097570.3703794
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8463,6 +8456,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-12T17:46:10.370502+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold Rebounds Above 3700 as Fed Rate Hike Divides Analysts</b>\n📰 Limapagi · Sam 12/12 08:43\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiZEFVX3lxTE03OFE0dE1hMWtTUVRib1RMeml6d0M0dEtfV0lrOFBiQlRsX0hncGEwMUF0NHZBWTM2MGI5NkltQ2VHQVRBejJWbTRSb0psejhLVWdDN2xjLWh3VWtyeVdvRWNvZVY?oc=5"
+  },
+  {
+   "ts": "2026-12-12T17:46:06.764229+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Global Economy Defies Iran War Energy Shock, OECD Says, But Warns Buffers Are Wearing Thin As Inflation Bites</b>\n📰 International Business Times Australia · Sam 12/12 16:03\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaldpQ1JxZUJIUm8zRXRleW5hZGFGZXppWTkwNzI5ZjloblROU2NtbVhQek9LWjlqZmJKbGJZRDNodVJBRVdLZHRJVVFCVjFTcU1LQTNrZnpaeWJoWGJibDdaM2t6UnA4SWZ4R0pJSzNGUUV5Y1JPOE9rXy1GaEM1SmowbFVrYTJK?oc=5"
+  },
+  {
    "ts": "2026-12-12T16:02:09.179680+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed's Waller says he supported 25 bps instead of 50 bps because dot plot was 'appropriately hawkish'</b>\n📰 investingLive · Ven 11/12 20:14\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcnVzbFlodXFUS2xqNlZqME9henpoOUVhM0FScEpOWVk2RExwN19KNTh2QzNMT1VfaVA4dUd4X3cteGdUVE04UnNSZ1liYldLaWhtTWpoZzJ6MTdBaUp6SlMtVmQyOWZwZVNMUzJhTk9BR0oxWnRmMklDZHpYLWg5bHNUSndNR1dBYXhLT1FDLUFMbnlpemRkVTJsSXpZWm9nZ1hSZnhFRVkySXZzYWpLNXNMQmM3OExpOHVhdDBkQnNoUkx2T21qLVVBUmtvLXY2VzEycnZB?oc=5"
@@ -8751,16 +8754,6 @@
    "ts": "2026-12-11T16:01:54.579366+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Tehran reveals emergency plan to ease pressure on resources</b>\n📰 Arabian Business · Ven 11/12 12:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
-  },
-  {
-   "ts": "2026-12-11T16:01:53.592958+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed rate hikes in 2026: Live Odds</b>\n📰 Crypto Briefing · Ven 11/12 13:16\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidEFVX3lxTE5pQ251VFplQ19zTjZDS09ETFBfT1h2ekx4eXpVbXRqNlFaRDMzWlJZaUFFRXBwQnRleEJleFdBQUFKdXRMWG9oLWwwajg2eGdEbzMxamR1LVl6ajZPZUNhYTlfRDQzWGpsR3FpbXgxYjNpTnFa?oc=5"
-  },
-  {
-   "ts": "2026-12-11T16:01:52.603047+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>BofA's Hartnett Says Wait For Fed Rate Cuts Before Buying Risk Assets — Flags AI Debt Crisis Risk</b>\n📰 TradingView · Ven 11/12 15:57\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMEQ0YVBEYUpCWmRkMmpTTVRjQ0VxU3JYeHBFdUwySjFERmtrTkdBUC1hemp1TDFlVFdfOWVQM21aMUhrRkI3ZVpuSHU1anEzb1lSVXZnMEZFWjhZWVZrSk1Ybm9MdEwzNzUwV1daTWhLeVJFekVUX28zMERJcGxsSVFxR283bEFURWx6TFBIX3RHQXZHSG1rcWxRWFNISlBCeWE4TVA0S1h0RklUNDBYMTc4TEZVdlNGclZQTmtPM01fZjhFT3prbmRxN0s0OVRyaW9iZkZkU0xZZ0xuaVViZlpHQzJkVDU4dmgySg?oc=5"
   }
  ],
  "daily_forecast": {
