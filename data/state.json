@@ -979,11 +979,6 @@
   }
  },
  "seen_news": [
-  "ad0e8a774380",
-  "45f20cec8801",
-  "e22cd0f24636",
-  "ae064f391b33",
-  "1012358ddbf2",
   "d3919c90e8d3",
   "3f09009e428d",
   "0ed0be130912",
@@ -3978,9 +3973,26 @@
   "16e1c36adfcf",
   "c88b3a459ade",
   "9b4f22591e14",
-  "72a2cd261a95"
+  "72a2cd261a95",
+  "b4fce896e038",
+  "08ea95ef2f10",
+  "4213a6ade70f",
+  "00d51ba17293",
+  "832b040c7a8e"
  ],
  "news": [
+  {
+   "title": "Zelenskyy Agrees to Trump's Year-End and New Year Ceasefire",
+   "source": "조선일보",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSi1nenRENFZnN2w1cjZHVklZLXpFLTRYNEtUOHlfdkZkb01qV2FQLWJJQjd1eU80VGRydWNBVnN3bzIycF9faWpKQUFHNHZzelRGWlZwSzJZSjVBOURiTmRfT2NBRHNTdUhUdjhjZWd5TTRfLW5WVENoVFl6aVVYZDl2M2U?oc=5",
+   "published": "2026-12-12T01:08:04+00:00",
+   "id": "b4fce896e038",
+   "impact": -6,
+   "cat": "géopolitique",
+   "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
    "source": "BBC",
@@ -4013,6 +4025,18 @@
    "published": "2026-12-11T22:05:00+00:00",
    "id": "54d8f98ef411",
    "impact": 5,
+   "cat": "politique US",
+   "raison": "haussier or (politique US)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Why Democrats chose to duck a shutdown fight over Iran — for now",
+   "source": "Politico",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMmphMGY2WlJ4QUxHTTJUSjB1aVJIYkEtUEkxRk5IclBEay1pbWNGYU8wc2JEdHJ6WUdIc09yVFNMdTNuSGtGdFhMWWxjdS1IXzNIYUp5aVJkOHVtYzkyN2FRVnRSclJYXzBueGZaQVpORVFrYWp5b0xndmJBYmZ4OVZOdE5Bdw?oc=5",
+   "published": "2026-12-11T22:05:00+00:00",
+   "id": "08ea95ef2f10",
+   "impact": 2,
    "cat": "politique US",
    "raison": "haussier or (politique US)",
    "method": "mots-clés"
@@ -5434,6 +5458,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Hotter-than-expected US inflation: Fed may hike 25 bps in December; RBI?",
+   "source": "Investing.com India",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQVFKbkpvdFF3b3BHdzAtMVBPRGpwWHNaSndiRXFyUFJmeU9WVE5sMFZBSGRHN0xydl9uakRSY1N5amEtZXZtZVktSE9CU0FqbVpBalBBbjI1WHdBczlEZ1NtWkpMM05ndXZuQlE5b3J4dlN6N2p1UjNZRHpuU1A5VkdFY1J5ZVpTV19ZOHdCbU5lc05KQW5LQlh3NmZ0R01IZkc4VjNZZmw2VFRfUEFRTw?oc=5",
+   "published": "2026-12-11T08:24:53+00:00",
+   "id": "00d51ba17293",
+   "impact": -2,
+   "cat": "inflation",
+   "raison": "baissier or (inflation)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Oil Prices Fall 3% After Supply Concerns Ease",
    "source": "Forbes Middle East",
    "theme": "Moyen-Orient",
@@ -5780,6 +5816,18 @@
    "cat": "géopolitique",
    "raison": "Poursuite du conflit en Ukraine soutenant modérément la demande de valeur refuge.",
    "method": "IA"
+  },
+  {
+   "title": "Asian Equities Pressured Following Hawkish Fed Signal And US CPI Inflation Report",
+   "source": "Sahi",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXFLSXdOQXRIUTMxeHpDTVZZOGM0YWxyQ2x2T3ZRWm9qQ2xuWDVFdlNJelpJRkpUZnRlWlE0emU1dTA1Qklha3dTb09zQlFhWEoyNkxLeWR1MWNEc0htbE10d2RHdXJwSHpRV2E4NnVaVVIxZEItZngxdUFMVWI0VlNGLW9IZUUyRVdySExqNzBKSVpXbkRuNmh0TFdBNUV5cGdqMGs0QUFsVDA?oc=5",
+   "published": "2026-12-11T01:16:04+00:00",
+   "id": "832b040c7a8e",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
   },
   {
    "title": "US House demands end to Iran war in fresh, symbolic rebuke to Trump",
@@ -6332,59 +6380,9 @@
    "cat": "commerce",
    "raison": "Trêve commerciale USA-Chine réduisant l'aversion au risque et la prime refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
-   "source": "Los Angeles Times",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeE5GZEJ4b2s3VlhwM21vU0JpTUNldnZFQUF6UVRqZkZTYnZxZV9CcmV6b3BmZDR0RVZBcGlDWVIxeTdpVXBMUVZlY1UtcUtxVjJCRUotZm9reG9BVlBYdVRrNVpudE9TSnAybFdLUG96MXdhQUxaTHZuRWY5eWJHS2J4dzZ1NnhTS1ludXpubXR4ZzB6dUF0QmRMTUZ0X3JsTTZtcjlFWmtEYkc4ampQNEVMZUxqd29NdjQweUd2YjZHMWtrNlBUQWFQU2trUnRvZTZLaEpHUzlUUTQ4R3lCLXhB?oc=5",
-   "published": "2026-12-10T16:05:26+00:00",
-   "id": "f57884bb3d9a",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Rhétorique nucléaire russe maintenant une prime de risque favorable à l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Fed rate hike exposes Trump’s dimming influence over US central bank",
-   "source": "Free Malaysia Today",
-   "theme": "Fed",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSXFmeEk2TjlRaE5XOEdpZ2JjLWV5SDdFZ1d0ZDdWeFJkS21DSHJseWtTR1BKYkNhT3FPandLREg5Ql9PcmVXQnJkUHNvS3N6anV3d1pyOWRmaEJGNFNGMi1rVWlaRThVZGNBa3J5RDZBQWc4MTBYMUFWNmRQck5XLXdqR28zdzhSRzZBZkpmMkltOHpfSTVPY3RnVFVfa0EtdEJaRWdKTE5GdFJtb0FyblNKcWpXLWYwZHQwQzJkRkhnVFk1NURiTGdQcw?oc=5",
-   "published": "2026-12-10T15:57:51+00:00",
-   "id": "131eebb260ca",
-   "impact": -4,
-   "cat": "fed",
-   "raison": "Indépendance hawkish de la Fed face à Trump, maintenant des taux réels élevés.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump says US will extend trade truce with China",
-   "source": "Reuters",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-   "published": "2026-12-10T15:55:03+00:00",
-   "id": "780086a23a3d",
-   "impact": -3,
-   "cat": "commerce",
-   "raison": "Prolongation de la trêve tarifaire avec Pékin réduisant la demande d'or refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
-   "source": "Al Jazeera",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVphSmFoTzJURTd0TzFsVnhKNlFmMVhBeXRrZmhEQi10YlpwTy0yVXhwaVgzRGdrRko0dWFBRXhRd21FT1Uzd1J6bVhJM0l0dGwycTd5THhHdWtIOGlvSEh6YWdFdTBOWDJKNkZFaW03SGNmcl9ocy1DeWljQTQ0eWpzRzlLM3BzeXJ6ZjZFRGFfTjh6MVpPeE9td2VENWlZMU5NR3VyYWVteFJBa0ZBMk4xV2g1c1I1MVFzTDBYV1FWQdIBxwFBVV95cUxOeDEzbUxZeWZQTmd2TUljRFZVcFJVRWJucXNmUVVlRVhKS2lyOE45MENMZmZwNVdYdUY3VktZSVZYRXRUd2owMFBWaWNFX1k4VGJ4VTIxN3RET3FhV3gxRE9IeFl1RGNnX3BXOHdCNkJwT3RvSVd1dVRTLUUyanRhc1N6eEtKdGI2RU9xUjJvZHlMaWJMWWRyMWE1N1ROWW5fcEV3U0p3NGs1WDJWSFVNNWt5N1pEX04yMnk1Zk5BUlVrcy1zVW1v?oc=5",
-   "published": "2026-12-10T15:45:26+00:00",
-   "id": "759da3b50b9a",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Révélations militaires au Moyen-Orient mais impact direct négligeable sur les flux d'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|d4778fae4f3f": 1795221995.059985,
-  "news|e9b9226182ee": 1795222889.4750574,
   "news|6cc5e64f63b7": 1795223995.8246243,
   "news|5dac1fedbb4b": 1795225578.5708463,
   "news|6e3abe515d1d": 1795226560.2360218,
@@ -7980,7 +7978,8 @@
   "news|538330020254": 1797032773.1730287,
   "news|53c40f504ccd": 1797035494.820718,
   "news|99ccbeb48e0b": 1797035495.7168605,
-  "news|4abcef1c2898": 1797036369.0035305
+  "news|4abcef1c2898": 1797036369.0035305,
+  "news|832b040c7a8e": 1797038165.4103827
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8468,6 +8467,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-12T01:16:05.410449+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Asian Equities Pressured Following Hawkish Fed Signal And US CPI Inflation Report</b>\n📰 Sahi · Ven 11/12 02:16\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXFLSXdOQXRIUTMxeHpDTVZZOGM0YWxyQ2x2T3ZRWm9qQ2xuWDVFdlNJelpJRkpUZnRlWlE0emU1dTA1Qklha3dTb09zQlFhWEoyNkxLeWR1MWNEc0htbE10d2RHdXJwSHpRV2E4NnVaVVIxZEItZngxdUFMVWI0VlNGLW9IZUUyRVdySExqNzBKSVpXbkRuNmh0TFdBNUV5cGdqMGs0QUFsVDA?oc=5"
+  },
+  {
    "ts": "2026-12-12T00:46:09.003594+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>'The streets are emptier than ever': Iranians describe life as US escalates war - ABC News</b>\n📰 Breaking News, Latest News and Videos · Ven 11/12 03:25\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2gtSW1CTEVvMER3RTJoWFdYOTZzQWZRcGRUc0M5M2RqRWpqc0ZLb0Z2Ry1tbkh1Ujh3VV9LWFZYVkl2TjZJX0I5NWMwc09qR2FIR2F0cU5Xc1g4UlZScWtWdExnbkVGaC1COE9icE5jTHVZVHpWOUVmZ2F0VUUwSC1LQWJvMkw0VzBwSUJoUS0tRjZiVW5ubjZERmgyaVZOQk8wWVhaMHNJeTRN0gGyAUFVX3lxTFBTRjF4NkJyYTZZd3J4QjlrX3hHUVZGQnY5cG55SHEteUU4OHlKTXZmMjh4OUo0R1ctb2JXMTJPS1Fkb09OVk9ncFhQN1RrdEg5WW5mNzMwUjFKd01BTHBaYWZXODNhTTNLZ0xqTmRfcjVxSXg3cUR0eTBnX3dXVkFZajdWWkk4cDhaMWJNNUdjRTNqeGVXSmluRVNJSXhRbGhvTDlvOWRTdHFMaG51cXE5ckE?oc=5"
@@ -8761,11 +8765,6 @@
    "ts": "2026-12-11T09:16:38.779235+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>UPDATES: US War on Iran, Day 288 — Houthis Strike Towers in Saudi Capital Riyadh</b>\n📰 EA WorldView · Ven 11/12 07:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDRjeWpLRTBCVVN5T1BLREczZ2VkTmtRWlFsYmRjbHN2ZExoaGdpUUhHd3cta0hsRkRfV05BU0V1cWxyZm9Oc1lwaDJFUmVTNjA4dFB5MThQWjF3MjJDMkdXVVl4LVVhVjlTcG5uUE41REo1cG9jdTZHNzNBSEpmZmxxSlIwZlFGaG4wcGxTUUtpamd3aFRSTTZkb0hXUzIx?oc=5"
-  },
-  {
-   "ts": "2026-12-11T07:46:12.442652+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>DXY: US Dollar Surges Toward 106 as Traders Ramp Up Bets on Further Rate Hikes</b>\n📰 TradingView · Ven 11/12 07:30\n🧠 baissier or (dollar, fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYXhuNTlBTXZoTnNNMUxHNEw4UXRCLXh1N0NCb0lZS3liZ3hFb1RBaWU1YTZfZEhKMDk3N0JSXy04VGlHQ3Jrak1QLXQ2STZpYmdwc2kxRFlyd0xsdGt3ajREdWNXWFNzNlJMOGFzQ3J1SzIzcnhsVEFENU9FZW5tMlRIQ2lCal9fZzJNNGNXZ2VEdVV0bTM0c2lVSEJoM1p5MHZKZnlVUDdBbkdCVTEzQ0hObzdYSmlETzZzbzVkdmphVmR1b3RzWHF1VGhMWGYxZEFQNDdn?oc=5"
   }
  ],
  "daily_forecast": {
