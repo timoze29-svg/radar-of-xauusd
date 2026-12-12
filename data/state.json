@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "b360cf930030",
-  "12eac9f8650d",
-  "888bc668fdbb",
-  "76b36a85c286",
   "70bf4e88cb7c",
   "737c747f44ef",
   "5ea8b312d8e2",
@@ -3978,7 +3974,11 @@
   "bf39d3988db0",
   "62d39e429d8c",
   "b60b3b4c4b9b",
-  "ca29cc0ace45"
+  "ca29cc0ace45",
+  "0cc7cd67077f",
+  "0951fb19d3e0",
+  "00d25bbee8dc",
+  "e3cc30e823eb"
  ],
  "news": [
   {
@@ -5132,6 +5132,18 @@
    "cat": "politique US",
    "raison": "Échec des restrictions parlementaires sur la guerre, maintenant entier le risque d'intervention militaire.",
    "method": "IA"
+  },
+  {
+   "title": "Report: Trump Stands Firm On Saudi Normalization With Israel As Condition For Nuclear Deal",
+   "source": "i24NEWS",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnBVb3pBN25oYWNNUVhoc01oRXBlbUk2dk5EdDFZeFRDdzRMT3l4QWRndFJaOFFiWURGUS1YTDJIY0cyVVZZNGRETl95VTE0ZjN3VkxZOTliREE0MVZsOGtpVW1EWlJhYlhyeTRudUNqOUNtME5oa01Wc293NDBPZzF0WWZMelJuMXlWVkJKcHM1and4Y2I2b0xLM3F6NXRyWWVVWUlYeE1FNWxPbTczeU0tblJjbkNwR2ViNnBONUxlbXVaNnE5TlJwdmtyNnlkM0kzaWxn?oc=5",
+   "published": "2026-12-11T21:27:30+00:00",
+   "id": "0951fb19d3e0",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
@@ -6368,22 +6380,9 @@
    "cat": "dollar",
    "raison": "La vigueur anticipée du dollar américain pèse mécaniquement sur les cours de l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Silver Price Forecast: XAG/USD bounces back strongly as US Dollar retreats | FXStreet",
-   "source": "شبكة تواصل الإخبارية",
-   "theme": "Inflation US",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yTmNqTGk0c1M5RERNY3EtSjY3ZUFiUHQ2SENxalNyTGcxd0tTQ0hycnZZMXBDSTJVVHc2N2hPLUd5ZU9sWmc2ZWhDMjVIWExBX1BV?oc=5",
-   "published": "2026-12-11T12:15:00+00:00",
-   "id": "badf221cb75c",
-   "impact": 2,
-   "cat": "dollar",
-   "raison": "Le repli du dollar favorise l'ensemble du complexe des métaux précieux.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|7e21db134752": 1795287967.660948,
   "news|d2015da42d07": 1795290508.6612399,
   "news|5aaf0a80e4f2": 1795292293.3988013,
   "news|31967596c0d9": 1795293221.801468,
@@ -7967,9 +7966,10 @@
   "news|531f1f26e87c": 1797098501.6446846,
   "news|16cb608e970d": 1797098502.4887695,
   "news|bea1ab03640d": 1797099368.2180882,
-  "news|4f1ae7c2a4dd": 1797102135.8847187
+  "news|4f1ae7c2a4dd": 1797102135.8847187,
+  "news|0951fb19d3e0": 1797102969.6359737
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-02": {
@@ -8455,6 +8455,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-12T19:16:10.804459+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-9), Taux US 10 ans (5j) (+9)"
+  },
+  {
+   "ts": "2026-12-12T19:16:09.636058+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Report: Trump Stands Firm On Saudi Normalization With Israel As Condition For Nuclear Deal</b>\n📰 i24NEWS · Ven 11/12 22:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnBVb3pBN25oYWNNUVhoc01oRXBlbUk2dk5EdDFZeFRDdzRMT3l4QWRndFJaOFFiWURGUS1YTDJIY0cyVVZZNGRETl95VTE0ZjN3VkxZOTliREE0MVZsOGtpVW1EWlJhYlhyeTRudUNqOUNtME5oa01Wc293NDBPZzF0WWZMelJuMXlWVkJKcHM1and4Y2I2b0xLM3F6NXRyWWVVWUlYeE1FNWxPbTczeU0tblJjbkNwR2ViNnBONUxlbXVaNnE5TlJwdmtyNnlkM0kzaWxn?oc=5"
+  },
+  {
    "ts": "2026-12-12T19:02:15.884833+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump, Zelensky announce 'largest' prisoner exchange of Russia's war</b>\n📰 The Kyiv Independent · Ven 11/12 23:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxOYl9hal9uSFNYNmdjRlN4Y2IwWm9hZXFSeTFWSkxkMEZIWTgwSnBsUHh5d3FTbHFNaTVVeWRyMzVWU2RwMS1YaENJTWhBZENJcHAwVXlPY3hqbWxCOHpPNmNOMC03ZTlpWjlxUDZWNG1aNnMzSjYzdUhqVVppbGpWbk9mUE5wXzdUUTEwdGdSQzBRSTZGcVgwOQ?oc=5"
@@ -8743,16 +8753,6 @@
    "ts": "2026-12-11T17:46:11.719984+00:00",
    "kind": "pre_event",
    "text": "⏳ <b>DANS 74 MIN — 20:00</b>\n\n🇺🇸 <b>FOMC Member Waller Speaks</b>  prév. — | préc. —\n🥇 Fed — décision / discours\n\n<b>Scénarios pour l'or :</b>\n🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📌 Contexte : DXY -0.13% aujourd'hui · taux 10 ans -5 pb · biais or -20 (Baissier)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 131$ → attends-toi à des mèches rapides."
-  },
-  {
-   "ts": "2026-12-11T17:46:10.389405+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>India and Canada Hope to Strike a New Trade Agreement Amid Trump’s Tariffs</b>\n📰 Newsweek · Ven 11/12 18:35\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxQcU9VNlZWeWVHWHZMQ2IycDlQaWVfSWhUOE1Kckc2bS11YmpVclBBX01wRkIzWkxHOXJRU1RQeHlwR2t2UVhiNUYyLXZRTVBiTDBvQmdpc3M2QmhuRW13clUycmkxM2Q2Y25sMVBOeDJ0dV80QUduZDE3eFkzRTVwU3BVVm5mSTdHQzF0R25n?oc=5"
-  },
-  {
-   "ts": "2026-12-11T17:16:07.346591+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Bitcoin (BTC) Price Today: DXY Strengthens After Fed Rate Hike as BTC Faces Fresh Downside Pressure</b>\n📰 Brave New Coin · Ven 11/12 13:00\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkZSVnN0WFp4OHhyOHd3cWU0cnhxNjloQ3l4SHBNcE5JNW5Gb25OVklPWG50QUgyQlVlWmZHNkQ0TGZjMmtDUl9lSHl6Uk15TlJQRmNSUlF2UmExQ1QtbW5KRW9TTWpPbkg1VFVkazZPMDJBSE45SmF2R1JaTjJ4cGRDMlMwUENhU2ttTHNSWGd5enphM21HSmx5WnlJYmxBXy0wT1kzS1g2NnlYbEJMLWlKVUpOcHhrYzJiZERWV05LQUNsSUwyWHh3?oc=5"
   }
  ],
  "daily_forecast": {
