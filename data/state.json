@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797175862.4776673,
+   "ts": 1797179463.13245,
    "data": [
     {
      "title": "CPI m/m",
@@ -1067,14 +1067,6 @@
   }
  },
  "seen_news": [
-  "0128598094bf",
-  "78f962fc552d",
-  "bd5bce1dc599",
-  "222f1ea4455d",
-  "38c4207ed4f9",
-  "3441f2571bf6",
-  "8004a1f23892",
-  "4b9f0903deb6",
   "bab357adf038",
   "1bec9a922712",
   "cf5160b6ab7c",
@@ -4066,9 +4058,29 @@
   "b93bb789c46d",
   "db3399ac4b23",
   "a98c928c6bfd",
-  "5010054c0fc4"
+  "5010054c0fc4",
+  "50813cfab364",
+  "366edafd1b7f",
+  "cad2019f0f17",
+  "94793df4e6a3",
+  "0ffa6b710617",
+  "79843e1d7711",
+  "2cee99d30bc6",
+  "fa44cbc8eb97"
  ],
  "news": [
+  {
+   "title": "Ukraine, latest news. Putin: ‘Russia is ready to repel an attack from Europe’. Zelensky: ‘It stands in the way of peace; the G20 must not forget this’",
+   "source": "Il Sole 24 ORE",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbU5mLWY4VnlEZGZGY1JzQXk3ZXhCZE82OHczeGpUWnctNkRENUw5bDROTG5KWHlsZnhuM0ZucDdSQ2h1d1lqX0ROUWhqNndsbUxBQVpRdUZnYWZGdk9wdkl0TUhjeGZjMzF2d1B1SnMxWk9XbkZtaWJLLUhfc1BqandOeHRhN0lEMlQyY240N0w2YU0tRmxIQ0xzZGwtYjA4SmNvRG84M3J4MU1nMUtNdkZwbmZ3akhDM1hKelRwYW9qYjQ?oc=5",
+   "published": "2026-12-13T16:29:28+00:00",
+   "id": "fa44cbc8eb97",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "US tariff rate on Taiwan to fall below 13 percent",
    "source": "Taipei Times",
@@ -6456,22 +6468,9 @@
    "cat": "géopolitique",
    "raison": "Pressions financières accrues sur Téhéran maintenant un risque géopolitique latent au Moyen-Orient.",
    "method": "IA"
-  },
-  {
-   "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
-   "source": "The Guardian",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
-   "published": "2026-12-12T02:56:00+00:00",
-   "id": "5f5e8cddcabe",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Accord de cessez-le-feu temporaire allégeant la prime de risque en Ukraine.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|e6a34554d99f": 1795364168.181292,
   "news|f2156c776098": 1795365969.1887922,
   "news|fdd727a98c77": 1795365970.0263476,
   "news|3a2980b8f0e9": 1795365970.8703105,
@@ -8030,9 +8029,10 @@
   "news|6613d78647dc": 1797154299.2663717,
   "news|20d29c5d7561": 1797161553.230102,
   "news|eeb6e16c50ad": 1797167764.95094,
-  "news|773417995a61": 1797178567.9230711
+  "news|773417995a61": 1797178567.9230711,
+  "news|fa44cbc8eb97": 1797179486.3326912
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-02": {
@@ -8518,6 +8518,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-13T16:31:30.016348+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-9), Taux US 10 ans (5j) (+9)"
+  },
+  {
+   "ts": "2026-12-13T16:31:26.332769+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ukraine, latest news. Putin: ‘Russia is ready to repel an attack from Europe’. Zelensky: ‘It stands in the way of peace; the G20 must not forget this’</b>\n📰 Il Sole 24 ORE · Dim 13/12 17:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbU5mLWY4VnlEZGZGY1JzQXk3ZXhCZE82OHczeGpUWnctNkRENUw5bDROTG5KWHlsZnhuM0ZucDdSQ2h1d1lqX0ROUWhqNndsbUxBQVpRdUZnYWZGdk9wdkl0TUhjeGZjMzF2d1B1SnMxWk9XbkZtaWJLLUhfc1BqandOeHRhN0lEMlQyY240N0w2YU0tRmxIQ0xzZGwtYjA4SmNvRG84M3J4MU1nMUtNdkZwbmZ3akhDM1hKelRwYW9qYjQ?oc=5"
+  },
+  {
    "ts": "2026-12-13T16:16:07.923157+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+9/10)\n\n<b>Oil Prices Fall More Than 7% On Hopes Of Iran War De-escalation</b>\n📰 WE News English · Dim 13/12 09:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigAFBVV95cUxNYXZ4SFIzZl9yRUswakZWVVEwYndDRllmeWVuZm81Nnp4V29YYlE3MmxZT2l4WVhLUnB6OEZieVJxZEtTS2pDWV9aR01TOHd2MWV0VmU3U2Y3dENoMEtfZTAzNkwwQy1OLU5ycTdjMm0yeEk5MHRQUGdvYTRQOTJmMQ?oc=5"
@@ -8806,16 +8816,6 @@
    "ts": "2026-12-12T05:31:23.586038+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Lawmakers, Advocates Renew Call to End Trump’s Iran War as House Passes Funding Bill</b>\n📰 Common Dreams · Sam 12/12 05:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMicEFVX3lxTFA5aGpzeTBmS0Nubk5GeTM4UmtmTmo0eVFkM095eUxvZ2ZoV0tJeU9uUm9BSnl5ZTd5YnZBeU9fd2NINFZUOE1xVTdTb21xRjhtdFpnQzBQVVlHSmctRkxtTGhjMU80OTVwUWgwUUt0VVE?oc=5"
-  },
-  {
-   "ts": "2026-12-12T05:01:36.740126+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>U.S. Blockade Pushes Iran Toward Oil Revenue Loss and Escalation</b>\n📰 www.tokenpost.com · Ven 11/12 19:58\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qaTY4NmxmQmREakdVWWFpeVNTLVVpeVhxS21oM0VxVGZUNzduVEJOVy11ckVCamROdlIzMkhsWHRnRWpwSTdfYjFUYjZjMDZpX28xUVJrWlRfUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-12T04:31:25.800517+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -13)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-9), Taux US 10 ans (5j) (+9)"
   }
  ],
  "daily_forecast": {
