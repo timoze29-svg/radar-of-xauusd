@@ -1067,7 +1067,6 @@
   }
  },
  "seen_news": [
-  "d916f620a20a",
   "2ba5b00342c0",
   "719b3e6938ac",
   "00cae98b30c6",
@@ -4066,9 +4065,22 @@
   "e892f83ea905",
   "1cb2d05b016a",
   "23b2acbef150",
-  "854d51d5ef93"
+  "854d51d5ef93",
+  "f04908e7b90f"
  ],
  "news": [
+  {
+   "title": "Ukraine war latest: Russia's 'most powerful' missile Sarmat enters active service, Putin claims",
+   "source": "The Kyiv Independent",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUXRpbGNyOTN0Y1VfYTdXa0JTMzFRdE92UXJDcS1lclFrZFhXekxyaExyUnE0MVBwZmJyRC12eVUyazlIQVItVDBmTDVWdjlnTHlQeDJsNF8zSWcyN0drblFGOFI5N3hnaGFkTnU0eHZYWWFndUlOeDVNRjdXN3lMUDg0Rjh3T3FCUTI4azBqY2I2Q05tVDhfN0NLVzVYUzBON2I1TWNDZlh3WWFCeUpuLTZqRzJjd3FhV3lz?oc=5",
+   "published": "2026-12-13T16:37:46+00:00",
+   "id": "f04908e7b90f",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "South Lebanon ’truce’ could collapse any moment: Israel military",
    "source": "The New Arab",
@@ -6456,24 +6468,9 @@
    "cat": "inflation",
    "raison": "Inflation US ralentie, renforçant les anticipations de baisses de taux et pesant sur les rendements.",
    "method": "IA"
-  },
-  {
-   "title": "Washington Week with The Atlantic | What the new Israeli government means for Trump and Iran war | Season 2026",
-   "source": "PBS",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QRE5uUTF6azBLaWt1OFUxai00WGt5eHlWcVQ3LWcwMnpOU3JNSk9pTXpfWEFrLVJ4MjFsbFdfZ0JhR2tmUk1hNE1CNEpXWHQz?oc=5",
-   "published": "2026-12-12T03:41:00+00:00",
-   "id": "2894269a5609",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Incertitudes régionales et menaces de frappes sur l'Iran favorables à l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|f2156c776098": 1795365969.1887922,
-  "news|fdd727a98c77": 1795365970.0263476,
-  "news|3a2980b8f0e9": 1795365970.8703105,
   "news|289a5e6a85f4": 1795367769.943559,
   "news|9c298b0851bf": 1795369575.8357437,
   "news|fabaf5ae3866": 1795370503.9889383,
@@ -8030,7 +8027,8 @@
   "news|20d29c5d7561": 1797161553.230102,
   "news|eeb6e16c50ad": 1797167764.95094,
   "news|773417995a61": 1797178567.9230711,
-  "news|fa44cbc8eb97": 1797179486.3326912
+  "news|fa44cbc8eb97": 1797179486.3326912,
+  "news|f04908e7b90f": 1797181297.8475435
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8518,6 +8516,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-13T17:01:37.847608+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ukraine war latest: Russia's 'most powerful' missile Sarmat enters active service, Putin claims</b>\n📰 The Kyiv Independent · Dim 13/12 17:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUXRpbGNyOTN0Y1VfYTdXa0JTMzFRdE92UXJDcS1lclFrZFhXekxyaExyUnE0MVBwZmJyRC12eVUyazlIQVItVDBmTDVWdjlnTHlQeDJsNF8zSWcyN0drblFGOFI5N3hnaGFkTnU0eHZYWWFndUlOeDVNRjdXN3lMUDg0Rjh3T3FCUTI4azBqY2I2Q05tVDhfN0NLVzVYUzBON2I1TWNDZlh3WWFCeUpuLTZqRzJjd3FhV3lz?oc=5"
+  },
+  {
    "ts": "2026-12-13T16:49:03.998251+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -17)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-9), Taux US 10 ans (5j) (+9)"
@@ -8811,11 +8814,6 @@
    "ts": "2026-12-12T07:16:08.664726+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>Gold slumps as US Dollar rallies on hawkish Federal Reserve</b>\n📰 Business Standard · Ven 11/12 08:24\n🧠 baissier or (dollar, fed, or) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPdE9XNzZxc2s3ZW83NVlpd1kxQ3lDT0kzeG5GdWs5RlloQ09jaC01Zkx0OURYN1NhWWE3XzQyMHlCeXpxQVVwdV95UjBuVnIyaXozZFEtRm9lRkVVY2wzc2JoSTh0RENVcGNGMXFEX1VUZ1duVnVCaHBlQTNRWWpyeExQa2tEVzJzQWFmUjB4MWkydVN3VUtKUjdvNmJGQlp3clVyMFhaM0tMUFJuejlnLXZUal9ENGRXOEFLV1lya2lCbGt10gHKAUFVX3lxTFB1UHRndkFLelFyUXA4UHl5cVJaeUVSQVVQcnhYTTdEeHl3eVZiNHByQVRHeTUyM1FIazVrS0hlREVYUU1tdlRGamtsT2pCX0hhX29RcDhVUjloZ1I3LWZ1NWZFMlFGLWh3eS1HUHV0aFdDQ24tbTNGazZMdVNVcXNXQ3JCaGhUT1BKSTdJRU1PZmoyOWUycXlwSlVyaFZtdGh1d0RjYkNfX21oM0UwSm85V3RKNzlueWRRbXRKdzlDSi1jSXgxME9vclE?oc=5"
-  },
-  {
-   "ts": "2026-12-12T07:16:04.553034+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile</b>\n📰 The New York Times · Ven 11/12 11:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5"
   }
  ],
  "daily_forecast": {
