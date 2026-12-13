@@ -1067,7 +1067,6 @@
   }
  },
  "seen_news": [
-  "f9d8a751ac25",
   "344d5c3e25bd",
   "f1fce60307b3",
   "b762250cdc5c",
@@ -4066,9 +4065,22 @@
   "c4b69c64f064",
   "6e1493f223d4",
   "b794b4968857",
-  "eeb6e16c50ad"
+  "eeb6e16c50ad",
+  "9f6387de7914"
  ],
  "news": [
+  {
+   "title": "Why Judge Ana Reyes Cited Trump's 'Act of God' Post in East Potomac Park Golf Course Ruling",
+   "source": "inkl",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQjBnZkVnYVNVTTlzd21ubU42RjhvUWJtWUhMdXNLVVJINXAwYXE5VWVVM0c5bnM2d0EwUHpzWkN4TlE2ZklMTHZMNlFiYXhmVmJDNVhjSEtLQVlkZ3BfcEFuWVZfQkF6RHRSTThhcWk4M1dkQ1kzSURSWnJRNXg0dGtGVzNVX2kzNmE2Y2I0OGRvLVdmOElJcEhKeFVNX1lqN2pvUG5zQnRmdmt3LXd4LWgyOXk?oc=5",
+   "published": "2026-12-13T13:05:15+00:00",
+   "id": "9f6387de7914",
+   "impact": 0,
+   "cat": "autre",
+   "raison": "Litige juridique local sans aucun impact sur les marchés financiers ni sur les taux.",
+   "method": "IA"
+  },
   {
    "title": "Ukraine War, Day 1,753: Trump — Putin to Attend G20 Summit Virtually",
    "source": "EA WorldView",
@@ -4076,10 +4088,10 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IN0htbGRVdmJFN0NnUWFpMk1zUk10RU5UWE1naS1ZRkV2YzFIQ3M5UzJ1alVjZ0hlRWhjYzZtc2tfSllUM2NLcU8wejVlbl9yek8yc3VVRTRITnFCaDBZdkloQm1Bd1ljcDJBNQ?oc=5",
    "published": "2026-12-13T12:55:56+00:00",
    "id": "eeb6e16c50ad",
-   "impact": 8,
+   "impact": 0,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Participation virtuelle sans avancée diplomatique majeure, impact quasi nul sur la prime de risque.",
+   "method": "IA"
   },
   {
    "title": "Pezeshkian Rebukes Trump and Bessent Over Iran’s Power Outages: 12 outlets compared",
@@ -4356,18 +4368,6 @@
    "cat": "or",
    "raison": "Article illustrant la fatigue des acheteurs et le risque d'une consolidation prolongée.",
    "method": "IA"
-  },
-  {
-   "title": "🇺🇸🇨🇳 Fmr. U.S. Ambassador to the UN John Bolton: Americans are paying Trump's tariffs on China \"I think Trump's entire tariff strategy for the last two years is a disaster for the United States. It causes economic harm to the American people. It raises their price",
-   "source": "X",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MR05fUWZWelpXdW1HZzE3bkhMaWJVZ3luUFpLdzFqSWlBSTMxMWpVel8zSnZoM0JDT09Rc191US1VeTF0bmtNdmJDRDg3WGJLb2NmeEhpQ1BUQldSQm1VYW44Yi1JRXpzNlVBWg?oc=5",
-   "published": "2026-12-13T09:40:00+00:00",
-   "id": "b794b4968857",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   },
   {
    "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
@@ -8039,7 +8039,7 @@
   "news|20d29c5d7561": 1797161553.230102,
   "news|eeb6e16c50ad": 1797167764.95094
  },
- "last_bias_label": "Neutre",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-11-02": {
@@ -8525,6 +8525,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-13T13:32:20.218961+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -16)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-9), Taux US 10 ans (5j) (+9)"
+  },
+  {
    "ts": "2026-12-13T13:16:09.145504+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-9), Taux US 10 ans (5j) (+9)"
@@ -8818,11 +8823,6 @@
    "ts": "2026-12-12T04:31:24.791188+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Daily: A hawkish Fed, inflation, and AI concerns weigh on US stocks</b>\n📰 UBS · Ven 11/12 12:21\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0xObzN0WUtNRTh0Z280X19YLWY4YWVrYXd4UnBfNW9FTWNZNi1qOWkyOVBqcU1WSWR6RlQ3enJGSjZpVzNoOUpmRGdvOXU3aGdDaWZJSUJVeWpVYlFLOGlhZ251eDdUaGN6ekpEZXJvbExyNEZjNi1nUDY2V3h4cWZBTzA1endVZU9wY25qb2tibmpPWUpYWGxHZ2Y2d3lTcEtIQnpnYjJwbnJINUtWLVhVTEZiZDNuTkhHME5rMA?oc=5"
-  },
-  {
-   "ts": "2026-12-12T04:31:24.005636+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Washington Week with The Atlantic | What the new Israeli government means for Trump and Iran war | Season 2026</b>\n📰 PBS · Sam 12/12 04:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QRE5uUTF6azBLaWt1OFUxai00WGt5eHlWcVQ3LWcwMnpOU3JNSk9pTXpfWEFrLVJ4MjFsbFdfZ0JhR2tmUk1hNE1CNEpXWHQz?oc=5"
   }
  ],
  "daily_forecast": {
