@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797141670.7546256,
+   "ts": 1797146151.3432682,
    "data": [
     {
      "title": "CPI m/m",
@@ -1067,10 +1067,6 @@
   }
  },
  "seen_news": [
-  "148730e89123",
-  "97bb567bf924",
-  "e4bb9f4ac501",
-  "b126021054e1",
   "6d8eedf2fa1f",
   "53abf0077c49",
   "19b81c456645",
@@ -4066,7 +4062,11 @@
   "11d916fe6dcb",
   "8446d8b1c177",
   "cfad48a09d66",
-  "50074afcf30f"
+  "50074afcf30f",
+  "9f2fa58a107a",
+  "fb75298d3e3c",
+  "9f664574b9d9",
+  "51c87be621df"
  ],
  "news": [
   {
@@ -4101,6 +4101,18 @@
    "published": "2026-12-13T05:39:41+00:00",
    "id": "9bb5fe9fd4e8",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Israel’s New PM Rejects Planned Major Strike on Iran: Report",
+   "source": "Basnews",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10VEJCeXN2TzhGUk04TERsUS1YUXZmV0swbzNDN09HU1k4MmhqRWRiRmRtT0xGNTNoNF83QWVnbXQ0TDVtdm5iQWd3RWVEU3hI?oc=5",
+   "published": "2026-12-13T04:55:00+00:00",
+   "id": "fb75298d3e3c",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -5148,6 +5160,18 @@
    "cat": "dollar",
    "raison": "La fermeté du dollar pèse directement et mécaniquement sur le cours de l'or.",
    "method": "IA"
+  },
+  {
+   "title": "Recession Risk Is Rising. Here’s When to Worry.",
+   "source": "WSJ",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaVlOaWpoZi1UT0RvNWZaWFAyaWhQNnJKTkZkcHRaRW5lb2VqcWQ4V2R4TExUMU5DOTNqWW9acU9hWFBib2xqb0Q2ZTNCMklDWk1hSi0wVlRJNG51czZwd2RVY3hsUzFXSFpFSzBzczRZQUFYd1ZOVmk3enJ4MExFbFNhUlR0a1dtVzNSNERSTXFYeFh6YjZwdlJxRGhSdw?oc=5",
+   "published": "2026-12-12T10:30:00+00:00",
+   "id": "51c87be621df",
+   "impact": 5,
+   "cat": "emploi",
+   "raison": "haussier or (emploi)",
+   "method": "mots-clés"
   },
   {
    "title": "China Boosts Gold Reserves: The Growing Role of Central Banks",
@@ -6444,35 +6468,9 @@
    "cat": "commerce",
    "raison": "Menaces de droits de douane ciblés alimentant les incertitudes commerciales mondiales.",
    "method": "IA"
-  },
-  {
-   "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
-   "source": "WSJ",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjQtNG5UaW9SMFRteHNYVWhxalR6NVhJajhJanh3WF9mRV9sQ0pOSXZJSnpTaWZueU8wMWpYYWRoRFVxZlNXTE45eXBiUzJWa20zNWhIUkNkQlJiVHlVMlFWY2ktM0tVcWpsRmtMZGxZMkMxaEl4aHNyaE43VWxqdE8wWEFPRWMzdGp5cGZ1dW1iR1ZySG5HUEkybVJxVWE3WXQ4b3dENXpUUG13?oc=5",
-   "published": "2026-12-11T18:26:00+00:00",
-   "id": "c147d58a2f85",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Annonce d'un cessez-le-feu temporaire réduisant la prime d'angoisse géopolitique.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump says Putin has agreed to holiday ceasefires in Ukraine",
-   "source": "NBC News",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDBLLTl0eGsxZFNNOU1GNmxMV19qVlp1MlhmeHB4amVLeDNoZEhCVXZCZElFcy1BZTB4Z01QNXJTNzlHRmV3c1lPd1BXcVJteUVoS0hTeC04YTJzYkMxckRNd182SGxjZE1aZnpkeUhDcDczY3FwLTQxSnprdGJnOVkwYjRYUHphVzlNdWVlSHI1bGJwc3g4TFFaTXRBLTZQSVhaelM2dw?oc=5",
-   "published": "2026-12-11T18:23:20+00:00",
-   "id": "055c7d52e446",
-   "impact": -3,
-   "cat": "géopolitique",
-   "raison": "Accord de trêve temporaire en Ukraine réduisant mécaniquement la prime de risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|3c7d9003d6e8": 1795329981.917592,
-  "news|168280a6eef0": 1795329985.7624643,
   "news|1f0d8f0f8b91": 1795331775.555751,
   "news|1825fec6f0ce": 1795334696.5177035,
   "news|3b99ebcaa25e": 1795335475.9337652,
@@ -8059,7 +8057,8 @@
   "news|155ac822aa47": 1797137163.78053,
   "news|9eef78802a82": 1797140760.5484943,
   "news|89daa60f7c5c": 1797140764.24239,
-  "news|c56a9ce95567": 1797144364.1083221
+  "news|c56a9ce95567": 1797144364.1083221,
+  "news|fb75298d3e3c": 1797146168.750348
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8547,6 +8546,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-13T07:16:08.750438+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel’s New PM Rejects Planned Major Strike on Iran: Report</b>\n📰 Basnews · Dim 13/12 05:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUEFVX3lxTE10VEJCeXN2TzhGUk04TERsUS1YUXZmV0swbzNDN09HU1k4MmhqRWRiRmRtT0xGNTNoNF83QWVnbXQ0TDVtdm5iQWd3RWVEU3hI?oc=5"
+  },
+  {
    "ts": "2026-12-13T06:46:04.108382+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Family of New York subway attack victim have arrived in US, Trump says</b>\n📰 The Sun Malaysia · Dim 13/12 07:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxPdUdONU9Sam9NWFNlZktEQjNiM0pKeTg0cEJmREF1S2tieTNWV0h4MUE0Y21IYjg5WW9tZWhqRldLYkd3dXRFMks0dWFucWo4Q1dfRExma0lrMG1CRlBmdGFFM0RmYnk2dWNSNFBZYnRuQS1HaWl4RkhQMWVGNzZ0ekVYNWphaXk2T1NDcVk4bFpKcXVsTHQxbjdyVl9fTThRZW8tRWREYw?oc=5"
@@ -8840,11 +8844,6 @@
    "ts": "2026-12-12T02:31:24.984579+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>In handover meeting, Netanyahu urges Eisenkot to attack Iran immediately</b>\n📰 Middle East Eye · Sam 12/12 03:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGtSajNtV2t6Vjd2LTVYNlJMTVRYVVhBUlViZTF1UFpWTXhRcERxMGd2eEIyYnQwaUFxZTdmSkR0Mm1PQklaaTVfVnM0cXdwYk5KRWJCUHpTSkpXUDhnY3ZvYUtwMTBMUVpDUk4xMW52RTc2cVZPdW9pSG1CRVBrYW9oeUNMeFNLWU5nellpN2dzb2VBN2JkQ2tQVjhydU9EbVpWNWNMcTVOZF9EUC1GT2R3QmVRWnV1Z1F3ZTNIMA?oc=5"
-  },
-  {
-   "ts": "2026-12-12T02:01:34.040452+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains | FXStreet</b>\n📰 شبكة تواصل الإخبارية · Ven 11/12 12:06\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWbVM4V2tENE1oS1N3THkycnVaQ215QVZoS01VZkp4cVBsaGVJREZ2MVc0QXl1N3hDMm1IX1F0YnhHaGZjZVZGUHVQQ2Z6SzFfUGZR?oc=5"
   }
  ],
  "daily_forecast": {
