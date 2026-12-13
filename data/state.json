@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797194744.158058,
+   "ts": 1797198349.6396892,
    "data": [
     {
      "title": "CPI m/m",
@@ -1067,10 +1067,6 @@
   }
  },
  "seen_news": [
-  "0d96029bfd2d",
-  "621b560f214c",
-  "ba6af6f258ed",
-  "db8eb4c47317",
   "a2b630a519f3",
   "56bbbcebed72",
   "4c7d94be9cee",
@@ -4066,7 +4062,11 @@
   "3a6cdb7536dc",
   "73de2bca21b3",
   "21f4ce789b57",
-  "f34d74208772"
+  "f34d74208772",
+  "d3924436d45f",
+  "4d74b9dd49c6",
+  "701d5afaa5e5",
+  "328293355356"
  ],
  "news": [
   {
@@ -4356,6 +4356,18 @@
    "cat": "or",
    "raison": "Prises de bénéfices et dynamique baissière technique à court terme sur le métal.",
    "method": "IA"
+  },
+  {
+   "title": "Trump hosts global economic summit with low expectations for relief from Iran war, tariff fights",
+   "source": "MS NOW",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUHg5c2FCY1BETVRpdW1RMThfTml4c3dSOWtBcEhwdlNhS3lIbTB0UkVneGI5V2ozUWZPcXR4SEsxbjlRb1FyX2xDcm1DSWtwcFRJWTRybFBQOHotZGZNdGU5TnpVWE9BMHd1Mk1xeW9yN2NUWEtDQ0JEQlNzVmFlS1VxNXpBRkxfYzA0dEowc3EwR3J5S3k5QXE1ekRtTExQMnlFZE42blRrbGc0eHNHY1BFTVFZb2tEdlh4cHJLc1E5ODdLaTF6WHNUdXVLNUlrZm1RQlBERV94azBGQ2lFRnAxcw?oc=5",
+   "published": "2026-12-13T18:03:27+00:00",
+   "id": "4d74b9dd49c6",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (commerce, géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Fed’s Kashkari reaffirms commitment to curbing inflation after rate hikes (US10Y)",
@@ -6456,18 +6468,6 @@
    "cat": "géopolitique",
    "raison": "Frictions persistantes USA-Iran alimentant une légère prime de risque résiduelle.",
    "method": "IA"
-  },
-  {
-   "title": "Sen. Rand Paul Blasts Iran War and Tariffs as Prices Rise",
-   "source": "scanx.trade",
-   "theme": "Inflation US",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2xuQkVFampaVnNaN2JvQWlySTZicjJnYkhFTzRTeDhaVHJTampFcl9DZzZQU3RrR29hbWk5cjM4OWlIU3BqTmxyblBCWThFLXBHbHM5QnNnQUhLSzczS2VzNVBYVDdIV2g1RlFDc1JaUnJFTHFtc2NRSkhBSkhsNGt3TmxZNzVJRS1nTDg0UUlVbVEzX0FDTVJUY2JTTUhQU0E?oc=5",
-   "published": "2026-12-12T14:03:49+00:00",
-   "id": "d6a14d85e3bd",
-   "impact": 2,
-   "cat": "inflation",
-   "raison": "Mise en garde contre le cocktail stagflationniste associant guerre et droits de douane.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8029,7 +8029,8 @@
   "news|8d0ab094b8d4": 1797194761.6204996,
   "news|629b5eb9828e": 1797194765.7370744,
   "news|52a5099f264c": 1797197484.1711822,
-  "news|73de2bca21b3": 1797197487.906643
+  "news|73de2bca21b3": 1797197487.906643,
+  "news|4d74b9dd49c6": 1797198368.2699354
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8517,6 +8518,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-13T21:46:08.270024+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump hosts global economic summit with low expectations for relief from Iran war, tariff fights</b>\n📰 MS NOW · Dim 13/12 19:03\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUHg5c2FCY1BETVRpdW1RMThfTml4c3dSOWtBcEhwdlNhS3lIbTB0UkVneGI5V2ozUWZPcXR4SEsxbjlRb1FyX2xDcm1DSWtwcFRJWTRybFBQOHotZGZNdGU5TnpVWE9BMHd1Mk1xeW9yN2NUWEtDQ0JEQlNzVmFlS1VxNXpBRkxfYzA0dEowc3EwR3J5S3k5QXE1ekRtTExQMnlFZE42blRrbGc0eHNHY1BFTVFZb2tEdlh4cHJLc1E5ODdLaTF6WHNUdXVLNUlrZm1RQlBERV94azBGQ2lFRnAxcw?oc=5"
+  },
+  {
    "ts": "2026-12-13T21:31:27.906765+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Wall Street Bets On Abu Dhabi Finance Week Amid U.S.-Iran War And Saudi Troubles</b>\n📰 NewsBreak: Local News &amp; Alerts · Dim 13/12 19:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2xpTjBBRmsyMmdINEo1a2FDS1ZNaFY3OEtLRDl6UEV2c3gwbXZ2a2cxbWxUc2h5N1MxU0J3MFZENlFGelRoaWNvVGtTOGsyUWJEbjNEREFWMTVQd0FDTHU1dVdPTmFpcUpGNFNFOUJBMU1fN3dBRE1kYmJ6TXBZRUx2VnZkUFhvTGhCYU1NWlRKVjZNNktaMDdlbTdYUjJ2Vk04d0RSOERObnVWWVlVckQ4VFdyYTQ4b2NMOXNyWDA5c1V2Um9zXzZSdndLTlVI?oc=5"
@@ -8810,11 +8816,6 @@
    "ts": "2026-12-12T19:16:10.804459+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-9), Taux US 10 ans (5j) (+9)"
-  },
-  {
-   "ts": "2026-12-12T19:16:09.636058+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Report: Trump Stands Firm On Saudi Normalization With Israel As Condition For Nuclear Deal</b>\n📰 i24NEWS · Ven 11/12 22:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnBVb3pBN25oYWNNUVhoc01oRXBlbUk2dk5EdDFZeFRDdzRMT3l4QWRndFJaOFFiWURGUS1YTDJIY0cyVVZZNGRETl95VTE0ZjN3VkxZOTliREE0MVZsOGtpVW1EWlJhYlhyeTRudUNqOUNtME5oa01Wc293NDBPZzF0WWZMelJuMXlWVkJKcHM1and4Y2I2b0xLM3F6NXRyWWVVWUlYeE1FNWxPbTczeU0tblJjbkNwR2ViNnBONUxlbXVaNnE5TlJwdmtyNnlkM0kzaWxn?oc=5"
   }
  ],
  "daily_forecast": {
