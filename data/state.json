@@ -526,7 +526,7 @@
    }
   },
   "cot": {
-   "ts": 1797093063.77976,
+   "ts": 1797137146.1442761,
    "data": {
     "date": "2026-12-08",
     "net": 160260,
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797132659.5339372,
+   "ts": 1797137146.1780956,
    "data": [
     {
      "title": "ECB President-Designate Hernandez de Cos Speaks",
@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "4e5e417fbad6",
-  "f10bff65ab51",
-  "2518d6d3c533",
-  "a2b767e522a7",
   "eda63fbacaa1",
   "9478fec4d1f1",
   "daf60f7e18b4",
@@ -3978,7 +3974,11 @@
   "a0bc568d9868",
   "d17dd2f456ea",
   "b1b84719f4f9",
-  "8eb9fde27ece"
+  "8eb9fde27ece",
+  "da4d50150b31",
+  "155ac822aa47",
+  "27a7c18fc54d",
+  "7f1cb3b5aacd"
  ],
  "news": [
   {
@@ -4147,6 +4147,18 @@
    "impact": -3,
    "cat": "commerce",
    "raison": "baissier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran war live: Pakistan PM says Iran war shows importance of global sea lanes",
+   "source": "Arabian Business",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+   "published": "2026-12-12T23:48:58+00:00",
+   "id": "155ac822aa47",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -5072,6 +5084,18 @@
    "cat": "géopolitique",
    "raison": "Le risque d'escalade militaire impliquant l'Iran alimente la prime de risque géopolitique sur l'or.",
    "method": "IA"
+  },
+  {
+   "title": "India, Canada end trade talks to cut tariffs, Carney says",
+   "source": "DW.com",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2JKejlRYmMyaVVCVGd2eEwtaU1DVjlHSEJsVC1sTTdQVnB4OTZFWEdpaFduYXBZbW9VUTRnU2ljZUVNbi1IbFJEcFR1bU5qZ1UyZjE2NGZiY3ppekpCcG9rQmRzZkZMc0ZRNmsxZWVkN0ZfRFA5cV9rYmI3d3ViNHFlUUJTQU4zXzAzV1hQLXA5UGpZaVE?oc=5",
+   "published": "2026-12-12T09:17:15+00:00",
+   "id": "27a7c18fc54d",
+   "impact": 4,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
   },
   {
    "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
@@ -6355,30 +6379,6 @@
    "impact": -2,
    "cat": "géopolitique",
    "raison": "Trêve acceptée par Poutine réduisant temporairement la recherche d'actifs refuges.",
-   "method": "IA"
-  },
-  {
-   "title": "US Senate advances funding bill to avert government shutdown",
-   "source": "investingLive",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPemppOU45ajFhTmhvYURJam5Hd3JyQldieTcxRkdSejluNXY2c013eFM2T3VndHpUc3ZxNFhlOUxUVFVaMnUwTnptUi1KeWdEZ19paWlWRGliQ2FMdEljUDlqQ1VGVlhscjVQTFJjZFhIQjhJVWxDRDlHODBKdjkyOFkzVW1HYXZpLWhFQlR2aUlKcmlLcEU0?oc=5",
-   "published": "2026-12-11T17:50:03+00:00",
-   "id": "45b2926f1dc7",
-   "impact": -1,
-   "cat": "politique US",
-   "raison": "Accord budgétaire évitant un shutdown, réduisant l'incertitude politique et soutenant le dollar.",
-   "method": "IA"
-  },
-  {
-   "title": "Donald Trump, Vladimir Putin agree to holiday ceasefire in Ukraine in phone call, leaders say",
-   "source": "The Jerusalem Post",
-   "theme": "Trump",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QTC1VendKd1l6QWtMaFBnTkpnMkNiRnJuRUJTS0lkS0VxQXpwNk1OY3dvZXVFcjRRN2Z2X3UzY3RDSGFMSUJQVTk3MjI3YWlHc19IT0RVXzR1WUNQTnN3?oc=5",
-   "published": "2026-12-11T17:48:52+00:00",
-   "id": "5e9c580fa416",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Accord de trêve temporaire érodant modérément la demande de valeur refuge.",
    "method": "IA"
   }
  ],
@@ -7970,7 +7970,8 @@
   "news|5577eb67a524": 1797132681.4171975,
   "news|b6ba4e6e9331": 1797133569.5872166,
   "news|d6a14d85e3bd": 1797133573.2256558,
-  "news|d17dd2f456ea": 1797136281.3277268
+  "news|d17dd2f456ea": 1797136281.3277268,
+  "news|155ac822aa47": 1797137163.78053
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8458,6 +8459,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-13T04:46:03.780631+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Pakistan PM says Iran war shows importance of global sea lanes</b>\n📰 Arabian Business · Dim 13/12 00:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
+  },
+  {
    "ts": "2026-12-13T04:31:21.327850+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran’s new leader hurt in strike that killed his father</b>\n📰 New Age BD · Dim 13/12 02:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE1zN2ZuckhtNEtZNmNCNFNnLUdSWDdTSWx6S3ZSdlA4bTUxajdjOTJSeGpVMnE5d2t2cU42Yjlkam9HMEZFQ1pHT2hWN2VaN2J2NUQzNUJjUE9UaHdaR2ttZkFSM25NSk1aNi1icDFDbkZmVElJbW5PWlZDYw?oc=5"
@@ -8751,11 +8757,6 @@
    "ts": "2026-12-12T00:46:09.003594+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>'The streets are emptier than ever': Iranians describe life as US escalates war - ABC News</b>\n📰 Breaking News, Latest News and Videos · Ven 11/12 03:25\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2gtSW1CTEVvMER3RTJoWFdYOTZzQWZRcGRUc0M5M2RqRWpqc0ZLb0Z2Ry1tbkh1Ujh3VV9LWFZYVkl2TjZJX0I5NWMwc09qR2FIR2F0cU5Xc1g4UlZScWtWdExnbkVGaC1COE9icE5jTHVZVHpWOUVmZ2F0VUUwSC1LQWJvMkw0VzBwSUJoUS0tRjZiVW5ubjZERmgyaVZOQk8wWVhaMHNJeTRN0gGyAUFVX3lxTFBTRjF4NkJyYTZZd3J4QjlrX3hHUVZGQnY5cG55SHEteUU4OHlKTXZmMjh4OUo0R1ctb2JXMTJPS1Fkb09OVk9ncFhQN1RrdEg5WW5mNzMwUjFKd01BTHBaYWZXODNhTTNLZ0xqTmRfcjVxSXg3cUR0eTBnX3dXVkFZajdWWkk4cDhaMWJNNUdjRTNqeGVXSmluRVNJSXhRbGhvTDlvOWRTdHFMaG51cXE5ckE?oc=5"
-  },
-  {
-   "ts": "2026-12-12T00:31:35.716978+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Vance blames Iran war for Republicans' midterms defeat. Trump says he would 'do it again' - ABC News</b>\n📰 Breaking News, Latest News and Videos · Ven 11/12 02:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUF1ZW4zbmtvMzFJYkIyWnBjM3dZbWJ0Yk5uUURJQ3E5UEg2NUUwT3B6dy1vSXBrLTFKbE5BOWt3RldIb0dwNzVqb3hfNEtnOXBiYzc1X2FTTkk0eU5rOXZPWVRxdEROUjRfbVY5WlFVM2FuenJ1QWxJc2lRLXdFc2hQSUxjdjltUDc3X01HS3FTcGhMMnZnWDgtX0J2d21JOVFfRTBR0gGrAUFVX3lxTFB6NGhGWlhYeTlUWGFUd19PR1UxUEpDSGd6VmNFWnk4dUtHWmVEeVF2VGYtYjRhbzdwVVN6MXBwVGIyekhWc1RLVkFjQ2tJTmZMLWZQY3hvalRIYmNVbUFyT3hzR2ZvQWZJalE3eTBVV3phVTY5VEo4RldqVzRhRF9SRnV2UFVBUG9fZVFKMzlpd0RhaGlqa3NBcWlycnRJQUZkU1E3NTU0VVRFOA?oc=5"
   }
  ],
  "daily_forecast": {
