@@ -1067,10 +1067,6 @@
   }
  },
  "seen_news": [
-  "b4632d9b4c55",
-  "550e725dc111",
-  "31b486eca694",
-  "34b1df69d379",
   "4b57b518bf94",
   "2f555ef95720",
   "074f1a5e2dbf",
@@ -4066,7 +4062,11 @@
   "65a9936012f5",
   "5402b0acae54",
   "7d39ff579411",
-  "9f96520149a8"
+  "9f96520149a8",
+  "fc507be6c2c1",
+  "1e96658a062a",
+  "2f8822c97045",
+  "78b9b72de57c"
  ],
  "news": [
   {
@@ -4248,6 +4248,18 @@
    "cat": "dollar",
    "raison": "La perte de statut refuge du dollar face aux tarifs favorise l'or.",
    "method": "IA"
+  },
+  {
+   "title": "Trump characterises Iran war as a ‘little diversion’",
+   "source": "New Age BD",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CSmRGZFU3ZTYxWVQ4VTZqcFY3SlBwX1JhZy0tcUY4UW1DR0VieG5YRERmRUM0cEc2SzR5cm1iem1zTFpMQnZfenl4cld0UmszYW0yV0UtbU1Zcm5lc3p3Vzh1TUZRYjIzY1JpdnlfNHNIdXhvTFpObW9obw?oc=5",
+   "published": "2026-12-13T14:31:09+00:00",
+   "id": "1e96658a062a",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Fed delivers another blow to real estate’s hopes for cheaper debt",
@@ -6456,24 +6468,9 @@
    "cat": "géopolitique",
    "raison": "Trêve temporaire en Ukraine réduisant la demande pour la valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Senate passes stopgap bill to keep government open and avert a shutdown, sending to President Trump",
-   "source": "Federal News Network",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWUdiRHZ4WEpjLVh4OUNsUlRLdGdFMFZaaUJneF9kUzVtbFNpVzBDMzN5ZFBTWVRaUXNubmlEZ1lXTG05ZG9BMWtsR0s4UXNQUFhZVHk2ZDY2SkQ5OFo4THRpNjVELS1zeDk2bW8wUVN4NUFNV1IyLWQwTXZoRHlldUxjZnBTLThZX3pNVy1YbVhzcG5QMkthN2xNei1CNjhubllXa01xbDdvUm1nbTcyRVFKemQxbk1WM0lDZklGck5BQ3dzYjNXRDNIbnRubDJ6R0pLX1VR?oc=5",
-   "published": "2026-12-12T04:55:05+00:00",
-   "id": "5bae5ad090c8",
-   "impact": -1,
-   "cat": "politique US",
-   "raison": "Fin du risque immédiat de shutdown, apaisant modérément l'aversion au risque.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|289a5e6a85f4": 1795367769.943559,
-  "news|9c298b0851bf": 1795369575.8357437,
-  "news|fabaf5ae3866": 1795370503.9889383,
   "news|c25c1b5b8beb": 1795371387.988554,
   "news|f2a71fd7bca2": 1795371390.3886657,
   "news|a9c735c2c8e6": 1795371835.018233,
@@ -8029,7 +8026,8 @@
   "news|773417995a61": 1797178567.9230711,
   "news|fa44cbc8eb97": 1797179486.3326912,
   "news|f04908e7b90f": 1797181297.8475435,
-  "news|08848212c69f": 1797182165.2320952
+  "news|08848212c69f": 1797182165.2320952,
+  "news|1e96658a062a": 1797185769.798247
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8517,6 +8515,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-13T18:16:09.798322+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump characterises Iran war as a ‘little diversion’</b>\n📰 New Age BD · Dim 13/12 15:31\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE5CSmRGZFU3ZTYxWVQ4VTZqcFY3SlBwX1JhZy0tcUY4UW1DR0VieG5YRERmRUM0cEc2SzR5cm1iem1zTFpMQnZfenl4cld0UmszYW0yV0UtbU1Zcm5lc3p3Vzh1TUZRYjIzY1JpdnlfNHNIdXhvTFpObW9obw?oc=5"
+  },
+  {
    "ts": "2026-12-13T17:16:06.274106+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -13)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-9), Taux US 10 ans (5j) (+9)"
@@ -8810,11 +8813,6 @@
    "ts": "2026-12-12T12:16:10.405196+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Houthis say at least 41 killed in Saudi strike on prison run by the Iran-backed rebels in north Yemen</b>\n📰 The Times of Israel · Sam 12/12 11:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcndrSmNocmFQSXpzbnpGWURvLXpOX2lsWWM3MUppVi05enhFMnd0Q2VTQzVhbUc2VWhqc3pGaE5HMzFLei1SMWt3eUtFajRfTzRrSHBYVDVHNDZQcmhCNVhZS3hxQzl0Y3BaWkQySEVGVEFVVkFVNXpRdnY2RjU4WFlFWHI1MkpJajdHbFhFMGdyUF9NdTc0X0R0Ui04Z0wwWkhqSFoxc0xrUDIzdDdtbHZTQ1lRZmVLNld5TmFsMUpvSzhMeE0xRmVuTERRQzZielBwVw?oc=5"
-  },
-  {
-   "ts": "2026-12-12T10:47:26.341750+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>UPDATES: US War on Iran, Day 289 — Houthis Strike Towers in Saudi Capital Riyadh</b>\n📰 EA WorldView · Sam 12/12 10:51\n🧠 Escalade militaire majeure au Moyen-Orient stimulant puissamment la demande de valeur refuge. [IA]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDRjeWpLRTBCVVN5T1BLREczZ2VkTmtRWlFsYmRjbHN2ZExoaGdpUUhHd3cta0hsRkRfV05BU0V1cWxyZm9Oc1lwaDJFUmVTNjA4dFB5MThQWjF3MjJDMkdXVVl4LVVhVjlTcG5uUE41REo1cG9jdTZHNzNBSEpmZmxxSlIwZlFGaG4wcGxTUUtpamd3aFRSTTZkb0hXUzIx?oc=5"
   }
  ],
  "daily_forecast": {
