@@ -979,12 +979,6 @@
   }
  },
  "seen_news": [
-  "d11478028fb8",
-  "62a47efa02ef",
-  "0a30cb1d3257",
-  "f89f82c0e7f0",
-  "a25ed9bd3840",
-  "e295b49ee2bb",
   "4e5e417fbad6",
   "f10bff65ab51",
   "2518d6d3c533",
@@ -3978,7 +3972,13 @@
   "3e610b06deab",
   "b688f82d2bf3",
   "b8f8e9e96ab5",
-  "17ddaf343d2a"
+  "17ddaf343d2a",
+  "9c0c42cd51f0",
+  "4a5428425fae",
+  "a0bc568d9868",
+  "d17dd2f456ea",
+  "b1b84719f4f9",
+  "8eb9fde27ece"
  ],
  "news": [
   {
@@ -4030,6 +4030,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Canada, U.S. unlikely to sign trade deal at G20: sources",
+   "source": "Global News",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS3p2X0wwVnlYcm82bnVuUVZFUWVCSU9WOVJDazRsc0ZUTlRlLXVjX2VBdXVkdjh0MXpxSHR6ZEhjaVBrMmhNOUU3bm1pUnRoRFY5WGhsQ0pINXB5ZDk0MzlhcEJrTGVfYTNKQzItZ1dPYTJRcjlOV2tqUWV3X0VYbw?oc=5",
+   "published": "2026-12-13T02:19:18+00:00",
+   "id": "b1b84719f4f9",
+   "impact": -3,
+   "cat": "commerce",
+   "raison": "baissier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Canada seals India trade deal after China outreach, as Trump tariff threat looms",
    "source": "South China Morning Post",
    "theme": "Tarifs",
@@ -4039,6 +4051,18 @@
    "impact": 1,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran’s new leader hurt in strike that killed his father",
+   "source": "New Age BD",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zN2ZuckhtNEtZNmNCNFNnLUdSWDdTSWx6S3ZSdlA4bTUxajdjOTJSeGpVMnE5d2t2cU42Yjlkam9HMEZFQ1pHT2hWN2VaN2J2NUQzNUJjUE9UaHdaR2ttZkFSM25NSk1aNi1icDFDbkZmVElJbW5PWlZDYw?oc=5",
+   "published": "2026-12-13T01:29:51+00:00",
+   "id": "d17dd2f456ea",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6356,34 +6380,9 @@
    "cat": "géopolitique",
    "raison": "Accord de trêve temporaire érodant modérément la demande de valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Trump, Putin agree to holiday ceasefire in Ukraine in phone call, leaders announce",
-   "source": "The Jerusalem Post",
-   "theme": "Trump",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QTC1VendKd1l6QWtMaFBnTkpnMkNiRnJuRUJTS0lkS0VxQXpwNk1OY3dvZXVFcjRRN2Z2X3UzY3RDSGFMSUJQVTk3MjI3YWlHc19IT0RVXzR1WUNQTnN3?oc=5",
-   "published": "2026-12-11T17:48:52+00:00",
-   "id": "b5c361e31c56",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Confirmation d'une trêve des fêtes allégeant la prime de risque en Ukraine.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump stated that Russia agreed to New Year and Christmas ceasefires",
-   "source": "Наша Ніва",
-   "theme": "Trump",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UUmNHOVhLNk1ZYm9KdnQxY05veW1EZ01tS2hBOGpacUlpSVcxT1lsWTlxY2J0UUxaQ2E0T25jSDM1TW1iUzRQNFRxa9IBS0FVX3lxTE9UUmNHOVhLNk1ZYm9KdnQxY05veW1EZ01tS2hBOGpacUlpSVcxT1lsWTlxY2J0UUxaQ2E0T25jSDM1TW1iUzRQNFRxaw?oc=5",
-   "published": "2026-12-11T17:40:12+00:00",
-   "id": "94c982e5c02d",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Cessez-le-feu de fin d'année apaisant temporairement les tensions régionales.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|c31f8136dfdc": 1795320986.7893968,
   "news|b5b59fecdd2c": 1795322765.399528,
   "news|016f06421718": 1795328176.4780905,
   "news|6c072f7a0132": 1795329089.6668036,
@@ -7970,7 +7969,8 @@
   "news|f77fbd71943f": 1797129964.1282957,
   "news|5577eb67a524": 1797132681.4171975,
   "news|b6ba4e6e9331": 1797133569.5872166,
-  "news|d6a14d85e3bd": 1797133573.2256558
+  "news|d6a14d85e3bd": 1797133573.2256558,
+  "news|d17dd2f456ea": 1797136281.3277268
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8458,6 +8458,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-13T04:31:21.327850+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran’s new leader hurt in strike that killed his father</b>\n📰 New Age BD · Dim 13/12 02:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE1zN2ZuckhtNEtZNmNCNFNnLUdSWDdTSWx6S3ZSdlA4bTUxajdjOTJSeGpVMnE5d2t2cU42Yjlkam9HMEZFQ1pHT2hWN2VaN2J2NUQzNUJjUE9UaHdaR2ttZkFSM25NSk1aNi1icDFDbkZmVElJbW5PWlZDYw?oc=5"
+  },
+  {
    "ts": "2026-12-13T03:46:13.225767+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Sen. Rand Paul Blasts Iran War and Tariffs as Prices Rise</b>\n📰 scanx.trade · Sam 12/12 15:03\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2xuQkVFampaVnNaN2JvQWlySTZicjJnYkhFTzRTeDhaVHJTampFcl9DZzZQU3RrR29hbWk5cjM4OWlIU3BqTmxyblBCWThFLXBHbHM5QnNnQUhLSzczS2VzNVBYVDdIV2g1RlFDc1JaUnJFTHFtc2NRSkhBSkhsNGt3TmxZNzVJRS1nTDg0UUlVbVEzX0FDTVJUY2JTTUhQU0E?oc=5"
@@ -8751,11 +8756,6 @@
    "ts": "2026-12-12T00:31:35.716978+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Vance blames Iran war for Republicans' midterms defeat. Trump says he would 'do it again' - ABC News</b>\n📰 Breaking News, Latest News and Videos · Ven 11/12 02:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUF1ZW4zbmtvMzFJYkIyWnBjM3dZbWJ0Yk5uUURJQ3E5UEg2NUUwT3B6dy1vSXBrLTFKbE5BOWt3RldIb0dwNzVqb3hfNEtnOXBiYzc1X2FTTkk0eU5rOXZPWVRxdEROUjRfbVY5WlFVM2FuenJ1QWxJc2lRLXdFc2hQSUxjdjltUDc3X01HS3FTcGhMMnZnWDgtX0J2d21JOVFfRTBR0gGrAUFVX3lxTFB6NGhGWlhYeTlUWGFUd19PR1UxUEpDSGd6VmNFWnk4dUtHWmVEeVF2VGYtYjRhbzdwVVN6MXBwVGIyekhWc1RLVkFjQ2tJTmZMLWZQY3hvalRIYmNVbUFyT3hzR2ZvQWZJalE3eTBVV3phVTY5VEo4RldqVzRhRF9SRnV2UFVBUG9fZVFKMzlpd0RhaGlqa3NBcWlycnRJQUZkU1E3NTU0VVRFOA?oc=5"
-  },
-  {
-   "ts": "2026-12-12T00:31:34.820808+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Puts Off Threat to Bomb Iran Power Grid, Iranian Agency Denies Report of Talks to End War</b>\n📰 EnergyNow · Ven 11/12 22:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjNuNUdVb1BYMEYydmludWlfdURzckNpdXlDZHBnazY5b0ZjYkRVZHowZVFEa3pFY2kwMVM3MU52SEdnSnRFZFN1eGRmbXBQc1pIRGF1YlNLOFFiMXhFR0RNTTNUQTZKVVU2d1pDZ2VQTW9iTDRDQVRRelRjZGU5VHUzQVBwX3JaRS00SXpFMXBEM3k1blQ3WW1MNjk1V2NvdzZwY1dmOTdCWmxqMWFMTXhKUF81a1M2NVcwbEw4OVphZw?oc=5"
   }
  ],
  "daily_forecast": {
