@@ -979,10 +979,6 @@
   }
  },
  "seen_news": [
-  "5a13dd72b129",
-  "2472da631800",
-  "ad9bd6ce504c",
-  "04eb9a189f54",
   "593cfc977248",
   "19c678cc25ac",
   "d80b6e969994",
@@ -3978,7 +3974,11 @@
   "6a6631545706",
   "450812e95c68",
   "2930de6c7a65",
-  "002b8b799baa"
+  "002b8b799baa",
+  "66c2f61f5f5c",
+  "f77fbd71943f",
+  "775c7bdd1b3f",
+  "b9bf1fc1b2b9"
  ],
  "news": [
   {
@@ -4075,6 +4075,18 @@
    "impact": 4,
    "cat": "politique US",
    "raison": "haussier or (politique US)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Video: MP says Iran is already developing a nuclear weapon",
+   "source": "Iran International",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11NUtzN2tFcVJudXlzUzB3NXB2WWl2ZVJ3dEFaTWxrTFFDRmdiNjMxQURhdGV4VC1lNFZQZ2g1VjExMENuS1lIbXhKUmZoTFYyZEE?oc=5",
+   "published": "2026-12-12T23:19:24+00:00",
+   "id": "f77fbd71943f",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6368,24 +6380,9 @@
    "cat": "géopolitique",
    "raison": "Escalade violente et pertes majeures en Ukraine réactivant les flux vers les refuges.",
    "method": "IA"
-  },
-  {
-   "title": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now",
-   "source": "The Globe and Mail",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONVhYbFhJX0xCRll6emV5ZUNhbGR4TzBXMUlSU1h2ZFVvZEw5UDRBLWJLeDlXYUZNbF9wWG9YNnlDYlNZb05tTjhFSGwzS3lGNDNCOFFaM1FpdmZGZmJMODhET1hLY0NuejRJSkZqT01CclVpOUw3NzJYWENudVQ1NXNISXEyU25OSzJhY1RHRHNKbXVWOFhjaGluS3ZKZ2JFOXRMbG9QeTllbFpwcThzR3RGYldwdS11U2FyajlfMkJjVHFzYnZSdV9kcVhvQ2M0UTBudC1HZnBROFNCYWR5TVJDZnk3ZWJ6UXh1YXE3bXdMd3NvVGRKb0oyZkFKb3NVMW90SHdHeEE5UUxWZDIzWA?oc=5",
-   "published": "2026-12-11T17:11:08+00:00",
-   "id": "14607fbe42e8",
-   "impact": -1,
-   "cat": "autre",
-   "raison": "Retour de l'appétit pour le risque et détente pétrolière limitant la demande d'actifs refuges.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|26033c1b190d": 1795311129.5135655,
-  "news|418c433d3e15": 1795311131.9330163,
-  "news|d3ac75850880": 1795314726.4389405,
   "news|c31f8136dfdc": 1795320986.7893968,
   "news|b5b59fecdd2c": 1795322765.399528,
   "news|016f06421718": 1795328176.4780905,
@@ -7969,7 +7966,8 @@
   "news|e9321f4b702d": 1797117368.2834263,
   "news|1d7a901c0c5a": 1797123692.572525,
   "news|29df79427054": 1797123696.225426,
-  "news|f4e7e9f7b2ae": 1797125480.90731
+  "news|f4e7e9f7b2ae": 1797125480.90731,
+  "news|f77fbd71943f": 1797129964.1282957
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8457,6 +8455,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-13T02:46:04.128412+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Video: MP says Iran is already developing a nuclear weapon</b>\n📰 Iran International · Dim 13/12 00:19\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTE11NUtzN2tFcVJudXlzUzB3NXB2WWl2ZVJ3dEFaTWxrTFFDRmdiNjMxQURhdGV4VC1lNFZQZ2g1VjExMENuS1lIbXhKUmZoTFYyZEE?oc=5"
+  },
+  {
    "ts": "2026-12-13T01:31:20.907375+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Waller Indicates More Fed Rate Hikes May Be Needed as Inflation Persists</b>\n📰 www.tokenpost.com · Dim 13/12 01:54\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zSDIxVUJhQVVzMUQwdHNxMl93Mzg2eEZVNGUzUV9idS1ScEI5dFdkM09YZWxUVXc5TmJnZjJNdU05VHN2YlRob0RncDFIV29odEJyLVZjTGdzaDg?oc=5"
@@ -8750,11 +8753,6 @@
    "ts": "2026-12-11T23:01:40.094019+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eisenkot warns Israel’s enemies but reportedly sees no urgent need to strike Iran</b>\n📰 Iran International · Ven 11/12 20:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzOG9YZTM5aEhaN2d5ajVscDBsdHhlM1V0ckNhTDZDWE1ZUGJaM3JuLW9YY1hFNXliUV9PZU1OMEhUSkdPRnJXUDduZnZPVGJDSEE?oc=5"
-  },
-  {
-   "ts": "2026-12-11T21:31:28.244646+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Says Netanyahu's Exit Signals Israel's Collapse as Netanyahu Backs Iran Strike</b>\n📰 Arab Times Kuwait News · Ven 11/12 20:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm1CcHJnOU4zZExkUHk3eG1qUmV6eVFPOEhiR21tSUZWUkVmNUZHcXNrZ3lZdDBnV1Q2eWV3Y1Q2MUVFM19RdFRhTkg2OTZoaGRDMy1DNmFzUlBNa1A5Z09La2wwdk8wT1hPSXdNOGtmV19YdlMxSER5S1haaDdkNndSQVRtU0g1SUZLR2pRWFZWZk5lUVU3bHljMEY3WEI1S2Z5a0sySy1uOW9ITnpOQjJCZ1Z1cmdDWHZv?oc=5"
   }
  ],
  "daily_forecast": {
