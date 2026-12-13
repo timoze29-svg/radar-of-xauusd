@@ -1067,9 +1067,6 @@
   }
  },
  "seen_news": [
-  "bec0ff07bddb",
-  "5b052800ef87",
-  "34cf87fa4c23",
   "d88c12d2e231",
   "6a74b9ebc097",
   "de60f580f9c7",
@@ -4066,9 +4063,24 @@
   "4b0b7402399d",
   "acf64c8de525",
   "931629957fc4",
-  "f54c8f67e736"
+  "f54c8f67e736",
+  "2b608c367a4e",
+  "c5b75e65ee99",
+  "8bf2e9c192e3"
  ],
  "news": [
+  {
+   "title": "Israel's new government declines large-scale strike on Iran",
+   "source": "شبكة تواصل الإخبارية",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XSEN6X3JGWW5pZ1g5NFQyNl90OVE0OXdFcUtJMXhZZWlEYzc1VThXdWxsSkJYMHkwbTRYYjJhQ1dIWGlhOGV4WndBT2VmUVVwTE5v?oc=5",
+   "published": "2026-12-13T17:35:23+00:00",
+   "id": "2b608c367a4e",
+   "impact": -3,
+   "cat": "géopolitique",
+   "raison": "Désescalade temporaire réduisant la prime de risque géopolitique et la demande refuge.",
+   "method": "IA"
+  },
   {
    "title": "Middle East latest: Iran's IRGC claims five tankers hit by naval mines in Strait of Hormuz",
    "source": "The National",
@@ -4092,6 +4104,18 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
+  },
+  {
+   "title": "ING Bank forecasts gold prices to reach $4,500 per ounce in the fourth quarter of 2027, while silver has more room for a strong recovery.",
+   "source": "Vietnam.vn",
+   "theme": "Banques centr.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2ZPV2NzX1Y3a05OdXRha2p3QVo0dzFNc3Z4Y1EtMGJzYk1xT24ybG1zZXBQTlViWVNjYUREaV93THROdFlHaV8zM1BuMlRsWmZsdlFYOUtpVTQ5VkRXU2Z0UUZQZjFxamtUSlJXMWZaRlhDNmEtajJYQlZUcUdySG5vRWI5bXdvbmFVU2VHdEZEeWgyWDZrX0RIYmVTV2JlV0ZwOWduN3laaEJpQ1FZSTFjSWZXdzVGb3I3TVdiQkw?oc=5",
+   "published": "2026-12-13T16:58:13+00:00",
+   "id": "c5b75e65ee99",
+   "impact": 1,
+   "cat": "or",
+   "raison": "Prévision haussière de long terme soutenant le sentiment, mais impact immédiat très limité.",
+   "method": "IA"
   },
   {
    "title": "Ukraine war latest: Russia's 'most powerful' missile Sarmat enters active service, Putin claims",
@@ -6443,30 +6467,6 @@
    "impact": 1,
    "cat": "géopolitique",
    "raison": "Poursuite des violences à Gaza maintenant un plancher de risque géopolitique.",
-   "method": "IA"
-  },
-  {
-   "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-   "source": "Al Jazeera",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONndpZVJidnFDRTdJejgtTEpaczJPTnFEcEQxOEpaTm9nYjVXNmdEdlB6Q0FHZk8wcW0xbzdkNGFOdFJfSjgtN2lfTlVDVF9QckcyWkJWeGFjdEsySjlUaVFiTnd1dVVxTWU2alhLWFBNRlF4ME80UjFWZ0FhQnloSnVKc3JYT1hPT3pGVlFLcEpvcTl6UXhrNGkyYk9YQTJpTjZiVWdRUy1mS3V0YVHSAbMBQVVfeXFMTXFkdmVHcWkwWDBwa3A3Y2txNDFVQmZBUmI0dmcySjNoa3lnWkgxTmM1bXQwcVd4dVZOSFl0WVlSa3g2SnFCTFJpWVpCb3FYaTZKOG9RbE5qSnBEWDhUazVuRW1NelZIOVhBUzRYaTROZERiV0tFVEJuQ1F3ZE9aX0xjbGhZSUtGOXFpRnBkUkxNUEFmM1JIYWRUU2NzM1BqdnNaaVE1OTd2Wl9UWFZtLWRHQ2c?oc=5",
-   "published": "2026-12-12T04:10:38+00:00",
-   "id": "61d45dc2caa0",
-   "impact": -4,
-   "cat": "géopolitique",
-   "raison": "Désescalade géopolitique réduisant temporairement la prime de risque et la demande refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted",
-   "source": "The National",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDlXaGlPdnNhamxmQmNsM0VNNV9lVjFaeG80dEN6ZzVQZ2lvYkVtTTVVSkh6TEVKQVZ3bzdJdVdNUGNFcC0xa25XVVhGVy15Tl9rS0MxanBYM0ZzQWJVUDJHcGVrVUF2NlFnSl9LWTBhTlE4UHZUQmlhX1phLVUzYkVEbkxDcHc3SktoRHlHZXNQNVNXUGpn?oc=5",
-   "published": "2026-12-12T04:09:44+00:00",
-   "id": "f75cafcd40ef",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Attaques de drones maintenant une prime géopolitique modérée sur les actifs refuges.",
    "method": "IA"
   }
  ],
