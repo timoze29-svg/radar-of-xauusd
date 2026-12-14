@@ -1056,12 +1056,6 @@
   }
  },
  "seen_news": [
-  "a206f2cc9751",
-  "397e9622243d",
-  "32f37f1a8cd2",
-  "a8eb226e5b5e",
-  "99660b2c0143",
-  "2622a79f73e4",
   "4354a0479ed5",
   "00e305a5016a",
   "143d5ee1f0d0",
@@ -4055,9 +4049,27 @@
   "dd857ee248b5",
   "5de2b90e7985",
   "f2f58fbd20a7",
-  "b379a8b28015"
+  "b379a8b28015",
+  "6f257ebc99a6",
+  "10f8e7ba78a8",
+  "9cfa392b74d2",
+  "3b77cda39998",
+  "c026d2bf4499",
+  "c046aeaa7ad4"
  ],
  "news": [
+  {
+   "title": "Trump Media Shareholders Approve Merger with Nuclear Fusion Firm",
+   "source": "Bloomberg",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHMtTGszOEpzNjFOQ2tpWm9LSFBHRnlVY2JpNnVXT0RaRkFrdUdUQUZ0MlVSQ1AtWG40RHFuYnlQZXd1dG5pdDFKdUIwVXFrQlVhVUNKVk9SU0xnalFJYXpZVF8ydGRoUl9qd2tORkFxbTZYbndITkNoTzV0XzRCNEpUUTRrelBCNlFhRXpLeDNURnBfcjRPaTBuNkJfeFlpRVZYR3QwN0JQUmdPTElfRS1GNXRkQQ?oc=5",
+   "published": "2026-12-14T19:00:55+00:00",
+   "id": "9cfa392b74d2",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
    "source": "StreetInsider",
@@ -6445,18 +6457,6 @@
    "cat": "géopolitique",
    "raison": "Éventualité de frappes contre l'Iran exacerbant la ruée vers la valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Saudi Defense Minister meets Trump in Miami to discuss de-escalation with Iran",
-   "source": "جريدة القدس",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUFWSVdpWDE5V1pmLXFiZWJhQjNmc3d5YmpuWXhKV2hJM2xfbHJvOU11OWswNm1yWU1yYlJIcDQxNzVFLUNUQWNxSllaa3dCSzlJdXY2U1hQSGgzUWliaEJwcEJZRV9vWjB3d2FLbEY2WkdqcVlmeXpCQUJ0WUtfWlNXZmt6SVBLd0FRZ3paVE1QYXhVOFZYZjhabFRTbDRaVlYybGFMeXZMYjBBelM3TkJpTQ?oc=5",
-   "published": "2026-12-13T18:30:04+00:00",
-   "id": "9781b56ed073",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Une désescalade avec l'Iran diminue la prime de risque géopolitique sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8010,7 +8010,8 @@
   "news|21afee65df7a": 1797273094.776792,
   "brk|COPPER|h20|dn|2026-12-14/2026-12-20": 1797273095.896725,
   "news|19b03d4c8775": 1797273975.8076084,
-  "news|0d892b0d3113": 1797273980.9267633
+  "news|0d892b0d3113": 1797273980.9267633,
+  "news|9cfa392b74d2": 1797276684.7043214
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8498,6 +8499,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T19:31:24.704397+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Media Shareholders Approve Merger with Nuclear Fusion Firm</b>\n📰 Bloomberg · Lun 14/12 20:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHMtTGszOEpzNjFOQ2tpWm9LSFBHRnlVY2JpNnVXT0RaRkFrdUdUQUZ0MlVSQ1AtWG40RHFuYnlQZXd1dG5pdDFKdUIwVXFrQlVhVUNKVk9SU0xnalFJYXpZVF8ydGRoUl9qd2tORkFxbTZYbndITkNoTzV0XzRCNEpUUTRrelBCNlFhRXpLeDNURnBfcjRPaTBuNkJfeFlpRVZYR3QwN0JQUmdPTElfRS1GNXRkQQ?oc=5"
+  },
+  {
    "ts": "2026-12-14T18:46:20.926869+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'</b>\n📰 BBC · Lun 14/12 19:17\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdWx2ODVfblVWZktiY2VhNDZwLUNBbElDRm1fSnlVMkM4ckZ6XzQtaDRPR1RvQXN2S2RpV3NOMWZuN3laQmpja3cxdDF3RVA3bjVwN082YnRKOXM?oc=5"
@@ -8791,11 +8797,6 @@
    "ts": "2026-12-14T05:46:07.934835+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Signals US Could Resume Attacks on Iran, Says Israel Will Decide on Strikes: how 7 outlets framed it</b>\n📰 NewsCord · Lun 14/12 06:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxNNmRTYl9rUjlBdWlVNEZ6Z0lRTTBfYlpQOFJaQ2xJV21abEpvc0d1b1dKLUF4VXRXeUJJTmxHM0I4MFcxTmQ2SW1fZ1dkZXNQOXM0ZldndjFiRG81UlN2QnhFY2Y4N3c4ejEzSnh3Q1lESHB2cm4wdV9CRTY2TWlBSjJ5cHdUYVhwbDl2Vy1Pc3hQMkV6OXFkRkxaQW1fSzhXQUtZNG94a051eS1rMlhKcFpRUkMyOVAwa0Flc1gwM2RvTExJa3p2QWVOd2ZXdlk?oc=5"
-  },
-  {
-   "ts": "2026-12-14T05:46:04.034291+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran claims drone attack on Kuwaiti airbase</b>\n📰 Al Jazeera · Lun 14/12 06:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25BVDNwcUpBQnhIb1dtOVRjMnAwWHdGekpraTl3LWdrd3hVaFRhTGF2ZmxfY2Q1cEpVRnhmdVo5Ym1TdkN3WXhhbkVfX01Kb2kzbDc0XzFjd3FudU9tdHh5SUdNU25WOHFtc1RubmhZRnhsNXpnTm10QjRYWW02YTA1cHJsQUE3VG1vMGRn0gGTAUFVX3lxTE1PT3EzV2cxVl9mYjJLbjhRckJWdmxGVmVabWxGa1NiSnMwZDNWQ19sMGpNclRCWjZWNUNxak9tblhJTVJIX0FEQlZLZUc2RllFVGgxaGlMMEg4aVpfeE1iN1ozUDF5TnpicE1lZHJIVzJhOXN5bkF6ZTM5dmF1QlBMZmlTZEtUVDN4aVJrcHhaY1ZSUQ?oc=5"
   }
  ],
  "daily_forecast": {
