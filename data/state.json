@@ -1067,8 +1067,6 @@
   }
  },
  "seen_news": [
-  "fb85ab8f04b0",
-  "a1578e69756d",
   "18a01f223025",
   "d5a1f1749cc0",
   "a44d3041e8ca",
@@ -4066,7 +4064,9 @@
   "bd4417b3153c",
   "3022e3d6fa5c",
   "72faaef8f3e5",
-  "21f447d289a3"
+  "21f447d289a3",
+  "924c49462875",
+  "ff7f583da7eb"
  ],
  "news": [
   {
@@ -8029,7 +8029,7 @@
   "news|9f9ce1dd89b5": 1797219085.5320792,
   "news|bd4417b3153c": 1797219968.276255
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-02": {
@@ -8515,6 +8515,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T04:01:37.401370+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-12), Taux US 10 ans (5j) (+9)"
+  },
+  {
    "ts": "2026-12-14T03:46:08.276333+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>President Donald Trump signals possible escalation with Iran</b>\n📰 WPLG Local 10 · Lun 14/12 04:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGN5aTFGcGp4TnZwQnNLTHNQRjFtZmI4aTJGVlRRYVdHa2UyQnphemQzWmh6LU9zZ3ZOQTJFU3ktVXFGc1Y4c0daNVZtc001dnRTaUVjLVR4eVlhVm1ySXVYV0xTUzNUemZxYTFVakZJTTQzMmpYbXIwM1Jldk54V0NtZGxOaDloX1YzQlhBWS1EcEl5MTdRZlY2N184MmhKNUZTWmtrU0NOOXc?oc=5"
@@ -8808,11 +8813,6 @@
    "ts": "2026-12-13T05:46:00.548594+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Family of Chinese chef killed in subway attack arrive in US, Trump confirms</b>\n📰 Sky News · Dim 13/12 04:09\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQNmZTUVB0WnhOenRZekZWVGkyQWt4QzlNOVhUWFgtU1BLMmJqeUF2UF9hc01mWTlwOWlUbDREc3cydzA0M3hTMHFUdndqU3U0ZkhHZkVvdWlPeEJ6aDhwYVBWbHpqODRSaHJPNjkzSjE2SjF0b29ZUWVjdGkxRm9EZ1dMQzlnWTNFWm9Wek1mNENPdjZhQVZUTk5RT3JaQ3pmSkk1WTRFMTRiRlY0RWow?oc=5"
-  },
-  {
-   "ts": "2026-12-13T04:46:03.780631+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war live: Pakistan PM says Iran war shows importance of global sea lanes</b>\n📰 Arabian Business · Dim 13/12 00:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
   }
  ],
  "daily_forecast": {
