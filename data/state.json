@@ -1067,8 +1067,6 @@
   }
  },
  "seen_news": [
-  "2922d09c5744",
-  "c17c95aed8dc",
   "ba7b8aa80f61",
   "d3a67a23d42f",
   "84efb04fd89f",
@@ -4066,7 +4064,9 @@
   "86dccfe2d418",
   "8d257c40774f",
   "c59f5a3facf6",
-  "fc3636bebea8"
+  "fc3636bebea8",
+  "7adb675439cf",
+  "b24d575437eb"
  ],
  "news": [
   {
@@ -4079,6 +4079,18 @@
    "impact": 3,
    "cat": "géopolitique",
    "raison": "Risque accru de frappe sur l'Iran renforçant la demande d'or comme valeur refuge.",
+   "method": "IA"
+  },
+  {
+   "title": "Warsh Faces Fed Independence Test in Cook Firing Dispute",
+   "source": "Limapagi",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xZENDOGR5Y3FndDRYMWVORVh3b29nOGtCZWR2RHQ2Z0FhSkdsTEtYbTY2WVhyM1laNDVVcjR4eHJXWHVuOXZ5Z21kbmlqbnFhOG9YT0hkN1AxTnBZS2N5a01n?oc=5",
+   "published": "2026-12-14T11:01:18+00:00",
+   "id": "b24d575437eb",
+   "impact": 2,
+   "cat": "fed",
+   "raison": "Les doutes sur l'indépendance de la Fed affaiblissent le dollar et favorisent l'or.",
    "method": "IA"
   },
   {
@@ -6456,24 +6468,9 @@
    "cat": "géopolitique",
    "raison": "Poursuite du conflit sans escalade majeure nouvelle, prime de risque déjà intégrée.",
    "method": "IA"
-  },
-  {
-   "title": "Vance tells US executives at G20 'era of globalism is over'",
-   "source": "The Express Tribune",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVS1yU2xIMS1uU3MzOXFTc0NHcEZpSS1BbWt6M2lxQ3lQdEJKQnFIQ19xZlBHZE9lYUpwR3JuOXdaV3NCT25hN0Y1cGpYRjl1U284dV9IZ1pjeDZYQ3VVTkdYNEpSS1VCbGwtRm5EaUF0WG5fUWZodFhHRFU0UzREMGFDSjJEYWlnLVRCdGhtVHl0eHFxeUZkR1dn0gGiAUFVX3lxTE5MWjZ5WHZKZjdZUjlGY2praDRZczZxdTB2WngxaWlCTTlwZDVtdlZqTG91V2JvXzYwWGxoQUJKUUhKel9XOXRBenUyVHJZcUtCT3BtU0FJbGlfZnpmOXBscGRqYmRFZVJoMUJpODgtd0U0TDFYbEtzakZVV3FmbGM3UlhfYnRFTFJVVzBSTm5Gek4xNUVydHhYQTFjYTVjZENaUQ?oc=5",
-   "published": "2026-12-13T09:22:30+00:00",
-   "id": "744baaa41bfe",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Fin du mondialisme et protectionnisme accru alimentent le risque géopolitique et la diversification des réserves.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|50cf8c074cdf": 1795431707.408787,
-  "news|dbd21d85d8de": 1795432573.506925,
-  "news|fab7a1b7ec21": 1795432574.488736,
   "news|20c89cdf1a18": 1795434375.0164633,
   "news|0240a3b2fb01": 1795435323.7969346,
   "news|ad741d9acb77": 1795437973.3274424,
@@ -8021,7 +8018,10 @@
   "brk|DXY|pdh|up|2026-12-14": 1797240759.3377168,
   "brk|EURUSD|pwh|dn|2026-12-14/2026-12-20": 1797243438.9917357,
   "brk|EURUSD|h20|dn|2026-12-14/2026-12-20": 1797243442.807536,
-  "brk|EURUSD|h250|dn|2026-12-14/2026-12-20": 1797243444.9197586
+  "brk|EURUSD|h250|dn|2026-12-14/2026-12-20": 1797243444.9197586,
+  "brk|DXY|pwh|up|2026-12-14/2026-12-20": 1797247892.6413727,
+  "brk|DXY|h20|up|2026-12-14/2026-12-20": 1797247896.1317232,
+  "brk|DXY|h250|up|2026-12-14/2026-12-20": 1797247896.9475996
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8509,6 +8509,21 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T11:31:36.947714+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MAJEURE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut sur 1 AN\nNiveau : 105.76 → prix : <b>105.77</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.21 | 60j -0.13"
+  },
+  {
+   "ts": "2026-12-14T11:31:36.131812+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut sur 20 JOURS\nNiveau : 105.76 → prix : <b>105.77</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.21 | 60j -0.13"
+  },
+  {
+   "ts": "2026-12-14T11:31:32.641443+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 105.76 → prix : <b>105.77</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.21 | 60j -0.13"
+  },
+  {
    "ts": "2026-12-14T10:17:24.919860+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE MAJEURE</b> ⬇️\n\n<b>EUR/USD</b> casse le plus bas sur 1 AN\nNiveau : 1.07648 → prix : <b>1.07596</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.04 | 60j -0.06"
@@ -8792,21 +8807,6 @@
    "ts": "2026-12-13T20:16:04.245157+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel’s New PM Rejects US-Backed Plan to Strike Iran – Report</b>\n📰 UG Diplomat · Dim 13/12 18:26\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMEV5OGZ0ZjFMVml3Q2dIQnZaUXRua3loMjNmekJmY2V4T3hGdVFGaTVQSTM3b3JEcVVUTFlubXZWNmllbENSNWFFOHczNGIwQzZJV0t4SjJWU1JFRVRzSEh1c3ZDODhwamFFMGROdndsSXEtNmZaZ3F5RXJpU29qZnZnOXZxSGZfUURj?oc=5"
-  },
-  {
-   "ts": "2026-12-13T19:46:06.168108+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Scaramucci: War with Iran Has Cost the US $600 Billion</b>\n📰 WANA News Agency · Dim 13/12 09:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE14a2tsUkhSU085QnV2aXlSVXMwOTlYa016QVVtMzRxcWkzb0p3Sl9TNlFnN2JPV1JQUThLSEVYQkdhb2ZLa0FrbGJVSi13blJ0X1JaM25jLVNRZU5iVzA0NnVjNFE4eFJTYWVrQjZCOFFQalFlMnA0allhaGM?oc=5"
-  },
-  {
-   "ts": "2026-12-13T19:46:05.377802+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump’s Ukraine War desperation is growing</b>\n📰 Asia Times · Dim 13/12 12:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTFAtQ3ZNWmVtWnktUDA4VDd3VWhEZms4cjZFUko2dG9CRlhkRmtGNHo1engxTlpEWHFBOHNiRDBRMzFCWE1jdTFVSzRtdGx2NkVpTUFDdG9ZM09OYzVrTjRjeHpTM25LakRBRXIwZVExWWlzOHhBdHJYUjZIQ1M?oc=5"
-  },
-  {
-   "ts": "2026-12-13T19:46:04.480028+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Media shareholders to vote on nuclear-fusion merger as scrutiny grows</b>\n📰 Ticker News · Dim 13/12 20:31\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzlNV1FXSjIxSUpaQnN5VVJZOVF6bVVQLV9LM0dnUFF4a0NXejlHT3hXSzkwaGJ0ZmpHdUN2amhjVWU4N1Z4ZzhvS2RuMDRoY0lDdDFZSmE3Z1dGM3dUVmx0NTJFMElnM2dvZVlsRHQ0bmlFNkNaSmpzVlBaQXpsWWpGYlQ3VDNnbDFkMVJtUms4RFJmQ1FUOGlMR01nbEE?oc=5"
   }
  ],
  "daily_forecast": {
