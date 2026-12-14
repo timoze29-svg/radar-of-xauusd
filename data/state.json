@@ -870,33 +870,33 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1797156989.3229847,
+   "ts": 1797229895.0885553,
    "data": {
     "gold_hours": {
      "0": {
-      "n": 115,
+      "n": 114,
       "high": [
        [
         0,
-        15.7
+        14.9
        ],
        [
         15,
-        10.4
+        10.5
        ],
        [
         22,
-        7.8
+        7.9
        ]
       ],
       "low": [
        [
         0,
-        20.0
+        20.2
        ],
        [
         2,
-        11.3
+        11.4
        ],
        [
         16,
@@ -905,38 +905,38 @@
       ]
      },
      "1": {
-      "n": 123,
+      "n": 121,
       "high": [
        [
         22,
-        11.4
+        11.6
        ],
        [
         2,
-        9.8
+        9.9
        ],
        [
         15,
-        8.9
+        9.1
        ]
       ],
       "low": [
        [
         0,
-        11.4
+        11.6
        ],
        [
         16,
-        10.6
+        10.7
        ],
        [
         3,
-        8.1
+        8.3
        ]
       ]
      },
      "2": {
-      "n": 122,
+      "n": 121,
       "high": [
        [
         16,
@@ -954,7 +954,7 @@
       "low": [
        [
         0,
-        13.1
+        13.2
        ],
        [
         14,
@@ -1005,11 +1005,11 @@
         14.5
        ],
        [
-        17,
-        11.1
+        0,
+        12.0
        ],
        [
-        0,
+        17,
         11.1
        ]
       ],
@@ -1019,7 +1019,7 @@
         12.0
        ],
        [
-        16,
+        15,
         7.7
        ],
        [
@@ -1030,15 +1030,15 @@
      }
     },
     "dollar": {
-     "n_hours": 5970,
+     "n_hours": 5936,
      "horizon_h": 2,
      "base_gold_up": 52.7,
      "base_dxy_down": 47.7,
      "down": {
       "3": {
-       "n": 248,
-       "p_dxy": 51.2,
-       "p_gold": 55.2,
+       "n": 246,
+       "p_dxy": 51.6,
+       "p_gold": 55.3,
        "gold_avg": 1.3
       },
       "4": {
@@ -1050,15 +1050,15 @@
      },
      "up": {
       "3": {
-       "n": 274,
-       "p_dxy": 55.1,
-       "p_gold": 48.5,
-       "gold_avg": -0.7
+       "n": 271,
+       "p_dxy": 55.0,
+       "p_gold": 48.7,
+       "gold_avg": -0.8
       },
       "4": {
-       "n": 76,
-       "p_dxy": 57.9,
-       "p_gold": 51.3,
+       "n": 75,
+       "p_dxy": 57.3,
+       "p_gold": 50.7,
        "gold_avg": 0.1
       }
      }
@@ -1067,9 +1067,6 @@
   }
  },
  "seen_news": [
-  "cace56d2c734",
-  "e47c86254d06",
-  "83ff7cbd6bf2",
   "ffa744e030d2",
   "200bd247572e",
   "9031c1580a78",
@@ -4066,7 +4063,10 @@
   "9d69f76853bb",
   "8d7e88a0c30a",
   "9b684e4613de",
-  "83399897bc58"
+  "83399897bc58",
+  "b55ee3f02558",
+  "7386e9111d83",
+  "1aeb7b769916"
  ],
  "news": [
   {
@@ -6471,11 +6471,6 @@
   }
  ],
  "fired": {
-  "news|a3a768462d2b": 1795413716.6738071,
-  "news|67d79702ad58": 1795413719.266222,
-  "rep|weekly|2026-11-23": 1795413721.5068386,
-  "rep|daily|2026-11-23": 1795413722.563491,
-  "news|75bcc365eaca": 1795414766.0227273,
   "news|8bf309f294fd": 1795416564.8142798,
   "news|3e0ea82df9f4": 1795416567.06629,
   "news|c6c5613b6a68": 1795418184.831164,
@@ -8023,7 +8018,8 @@
   "news|ca92af3e1334": 1797227167.9347305,
   "news|15084b851aa1": 1797227168.846375,
   "rep|weekly|2026-12-14": 1797228097.9066594,
-  "rep|daily|2026-12-14": 1797228098.8829844
+  "rep|daily|2026-12-14": 1797228098.8829844,
+  "brk|COPPER|pwh|dn|2026-12-14/2026-12-20": 1797229895.1198175
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8511,6 +8507,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T06:31:35.119880+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>Cuivre</b> casse le plus bas de la SEMAINE PASSÉE\nNiveau : 5.3865 → prix : <b>5.3805</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.8 | 60j 0.62"
+  },
+  {
    "ts": "2026-12-14T06:01:38.011434+00:00",
    "kind": "daily",
    "text": "☀️ <b>PRÉVISION OR — LUNDI 14/12</b>\nPrix : <b>3728.90</b>  ·  Biais du jour : <b>↔️ RANGE / NEUTRE</b> (-12/100)\n\n<b>Pourquoi :</b>\n🔴 Momentum or (vs MM50) : prix 3729 vs MM20 3709 / MM50 3931\n🔴 Dollar (DXY 5j) : +0.83% sur 5 jours\n🟢 Sentiment news 24h : 163 news notées, moyenne +0.35\n\n🌏 <b>Session Asie</b> (depuis minuit) : -23.1$ · plus haut 3770.5 / plus bas 3720.7 (range 50$)\nDXY +0.03% sur la nuit\n⚠️ Plus haut de la veille (3763) déjà cassé\n\n📏 <b>Range attendu aujourd'hui : ~119$</b> (ATR 125$ × profil du lundi)\nDéjà fait en Asie : 50$ (42% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3823.8 | R1 3783.8 | <b>Pivot 3723.0</b> | S1 3683.0 | S2 3622.2\nVeille : PDH 3763.1 / PDL 3662.3  ·  Semaine passée : 3881 / 3662\n\n📅 <b>Annonces du jour</b>\n🔥 <b>14:30</b> 🇺🇸 FOMC Member Musalem Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📊 <b>Stats réelles</b>\n• Le lundi, l'or a fini en hausse <b>51%</b> du temps (280 jours, ~6.0 ans)\n• Hier : -0.06% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1047 cas)\n🕐 Le lundi, plus HAUT du jour souvent vers 0h (16%), 15h (10%) · plus BAS vers 0h (20%), 2h (11%) (heure de Paris)\n🔄 Phase 1 (lun→mer) en cours : -27.4$ depuis l'ouverture de la semaine\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — range</b> entre S1 3683 et R1 3784\nJouer les extrêmes, pas le milieu (pivot 3723). Range attendu ~119$.\n\n🔁 <b>Alternatif</b> : cassure franche de PDH 3763 ou PDL 3662 (souvent sur une annonce) → suivre la cassure\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
@@ -8804,11 +8805,6 @@
    "ts": "2026-12-13T11:32:33.230185+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>Iran: Three Tankers Strike Mines in Strait of Hormuz...</b>\n📰 Jordan News · Dim 13/12 10:54\n🧠 Choc géopolitique majeur au détroit d'Ormuz déclenchant une ruée immédiate vers les valeurs refuges. [IA]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFhxRkwwOU9kUWplMWF4bXZ0eHpDckw0MGF0eTJYQklUVE93NHQ5ZE5xRkFPUGVaQnBYWXk0bE92cTdDYWtuZERXZ1F2TUVfckVEZTRWM2cwbEFxQVFhZmJYcHotWk41cmFNamU1bUJUNVBaNHpKWVUydlBlUnFrMU1SVGEwTTdkdi1kckxIQVhjd0dMZFM0aDU3WVFKUnJT?oc=5"
-  },
-  {
-   "ts": "2026-12-13T09:31:39.266451+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>Iran says 3 tankers hit naval mines in Strait of Hormuz, US military drone ‘lost’</b>\n📰 The Times of Israel · Dim 13/12 10:15\n🧠 Escalade militaire majeure dans le détroit d'Ormuz stimulant la demande de valeur refuge. [IA]\n🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZDcyb2J0TXpqSlctc3JYM0tld1A1SDZUdTFFa0VjcUc4M1NtekdQaHlpcEVtMDhzNm1HTzVwQTZrazB0dkxhZk1wdWVERWhLM3RWdnduRzRFajdyQmVpV2R6VUJlX1U0SEZ6cEFqQmlWYm55c0lsS0JTV2dkTjQ5cVN4TloxVlB4M3RFS0dVU0RUQ2hxRnVJSHQzMTdRcDRkVlA1R2pMYzFBblJrUGU4N0dsbm10d1lYSlZ5enUyTkgxdw?oc=5"
   }
  ],
  "daily_forecast": {
