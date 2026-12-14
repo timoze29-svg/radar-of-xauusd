@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797214587.6860654,
+   "ts": 1797219062.7881274,
    "data": [
     {
      "title": "CPI m/m",
@@ -1067,12 +1067,6 @@
   }
  },
  "seen_news": [
-  "7a595e284f91",
-  "c0dda9be1c6d",
-  "f3b1fe12822d",
-  "e13753838f41",
-  "372759940fc7",
-  "c21402c6e494",
   "5e2371f2df70",
   "9cb14dfe6434",
   "f86a45e61848",
@@ -4066,7 +4060,13 @@
   "dc8810573d98",
   "54884404b390",
   "929734bc2cb3",
-  "fc1a5a87a611"
+  "fc1a5a87a611",
+  "32b3dc54906f",
+  "e30bd7d24dde",
+  "9f9ce1dd89b5",
+  "12cbfc5e8e48",
+  "6d5d8197af3b",
+  "eb655e39f62c"
  ],
  "news": [
   {
@@ -4091,6 +4091,18 @@
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump Eyes Military Bases, Wildlife Habitats and Nuclear Waste Sites for AI Data Centers, Bernie Sanders Calls It 'Unacceptable'",
+   "source": "NewsBreak: Local News & Alerts",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVHhQZFYwUXYzUTZBMlFCRzZDcXRFbmY1TEdTVFJWQVlsMkZtWXJza243eTJkckZka20tVThYckp3OGV4aVktcFlrckpkX0pZSTJuVjV3QVhDb2w0OU50YkRGWmZxU3dPRm9mdVpmQXB1UWlRLXhKZkVOSjIxZVYyLXViX0E0LVJwekVyS2t2SXRHUm1WR0hwcGhFODFLdUFJT2x0VFplQTI2bzdNbmpGSUZhT2hEcmEyMEMyN2JQeDgzc0V3ajZkbjNtVDFjeDBKeVZ0bEkzRHhkcU1PVDJPOFlUcEx1TVRCSTBwQmxFYW81VHIzY3A2WHhQclEtYzdidzJxWmVsQXE1Tjlo?oc=5",
+   "published": "2026-12-14T02:28:47+00:00",
+   "id": "9f9ce1dd89b5",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6456,18 +6468,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure",
-   "source": "Reuters",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDdyRnJWYk9NM3h5ZFpJRmlydVBHdUg2SWhJQWpoU3VWN1djYWp4R3pYT0lNR3YxN1ZoZk5jSTlzcWUyZGNZNnV1eVUzcmwyYW42dDlIcjI5b3p4ZDFnalFNSTNKaDd3anZZQ0RORHB0ZUhYNUt6OFhFeDJyTHR3MWpyRlhJTE1nbXphTFFid0ZMQ20tbGdQU0V5OU5aZGxQYlZXMUg3cFZQWWN2amtFODdlQ1FGcXZKWUxMMlRVVk5LUzN5YVRUV1hVM2k2c2gtRWNXUVZ3VmZDdw?oc=5",
-   "published": "2026-12-12T19:43:10+00:00",
-   "id": "0f6520967baa",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Menaces tarifaires persistantes contre le Mexique soutenant l'incertitude et les craintes inflationnistes.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8032,7 +8032,8 @@
   "news|dbab777e45e6": 1797214605.8920557,
   "news|33b64a4a8037": 1797216367.5771062,
   "news|b9391885d842": 1797216372.8396134,
-  "news|a70e6e9c3b5e": 1797218186.154182
+  "news|a70e6e9c3b5e": 1797218186.154182,
+  "news|9f9ce1dd89b5": 1797219085.5320792
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8520,6 +8521,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T03:31:25.532152+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Eyes Military Bases, Wildlife Habitats and Nuclear Waste Sites for AI Data Centers, Bernie Sanders Calls It 'Unacceptable'</b>\n📰 NewsBreak: Local News &amp; Alerts · Lun 14/12 03:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijAJBVV95cUxQVHhQZFYwUXYzUTZBMlFCRzZDcXRFbmY1TEdTVFJWQVlsMkZtWXJza243eTJkckZka20tVThYckp3OGV4aVktcFlrckpkX0pZSTJuVjV3QVhDb2w0OU50YkRGWmZxU3dPRm9mdVpmQXB1UWlRLXhKZkVOSjIxZVYyLXViX0E0LVJwekVyS2t2SXRHUm1WR0hwcGhFODFLdUFJT2x0VFplQTI2bzdNbmpGSUZhT2hEcmEyMEMyN2JQeDgzc0V3ajZkbjNtVDFjeDBKeVZ0bEkzRHhkcU1PVDJPOFlUcEx1TVRCSTBwQmxFYW81VHIzY3A2WHhQclEtYzdidzJxWmVsQXE1Tjlo?oc=5"
+  },
+  {
    "ts": "2026-12-14T03:16:30.869865+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -16)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-13), Taux US 10 ans (5j) (+9)"
@@ -8813,11 +8819,6 @@
    "ts": "2026-12-13T04:31:21.327850+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran’s new leader hurt in strike that killed his father</b>\n📰 New Age BD · Dim 13/12 02:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE1zN2ZuckhtNEtZNmNCNFNnLUdSWDdTSWx6S3ZSdlA4bTUxajdjOTJSeGpVMnE5d2t2cU42Yjlkam9HMEZFQ1pHT2hWN2VaN2J2NUQzNUJjUE9UaHdaR2ttZkFSM25NSk1aNi1icDFDbkZmVElJbW5PWlZDYw?oc=5"
-  },
-  {
-   "ts": "2026-12-13T03:46:13.225767+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Sen. Rand Paul Blasts Iran War and Tariffs as Prices Rise</b>\n📰 scanx.trade · Sam 12/12 15:03\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2xuQkVFampaVnNaN2JvQWlySTZicjJnYkhFTzRTeDhaVHJTampFcl9DZzZQU3RrR29hbWk5cjM4OWlIU3BqTmxyblBCWThFLXBHbHM5QnNnQUhLSzczS2VzNVBYVDdIV2g1RlFDc1JaUnJFTHFtc2NRSkhBSkhsNGt3TmxZNzVJRS1nTDg0UUlVbVEzX0FDTVJUY2JTTUhQU0E?oc=5"
   }
  ],
  "daily_forecast": {
