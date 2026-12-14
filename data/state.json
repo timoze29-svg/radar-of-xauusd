@@ -1067,8 +1067,6 @@
   }
  },
  "seen_news": [
-  "9a8e769c3a11",
-  "b8c8767979f4",
   "358e3769d828",
   "d402b7b3dad1",
   "c0c848653433",
@@ -4066,7 +4064,9 @@
   "04345ec6f851",
   "46a0414f3f0a",
   "ce7ea9ca8a29",
-  "099c3b87ffaa"
+  "099c3b87ffaa",
+  "bd9e18b120d4",
+  "67cf3762f771"
  ],
  "news": [
   {
@@ -4079,6 +4079,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Kevin Warsh Faces A Defining Test As Cook Hearing Sharpens Fed Independence Battle",
+   "source": "londoninsider.co.uk",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUt1UzR2VkM3NzVMVHBSeVUxYVlFei1jUC1tXzlYMnlCT1hsN2M0RkdmdFY3UDM3TXJPbjZrMzNCdjBGME5MWWY3WHBCODVmbUZ2bXV6c1Q0YWtQd05hU1B2dEh2MTJ5NFFVMkFjQksxTURva0Z2T3hMUnpfQlZYdGlyRldWUm5TcUhNTUc1ZGMwMHhFZXZJTDh2U2lwY2ExUDlDaG1nb0hYUldKNWY4aw?oc=5",
+   "published": "2026-12-14T00:22:35+00:00",
+   "id": "bd9e18b120d4",
+   "impact": 9,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6456,18 +6468,6 @@
    "cat": "inflation",
    "raison": "Baisse du pétrole désinflationniste, limitant l'attrait de l'or comme couverture contre l'inflation.",
    "method": "IA"
-  },
-  {
-   "title": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer",
-   "source": "The Globe and Mail",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQem93N2k1YllaMTdtTXdtMG5UbGhIajFITmZuZ1VJZm1pMXRKT1RCSmhFZGxmTEJ2ODBMMUs5R3lGUGFSYTFPOV9JWktLeUQwZmhTdUtKLVBHSE43bHBfRHpvbGRHNEYwV3JUZk9scDY5dWxjb3oyNXJpSE91VXFETTNRWUhvd0puaTV4Snp0c3drczU0VnhqVkRrV0xjMHl0Wnc4Y1MyRFFBZUNjbVM2R0xfMTVKWHVrU1AxZk9LeGdIWlJVVG12RVRwMy1acUhvNGVLWWgzOXhmSFlPSnNuSlloYjZfbHYxNi1BQXRR?oc=5",
-   "published": "2026-12-12T17:12:44+00:00",
-   "id": "bea1ab03640d",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Fragmentation géoéconomique et guerre commerciale soutenant modérément l'attrait des valeurs refuges.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8028,7 +8028,8 @@
   "news|1fa469a9e819": 1797207361.5203016,
   "news|bb1116380dfb": 1797207365.1019342,
   "brk|GOLD|pdh|up|2026-12-13": 1797207366.0098095,
-  "news|ce7ea9ca8a29": 1797209172.7787404
+  "news|ce7ea9ca8a29": 1797209172.7787404,
+  "news|bd9e18b120d4": 1797210100.4029129
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8516,6 +8517,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T01:01:40.403031+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+9/10)\n\n<b>Kevin Warsh Faces A Defining Test As Cook Hearing Sharpens Fed Independence Battle</b>\n📰 londoninsider.co.uk · Lun 14/12 01:22\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUt1UzR2VkM3NzVMVHBSeVUxYVlFei1jUC1tXzlYMnlCT1hsN2M0RkdmdFY3UDM3TXJPbjZrMzNCdjBGME5MWWY3WHBCODVmbUZ2bXV6c1Q0YWtQd05hU1B2dEh2MTJ5NFFVMkFjQksxTURva0Z2T3hMUnpfQlZYdGlyRldWUm5TcUhNTUc1ZGMwMHhFZXZJTDh2U2lwY2ExUDlDaG1nb0hYUldKNWY4aw?oc=5"
+  },
+  {
    "ts": "2026-12-14T00:46:12.778851+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold</b>\n📰 The Guardian · Lun 14/12 01:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU1ZIZU0yNjFSRnpoU2JvcGdDcHRYV19vVHVhOEdYTlkzT0xvZi1fTHpxLUNFcGlRMHREdTUtSndsQmFLRUFHc3UzRWNvZnZWckJGMzZZU2RxV01xLVE3eWYzbGJkYno5LUtSYm5xME1MVFRueGtkVV9RaV9neHZ0RkhQYmdldXIxSXhQV0JrWnVzR3JqbjJ5SmhHaXJTajl4THhkVWdSM1p6WG5sODFYSXVNLWRnM1U4bkktMmRQR2xDYmNzUmpoUjJkVnJwQ3JCOGpF?oc=5"
@@ -8809,11 +8815,6 @@
    "ts": "2026-12-12T22:16:03.803691+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Tariff war and geopolitical turmoil fuel Ottawa’s reset with India</b>\n📰 Politico · Sam 12/12 20:00\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxOemw1TW9uaUd5alp2eHdFdXJ1U2J4REMwd1hSbFdCVDBIQXhpOWg1N1hLZ3E2N0ZDTnJwNGpGVHhRek0wYmFkWk1RTnhWM2xKakEzZXJLal9CVzRzR04zT3VqUnJnTmJyRks5NlpfQlZ4T2pSZUVLWFNodkFrMGVCaXl3ZXJIbFI2N2QtSFNpM3BYZw?oc=5"
-  },
-  {
-   "ts": "2026-12-12T22:16:03.028032+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Economist: Trump right to be upset ‘some FOOL’ instituted tariffs, ‘some GOOSE’ closed Hormuz</b>\n📰 Modern Ghana · Sam 12/12 23:10\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTE96VERqalpLMzNPU1h1Vmk3TVRXMkgyelVTY3hPN08zR3RKWHhsbmVyZG16RWlxeld2U2llYmxjWFlJMVl3eVROVFNaU240UWo5YjNvb2VmdW9YYlJkWm040gFcQVVfeXFMTVZZbGhhWEk1d0tTbDV5VUxsR0NBSDl3VjNUeE9fNE5wTjVtZkdWRzFkU21VcEhManNFdUpmbHhXN0ZwZlZJM0lIS1c2ZzV2elppWFRZNl96QnpYUUY?oc=5"
   }
  ],
  "daily_forecast": {
