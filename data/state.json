@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797254147.7004554,
+   "ts": 1797257751.5441859,
    "data": [
     {
      "title": "CPI m/m",
@@ -621,17 +621,6 @@
      "date": "2026-12-14T08:30:00-05:00",
      "forecast": "1.9%",
      "previous": "1.8%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "Common CPI y/y",
-     "country": "CAD",
-     "impact": "Medium",
-     "date": "2026-12-14T08:30:00-05:00",
-     "forecast": "2.6%",
-     "previous": "2.5%",
      "actual": "",
      "gold_label": "Inflation (CPI) — gros impact via la Fed",
      "gold_weight": 9
@@ -1067,18 +1056,6 @@
   }
  },
  "seen_news": [
-  "0c6ed359d601",
-  "f1589303ee02",
-  "6805175bd90d",
-  "b870ca41e9fb",
-  "9e6fb39dfa10",
-  "f8b531ec85de",
-  "44944f1bef1c",
-  "7bd25c115202",
-  "baec93c214b6",
-  "37b02d3635f9",
-  "2808a3962538",
-  "13d603361c4c",
   "1a055e32e117",
   "eafd6e29f0cb",
   "ca8fe481dcea",
@@ -4066,9 +4043,81 @@
   "38fc8564670a",
   "1a3e9d2c3d99",
   "7487b9305fcf",
-  "8e3945acdde4"
+  "8e3945acdde4",
+  "8716180717a8",
+  "ccb3c0202648",
+  "256f28b31660",
+  "2ea1cd07ebe7",
+  "3dddf38bf1d6",
+  "d68a42b3d56c",
+  "2096310f643d",
+  "ad2f1780a3f1",
+  "a3046fe430c3",
+  "da582c3fbb3b",
+  "009de298b802",
+  "fbb8b9c2ae05"
  ],
  "news": [
+  {
+   "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays",
+   "source": "CBS News",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmZDQWx3SlVfRkNlb3JNbldIRzRrQkJhZDNQMGFTLUpOS0Z3bUs4c1d2RHNvZF9rVThadGwtNXFJbFA5R3Z6R2RxeWxTeUlLX1R1bVZnVVlMMFVYWTlQR2N0U0Frd3FVM2VNWGJ1SGcyczFaRlBPR3cycHJXaEh1cU54S3g2MHpYeVVMY2Jraw?oc=5",
+   "published": "2026-12-14T14:13:55+00:00",
+   "id": "009de298b802",
+   "impact": 1,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Chasing a Deal on the Russia-Ukraine War",
+   "source": "Just Security",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZbFpMRFlWbElrM1R3Q0RHWElkcHNFMjZlNTlqQXE1Mm9lM1NETWZyRmRCLVg5VC05OV9EdFp0VmtrLXhwMkJMc21FNHdiOXJNYm41N29MNlJlRHZXeUo3aWtwRlVsYVRmS1QzZnhuOUVKSVBjNkNN?oc=5",
+   "published": "2026-12-14T13:51:45+00:00",
+   "id": "fbb8b9c2ae05",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+   "source": "Reuters",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
+   "published": "2026-12-14T13:51:42+00:00",
+   "id": "da582c3fbb3b",
+   "impact": -5,
+   "cat": "géopolitique",
+   "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Ben Gvir accuses Eisenkot of hiding recent Iranian attempts to attack Israel",
+   "source": "The Times of Israel",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOTRUeHBPNEwtVEZlbTEtazU5LVdTV2c1NjZSM3A0aXF2TktOUDZHY2JBQVRoSFhxM0E1V3AwcVR0ME5BWks2Y0ZSMTkyTXV0b29jcVNmaUg2cDdSQ0tJTGtGSFdkOE5nX1dUZ3dCMDVQRDg3WXYwdFZXZHRacE15TVFOYkEyMUY2M1dnWGt3ZnUycEZyWURJc0FYQ3N5UnZiS1hXNWRnUnhtVEE4UjI5ZWRJN3VNd0UxT3o3dC1mQQ?oc=5",
+   "published": "2026-12-14T13:50:41+00:00",
+   "id": "3dddf38bf1d6",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran Claims Strike on U.S. Base in Kuwait as Economic Pressures Mount at Home",
+   "source": "Jerusalem Center for Security and Foreign Affairs",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVhTVFFqNVdoaDdTYUduQ3BiYWM1OF9TZjdaSWJVZ1hmdVJRcGFiLUFqSk9CcVI1UERYMVB3d3VLUFBHT05mUndNRk5rbDh5T0ZZa2xBeWpMOWIxNks0TmsxdjljWmpjTWR5LTV0d2VfNkwybFhyYmdwcXl5ZjVLTVBNbDh0ZWEzT2ZkZG01SGdxenVaNGtnYlRB?oc=5",
+   "published": "2026-12-14T13:49:04+00:00",
+   "id": "d68a42b3d56c",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Canadian CPI-trim inflation falls, below forecast",
    "source": "Crypto Briefing",
@@ -4113,6 +4162,18 @@
    "published": "2026-12-14T13:05:00+00:00",
    "id": "1a3e9d2c3d99",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Saudi Arabia Urges Iran Deescalation; President Trump Says Strikes Are ‘Up To’ Israel",
+   "source": "The Media Line",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdTRCeHFBZVlfb1hvWG50WFpMX3hxakJsSVVNQ2F1LURvRlRLUDY4dmlMeHluTmxPT2Vjd2tCSnpwUXJob2dvSmlvZXlsdzY4UHNkRjdJcDNvN2UyMHhOaU1YNHVlN2lKNWdSMFhjNGRlLW9iZlNpRTdINTVpNTNDa3htd3lvY0ZiSkZIREZDWm9memdCcVVsY2g2RVN4QTd0R2M2OXp3WmhZSzJtVFY1OEh2UVZhSjlzMUE?oc=5",
+   "published": "2026-12-14T13:04:53+00:00",
+   "id": "256f28b31660",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6396,78 +6457,6 @@
    "cat": "géopolitique",
    "raison": "Un apaisement potentiel des tensions sino-taïwanaises réduit la prime de risque géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "Middle East latest: Scott Bessent says Iran using national holidays to mask 'economic malpractice'",
-   "source": "The National",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5",
-   "published": "2026-12-13T12:15:48+00:00",
-   "id": "8778d221390e",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Rhétorique américaine contre l'Iran, léger soutien géopolitique sans escalade militaire immédiate.",
-   "method": "IA"
-  },
-  {
-   "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks",
-   "source": "Reuters",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
-   "published": "2026-12-13T12:05:51+00:00",
-   "id": "d070b52b3bd9",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Maintien des tensions en Ukraine soutenant légèrement le statut de valeur refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Gold Price Correction May Trigger More Auctions by Lenders: CareEdge",
-   "source": "Deccan Chronicle",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQalV6NnB5eGlpNllkYzNNM3lHR1VSWEEwTlpsb0FIX0JCVzVsZUFfYzFYSjFsN1ZlbHpmMGdjQnFlOHhINDUwNUhSTWprZXRnbXNnTTRBQmx2dnZNaHVIb01tSTdzVVR6QW02UkxOVjhyVFpMS2pzQkxhRS1HOEhkVHQxSmNQUjVFZkxfU0JVOGJHajdfWVFVU2I5UjB6UUd4aXViRG80RE5yNjN4akpxVi00V2tqNzRDbWcwSTFYZkI5RWta0gHKAUFVX3lxTE5IVXVBTEV4REFiSE5lTUZBeEpubUVVWGhhU0pHYUlYaEhqMFNwQWM2bmFnc3A2ZTJVaWp5NXVGYm5zbzhLLXRaMVZwd3lkbFI2bzZoeU8zS3VwcXk0aFpCcG80ZjFKa1B2X3dBQzR6Wi1SV0haRExqU3F0VjNWc2RJcC1XTnR4ekFrSC1LOGNPSXJKY0laUHk2VTA5SDUzNDRrN2ttWXhNb2lReGJsdkFyR1M5RG5UczNzM2NNVzRCSXBmOWtQTWwzQnc?oc=5",
-   "published": "2026-12-13T12:05:00+00:00",
-   "id": "c19c44f0c74b",
-   "impact": -2,
-   "cat": "or",
-   "raison": "Ventes forcées d'or gagé en Inde, accentuant la pression vendeuse à court terme.",
-   "method": "IA"
-  },
-  {
-   "title": "Russia’s Coming War on Europe",
-   "source": "The Atlantic",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2FkZDhKVjhveHl3c1Z2WDlqMXhZRUdYcDNhSFRaWlJKS0drMlN5OHdUZ2c2cTQtMTh6aHVmSUh2UTFaRndFOFNWa25ITFJrV0pHV2trWFJKaDlCeTJ0YjEwMk04cVBwZjYzUmtPQ25fSzllaFR5OXBPeC1SN2YyYnZERDA?oc=5",
-   "published": "2026-12-13T12:00:00+00:00",
-   "id": "755b10cfcea4",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Analyse alarmiste renforçant la prime de risque géopolitique européenne à moyen terme.",
-   "method": "IA"
-  },
-  {
-   "title": "Gold faces its worst annual performance since 2013 as Bitcoin crashes 45%: What does this mean for your investments?",
-   "source": "Livemint",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQc0VVdFRKVy1RUGJCckRac0NtaC02ay1vdjhjQUpKZGlBRTdqZGdrcXV6bkdQU3NrZnFTY1prU2FmcXYwbkR5S2VlQWtPMDFUU05jNV9ObV9FUWtWTnNyMzlNWGRPRDdUS1ZVemFaakowUmdBdnU1c2pjZENFTlZmbzU3WkRMV3QwRnpmUi1qZWxaZGNVazN0ZWxhWUNvMkhuU1JNWmQ0RVBvcTIzVk5zRl9faFl2RHk5N2laRDZYSEZ0aEN1ZlFWQU50Sk1MRnZjdWR0WVJQOWsycDN6ZW9ZZUV2X1BkX0NhbDlUUTFHdkNBQWlMSm9lRHBtWFRCdVdjQXZ1bWhxTzU0MFItVHfSAZMCQVVfeXFMT0NZTl8yOHFrRVEzRnBtUkFsc1ZPclRuVUpxQ2hmZGsxc1g1NGlTMW9ZbE8xQ1BndVgzaDVmUEVyakFQR1k4T2xfM1JKcklaZy12X3BMM1JWdUQ3aXV4WHotQ0Rma3JpSjM1SGdpZ0ctVl9Qb3M1NzZfSVFsWEFhcGF1cFdBaEczSnluYmcyZ2V3RjNQSEN1SWEyc2hFcjJFcDJ6RG1YTi03UWxwTVpmSEpwZURWWXQyd0RFZmZsd1JaVHZHSE5VQlo0NkloV2M4YXNmU0R4bzZ6YVE4Sm81N1Nhc1B5ZTMydG94bl9QVWZFU0o3bk9jcm5UMUxUU0dWX1RJNHgwYkFNQ3kzdThtVFo3eFE?oc=5",
-   "published": "2026-12-13T11:49:24+00:00",
-   "id": "acb6923305a2",
-   "impact": -1,
-   "cat": "or",
-   "raison": "Titre rétrospectif négatif pesant marginalement sur le sentiment des investisseurs particuliers.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump’s Ukraine War desperation is growing",
-   "source": "Asia Times",
-   "theme": "Trump",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtQ3ZNWmVtWnktUDA4VDd3VWhEZms4cjZFUko2dG9CRlhkRmtGNHo1engxTlpEWHFBOHNiRDBRMzFCWE1jdTFVSzRtdGx2NkVpTUFDdG9ZM09OYzVrTjRjeHpTM25LakRBRXIwZVExWWlzOHhBdHJYUjZIQ1M?oc=5",
-   "published": "2026-12-13T11:48:51+00:00",
-   "id": "74cb65b69e04",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "L'incertitude persistante sur l'Ukraine entretient une modeste prime de risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8009,7 +7998,10 @@
   "pre15m|2026-12-14T08:30:00-05:00": 1797254248.3829324,
   "news|a25da2e1a758": 1797256020.4862146,
   "news|a846feedf331": 1797256024.8114579,
-  "post|2026-12-14T08:30:00-05:00": 1797257261.884446
+  "post|2026-12-14T08:30:00-05:00": 1797257261.884446,
+  "news|3dddf38bf1d6": 1797257770.3466923,
+  "news|d68a42b3d56c": 1797257771.3460734,
+  "news|256f28b31660": 1797257772.3121178
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8497,6 +8489,21 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T14:16:12.312215+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Saudi Arabia Urges Iran Deescalation; President Trump Says Strikes Are ‘Up To’ Israel</b>\n📰 The Media Line · Lun 14/12 14:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNdTRCeHFBZVlfb1hvWG50WFpMX3hxakJsSVVNQ2F1LURvRlRLUDY4dmlMeHluTmxPT2Vjd2tCSnpwUXJob2dvSmlvZXlsdzY4UHNkRjdJcDNvN2UyMHhOaU1YNHVlN2lKNWdSMFhjNGRlLW9iZlNpRTdINTVpNTNDa3htd3lvY0ZiSkZIREZDWm9memdCcVVsY2g2RVN4QTd0R2M2OXp3WmhZSzJtVFY1OEh2UVZhSjlzMUE?oc=5"
+  },
+  {
+   "ts": "2026-12-14T14:16:11.346177+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Claims Strike on U.S. Base in Kuwait as Economic Pressures Mount at Home</b>\n📰 Jerusalem Center for Security and Foreign Affairs · Lun 14/12 14:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVhTVFFqNVdoaDdTYUduQ3BiYWM1OF9TZjdaSWJVZ1hmdVJRcGFiLUFqSk9CcVI1UERYMVB3d3VLUFBHT05mUndNRk5rbDh5T0ZZa2xBeWpMOWIxNks0TmsxdjljWmpjTWR5LTV0d2VfNkwybFhyYmdwcXl5ZjVLTVBNbDh0ZWEzT2ZkZG01SGdxenVaNGtnYlRB?oc=5"
+  },
+  {
+   "ts": "2026-12-14T14:16:10.346779+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ben Gvir accuses Eisenkot of hiding recent Iranian attempts to attack Israel</b>\n📰 The Times of Israel · Lun 14/12 14:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxPOTRUeHBPNEwtVEZlbTEtazU5LVdTV2c1NjZSM3A0aXF2TktOUDZHY2JBQVRoSFhxM0E1V3AwcVR0ME5BWks2Y0ZSMTkyTXV0b29jcVNmaUg2cDdSQ0tJTGtGSFdkOE5nX1dUZ3dCMDVQRDg3WXYwdFZXZHRacE15TVFOYkEyMUY2M1dnWGt3ZnUycEZyWURJc0FYQ3N5UnZiS1hXNWRnUnhtVEE4UjI5ZWRJN3VNd0UxT3o3dC1mQQ?oc=5"
+  },
+  {
    "ts": "2026-12-14T14:07:41.885133+00:00",
    "kind": "post_event",
    "text": "📊 <b>RÉCAP 37 MIN APRÈS L'ANNONCE</b>\n\n🇺🇸 <b>FOMC Member Musalem Speaks</b> : prév. — (chiffre réel : voir ton calendrier)\n\n<b>Réaction :</b>\nDXY -0.02%\nTaux 10 ans -0.8 pb\nOr +3.4$ (extrême +6.6$, range 8.8$)\n\n⚪ Réaction mitigée : pas de lecture claire du marché\n😴 Petite réaction (moins de 25% de l'ATR) : l'annonce n'a pas changé la donne"
@@ -8780,21 +8787,6 @@
    "ts": "2026-12-13T23:16:09.692172+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Crenshaw: ‘I don’t care’ what Vance says on Iran war effect on midterms</b>\n📰 The Hill · Dim 13/12 21:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxPTzdTdDYxRHY3Z1JBeTdGcHc2V1llQ0Rpa0pXa0hLRDRyVUVYUmMxUG84UlNSRlFJdjFIbjA0T2RDOFJtdnVyMXhlaVhTbC1KMVBPS2JPRjdIeXd3czRSYzQ0UWt1RnBfV0VvejdNeUVIRWRjX3RDM0E5MVBsUlVYaU1R0gGHAUFVX3lxTE5SeU16cTZFVlc2c1N0U2IzU0V2Ull1eWZ6Z1pKbGZxYWRJYVU1SHY4VUpmU2JoeTBrYVQyVENxZ3FWbVpWVFg0c1BGSTJ4TmQxRVVFVkd4X2tMaWtrWm9KREQ4eFRLb0lUV2x5TEV6c2dmVFRiVWdTVDFkYjUtZS1SR19SS3VGUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-13T23:01:42.712186+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump to meet Israel's new prime minister as Iran strikes loom</b>\n📰 Chosunbiz · Dim 13/12 23:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbW5vZWZGN0ExM2czR0cxSkV6REprbHBMYkhNM2FuWEZGNVB5N3lOQTFNVGQ4bU1FTElETlQyLVI2UW9sNkNwRmJfQ1VBWVNha055Q3lXaDJhQkNXS3lBYm9HMjYwSlJjbGdKN3Nhb1pabGloR2VqNWtFYWVFcFJvSzhaYk9fa2I40gGcAUFVX3lxTFB5b1FabEhXR0JKSi13NkduZ01XajIyOXZXaEh2SS1YRTNteWxVRktkOEM1bFlRQnJjc2x6N0JNTmp4MkYwRTZrbVpWdW96X0JtNTFFVjNnUmVQUk15dl83bnRCNDdEdXFQWS1NUVRnRFpKeXV5SEJHemtZTTlRODEzTk5DVG5wQ3l5QV9LMGFNdzUtLXdHaTJueDdUag?oc=5"
-  },
-  {
-   "ts": "2026-12-13T23:01:39.122664+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+9/10)\n\n<b>Hormuz tensions mount as regional powers push for US-Iran de-escalation</b>\n📰 Iran International · Dim 13/12 23:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpQzh0bTFncGFIcTgwa1QwT3EyNjcyTjdtUVpqNk9WbUF5dmZpREM5dFYtQ3Jicjdzb2NlM1k1NTBzdGNJNW5sOVV5c1EzMkZTOUE?oc=5"
-  },
-  {
-   "ts": "2026-12-13T22:46:05.692567+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Jamie Raskin Accuses Trump Of Stealing Congress' Powers, Rips Into His Iran War Policy</b>\n📰 The Times of India · Dim 13/12 23:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxOa3JVYkcybzVubnkzOVdQQ2hKX3FxTVdDNXl1dkdzSzJQRllMaDZZX084djZKcVZoSVN6TE5qREd4ZmdzN3BQbnpIN3d0cndJV1R6TmVfb3UtYUpJNWlDZ0t3OXVGX1JFX3ZhdzhPTDByT3RNWkQ4VHJ1bnUycTJ5eWtNYWhmWkRQQndBVjNCRzRQUWtwMDRKUktCd0VNMTltSkNoeldzVzBwckJNUEx2THFIU0VjamVCdGxKNThhU0MtSWFEeHdzVF9jci1MNXFZd25JWGIxdWFNcm0tWXVDVEZMZG11M3B2WGxDMXU3SENFYjY2N2tCLdIB_gFBVV95cUxOcTBSTFBzbXliUlNpUjFwdmJpNUZmdVAwRHZQTUY3eDFIY0hhM05peGhhNmhhU3o1aGZyNjlUbnVuR1dUNmRPVHg3WHpodXlxanRkLVBjZS12b0V0S1c3SnpMaTkySGJXc0JXbW9nVGNGWDdfbmsyRTEtVWNySXRyUDN3OHdtc09fMlNCV1pfS19hbGw1bkFQdXl0M3dwbDBmd0t5dEd3WG9ZNmR1Mk1LNE12aWk0OFloeWdFRkVBc2xvcXN5R195cjhjbE1ySi16Q2lONkhveEdzeXdsVzJ0M2l0VzJKeDNoX1dhTi1zYkRHMVo1ZDVZRnZOMDI0UQ?oc=5"
   }
  ],
  "daily_forecast": {
