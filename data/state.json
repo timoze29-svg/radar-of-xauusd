@@ -1056,10 +1056,6 @@
   }
  },
  "seen_news": [
-  "84d6ab8b30e5",
-  "c38d26db0fdc",
-  "239c13ca4f63",
-  "6ff49e3203d4",
   "317e5d157adf",
   "d564c34e02a4",
   "1f0d6b0b813e",
@@ -4055,9 +4051,25 @@
   "62562992736d",
   "02e271c34e34",
   "dc7a335d0f80",
-  "66c8b764c713"
+  "66c8b764c713",
+  "559f07825f2f",
+  "a07dd3e2738a",
+  "340319d29226",
+  "cc88b49841f5"
  ],
  "news": [
+  {
+   "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (GLD:NYSEARCA)",
+   "source": "Seeking Alpha",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ04wbVpaMFpLeGVYeVRUNHZocVNwR3hOWUVBOTFBZm54YTlzTTFzS0k1MnNMMHI2cG1oc1lyanNsd2ptMkFZX0ZBS3RfUVJZcm05aEtBRkVYU005QkRkY01oNXVoaFlyUjVzR2dqT0JRR2pKa2ljYTNEaVZnNUVycmZoNmJwVk1DbVZTd2xxOHcwU3VkQmNLc1JSMUlRb1dQQjlEek9TcGhMa3hYUzJTVkd4UURCdVRfRlJzOXNPbHRoVFNsVGl4cEFjU1MxT2dZa3R5TXZNVTBnVHZHc2hyQUFEbWdFUzRoeTRMTDVoV1BVUWZXS3ZjbG1QdERxdHFSUi04ekZYNA?oc=5",
+   "published": "2026-12-14T22:40:04+00:00",
+   "id": "559f07825f2f",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "NBC 6. . Trump credits tariffs and tax cuts for historic U.S. economic boom\n\nPresident Donald Trump says his administration's tariffs, tax cuts and deregulation policies have fueled what he calls a historic economic boom. Trump claimed his administration has eliminated 129 old regulations for every new one and emphasized that companies manufacturing products in the United States avoid tariffs on those goods.\n\n#USA #Tariffs #economy #G20 #Trump",
    "source": "Facebook",
@@ -6445,18 +6457,6 @@
    "cat": "inflation",
    "raison": "Plongeon des cours pétroliers allégeant les anticipations d'inflation et la demande refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Iran war funding dispute threatens passage of $1.15 trillion US defense bill",
-   "source": "Iran International",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GMkJ2dW5oYnA4UkR4SUxiMlpYRXRuYXJWUzZ1NmlJWXJuUWJtLXlQd2ZVUjZrX3hGV1RJLV8tYlpQRVV1WVMtWC13VXl2RXNmeEE?oc=5",
-   "published": "2026-12-13T23:42:56+00:00",
-   "id": "1fa469a9e819",
-   "impact": 1,
-   "cat": "politique US",
-   "raison": "Incertitudes budgétaires et politiques aux États-Unis créant une légère volatilité haussière.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8008,7 +8008,9 @@
   "news|77e7c127652d": 1797286483.386512,
   "news|83cef6261a98": 1797286484.183467,
   "news|e6fc7b6bb70f": 1797286484.984915,
-  "news|c986945dbd4d": 1797286485.767718
+  "news|c986945dbd4d": 1797286485.767718,
+  "news|559f07825f2f": 1797288373.1809847,
+  "brk|BTC|pwh|dn|2026-12-14/2026-12-20": 1797288377.1627355
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8496,6 +8498,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T22:46:17.162790+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>Bitcoin</b> casse le plus bas de la SEMAINE PASSÉE\nNiveau : 45 646 → prix : <b>45 617</b>\n\n🥇 Lecture or : <b>⚪ neutre pour l'or</b>\nCorrélation avec l'or : 20j 0.07 | 60j 0.15"
+  },
+  {
+   "ts": "2026-12-14T22:46:13.181049+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (GLD:NYSEARCA)</b>\n📰 Seeking Alpha · Lun 14/12 23:40\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ04wbVpaMFpLeGVYeVRUNHZocVNwR3hOWUVBOTFBZm54YTlzTTFzS0k1MnNMMHI2cG1oc1lyanNsd2ptMkFZX0ZBS3RfUVJZcm05aEtBRkVYU005QkRkY01oNXVoaFlyUjVzR2dqT0JRR2pKa2ljYTNEaVZnNUVycmZoNmJwVk1DbVZTd2xxOHcwU3VkQmNLc1JSMUlRb1dQQjlEek9TcGhMa3hYUzJTVkd4UURCdVRfRlJzOXNPbHRoVFNsVGl4cEFjU1MxT2dZa3R5TXZNVTBnVHZHc2hyQUFEbWdFUzRoeTRMTDVoV1BVUWZXS3ZjbG1QdERxdHFSUi04ekZYNA?oc=5"
+  },
+  {
    "ts": "2026-12-14T22:14:45.767819+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>'Iran cannot have a nuclear weapon': Trump addresses world leaders at Florida G20 summit</b>\n📰 The Jerusalem Post · Lun 14/12 17:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XRXJSRUF5TEYtbXFCZnFLbUtFQzRpOVNnQ2dTOHVwR0VjX0x6aUEzODE3SGdZR1hSWFZqblZ3aUQwS1dUS1lkODZvemRiblZjWERSLW5nYko1UmNNNlE0?oc=5"
@@ -8784,16 +8796,6 @@
    "ts": "2026-12-14T08:03:17.032296+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>UPDATES: US War on Iran, Day 291 — Iranian Drones Strike Kuwait</b>\n📰 EA WorldView · Lun 14/12 08:42\n🧠 Frappes régionales et conflit ouvert provoquant un choc haussier de prime de risque. [IA]\n🔗 https://news.google.com/rss/articles/CBMibkFVX3lxTE1yaEU2SjFGakVkY2dYWTRnNGJ0Z0t0M2RvM3kxMFQ3aWxTMnFiV3FGX2JFc2owVS1PbnhqLVdGSEVPWkFDWUZfMjEtR0gyMDNuZ1RteFRGUDRnelFVcE1lRDhncjQ4RURlbzN4ZGtB?oc=5"
-  },
-  {
-   "ts": "2026-12-14T07:46:10.577451+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Kuwait slams ‘dangerous escalation’ after Iranian drone attack</b>\n📰 Al Arabiya English · Lun 14/12 08:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWpjM0I5RmFETjBnNWFMTTlldml6bXNBaVBhX1o0dEdqUUd6aFIweU42QnEyRDVOaEM1aVFNVzE5ZlE2VjdmUnFIQmJ0aDY3Rmlud1dCVWRPc0VYaUNfV3ZvS0NFcVhGV0JBUlFTYldLZGFOQzVPbjdJZW5Mb3dYLThuQXQ5NVdKenV4cjZxRFJCQmQ1NWM5OTRLalFWZUluX0lxTEZ1eldMT0Jzc21oY0VpeUtyVm44M0HSAb8BQVVfeXFMUEI3WHNFaUxyQ0ZmaVZwenNyQVowcDJkZ2tzbnBzSmp0T3NnbDBDTm5qOFRuemJfUEhqY2dsM0NmUllfR185OENGTVBPXzZRZkYtQmpzVUVMUm1HU25qSjNHZDVZZXZBREg0TFVuTHM2WXlBLVRLcEdETmJoRTRCZUR3NE5MT3FkZFVRVUl1ZlJIRER5VlU0dmlTaGdtcEFxYUplTE1XMmFWVjVOYWtmekh5VG50S0pNQ0sxMFNkZWs?oc=5"
-  },
-  {
-   "ts": "2026-12-14T07:46:09.695953+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Kuwait drawn back into Iran conflict after reported US base strike</b>\n📰 The Arab Weekly · Lun 14/12 08:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxQazlpNldCZUlxYm1wdUpJY3FkdmNqazVHc2ZNSVgwQ0VMVndvd1hsUm0tUE5SZUZYbFZ2a3otRXVQU3VpNDB0S0xCR2x1d0Vhall5enVnbktOX3Rad2pLVXlLUERDWDRkdlRULVFjek8zajExNDB5SjVpWUdMRGRqZVVXdDdhX3VyVkhnSjBrbGI?oc=5"
   }
  ],
  "daily_forecast": {
