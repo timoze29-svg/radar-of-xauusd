@@ -1067,10 +1067,6 @@
   }
  },
  "seen_news": [
-  "ffa744e030d2",
-  "200bd247572e",
-  "9031c1580a78",
-  "d5d816644df9",
   "87ab3a2bb7e2",
   "949412971144",
   "42d9fae05a0f",
@@ -4066,9 +4062,25 @@
   "83399897bc58",
   "b55ee3f02558",
   "7386e9111d83",
-  "1aeb7b769916"
+  "1aeb7b769916",
+  "f1f152edc3b6",
+  "be050ed208a1",
+  "8038a080a042",
+  "0e333293c689"
  ],
  "news": [
+  {
+   "title": "Letters: Trump’s tariffs and senseless war are the reasons for inflation",
+   "source": "NOLA.com",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGZoTVN3OFp1MUMyVFVxcHdvMExxeGI5cWFCc05MTDZ5UWpCWnRSSU5rLVpfekdoUWFjVmgyWUlLaUU3SVNESTB3UmtnREs3OGJ5bjdmQ2l3V0QySmF4U3BDQUM1X1pVR1lfdm90WjR1Q3dYNkFCR25ZWTJYaldXdHd6UWoydGR1QzlZeEVyQXU0YVFrR05IMFFybG5BUHpzMElNczhpbzBFa2NaVlRTWTV2RVRXMVVhQ2kzU0ktMNIBxAFBVV95cUxNWS1FN1pkUE5KYjk3a25JUXRyYXZOYTBtWi1VdWloMzVfRUROYkJ2ZXBpRV9qajM2b3RCU0xiRVVMa3JpQVlvWHhoaHVqbE9UMldrMUZDYW5OQVRaeWh3RnVlak10NHlsdlhJQjM1VzV3c1JqQm5xUVctckx2MVdsUW5CYTZqdGNCOG0tTlFQeDlldG96SUF0UFlfZ1NSUXFSN1lMT05mSkhaRld1SDctamV5ODVlNzJoV1dycDZGdjFKS3U1?oc=5",
+   "published": "2026-12-14T06:15:00+00:00",
+   "id": "8038a080a042",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (commerce, géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Iran claims drone attack on Kuwaiti airbase",
    "source": "Al Jazeera",
@@ -6456,18 +6468,6 @@
    "cat": "fed",
    "raison": "Pressions politiques directes de Trump sur la Fed menaçant l'indépendance monétaire.",
    "method": "IA"
-  },
-  {
-   "title": "Trump Administration Opens National Security Probe Into Imported Batteries, Signaling Possible Tariff Expansion",
-   "source": "BigGo Finance",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mUUVidFRjaXlqdndHQ05NR3drYlRrN0RucHJLTmJWSGFRQnVwRlJ6aGRTZHpZN1JnY0VWNzQ5dC1IN3ViclVZRE1kanRlRGdtcTJlZzBkamFuWFo0cW5OTl9pclZhTkwwcm83cms0UWI0c1ZLZlE?oc=5",
-   "published": "2026-12-12T22:05:00+00:00",
-   "id": "e58f6f706aa6",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Menace d'extension tarifaire ravivant les anticipations d'inflation et de tensions commerciales.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8019,7 +8019,8 @@
   "news|15084b851aa1": 1797227168.846375,
   "rep|weekly|2026-12-14": 1797228097.9066594,
   "rep|daily|2026-12-14": 1797228098.8829844,
-  "brk|COPPER|pwh|dn|2026-12-14/2026-12-20": 1797229895.1198175
+  "brk|COPPER|pwh|dn|2026-12-14/2026-12-20": 1797229895.1198175,
+  "news|8038a080a042": 1797230765.2921803
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8507,6 +8508,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T06:46:05.292273+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Letters: Trump’s tariffs and senseless war are the reasons for inflation</b>\n📰 NOLA.com · Lun 14/12 07:15\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGZoTVN3OFp1MUMyVFVxcHdvMExxeGI5cWFCc05MTDZ5UWpCWnRSSU5rLVpfekdoUWFjVmgyWUlLaUU3SVNESTB3UmtnREs3OGJ5bjdmQ2l3V0QySmF4U3BDQUM1X1pVR1lfdm90WjR1Q3dYNkFCR25ZWTJYaldXdHd6UWoydGR1QzlZeEVyQXU0YVFrR05IMFFybG5BUHpzMElNczhpbzBFa2NaVlRTWTV2RVRXMVVhQ2kzU0ktMNIBxAFBVV95cUxNWS1FN1pkUE5KYjk3a25JUXRyYXZOYTBtWi1VdWloMzVfRUROYkJ2ZXBpRV9qajM2b3RCU0xiRVVMa3JpQVlvWHhoaHVqbE9UMldrMUZDYW5OQVRaeWh3RnVlak10NHlsdlhJQjM1VzV3c1JqQm5xUVctckx2MVdsUW5CYTZqdGNCOG0tTlFQeDlldG96SUF0UFlfZ1NSUXFSN1lMT05mSkhaRld1SDctamV5ODVlNzJoV1dycDZGdjFKS3U1?oc=5"
+  },
+  {
    "ts": "2026-12-14T06:31:35.119880+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>Cuivre</b> casse le plus bas de la SEMAINE PASSÉE\nNiveau : 5.3865 → prix : <b>5.3805</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.8 | 60j 0.62"
@@ -8800,11 +8806,6 @@
    "ts": "2026-12-13T13:16:04.951018+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ukraine War, Day 1,753: Trump — Putin to Attend G20 Summit Virtually</b>\n📰 EA WorldView · Dim 13/12 13:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMibEFVX3lxTE9IN0htbGRVdmJFN0NnUWFpMk1zUk10RU5UWE1naS1ZRkV2YzFIQ3M5UzJ1alVjZ0hlRWhjYzZtc2tfSllUM2NLcU8wejVlbl9yek8yc3VVRTRITnFCaDBZdkloQm1Bd1ljcDJBNQ?oc=5"
-  },
-  {
-   "ts": "2026-12-13T11:32:33.230185+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>Iran: Three Tankers Strike Mines in Strait of Hormuz...</b>\n📰 Jordan News · Dim 13/12 10:54\n🧠 Choc géopolitique majeur au détroit d'Ormuz déclenchant une ruée immédiate vers les valeurs refuges. [IA]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFhxRkwwOU9kUWplMWF4bXZ0eHpDckw0MGF0eTJYQklUVE93NHQ5ZE5xRkFPUGVaQnBYWXk0bE92cTdDYWtuZERXZ1F2TUVfckVEZTRWM2cwbEFxQVFhZmJYcHotWk41cmFNamU1bUJUNVBaNHpKWVUydlBlUnFrMU1SVGEwTTdkdi1kckxIQVhjd0dMZFM0aDU3WVFKUnJT?oc=5"
   }
  ],
  "daily_forecast": {
