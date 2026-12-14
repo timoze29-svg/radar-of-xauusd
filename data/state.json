@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797266754.849761,
+   "ts": 1797270358.2966602,
    "data": [
     {
      "title": "CPI m/m",
@@ -1056,13 +1056,6 @@
   }
  },
  "seen_news": [
-  "a12efe5eda6d",
-  "0c2c11e13406",
-  "41a8853f95c7",
-  "dae24b175ca0",
-  "5a3ff285ebcf",
-  "2423d52782d7",
-  "338f3cc56ce0",
   "9de6e7ab2bc5",
   "f80d19dfb1f7",
   "d2a4d65693f7",
@@ -4055,9 +4048,28 @@
   "41cea8ae638a",
   "4698425b039a",
   "c5558b8781cb",
-  "97993fa7a582"
+  "97993fa7a582",
+  "df773e4d86c9",
+  "c4cb14655a77",
+  "1c9735d2d263",
+  "f5cea0b95cc0",
+  "893848e07b9b",
+  "d7c4c2edb7e7",
+  "e3ec868ae9bb"
  ],
  "news": [
+  {
+   "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+   "source": "The New York Times",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5",
+   "published": "2026-12-14T17:35:33+00:00",
+   "id": "c4cb14655a77",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "G20 summit: Xi takes swipe at Trump's tariffs, calls for US-China cooperation; top developments",
    "source": "The Times of India",
@@ -4068,6 +4080,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "British premier calls on Putin to end Ukraine war, says UK does not seek escalation",
+   "source": "Anadolu Ajansı",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTNzWTZCY1BkNTZ0TDZQYTdFM1lad3IybndvbVQzVjFQb0pnaUIxUWVqNndTQlk0a2RpV3NwU3l5U29IR3pfWmlyMlRRVUttemgwajdEbnRuVFRUdDcwUWxvSk1PTy1GVEl5d2hlMzZIeV9IM1Rla05ieHJSMy1rWlhSOUZDSkJ6WmJWN25NQmNOR0o0dGZNdWp5SHN4VDVuZ2tfajVjMl90WUlGdWRMR0tNTVpBaTJr?oc=5",
+   "published": "2026-12-14T17:18:42+00:00",
+   "id": "1c9735d2d263",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6433,30 +6457,6 @@
    "cat": "géopolitique",
    "raison": "Réarmement iranien maintenant les craintes d'escalade militaire régionale au Moyen-Orient.",
    "method": "IA"
-  },
-  {
-   "title": "Israel rules out Palestinian statehood in Gaza war policy speech",
-   "source": "straitstimes.com",
-   "theme": "Géopolitique",
-   "link": "https://www.straitstimes.com/world/europe/israels-new-foreign-minister-says-relations-with-the-palestinians-not-a-zero-sum-game",
-   "published": "2026-12-13T16:45:00+00:00",
-   "id": "4456b32e49d0",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Blocage des perspectives de paix prolongeant les tensions géopolitiques au Moyen-Orient.",
-   "method": "IA"
-  },
-  {
-   "title": "Value stocks beat growth by widest margin since 2000",
-   "source": "financial-news.co.uk",
-   "theme": "Géopolitique",
-   "link": "https://www.financial-news.co.uk/value-stocks-beat-growth-by-widest-margin-since-2000/",
-   "published": "2026-12-13T16:45:00+00:00",
-   "id": "2aa9b1c6323f",
-   "impact": -1,
-   "cat": "taux",
-   "raison": "Rotation vers les actions Value souvent associée à une fermeté des rendements.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7998,7 +7998,9 @@
   "brk|US10Y|pwh|dn|2026-12-14/2026-12-20": 1797268717.6127877,
   "news|f37c15330216": 1797269663.1663427,
   "news|36976cc06e83": 1797269663.9166558,
-  "brk|SPX|pwh|dn|2026-12-14/2026-12-20": 1797269664.855061
+  "brk|SPX|pwh|dn|2026-12-14/2026-12-20": 1797269664.855061,
+  "news|c4cb14655a77": 1797270402.5553112,
+  "news|1c9735d2d263": 1797270403.533067
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8486,6 +8488,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T17:46:43.533175+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>British premier calls on Putin to end Ukraine war, says UK does not seek escalation</b>\n📰 Anadolu Ajansı · Lun 14/12 18:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTNzWTZCY1BkNTZ0TDZQYTdFM1lad3IybndvbVQzVjFQb0pnaUIxUWVqNndTQlk0a2RpV3NwU3l5U29IR3pfWmlyMlRRVUttemgwajdEbnRuVFRUdDcwUWxvSk1PTy1GVEl5d2hlMzZIeV9IM1Rla05ieHJSMy1rWlhSOUZDSkJ6WmJWN25NQmNOR0o0dGZNdWp5SHN4VDVuZ2tfajVjMl90WUlGdWRMR0tNTVpBaTJr?oc=5"
+  },
+  {
+   "ts": "2026-12-14T17:46:42.555415+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Media Shareholders Approve Merger With Nuclear Fusion Company</b>\n📰 The New York Times · Lun 14/12 18:35\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5"
+  },
+  {
    "ts": "2026-12-14T17:34:24.855116+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>S&amp;P 500</b> casse le plus bas de la SEMAINE PASSÉE\nNiveau : 7 029.1 → prix : <b>7 005.3</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.73 | 60j 0.53"
@@ -8774,16 +8786,6 @@
    "ts": "2026-12-14T01:46:04.288027+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Global South pays the price for war in the Middle East and blockade of the Strait of Hormuz, warns Egyptian economist</b>\n📰 Brasil 247 · Lun 14/12 00:22\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijAJBVV95cUxQcTZ3QlpfUWx5SkJLbXJsbHNUclE0WVBObERRQ3JLUnB6V3hKd0xvRC1Fa1VGVVZLeFViX0hVZnN3WG9HSlRGNTBjT1FJMkpwOUpJckhuUTlQSDhhdEd1cXVHZDRtR1lMODJHUllnNm9Od3pXRmZPSm5FSFgtcUF4bUctN05hc2g2SWh4S2ZEcjNRMU50T2NtY2phVURxbkZ0aGc5Qnd0SlpCb1JJT2l6d1FqcUVmaGVrMXhZczAxY1hkWmhyZTktWVhvVTMxTTl2QUxXaHEzeHBBSWt0YTBkQlYtOHoyOEhPdU4xMU1JMDRrQzNwdEtVeHBxckZnTEpVSUh6b1V6LXNoVGhC?oc=5"
-  },
-  {
-   "ts": "2026-12-14T01:16:12.657413+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Donald Trump says choice to strike Iran is Israel's to make</b>\n📰 The Jerusalem Post · Lun 14/12 02:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sRlllanUza29pTjh6ZDVBLVVLdjFUNDNIVW83Q3N2WVdzNERiVFVQS1lkVk5Hd2Nqdnl6QVB3VVJSVWFDYzZRUl9JakFXTHMtWHNqNFlGM1pvREJCdjA4?oc=5"
-  },
-  {
-   "ts": "2026-12-14T01:16:08.848996+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Says Saudi Arabia May Join Abraham Accords Soon; Iran Strike up to Israel</b>\n📰 Haaretz · Lun 14/12 02:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ3Y1aTM5ZEdZaDBidHJrNF8xTkpzN2t1V3BEeW1Xa2xVTzR4M2FLMXMwOGRfYWZjVVpmVFJWQm1ZMDZVbzNMclpLV0UwcEJZX3JvbUJtb0hQSXU4bkhWSXBZUVhIcDVwanprN21TTEJna054b2ZfWEJ5Y3FSZklYRy1uUEdxRUZqc3l5X3hkSzk1WWozb3Y4UG9Fb2xieHh3a1RFS3BQUl95d1AyZkpaZ2tmd0VKQWt5dVBiR2pja1VGaHQ4dmhheFlZZW5QNDVYZjN1UXh0SDE1R28zVTlOU2liWXFudHZ3U05fekljcWhKQTctamUtMl9n?oc=5"
   }
  ],
  "daily_forecast": {
