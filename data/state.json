@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797262265.6993933,
+   "ts": 1797266754.849761,
    "data": [
     {
      "title": "CPI m/m",
@@ -1056,8 +1056,6 @@
   }
  },
  "seen_news": [
-  "da7cde10d27c",
-  "dddfb86633e6",
   "126f7441f03a",
   "5a549f57a939",
   "3aa2ef7a35a4",
@@ -4055,7 +4053,9 @@
   "3d68634f989d",
   "45715edde7de",
   "9ad869fcfe5c",
-  "d4954dafe9c8"
+  "d4954dafe9c8",
+  "831143a624ac",
+  "e6a830a1b886"
  ],
  "news": [
   {
@@ -6460,11 +6460,6 @@
   }
  ],
  "fired": {
-  "news|da6f59fe596c": 1795446975.3613691,
-  "news|ea06f6306c25": 1795447895.6805344,
-  "news|8355086ab22b": 1795447898.0378945,
-  "news|974d694627d5": 1795450572.6938317,
-  "news|29b4d1f2e70b": 1795451505.5850532,
   "news|6111ea0a63e4": 1795456907.3750935,
   "news|0e7bc7328762": 1795458704.771532,
   "news|63be9305b765": 1795462301.7457795,
@@ -7997,7 +7992,8 @@
   "news|256f28b31660": 1797257772.3121178,
   "news|591640fd03d3": 1797259608.9735892,
   "news|af1f670a1d17": 1797259614.6268477,
-  "news|4fd927eb093a": 1797261373.778802
+  "news|4fd927eb093a": 1797261373.778802,
+  "brk|SILVER|pwh|dn|2026-12-14/2026-12-20": 1797266778.0349853
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8485,6 +8481,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T16:46:18.035045+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>Argent (XAG)</b> casse le plus bas de la SEMAINE PASSÉE\nNiveau : 42.245 → prix : <b>42.180</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.92 | 60j 0.9"
+  },
+  {
    "ts": "2026-12-14T15:16:13.778875+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Veto Threat Over Iran War: What the Defense Bill Actually Says</b>\n📰 Around Prague · Lun 14/12 15:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEU1ZzBLc0hFWXhfWWFocnZ0a1laa05RSVJHaDhUby1HQVl5cFdKV0hXWjl1UEVCd2JpZzNJUGUtWHJ5M0ZacDFvZDhUWnR1ZWlTN2EybEtPRkhBMko2WlFkdVVsN1BKbzg2NTNSNDhfVnNHUTBBNGZUcEJVRTBicXlHTU9nUVlMUVNuRXZUNDZVNW1JQm9XUERXRTNyX1JabU1OUA?oc=5"
@@ -8778,11 +8779,6 @@
    "ts": "2026-12-14T00:16:01.520369+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war funding dispute threatens passage of $1.15 trillion US defense bill</b>\n📰 Iran International · Lun 14/12 00:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GMkJ2dW5oYnA4UkR4SUxiMlpYRXRuYXJWUzZ1NmlJWXJuUWJtLXlQd2ZVUjZrX3hGV1RJLV8tYlpQRVV1WVMtWC13VXl2RXNmeEE?oc=5"
-  },
-  {
-   "ts": "2026-12-14T00:01:36.571423+00:00",
-   "kind": "cycle",
-   "text": "⚠️ <b>CYCLE HEBDO : PAS D'INVERSION CETTE SEMAINE</b>\nPhase 2 (jeu→ven) : lun→mer = -23.8$, depuis mercredi -46.0$ → le pattern ÉCHOUE (continuation) ⚠️\nLe marché continue dans le sens lun→mer — ne pas forcer le contre-trend."
   }
  ],
  "daily_forecast": {
