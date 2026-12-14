@@ -1067,9 +1067,6 @@
   }
  },
  "seen_news": [
-  "561c72099b85",
-  "9862d7e1d68d",
-  "097746be63a0",
   "bf6c28625b33",
   "958ed6be3337",
   "3cc72aaa85b4",
@@ -4066,9 +4063,24 @@
   "f1375347ef33",
   "58478a792bb9",
   "57e4b6a2b638",
-  "c802871f3e97"
+  "c802871f3e97",
+  "08261136eab9",
+  "8cbdd9e7f9b4",
+  "ef514827effd"
  ],
  "news": [
+  {
+   "title": "U.S. Treasury yield gap narrows to two-year low",
+   "source": "Traders Union",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQai1La0dYWC1QM3d6ZWVFLXFNZUR2RnVNYjRGLU02YXJyNXMwbjB1V3VGeTdOU2FSSjhZUmw5U3g0d2M1alk5WFNGMHA4eFFwRzZaOUdDZnJINDdZd2dkelp5Mmx3aW5LQzNfM2VtSGJZNGhuLTN3STkyY1htM3hvTmxUeElidTlaT0NhbHhra2RWZDcza2F3?oc=5",
+   "published": "2026-12-14T09:54:30+00:00",
+   "id": "ef514827effd",
+   "impact": -1,
+   "cat": "taux",
+   "raison": "Aplatissement de la courbe reflétant des taux courts fermes, pesant marginalement sur l'or.",
+   "method": "IA"
+  },
   {
    "title": "US intelligence had monitored alleged Iran attack plot on UK base for weeks – report",
    "source": "The Times of Israel",
@@ -4223,6 +4235,18 @@
    "impact": 1,
    "cat": "banques centrales",
    "raison": "Même nouvelle : retour symbolique de la banque centrale, volume négligeable à court terme.",
+   "method": "IA"
+  },
+  {
+   "title": "Week Ahead: What the Fed’s December Rate Hike Reveals About 2027",
+   "source": "VT Markets",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOURZTUlSdHJieTlBZDFLSGkxYkZ1VzRpOUNmSDBwN3d1cXFDZEphZmtORHJLTGR0dlVMRXdYN1FsSUdYX0dKQUxudGJzQXYtUkpmYk9lZi13ZmoyUHptNWpWR3BxV3FuZTBIUTZtUTFsM2V3NFl2MFJOa2VUTXlpRkxFRE1HY2dDSW1tRVp6dlZuWGpQOHFVbjNGT3ZXRUdHSTI0azR1NA?oc=5",
+   "published": "2026-12-14T08:50:03+00:00",
+   "id": "08261136eab9",
+   "impact": -2,
+   "cat": "fed",
+   "raison": "Perspectives de politique monétaire restrictive soutenant les rendements réels au détriment de l'or.",
    "method": "IA"
   },
   {
@@ -6443,30 +6467,6 @@
    "impact": 3,
    "cat": "banques centrales",
    "raison": "La vigueur continue des achats officiels, notamment chinois, offre un soutien solide.",
-   "method": "IA"
-  },
-  {
-   "title": "Terror group HAYI is now active in Europe. What do we know about them?",
-   "source": "DW.com",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa2hSNVVOQ2IxR0JDdDB5X1ZsUVBxN0JpbTdOY0NtdWE3dHh5c2VKeTVUdWwwX2d1UWR1NlRSdy0xcVozLXVBU2p0VGQ4bmFHVnJNOW9JTk5vN3hzSUp1ODR4WjdVQXE3aGJWV1dsZUlIRFVURndzaE5EMnhuNk9HYzlaV1hDa3VGSFI4ZVJKamdKWmNGVk44RHN2UjZ1d9IBngFBVV95cUxOdlE1QUE3NzhkWVZPQUpoTnNDejFvMzYxZGFCMWdLUnNmVGgzZGdQc2gzNXNjaGZqbDM2cGZqQTlYbVlmRFlwMUxwd0VPcGpxWi0tRlA3aS1vZnlfd2NYQS1zWmlqdHY2TndNU2lZUXpJRFc0UTdpRTRaZTV3dDFfdkpCVzB0aGhNM1NCSkdoY1lpZnlPSGNZNVVFTXZKdw?oc=5",
-   "published": "2026-12-13T07:25:08+00:00",
-   "id": "5353d812b666",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Risque terroriste diffus en Europe, léger soutien réflexe pour la valeur refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
-   "source": "DW.com",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ19ZNUpENVd6bzFNTVdENUljR21tX1FVU1FlOXJjbzJkZXA5M05GeW03SnZkZE9Vd3c2M0F4ZHpEUHh6WHFyOEFmVzZQemtSUE9fbVVqUk15UWw5NjNHcUZsWUxocDctX2pwZ1RsWTU5NHdFXy0wVlJxX0NYTHFVN0tmdlhON3pYcHoxXzV2RERsX3ZNMXdKMXB30gGaAUFVX3lxTFBKaWxVSVM3WmRSR0NFUm1jZVRtbEVsRHFDa2E4R3ByOU5ZM0hiZjg0ZHpkWk1MV1FPSzVSYkdUTW5tZjJHX001YnhjRFhZTE1SbmZQVlgxS0FESXFSd1NXZWg4ZmUzLVpuOFpfWjhlQWlTaUk4dmJfRW5wVU0wdDlxS3I3QzljTm5WRjhKdV9kRW11V19vOHk4OXc?oc=5",
-   "published": "2026-12-13T06:53:24+00:00",
-   "id": "ae4d2172f543",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Conflit prolongé sans escalade majeure, impact de valeur refuge marginal et déjà intégré.",
    "method": "IA"
   }
  ],
