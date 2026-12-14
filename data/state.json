@@ -1067,12 +1067,6 @@
   }
  },
  "seen_news": [
-  "6ca5010a7b7b",
-  "28eabb4149bd",
-  "f1f6f39e82af",
-  "2d8ee4a01215",
-  "63246d2c2368",
-  "44826bdd1258",
   "852f108dc29e",
   "f49a355f5f55",
   "2477bd256083",
@@ -4066,7 +4060,13 @@
   "30ea950ec6a4",
   "598a43bac653",
   "e409dff9be98",
-  "61688c2ebe6b"
+  "61688c2ebe6b",
+  "6f125613d79e",
+  "8189d5ae33e9",
+  "eac0aac50e05",
+  "34ba497b9dda",
+  "a0bd51f3d58d",
+  "9ce4b45671c5"
  ],
  "news": [
   {
@@ -4091,6 +4091,18 @@
    "impact": 1,
    "cat": "géopolitique",
    "raison": "Tension Taïwan-Chine latente mais échéance 2027 lointaine, impact immédiat négligeable.",
+   "method": "IA"
+  },
+  {
+   "title": "Dubai and Middle East flight disruption: the latest airline route suspensions as Kuwait intercepts drone attacks",
+   "source": "Condé Nast Traveller Middle East",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTElSbDZETDJuUVk4SmlPcUlWdURsdF9WenRwUlg0VTNyVFRWVkdPOGIycjJ4aHZXRnMxcUVsSnF0ZS1RTHp3QXJNclVYcWFCSXh0dTZES0hCRFFWSzA5WGpOQ1VYT2Q3RXJpdWExZUdiN0VRVTVEck8yM1A0X3RCNWNpRnN2U0tObnY4TTU2RkhDS3N0eTNDRmRWNGpVZ2JhZ3AycXdQUzZBc3dmQ3RDVTgwbzRqR2MtaDBWRjByRkhBQU1VOHFLUnBwTHFTai1xRkxPYVgzRGk5LXZPYmJHZQ?oc=5",
+   "published": "2026-12-14T08:17:17+00:00",
+   "id": "34ba497b9dda",
+   "impact": 3,
+   "cat": "géopolitique",
+   "raison": "Tensions militaires et attaques de drones au Moyen-Orient soutenant la prime de risque.",
    "method": "IA"
   },
   {
@@ -4319,6 +4331,18 @@
    "impact": 4,
    "cat": "géopolitique",
    "raison": "Combats directs et drones interceptés, hausse rapide de l'aversion au risque.",
+   "method": "IA"
+  },
+  {
+   "title": "Tariff Turmoil Persisted Throughout 2026",
+   "source": "WWD",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNUpTX01WeV90Wl9KMXBheWg0ZWNzRklXc1RUREcwQk9JU1Bhb0FhaGtZZndFSWlpZWNER2ItSWdsak9ITlZmd1hRak14VTAyTW9zT2FxWmN1YlEwLVZCRjNlSkQtWVh0MnZZNGI0RmJxMUsyd1RmUGg0MjdNXzRWN19qNUoyQndKelAzWkpjTVdxMlhpa2dfVE1NNDZJQ3N0VXR4b0paYlFnSnJRbzdQUGllYU5vdEF1cUcw?oc=5",
+   "published": "2026-12-14T05:07:47+00:00",
+   "id": "a0bd51f3d58d",
+   "impact": 2,
+   "cat": "commerce",
+   "raison": "Les incertitudes tarifaires persistantes alimentent le risque stagflationniste favorable à l'or.",
    "method": "IA"
   },
   {
@@ -5678,18 +5702,6 @@
    "method": "IA"
   },
   {
-   "title": "SpaceX’s $2 Trillion Valuation Hinges On Solving One ‘Massive Engineering Bottleneck,’ Pivotal Research Says",
-   "source": "Stocktwits",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNHNfd1QwTTc4cE9TNU56c1RCVVJ2UzBDc1R0d1FRME5YZXVndU5aR05GZEZQVnhFOWJzQjJLVlAwVktSY2xKLUgteUpMekhlOEZqSjllNVpWaHZzSUd1Z0xLZE5CcFBwNmh2elFZb2FlSWg0MWN0bzdZT25Ea01tbzhxLTNhSVA4VVp2QXhBdkV5SjhwczR2U3NPblBoVlZJbUVwdjA5QmpuSmtqcjhMMzJzSGNIUjFIVS1vWjB2dHVjaVZJMEpvQmxlb0hWb0N2NlNWNnhFSQ?oc=5",
-   "published": "2026-12-13T11:50:19+00:00",
-   "id": "21f447d289a3",
-   "impact": 6,
-   "cat": "fed",
-   "raison": "haussier or (fed)",
-   "method": "mots-clés"
-  },
-  {
    "title": "Gold faces its worst annual performance since 2013 as Bitcoin crashes 45%: What does this mean for your investments?",
    "source": "Livemint",
    "theme": "Or",
@@ -5708,10 +5720,10 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtQ3ZNWmVtWnktUDA4VDd3VWhEZms4cjZFUko2dG9CRlhkRmtGNHo1engxTlpEWHFBOHNiRDBRMzFCWE1jdTFVSzRtdGx2NkVpTUFDdG9ZM09OYzVrTjRjeHpTM25LakRBRXIwZVExWWlzOHhBdHJYUjZIQ1M?oc=5",
    "published": "2026-12-13T11:48:51+00:00",
    "id": "74cb65b69e04",
-   "impact": 8,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "L'incertitude persistante sur l'Ukraine entretient une modeste prime de risque géopolitique.",
+   "method": "IA"
   },
   {
    "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'",
@@ -5744,10 +5756,10 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc1lleXNuVXB4V2dGS0FxN09vTUptNVVGalJEUXgyYldFbDZob1p6OU50WXJCOUJvaE53Q3VMdTUzNk5tX2RBWi1PbUhyWHhldFZkaVdMTzBMSk5MbWpyeWlFRjRDc2Q0Y1NRX1RNNzI5dzB4UHptOGlZam5tWjBvUm5yRVdocFEzZTQtS3phNnhhUjltUWxGN0ZYbE1RaUs2YmdiZ2F1Uk5LTFFPdlZva2VMV25pOExQUi02UXhiNGNmSkFfWXYxcEVYUzQ?oc=5",
    "published": "2026-12-13T11:28:58+00:00",
    "id": "91961f423d56",
-   "impact": -8,
+   "impact": -2,
    "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
+   "raison": "La rhétorique de taux d'intérêt élevés soutient le dollar et pénalise l'or.",
+   "method": "IA"
   },
   {
    "title": "China intensifies cognitive warfare to undermine Taiwan, Japan",
@@ -5852,10 +5864,10 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
    "published": "2026-12-13T10:33:36+00:00",
    "id": "9d9c207d4a8a",
-   "impact": 10,
+   "impact": 7,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Escalade militaire majeure dans le détroit d'Hormuz déclenchant un réflexe immédiat de valeur refuge.",
+   "method": "IA"
   },
   {
    "title": "Houthis say Saudi strike killed 6 children, and other Mideast news - ABC News",
@@ -6020,10 +6032,10 @@
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ROUcxM2RVZVBIVXlUaTd3QXNMOG56V1I1MzdCbW5IVW03Tkh6VjdTSDNzeDlsT0JCWHlreVV2ZWI4dksxNTF4aHRxYUUtSjdHbTByc3NxSHNYSl9nVl9Bc2hIcWJDTTFRY1JTVnd2NUdNa1Y3Y3NaWA?oc=5",
    "published": "2026-12-13T09:06:48+00:00",
    "id": "5b7dcf0de059",
-   "impact": -4,
+   "impact": 1,
    "cat": "commerce",
-   "raison": "baissier or (commerce)",
-   "method": "mots-clés"
+   "raison": "L'incertitude sur les accords commerciaux avec Trump soutient marginalement les actifs de couverture.",
+   "method": "IA"
   },
   {
    "title": "EA-Frontline Video: Ukraine — Can Russia’s Invasion Withstand Its Mounting Casualties?",
@@ -6455,18 +6467,6 @@
    "impact": -1,
    "cat": "commerce",
    "raison": "Diversification commerciale réduisant le risque systémique des tarifs douaniers américains.",
-   "method": "IA"
-  },
-  {
-   "title": "Iran’s new leader hurt in strike that killed his father",
-   "source": "New Age BD",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zN2ZuckhtNEtZNmNCNFNnLUdSWDdTSWx6S3ZSdlA4bTUxajdjOTJSeGpVMnE5d2t2cU42Yjlkam9HMEZFQ1pHT2hWN2VaN2J2NUQzNUJjUE9UaHdaR2ttZkFSM25NSk1aNi1icDFDbkZmVElJbW5PWlZDYw?oc=5",
-   "published": "2026-12-13T01:29:51+00:00",
-   "id": "d17dd2f456ea",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Risque accru de riposte et de déstabilisation iranienne dopant l'or refuge.",
    "method": "IA"
   }
  ],
