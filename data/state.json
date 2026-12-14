@@ -1067,9 +1067,6 @@
   }
  },
  "seen_news": [
-  "0c26382af0a2",
-  "e87a22c08563",
-  "d3c6c659baa8",
   "227208fe6a49",
   "4d1ca0c2b7ba",
   "cedb3520cce1",
@@ -4066,7 +4063,10 @@
   "d953a991a2cb",
   "11d19896edd2",
   "57ddd815a204",
-  "b793d5ecefe5"
+  "b793d5ecefe5",
+  "f6b390ec9254",
+  "f12835b4f59e",
+  "ce9fa17bf0d7"
  ],
  "news": [
   {
@@ -4076,10 +4076,10 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaVNWWmRmcFc2YV9XaFRhV0JFS1otZ1FlMFFOUFJpN0tURV9LZW9MaUllbmpNN3BQMERwSm9WOWJKOTh2bHpUbWdackpQb2VNSXMxV3NOSHRIUElhbGNCLWx3MDZyb25aRmNnNWxQUDlsSEtSSkdwUXR0dFNNNHBCdVFOWXBxaHVtLTBkN0h2Y0o1TkZSYnJvRXhxcTJqX0RsbGdIbjlEMU5LbkNqYk83WDhSUlFMVnly?oc=5",
    "published": "2026-12-14T12:26:52+00:00",
    "id": "b793d5ecefe5",
-   "impact": 2,
+   "impact": 1,
    "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
+   "raison": "Spéculation mineure sur les tarifs de Trump, impact quasi nul sur les flux macro.",
+   "method": "IA"
   },
   {
    "title": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says",
@@ -4092,6 +4092,18 @@
    "cat": "géopolitique",
    "raison": "Tensions accrues Russie-OTAN soutenant modérément la demande de valeur refuge.",
    "method": "IA"
+  },
+  {
+   "title": "Ukraine and Russia agree to Christmas ceasefire",
+   "source": "Semafor",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQlV2Mkp4SkY3MUc3MUdQSmVwUG1Nb05GMWY3YkJWa19fYU1ETy1ueFZnLVBpN09FWUt4RXJpcUNya0p5Y0RQV2F0dVEtYXJ6NnozM1pKVTN0SDBuNzZGU3BGbTdGYWVFMUwtaVd1RFBfanZMcXVuaDctZnFoTkJ5VnY2Tjc1eHIyT1RFM3lCWXN1WUdrZXF2UHU5dnFMRDVlWHNBQg?oc=5",
+   "published": "2026-12-14T11:59:00+00:00",
+   "id": "ce9fa17bf0d7",
+   "impact": -5,
+   "cat": "géopolitique",
+   "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "China intensifies cognitive warfare to undermine Taiwan, Japan - The Sentinel",
@@ -4706,6 +4718,18 @@
    "method": "IA"
   },
   {
+   "title": "Iran claims a drone attack on Kuwait’s Ali Al Salem airbase used by the US military - ABC News",
+   "source": "Breaking News, Latest News and Videos",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRllZV2Fjc2xaQnpUcHZpckV5Z0pZQTRPbjU2Y05NUVJnQlQ1NHNlODJmaHYxbVNqRTBUcmplWlYwMG1LRlczWkZPN1VTeFhOMExGaG9Mb3o2M1lvYmNJUGF5UlF3ZXZ2VGM0WmZBWnM5NnpGZjNBUnRJaGsyb0pRcnBNSUVuZ21tbGx2TUFPRzNtOERYMmFfczNKNzdLXy1K0gGmAUFVX3lxTE53b29TaGRNNXdsZVQ0TXJmaFozMnN4aWRuVzdlYVotS3RVbU90NFBJOEY5SzYycGZpZmNDQzF0Mlp6VDhKTnlmVXNzWUhBTXdWbV9HcFR1djNUakUtQW4wTktNVi1vZmFfODIzSHBhWEVvWlE2SE9GZGI3NkZIbmlKVHI1dmd6cDltSVUtN2xyX1JSWXhxYnVDb0NTVm9JYWxmLU0zYnc?oc=5",
+   "published": "2026-12-14T08:14:28+00:00",
+   "id": "f12835b4f59e",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Beyond 106.00: US Dollar Index Price Forecast suggests further rally gains",
    "source": "www.tmgm.com",
    "theme": "Dollar",
@@ -4872,6 +4896,18 @@
    "cat": "commerce",
    "raison": "Fragmentation commerciale accélérée favorisant la dédollarisation et les actifs de réserve neutres.",
    "method": "IA"
+  },
+  {
+   "title": "‘Dangerous escalation’: Kuwait slams Iranian drone attack",
+   "source": "The Times of Israel",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdUxMczFDdmJ2NW10dVR2cXgtSXVxVUVEQ0w1Y2xHYS1ORWxKc1ZrOTJpR3ptNVRIb29PSEFLUnFwbERROFljSHRzNlNXNE5ZRE83U1pRVTl2c1d6TURXQjREdGM3VmZNOUZnTk9Md2YyeEVjYmhKQlV2Z01VaVVWMWFoZ3NXT1A5Qi1aUGhFSjFUWWw0U29zdXVHeUZUb0JDSEE?oc=5",
+   "published": "2026-12-14T06:50:41+00:00",
+   "id": "f6b390ec9254",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Kuwait calls Iranian drone attack ‘dangerous escalation’",
@@ -6432,47 +6468,9 @@
    "cat": "taux",
    "raison": "La baisse des rendements obligataires diminue le coût d'opportunité de détenir de l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Gold Price Outlook 2027: Can Central-Bank Demand Fuel Another Rally?",
-   "source": "FX News Group",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2IyU2xibkk3d1R4VUYwMkpreElYdkdTQ2luRFJ6VTMxZXg2bVlrQUdTVlBJTW41UzNtcUtJenBQMXRHbzZ1YkxMa1VsdWtzM2hYdjYzZVA0cldfZXdkZlYyTmxYMzNXeVZGeGh0NW5tZGd6ZnljaEllZE5MeldoU3VCX1dHYnAwc2FEQnhjZnlUc1BDblRLbjZ4OHUtT1RrU0pTc2c5aHBUYjVIWDNIS21PNDFhVlE?oc=5",
-   "published": "2026-12-13T11:15:10+00:00",
-   "id": "cc79642683cf",
-   "impact": 1,
-   "cat": "banques centrales",
-   "raison": "Rappel haussier structurel des achats institutionnels, effet marginal et déjà intégré à court terme.",
-   "method": "IA"
-  },
-  {
-   "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
-   "source": "The New York Times",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3NjbDFXU1FENU9FRDRUaGJGcjNfdDNTNGNvaG5jRVhrbUxleUU5X1RpWHd6WU1GVmdhelpaQ2tjbndFYkN1Zm83SER3U3VaaV8wQy1kX3YxVG5UaDdqUUtuMzdoUWF0c1FGS3N1N3JHVmd2X3ROMnlRYkd0NFRHbmFYdw?oc=5",
-   "published": "2026-12-13T11:03:00+00:00",
-   "id": "130e2500b5f9",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Article de fond sur un point chaud OTAN-Russie, soutien diffus de valeur refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump prepares to play G20 host as multiple shadows loom over the summit",
-   "source": "CNN",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tellfWUJ1NTFVSEpTUm5aeEMxcTIwS2hIeV9yWkNpbVhudi1HdFppdWFreDJLWWpER0x5NVhoeHhaRG55dm5zR2VCNVlFMWV4SmRlR0ZWYlYzX1BnaEFYZmRUOU9EWExXY1lsQ1RGVXgxTjJtMG1F?oc=5",
-   "published": "2026-12-13T11:00:21+00:00",
-   "id": "d5d708c6e3c1",
-   "impact": 1,
-   "cat": "politique US",
-   "raison": "Climat d'incertitude diplomatique et commerciale autour de l'administration Trump.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|ad741d9acb77": 1795437973.3274424,
-  "news|0ffa199f2b15": 1795437975.640122,
   "brk|DXY|pdh|up|2026-11-23": 1795439097.4615798,
   "brk|DXY|pwh|up|2026-11-23/2026-11-29": 1795439098.2811215,
   "brk|DXY|h20|up|2026-11-23/2026-11-29": 1795439099.0583975,
@@ -8020,7 +8018,10 @@
   "brk|DXY|pwh|up|2026-12-14/2026-12-20": 1797247892.6413727,
   "brk|DXY|h20|up|2026-12-14/2026-12-20": 1797247896.1317232,
   "brk|DXY|h250|up|2026-12-14/2026-12-20": 1797247896.9475996,
-  "pre1h|2026-12-14T08:30:00-05:00": 1797250575.0318606
+  "pre1h|2026-12-14T08:30:00-05:00": 1797250575.0318606,
+  "news|f12835b4f59e": 1797253383.5065906,
+  "news|f6b390ec9254": 1797253387.2661834,
+  "rep|update|2026-12-14": 1797253389.5481138
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8508,6 +8509,21 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-14T13:03:08.642421+00:00",
+   "kind": "ny_update",
+   "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:03</b>\nPrix : <b>3736.40</b>  (+7.5$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-12) → maintenant -20 (Baissier)\n✅ Le range TIENT\n📏 Range fait : 74$ sur ~119$ attendus (62%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 FOMC Member Musalem Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+8) Iran claims a drone attack on Kuwait’s Ali Al Salem airbase used by the US military - ABC News\n🟢 (+7) UPDATES: US War on Iran, Day 291 — Iranian Drones Strike Kuwait\n🔴 (-6) Gold Slips Below $3,710 as Traders Price In an 85% Chance of a January Fed Hike\n🔴 (-5) Ukraine and Russia agree to Christmas ceasefire"
+  },
+  {
+   "ts": "2026-12-14T13:03:07.266329+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>‘Dangerous escalation’: Kuwait slams Iranian drone attack</b>\n📰 The Times of Israel · Lun 14/12 07:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxQdUxMczFDdmJ2NW10dVR2cXgtSXVxVUVEQ0w1Y2xHYS1ORWxKc1ZrOTJpR3ptNVRIb29PSEFLUnFwbERROFljSHRzNlNXNE5ZRE83U1pRVTl2c1d6TURXQjREdGM3VmZNOUZnTk9Md2YyeEVjYmhKQlV2Z01VaVVWMWFoZ3NXT1A5Qi1aUGhFSjFUWWw0U29zdXVHeUZUb0JDSEE?oc=5"
+  },
+  {
+   "ts": "2026-12-14T13:03:03.506703+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran claims a drone attack on Kuwait’s Ali Al Salem airbase used by the US military - ABC News</b>\n📰 Breaking News, Latest News and Videos · Lun 14/12 09:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxQRllZV2Fjc2xaQnpUcHZpckV5Z0pZQTRPbjU2Y05NUVJnQlQ1NHNlODJmaHYxbVNqRTBUcmplWlYwMG1LRlczWkZPN1VTeFhOMExGaG9Mb3o2M1lvYmNJUGF5UlF3ZXZ2VGM0WmZBWnM5NnpGZjNBUnRJaGsyb0pRcnBNSUVuZ21tbGx2TUFPRzNtOERYMmFfczNKNzdLXy1K0gGmAUFVX3lxTE53b29TaGRNNXdsZVQ0TXJmaFozMnN4aWRuVzdlYVotS3RVbU90NFBJOEY5SzYycGZpZmNDQzF0Mlp6VDhKTnlmVXNzWUhBTXdWbV9HcFR1djNUakUtQW4wTktNVi1vZmFfODIzSHBhWEVvWlE2SE9GZGI3NkZIbmlKVHI1dmd6cDltSVUtN2xyX1JSWXhxYnVDb0NTVm9JYWxmLU0zYnc?oc=5"
+  },
+  {
    "ts": "2026-12-14T12:16:15.032150+00:00",
    "kind": "pre_event",
    "text": "⏳ <b>DANS 74 MIN — 14:30</b>\n\n🇺🇸 <b>FOMC Member Musalem Speaks</b>  prév. — | préc. —\n🥇 Fed — décision / discours\n\n<b>Scénarios pour l'or :</b>\n🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📌 Contexte : DXY +0.32% aujourd'hui · taux 10 ans +0 pb · biais or -21 (Baissier)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 125$ → attends-toi à des mèches rapides."
@@ -8791,21 +8807,6 @@
    "ts": "2026-12-13T21:31:27.906765+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Wall Street Bets On Abu Dhabi Finance Week Amid U.S.-Iran War And Saudi Troubles</b>\n📰 NewsBreak: Local News &amp; Alerts · Dim 13/12 19:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2xpTjBBRmsyMmdINEo1a2FDS1ZNaFY3OEtLRDl6UEV2c3gwbXZ2a2cxbWxUc2h5N1MxU0J3MFZENlFGelRoaWNvVGtTOGsyUWJEbjNEREFWMTVQd0FDTHU1dVdPTmFpcUpGNFNFOUJBMU1fN3dBRE1kYmJ6TXBZRUx2VnZkUFhvTGhCYU1NWlRKVjZNNktaMDdlbTdYUjJ2Vk04d0RSOERObnVWWVlVckQ4VFdyYTQ4b2NMOXNyWDA5c1V2Um9zXzZSdndLTlVI?oc=5"
-  },
-  {
-   "ts": "2026-12-13T21:31:24.171281+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Risk of escalation in Iran war may have receded... for now | Gulf Times</b>\n📰 Gulf Times · Dim 13/12 22:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS1lBaFZfcUxkYjc1NFk1TGpzSHBBODU1SXZVYTRVUWJyM0Q2Qlo0aXNBQ3BFYXU1Tm12djdGQURhTG8zb3N1cXJUanBOUThVSFJTcmxyLUd3TTRmeHJMRFg0N29leWo1N2k0d19Da3dVcGZ5QjhjSEVzVnM2Qkwzc0pTYmpaa2Q0NUt6NkxicXNfY0xTbkhCaVNGalF0TkdZWE5DOHFISjbSAa4BQVVfeXFMTzR3Wm5IUnF5TjA3T292MWVvYlJIanctUGJMMjhISmJta1k2ZmVJQmVsbV80ZXFHQVpzOEo3QkdVRFFxMGRmbUFrNGpoXzFwRDZkazNfVFNlUXhfbFROTFRMMWNwWTVCZnR1MjAxR19ubXktVGRpamdudThwdEdPOHFicGtMRDhpZ0pJX0hOUlduZUd5MGpJcnZtel9WQURLanV6OWNLZVdrNl9OZ25n?oc=5"
-  },
-  {
-   "ts": "2026-12-13T20:46:05.737179+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>GOP rep says he doesn’t care what Vance says on Iran war effect on midterms, backs Trump</b>\n📰 The Hill · Dim 13/12 21:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxPTzdTdDYxRHY3Z1JBeTdGcHc2V1llQ0Rpa0pXa0hLRDRyVUVYUmMxUG84UlNSRlFJdjFIbjA0T2RDOFJtdnVyMXhlaVhTbC1KMVBPS2JPRjdIeXd3czRSYzQ0UWt1RnBfV0VvejdNeUVIRWRjX3RDM0E5MVBsUlVYaU1R0gGHAUFVX3lxTE5SeU16cTZFVlc2c1N0U2IzU0V2Ull1eWZ6Z1pKbGZxYWRJYVU1SHY4VUpmU2JoeTBrYVQyVENxZ3FWbVpWVFg0c1BGSTJ4TmQxRVVFVkd4X2tMaWtrWm9KREQ4eFRLb0lUV2x5TEV6c2dmVFRiVWdTVDFkYjUtZS1SR19SS3VGUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-13T20:46:01.620598+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump to Hold First Meeting with New Israeli Prime Minister Next Week... A Pivotal Moment for Iran War</b>\n📰 news.sbs.co.kr · Dim 13/12 21:38\n🧠 haussier or (fed, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMibkFVX3lxTE1CN211WnhidXdxMkFwVWU3dDZYM1ptU2lUNXBONzAwMVF1eXNldndVaWg0Mkl0THRwQWRZemVnVDJYa1RKYWFaOFplRXQ0alkyejVQNFBrcVNIWU8yX0pUc1Azc2pyQ01LVWwtcmxR?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8819,8 +8820,8 @@
   "ai": false
  },
  "ny_update": {
-  "date": "2026-12-11T13:03:15.188248+00:00",
-  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:03</b>\nPrix : <b>3744.40</b>  (+70.7$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-19) → maintenant -21 (Baissier)\n✅ Le scénario baissier TIENT\n📏 Range fait : 101$ sur ~133$ attendus (76%) → journée déjà bien remplie\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>15:40</b> 🇺🇸 FOMC Member Barkin Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n🔥 <b>15:40</b> 🇺🇸 FOMC Member Goolsbee Speaks\n🔥 <b>20:00</b> 🇺🇸 FOMC Member Waller Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n🔥 <b>20:15</b> 🇺🇸 FOMC Member Cook Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🔴 (-8) Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains\n🟢 (+8) Five years into the Ukraine war, Putin’s meat grinder is losing more troops than ever\n🟢 (+8) US House backs resolution seeking to end Iran war\n🟢 (+6) Ukraine's Starshield Restrictions Near One Month As Kyiv Warns Of High Costs Amid Russian Strikes",
+  "date": "2026-12-14T13:03:09.548080+00:00",
+  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:03</b>\nPrix : <b>3736.40</b>  (+7.5$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-12) → maintenant -20 (Baissier)\n✅ Le range TIENT\n📏 Range fait : 74$ sur ~119$ attendus (62%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 FOMC Member Musalem Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+8) Iran claims a drone attack on Kuwait’s Ali Al Salem airbase used by the US military - ABC News\n🟢 (+7) UPDATES: US War on Iran, Day 291 — Iranian Drones Strike Kuwait\n🔴 (-6) Gold Slips Below $3,710 as Traders Price In an 85% Chance of a January Fed Hike\n🔴 (-5) Ukraine and Russia agree to Christmas ceasefire",
   "ai": false
  },
  "track": [
