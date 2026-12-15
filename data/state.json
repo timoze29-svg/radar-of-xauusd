@@ -1056,10 +1056,6 @@
   }
  },
  "seen_news": [
-  "f226c05bc19f",
-  "31679282d40b",
-  "3d81dd9d3d9f",
-  "02d9001c1734",
   "e6fc284fc4dd",
   "d8883d001a23",
   "b57dd8d97aa8",
@@ -4055,9 +4051,25 @@
   "f7e427492b15",
   "3b57a87085a3",
   "8880e414e43d",
-  "13d328090d3f"
+  "13d328090d3f",
+  "f78ab3e5b777",
+  "a7339ed934fa",
+  "f2fb3322b6ae",
+  "c774f7b66fe9"
  ],
  "news": [
+  {
+   "title": "Trump says he’s ‘proud’ of Iran war, despite effect on oil prices",
+   "source": "CNN",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVRtV1NQM3d3QXlyeHd6SVhSQkVnY01jSmhxUzU4UmVwYnRKaVhMd1QwNDNYNVpfbDZNOFdFMzNPS0JtQTZtdzJuUW53cFVCMXJfcTE4a1RxUHVpbWhlTUtrS2trZEJZUzdtRFNUeWJMaVVOLXVjQUd6bld4RkJGZWtXdE5CaDRzVlNqZnVod0RGS0Vp?oc=5",
+   "published": "2026-12-15T19:18:00+00:00",
+   "id": "a7339ed934fa",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump Media Makes Unusual Bet: Nuclear Fusion",
    "source": "Newser",
@@ -6445,22 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Annonce de cessez-le-feu temporaires diminuant la perception immédiate du risque de guerre.",
    "method": "IA"
-  },
-  {
-   "title": "S&P 500, Dow futures rise as July inflation cools to 3.4%",
-   "source": "scanx.trade",
-   "theme": "Inflation US",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOWoxQlBjalY1MXFzMFAzbXpHTHlrcGlfX2VVWC1MN1o4STBLRDdaX2NiM1ZhelhCanNMdURNdXRyN0M1RlBzb3dEeWRXYXU5ZWhsREo2QklZdmZzVHd5NnZWU25tOHg3NEg3R29pQUpSNjA3OEItNXVnU1c0bEctaFdOYk9rMTYwNDN2NFV1LWJWSVl6UFN2a2N6VjAtSi1JcmR3SVRRWjA0LTlDUzdCRjNzOUhPMExxYUdMclN2cFA4Vl9URjRidA?oc=5",
-   "published": "2026-12-14T18:31:50+00:00",
-   "id": "b4181470caea",
-   "impact": 4,
-   "cat": "inflation",
-   "raison": "haussier or (inflation)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|6a2cf47f1afd": 1795548689.432447,
   "news|16ec0855edd6": 1795549574.1786017,
   "news|0948772a479c": 1795549575.1599224,
   "news|3cf19ba44e61": 1795549576.0951593,
@@ -8004,7 +8003,8 @@
   "post|2026-12-15T13:15:00-05:00": 1797360375.2720034,
   "news|ef38d2ecc187": 1797362179.8084233,
   "news|f7e427492b15": 1797362183.8753543,
-  "news|3b57a87085a3": 1797362184.6408777
+  "news|3b57a87085a3": 1797362184.6408777,
+  "news|a7339ed934fa": 1797363090.6380534
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8492,6 +8492,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-15T19:31:30.638150+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says he’s ‘proud’ of Iran war, despite effect on oil prices</b>\n📰 CNN · Mar 15/12 20:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVRtV1NQM3d3QXlyeHd6SVhSQkVnY01jSmhxUzU4UmVwYnRKaVhMd1QwNDNYNVpfbDZNOFdFMzNPS0JtQTZtdzJuUW53cFVCMXJfcTE4a1RxUHVpbWhlTUtrS2trZEJZUzdtRFNUeWJMaVVOLXVjQUd6bld4RkJGZWtXdE5CaDRzVlNqZnVod0RGS0Vp?oc=5"
+  },
+  {
    "ts": "2026-12-15T19:16:24.640984+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz</b>\n📰 EnergyNow.com · Lun 14/12 23:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMDkwVmRyeVVoMDB2N3dYVFFmeERKajZmVWJLWWRaM2ZKMV8zODdGSGFEOHpqWEpHSG1wM1JpOW5CMUV3angxLUtSNzRTMGFwSmJPQUNuUzFnZWUwTlIwRFNpcWk4OE9nZ1l0N2ZvamxZVl9zSE1lVWpyNWthdmJEUXlpeDQtaWd0R0lTbXZ5OWhzbTBNbVd5bC1sTVk2T3dvazFMWTZvUzlybTNOTmRGYWlTM280Ynl5?oc=5"
@@ -8785,11 +8790,6 @@
    "ts": "2026-12-15T03:16:47.788118+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -12)\nMoteurs principaux : Dollar (DXY 5j) (-15), Momentum or (vs MM50) (-14), Taux US 10 ans (5j) (+9)"
-  },
-  {
-   "ts": "2026-12-15T03:01:38.525071+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Middle East latest: Iran claims four tankers ablaze in Strait of Hormuz after hitting mines</b>\n📰 The National · Lun 14/12 05:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxNWERvSTd5SUEzR3d5RUFvOXJYR2tMVE9KVUpWVXNWOGh5dmJpVzlCSmpEeEE2bmdCS0lvTG5ETnE5bjBEUF9UVmRiSUpRY0dWa0NxVTVQeWdNek82RGNXZzBBZEFvUXVmaTkxUGtJYks5eE42cmRsUlM5N0Vnb0hRSE1rX2l1S05ESldKMWo0aWc?oc=5"
   }
  ],
  "daily_forecast": {
