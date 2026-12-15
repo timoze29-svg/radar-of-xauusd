@@ -1056,11 +1056,6 @@
   }
  },
  "seen_news": [
-  "6da1a93e7e0d",
-  "1f497756dba9",
-  "16bf3b364920",
-  "ffcf24141d7f",
-  "a03ca3535494",
   "7b1fc09fa52f",
   "09ba1b80e73a",
   "33de5a09c8f7",
@@ -4055,7 +4050,12 @@
   "c485ed8d8ace",
   "68f0ced18903",
   "e70db9dd9b05",
-  "c3b5a855fa26"
+  "c3b5a855fa26",
+  "b4181470caea",
+  "51b4c5bd5383",
+  "f4a133ff652e",
+  "4b15ab770854",
+  "ee4d8e58f386"
  ],
  "news": [
   {
@@ -4152,6 +4152,18 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Australia's central bank sells nearly half of its gold reserves",
+   "source": "TradingView",
+   "theme": "Banques centr.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkxDMW1kdXJEVXQ1M0h2cHh1Si1MTjVqd2V3cWFTWVNkVlN1MHVtb2pNNHZPMWZndmFKRDJacWM0b0tmcmFTTUhEbjlCQXFKX0g0a1FHX1N3d1NqTk1yMXRpNXRkR29IY0oyREt3cTRMb1ZVT1FTNnhlQlZXM0U2RWk4VXpZVHN5dzVacmJ6R0dYWVkwTjZPMjY0N3hnYmtnQjZXcnlaUkY1MERrMTBFekY2dkRQSjN2eFo3dl9ENy1tSHJw?oc=5",
+   "published": "2026-12-15T11:24:49+00:00",
+   "id": "f4a133ff652e",
+   "impact": 5,
+   "cat": "banques centrales",
+   "raison": "haussier or (banques centrales)",
    "method": "mots-clés"
   },
   {
@@ -4609,6 +4621,18 @@
    "cat": "dollar",
    "raison": "Perspective d'un EUR/USD plus fort pesant sur le dollar, favorable à l'or.",
    "method": "IA"
+  },
+  {
+   "title": "Australian central bank sells almost half its gold reserves",
+   "source": "Financial Times",
+   "theme": "Banques centr.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakxmUzJzQlgyUUNnekZZTGg5bEtXdXFncEpxLTJZR3dJUmpPcGRQX2VXUzhKWFZYN19fVkxSU3BhS2lvaU5yZmpkU2tocGUtLS1tUkc2S2k4UE5qQzlZQkwwaFRsRTFjVHRidlhzRGlzdTQ1N19hRnk4c2poYlZUUGg3cE0?oc=5",
+   "published": "2026-12-15T05:39:48+00:00",
+   "id": "51b4c5bd5383",
+   "impact": 5,
+   "cat": "banques centrales",
+   "raison": "haussier or (banques centrales)",
+   "method": "mots-clés"
   },
   {
    "title": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
@@ -5787,6 +5811,18 @@
    "method": "IA"
   },
   {
+   "title": "S&P 500, Dow futures rise as July inflation cools to 3.4%",
+   "source": "scanx.trade",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOWoxQlBjalY1MXFzMFAzbXpHTHlrcGlfX2VVWC1MN1o4STBLRDdaX2NiM1ZhelhCanNMdURNdXRyN0M1RlBzb3dEeWRXYXU5ZWhsREo2QklZdmZzVHd5NnZWU25tOHg3NEg3R29pQUpSNjA3OEItNXVnU1c0bEctaFdOYk9rMTYwNDN2NFV1LWJWSVl6UFN2a2N6VjAtSi1JcmR3SVRRWjA0LTlDUzdCRjNzOUhPMExxYUdMclN2cFA4Vl9URjRidA?oc=5",
+   "published": "2026-12-14T18:31:50+00:00",
+   "id": "b4181470caea",
+   "impact": 4,
+   "cat": "inflation",
+   "raison": "haussier or (inflation)",
+   "method": "mots-clés"
+  },
+  {
    "title": "G20 leaders confront wars, tariffs and trade tensions as Lula urges stability",
    "source": "India Today",
    "theme": "Tarifs",
@@ -6420,42 +6456,6 @@
    "impact": -1,
    "cat": "géopolitique",
    "raison": "Courte trêve de Noël diminuant marginalement la tension géopolitique à très court terme.",
-   "method": "IA"
-  },
-  {
-   "title": "Ben Gvir accuses Eisenkot of hiding recent Iranian attempts to attack Israel",
-   "source": "The Times of Israel",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOTRUeHBPNEwtVEZlbTEtazU5LVdTV2c1NjZSM3A0aXF2TktOUDZHY2JBQVRoSFhxM0E1V3AwcVR0ME5BWks2Y0ZSMTkyTXV0b29jcVNmaUg2cDdSQ0tJTGtGSFdkOE5nX1dUZ3dCMDVQRDg3WXYwdFZXZHRacE15TVFOYkEyMUY2M1dnWGt3ZnUycEZyWURJc0FYQ3N5UnZiS1hXNWRnUnhtVEE4UjI5ZWRJN3VNd0UxT3o3dC1mQQ?oc=5",
-   "published": "2026-12-14T13:50:41+00:00",
-   "id": "3dddf38bf1d6",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Révélations de tentatives d'attaques iraniennes maintenant une tension latente dans la région.",
-   "method": "IA"
-  },
-  {
-   "title": "Russia declares 3 ceasefires with Ukraine covering Western and Orthodox Christmas plus New Year",
-   "source": "Anadolu Ajansı",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNzJGWFFTM2hPZk1IMVhMT2ZlTmhya2tQb1JYU2VGM29uY0lmeXgzV2xMTU1qR0NhN0g0RV9TWlR2TlFHcVpLV1JGNGY4OVRKY0k2SXB0V3RFVXA0c1VBWXN1Skg1TDF4R3FSSXlQUHBVYXJuNy1TSHk1dWstbHhJUlp0cG1FUFVaVGhCYVBHaXlsUU5YRHpMVFRLOTJEWXdHVFUzQm1oZWNiT2p0d0J3ZFB6aTlScGRKSlB5NG9vOG9LaG5Va25iR2Z3S3gyMEtHa3NjYXpReEpIbFRSZHBZSQ?oc=5",
-   "published": "2026-12-14T13:50:03+00:00",
-   "id": "2ca661100443",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Confirmation de multiples cessez-le-feu de fin d'année, pesant sur la valeur refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Iran Claims Strike on U.S. Base in Kuwait as Economic Pressures Mount at Home",
-   "source": "Jerusalem Center for Security and Foreign Affairs",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVhTVFFqNVdoaDdTYUduQ3BiYWM1OF9TZjdaSWJVZ1hmdVJRcGFiLUFqSk9CcVI1UERYMVB3d3VLUFBHT05mUndNRk5rbDh5T0ZZa2xBeWpMOWIxNks0TmsxdjljWmpjTWR5LTV0d2VfNkwybFhyYmdwcXl5ZjVLTVBNbDh0ZWEzT2ZkZG01SGdxenVaNGtnYlRB?oc=5",
-   "published": "2026-12-14T13:49:04+00:00",
-   "id": "d68a42b3d56c",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Allégation d'attaque contre une base américaine, risque fort d'escalade stimulant l'or.",
    "method": "IA"
   }
  ],
@@ -8006,7 +8006,8 @@
   "post|2026-12-15T07:00:00-05:00": 1797337887.8241084,
   "news|f04354f870ed": 1797338784.3491206,
   "news|a233122c9fde": 1797339703.1181755,
-  "rep|update|2026-12-15": 1797339710.5539525
+  "rep|update|2026-12-15": 1797339710.5539525,
+  "pre15m|2026-12-15T08:30:00-05:00": 1797340756.5551076
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8494,6 +8495,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-15T13:19:16.555150+00:00",
+   "kind": "pre_event",
+   "text": "⏰ <b>11 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>Core PPI m/m</b>  prév. 0.2% | préc. 0.3%\n🇺🇸 <b>PPI m/m</b>  prév. -0.1% | préc. 0.3%\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
+  },
+  {
    "ts": "2026-12-15T13:01:49.690453+00:00",
    "kind": "ny_update",
    "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3729.60</b>  (+7.3$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-10) → maintenant -14 (Neutre)\n✅ Le range TIENT\n📏 Range fait : 60$ sur ~108$ attendus (56%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 Core PPI m/m (prév. 0.2%)\n    🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 PPI m/m (prév. -0.1%)\n🔥 <b>16:00</b> 🇺🇸 FOMC Member Bowman Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n🔥 <b>19:15</b> 🇺🇸 FOMC Member Williams Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+8) Iran War Sets Up Trump-Congress Clashes for New Year\n🟢 (+8) PolitiFact’s readers chose Trump’s Iran war falsehoods as the 2026 Lie of the Year\n🟢 (+6) Ukraine and Russia to execute largest prisoner swap of the war in U.S.-brokered deal\n🟢 (+6) The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus - ABC News"
@@ -8787,11 +8793,6 @@
    "ts": "2026-12-14T18:31:35.896784+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>Cuivre</b> casse le plus bas sur 20 JOURS\nNiveau : 5.3050 → prix : <b>5.3035</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.81 | 60j 0.62"
-  },
-  {
-   "ts": "2026-12-14T18:31:34.776886+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>After Iran hits Kuwait, Trump warns will 'finish' the war</b>\n📰 The New Arab · Lun 14/12 15:23\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3daRnFSQkFrOV9mV0NISVRIM3VvNEZMcWpiRGJ0eC1ZT2wtejJNSjl2bHBsMG83emtYaFZBdXE0YkdkZ2EzNF82V0dJeTdVdVcwZ1NUMFJMQy01NlBMUXhkLVU2MkFEelNIRzl0VGVSSHhkSkp0cHVQRGlOV25yQXB6Wk9aQdIBiwFBVV95cUxOb3BLNlk1WDFER2VrRThLWWRoZGRQRlJTWUwwZ2NUcUtLQWV6U2tkTVJBYy1UYUhlOWFhTHItTTVmcGlsMmJTcnEySFMyZTk3MFNzMGZHdVZkYmNQZG5TbHZVT29IR1NwYVZPUzdSckVPYUdNYmJROU12NU1HTnhPb1dkeFgwLS1qSGRr?oc=5"
   }
  ],
  "daily_forecast": {
