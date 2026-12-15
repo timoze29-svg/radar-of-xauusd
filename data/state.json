@@ -1056,17 +1056,6 @@
   }
  },
  "seen_news": [
-  "d73cae4b2077",
-  "7d6864ca3108",
-  "6b29740b60e9",
-  "7ad8cbc6a574",
-  "e2956bd093eb",
-  "f5d7bfcd1b9f",
-  "40825c1cd7e8",
-  "117f6e90ac20",
-  "85b9e4a118fd",
-  "10159b98de43",
-  "1955ef6be0ce",
   "c428f268c5c1",
   "dc800458c470",
   "561f85ea223c",
@@ -4055,7 +4044,18 @@
   "d0fc20e06309",
   "1d20557709be",
   "4da40470bc83",
-  "6e20627f046d"
+  "6e20627f046d",
+  "96f853501b0a",
+  "bf06a12476c9",
+  "43b0df8e18d2",
+  "6d4b8e53e726",
+  "a36678dbd9a7",
+  "4c2b542d89d0",
+  "58f83d56b9a5",
+  "4d925a5eb3dd",
+  "9a4f0cc47af5",
+  "76bc57f4b9bc",
+  "24918cb44235"
  ],
  "news": [
   {
@@ -4068,6 +4068,18 @@
    "impact": 5,
    "cat": "banques centrales",
    "raison": "haussier or (banques centrales)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "India - US trade deal may boost exports , jobs in labour - intensive sectors : Experts",
+   "source": "ianslive.in",
+   "theme": "Géopolitique",
+   "link": "https://ianslive.in/india-us-trade-deal-may-boost-exports-jobs-in-labour-intensive-sectors-experts--20261215154539",
+   "published": "2026-12-15T11:45:00+00:00",
+   "id": "76bc57f4b9bc",
+   "impact": -3,
+   "cat": "commerce",
+   "raison": "baissier or (commerce)",
    "method": "mots-clés"
   },
   {
@@ -4885,6 +4897,18 @@
    "cat": "commerce",
    "raison": "Multiplication des accords commerciaux réduisant le besoin de couverture via l'or.",
    "method": "IA"
+  },
+  {
+   "title": "Middle East latest: Houthi ballistic missile intercepted heading towards Riyadh",
+   "source": "The National",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkN0ZVdOVDhsR3RJSWxiVGRjaE0yM1poTzdVbXVBcnRMM010dFRXU25xMjJzWjJWdkRQbXdzMkk5dVp1bkNVWXZzb0k4blRzOENvZjYyVWN2bHl4bUdvMUJlYnR1S2FwM0o1Z09iMW1nR08yZzF6ZGdSVnRpZlBSSDhwWVFkZEZyOTFheGRETFpCUQ?oc=5",
+   "published": "2026-12-15T03:25:29+00:00",
+   "id": "43b0df8e18d2",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Tucker Carlson reconnects with Trump, warns Iran war could cost him presidency",
@@ -6432,30 +6456,6 @@
    "impact": 2,
    "cat": "géopolitique",
    "raison": "Trump déléguant l'initiative militaire à Israël contre l'Iran, maintenant une prime de risque active.",
-   "method": "IA"
-  },
-  {
-   "title": "Will Singapore’s Lawrence Wong get time with Trump at G20 to talk tariffs?",
-   "source": "South China Morning Post",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaVNWWmRmcFc2YV9XaFRhV0JFS1otZ1FlMFFOUFJpN0tURV9LZW9MaUllbmpNN3BQMERwSm9WOWJKOTh2bHpUbWdackpQb2VNSXMxV3NOSHRIUElhbGNCLWx3MDZyb25aRmNnNWxQUDlsSEtSSkdwUXR0dFNNNHBCdVFOWXBxaHVtLTBkN0h2Y0o1TkZSYnJvRXhxcTJqX0RsbGdIbjlEMU5LbkNqYk83WDhSUlFMVnly?oc=5",
-   "published": "2026-12-14T12:26:52+00:00",
-   "id": "b793d5ecefe5",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Spéculation mineure sur les tarifs de Trump, impact quasi nul sur les flux macro.",
-   "method": "IA"
-  },
-  {
-   "title": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says",
-   "source": "CNN",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW0wcndQeEU5eENOUEVnSlZMdHUtcV9xSDlZRkJIdWxFTm9pYnQyUDlYQ1FaeTJYN0tORE14b0xmXzZqV1N1cXFSRDFDZlF4TjNabFQ3UGNWVWRtVktNaVlEb1Iyb2lZbndMZldTdDZuRGNiOVVHWm5yTElHUEpLTW95TkprdTdiWHdiSVEyOHQwT0VlNDRJ?oc=5",
-   "published": "2026-12-14T12:17:14+00:00",
-   "id": "16fcde9c731b",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Tensions accrues Russie-OTAN soutenant modérément la demande de valeur refuge.",
    "method": "IA"
   }
  ],
@@ -8006,7 +8006,8 @@
   "pre1h|2026-12-15T07:00:00-05:00": 1797331579.61242,
   "pre15m|2026-12-15T07:00:00-05:00": 1797335199.8878117,
   "news|20d4000592e0": 1797336458.702131,
-  "pre1h|2026-12-15T08:30:00-05:00": 1797336974.2824097
+  "pre1h|2026-12-15T08:30:00-05:00": 1797336974.2824097,
+  "post|2026-12-15T07:00:00-05:00": 1797337887.8241084
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8494,6 +8495,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-15T12:31:27.824745+00:00",
+   "kind": "post_event",
+   "text": "📊 <b>RÉCAP 31 MIN APRÈS L'ANNONCE</b>\n\n🇺🇸 <b>FOMC Member Bowman Speaks</b> : prév. — (chiffre réel : voir ton calendrier)\n\n<b>Réaction :</b>\nDXY +0.04%\nTaux 10 ans +0.0 pb\nOr +2.8$ (extrême +3.6$, range 4.5$)\n\n⚪ Réaction mitigée : pas de lecture claire du marché\n😴 Petite réaction (moins de 25% de l'ATR) : l'annonce n'a pas changé la donne"
+  },
+  {
    "ts": "2026-12-15T12:16:14.282627+00:00",
    "kind": "pre_event",
    "text": "⏳ <b>DANS 74 MIN — 14:30</b>\n\n🇺🇸 <b>Core PPI m/m</b>  prév. 0.2% | préc. 0.3%\n🇺🇸 <b>PPI m/m</b>  prév. -0.1% | préc. 0.3%\n🥇 Inflation producteurs\n\n<b>Scénarios pour l'or :</b>\n🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n\n📌 Contexte : DXY +0.14% aujourd'hui · taux 10 ans +0 pb · biais or -18 (Baissier)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 120$ → attends-toi à des mèches rapides."
@@ -8787,11 +8793,6 @@
    "ts": "2026-12-14T18:16:12.549880+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Burnham to  unreservedly  condemn invasion of Ukraine in meeting with Putin | Wilts and Gloucestershire Standard</b>\n📰 wiltsglosstandard.co.uk · Lun 14/12 18:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.wiltsglosstandard.co.uk/news/national/26816563.burnham-unreservedly-condemn-invasion-ukraine-meeting-putin/"
-  },
-  {
-   "ts": "2026-12-14T18:16:11.616555+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>UK PM Burnham tears into Russian President , says  one person who could end  war in Ukraine is  Putin</b>\n📰 news.webindia123.com · Lun 14/12 18:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.webindia123.com/news/Articles/World/20261214/4532746.html"
   }
  ],
  "daily_forecast": {
