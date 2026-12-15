@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1797282117.571134,
+   "ts": 1797304584.5676763,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.8,
-     "date": "2026-12-10",
-     "chg5": -0.15,
-     "chg20": 0.02,
+     "last": 2.79,
+     "date": "2026-12-11",
+     "chg5": -0.11,
+     "chg20": -0.07,
      "hist": [
-      2.21,
       2.28,
       2.29,
       2.23,
@@ -129,18 +128,18 @@
       2.89,
       2.88,
       2.81,
-      2.8
+      2.8,
+      2.79
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.09,
-     "date": "2026-12-11",
-     "chg5": -0.02,
-     "chg20": -0.15,
+     "last": 2.08,
+     "date": "2026-12-14",
+     "chg5": -0.04,
+     "chg20": -0.16,
      "hist": [
-      2.23,
       2.21,
       2.18,
       2.21,
@@ -259,18 +258,18 @@
       2.13,
       2.11,
       2.13,
-      2.09
+      2.09,
+      2.08
      ],
      "gold_rel": 1
     },
     "US2Y": {
      "name": "Taux US 2 ans",
-     "last": 4.78,
-     "date": "2026-12-10",
-     "chg5": -0.08,
-     "chg20": 0.05,
+     "last": 4.74,
+     "date": "2026-12-11",
+     "chg5": -0.05,
+     "chg20": -0.12,
      "hist": [
-      4.19,
       4.24,
       4.16,
       4.11,
@@ -389,14 +388,15 @@
       4.79,
       4.83,
       4.78,
-      4.78
+      4.78,
+      4.74
      ],
      "gold_rel": -1
     },
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 4.14,
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "chg5": 0.25,
      "chg20": 0.26,
      "hist": [
@@ -434,7 +434,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -519,6 +518,7 @@
       3.89,
       3.89,
       3.89,
+      4.14,
       4.14
      ],
      "gold_rel": -1
@@ -1056,11 +1056,6 @@
   }
  },
  "seen_news": [
-  "10e25bfa75e7",
-  "094ca315dffc",
-  "28c2bd45075d",
-  "e8f59290e08c",
-  "3da7b178690a",
   "633dc35814bc",
   "f1aaa7b71c83",
   "445b2eab534e",
@@ -4055,9 +4050,26 @@
   "fd54164e783f",
   "dcefb2cfc185",
   "d83990dc1cf0",
-  "60ab8cb8d40c"
+  "60ab8cb8d40c",
+  "3fa0f72f365d",
+  "46139d1288a6",
+  "950f2f5c5d21",
+  "bd76ded8c2c5",
+  "69b4eba866e3"
  ],
  "news": [
+  {
+   "title": "In rare move, Australia's central bank pares gold reserves as others buy",
+   "source": "Reuters",
+   "theme": "Banques centr.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
+   "published": "2026-12-15T03:08:59+00:00",
+   "id": "bd76ded8c2c5",
+   "impact": 5,
+   "cat": "banques centrales",
+   "raison": "haussier or (banques centrales)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump signs trade deal with India, tariff details pending",
    "source": "Reuters",
@@ -6445,18 +6457,6 @@
    "cat": "géopolitique",
    "raison": "Combats directs et drones interceptés, hausse rapide de l'aversion au risque.",
    "method": "IA"
-  },
-  {
-   "title": "Tariff Turmoil Persisted Throughout 2026",
-   "source": "WWD",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNUpTX01WeV90Wl9KMXBheWg0ZWNzRklXc1RUREcwQk9JU1Bhb0FhaGtZZndFSWlpZWNER2ItSWdsak9ITlZmd1hRak14VTAyTW9zT2FxWmN1YlEwLVZCRjNlSkQtWVh0MnZZNGI0RmJxMUsyd1RmUGg0MjdNXzRWN19qNUoyQndKelAzWkpjTVdxMlhpa2dfVE1NNDZJQ3N0VXR4b0paYlFnSnJRbzdQUGllYU5vdEF1cUcw?oc=5",
-   "published": "2026-12-14T05:07:47+00:00",
-   "id": "a0bd51f3d58d",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Les incertitudes tarifaires persistantes alimentent le risque stagflationniste favorable à l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8010,7 +8010,7 @@
   "news|e9024a3b3b31": 1797300093.5119205,
   "news|d83990dc1cf0": 1797303698.524999
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-03": {
@@ -8496,6 +8496,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-15T03:16:47.788118+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -12)\nMoteurs principaux : Dollar (DXY 5j) (-15), Momentum or (vs MM50) (-14), Taux US 10 ans (5j) (+9)"
+  },
+  {
    "ts": "2026-12-15T03:01:38.525071+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Middle East latest: Iran claims four tankers ablaze in Strait of Hormuz after hitting mines</b>\n📰 The National · Lun 14/12 05:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxNWERvSTd5SUEzR3d5RUFvOXJYR2tMVE9KVUpWVXNWOGh5dmJpVzlCSmpEeEE2bmdCS0lvTG5ETnE5bjBEUF9UVmRiSUpRY0dWa0NxVTVQeWdNek82RGNXZzBBZEFvUXVmaTkxUGtJYks5eE42cmRsUlM5N0Vnb0hRSE1rX2l1S05ESldKMWo0aWc?oc=5"
@@ -8789,11 +8794,6 @@
    "ts": "2026-12-14T12:16:15.032150+00:00",
    "kind": "pre_event",
    "text": "⏳ <b>DANS 74 MIN — 14:30</b>\n\n🇺🇸 <b>FOMC Member Musalem Speaks</b>  prév. — | préc. —\n🥇 Fed — décision / discours\n\n<b>Scénarios pour l'or :</b>\n🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📌 Contexte : DXY +0.32% aujourd'hui · taux 10 ans +0 pb · biais or -21 (Baissier)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 125$ → attends-toi à des mèches rapides."
-  },
-  {
-   "ts": "2026-12-14T11:31:36.947714+00:00",
-   "kind": "breakout",
-   "text": "🚀 <b>CASSURE MAJEURE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut sur 1 AN\nNiveau : 105.76 → prix : <b>105.77</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.21 | 60j -0.13"
   }
  ],
  "daily_forecast": {
