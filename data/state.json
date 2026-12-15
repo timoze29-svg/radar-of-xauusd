@@ -859,33 +859,33 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1797229895.0885553,
+   "ts": 1797302770.8720696,
    "data": {
     "gold_hours": {
      "0": {
-      "n": 114,
+      "n": 115,
       "high": [
        [
         0,
-        14.9
+        14.8
        ],
        [
         15,
-        10.5
+        10.4
        ],
        [
         22,
-        7.9
+        7.8
        ]
       ],
       "low": [
        [
         0,
-        20.2
+        20.0
        ],
        [
         2,
-        11.4
+        11.3
        ],
        [
         16,
@@ -1019,9 +1019,9 @@
      }
     },
     "dollar": {
-     "n_hours": 5936,
+     "n_hours": 5946,
      "horizon_h": 2,
-     "base_gold_up": 52.7,
+     "base_gold_up": 52.6,
      "base_dxy_down": 47.7,
      "down": {
       "3": {
@@ -1039,10 +1039,10 @@
      },
      "up": {
       "3": {
-       "n": 271,
-       "p_dxy": 55.0,
-       "p_gold": 48.7,
-       "gold_avg": -0.8
+       "n": 272,
+       "p_dxy": 55.1,
+       "p_gold": 48.9,
+       "gold_avg": -0.9
       },
       "4": {
        "n": 75,
@@ -1056,10 +1056,6 @@
   }
  },
  "seen_news": [
-  "ae5810e71fde",
-  "f63173f16ea6",
-  "11447f31bf8c",
-  "007ee8ca42e7",
   "37d8cb0da25a",
   "dd601585f5af",
   "10e25bfa75e7",
@@ -4055,7 +4051,11 @@
   "f80ce6a1c9d7",
   "c377a15ae6cd",
   "d995c40677d0",
-  "1d2fbb6a6fb0"
+  "1d2fbb6a6fb0",
+  "71c6586cd55c",
+  "9d17139bcc8f",
+  "fd54164e783f",
+  "dcefb2cfc185"
  ],
  "news": [
   {
@@ -4188,6 +4188,18 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
+   "source": "The New York Times",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
+   "published": "2026-12-14T23:50:01+00:00",
+   "id": "71c6586cd55c",
+   "impact": -3,
+   "cat": "commerce",
+   "raison": "baissier or (commerce)",
    "method": "mots-clés"
   },
   {
@@ -6444,18 +6456,6 @@
    "impact": -1,
    "cat": "commerce",
    "raison": "Accords tarifaires réduisant l'incertitude commerciale globale, léger appétit pour le risque.",
-   "method": "IA"
-  },
-  {
-   "title": "Iran claims strike on US military communications centre at Kuwait’s Ali Al Salem air base",
-   "source": "The Business Standard",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlFBZjlKZFFPbTh5RUVBS2x2TlB0VlRMdUVyMnhvOHZfNERXakFRM2RvQmZlUGNYajdlYklxNFlaUUxnSmxuVVI5aFNEQktwNno5Q0twSjNXNWhWRnhia1NvVFdIWjVqdUswMEk2eVNHUTdqVDh5bDdQZFNMU1JXN3pOT3M1T0lJM1ppN0VQTXplTU44c0pNMF84ZDR6QXVFTlVKS3BDTm9DTVQzMmF3cjdwSTVKb3NLVDUxSm5NRQ?oc=5",
-   "published": "2026-12-14T05:00:07+00:00",
-   "id": "74ef19773f25",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Frappe ciblée contre l'armée américaine, tensions maximales profitables au métal précieux.",
    "method": "IA"
   }
  ],
