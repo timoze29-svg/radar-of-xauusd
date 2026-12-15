@@ -1056,9 +1056,6 @@
   }
  },
  "seen_news": [
-  "91c66348d9c6",
-  "9566aa36f4fa",
-  "e0d5baab122d",
   "411e6e848f5f",
   "7b891f3fd838",
   "4368d0efef13",
@@ -4055,9 +4052,24 @@
   "7926372fcd46",
   "aa7d50d401d0",
   "fa0bab359311",
-  "e6899b3f7410"
+  "e6899b3f7410",
+  "0e5d4551f0f2",
+  "d7fe1a27a97f",
+  "e500a38afc0c"
  ],
  "news": [
+  {
+   "title": "Turkiye, 7 other countries warn against military escalation in Sudan",
+   "source": "Middle East Monitor",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGpwWkNWNWNzT2pTVWhRYzZpM1VpOVBfc0VNVV9XazMzaWtIRnJLd3ZzNjJCamVBOVpNSXdxRUlFVm1lY0xEYW1KczIybVVwT0tJclc3WkxpbXpfRkhGWjgtN2J0TGhtaFUzcEN4TThxRmZXOGZ6Wmd6LWl1YU0zVG1hd01hV3hVdUlrRGNwSk5qOHNLaGl0Q0YyOWE0OERPVFN3SldtdndUcksxUmN1UtIBtgFBVV95cUxNRUZ6dTlFV2o0cjBEM3JubHI5ajZWZkdRTEY1V0ZlbWROYTg2MDRFVS1LQmRNdEFCaUZjNEZhUG1PVlhwcmx1N095eUtudFBGVE1EOE5lVC12TWtLSzVSQTV1ZS10bjV0ZXF1TzJxSWVxeV9BNXByd3N5NjR4RnJEUHVpNHpCeFlpR1BrY1h6S1JiMFZHSE1kdVNhSVZVaDZ6REgzM3haNjFpTnhRaG5BTldoNnJKUQ?oc=5",
+   "published": "2026-12-15T17:52:00+00:00",
+   "id": "d7fe1a27a97f",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "What Trump’s post-tariff playbook should look like with China",
    "source": "CNN",
@@ -6445,22 +6457,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Australian Dollar slides to 13-month low as Fed and RBA outlooks diverge",
-   "source": "FXStreet",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0M4NVRHcENna1hyZ3pvNXhPa01zYzdrRDREcXZxdG9pdHJZdVYzSGwwdlpGQ0gyS3A4UHVMTlhnSjNDc05maFlUMllWWDhET2hPalJaX1RmZHh3REYtSGZyWUhhcTVlU3J2aFlFMmZPUW5aQU9nOENGV1FIdy1MR2xDWDJ3SDhkTjhJenNXSGJNZ0Q4TU52UUttM3NkT1B2bDFOSFhTUmljVkN0R0loUW5HUThTZw?oc=5",
-   "published": "2026-12-14T17:49:33+00:00",
-   "id": "761a76ecbcfc",
-   "impact": -2,
-   "cat": "dollar",
-   "raison": "Dollar américain renforcé par la divergence des banques centrales, pesant sur XAUUSD.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|d7bb99ca0e26": 1795541496.8514376,
   "news|9c177599176f": 1795545279.6065464,
   "news|edd9f242181d": 1795545970.1257062,
   "news|41e678bf9431": 1795546900.1314163,
@@ -8003,7 +8002,8 @@
   "news|0d83b4a52093": 1797355891.5914104,
   "news|1b6e7f5a6f4f": 1797355892.5755796,
   "news|8353c5ce2d31": 1797355893.5693362,
-  "brk|US10Y|pdh|dn|2026-12-15": 1797355894.7260563
+  "brk|US10Y|pdh|dn|2026-12-15": 1797355894.7260563,
+  "pre15m|2026-12-15T13:15:00-05:00": 1797357692.8809276
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8491,6 +8491,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-15T18:01:32.880970+00:00",
+   "kind": "pre_event",
+   "text": "⏰ <b>13 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>FOMC Member Williams Speaks</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
+  },
+  {
    "ts": "2026-12-15T17:31:34.726114+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Taux US 10 ans</b> casse le plus bas de la VEILLE\nNiveau : 4.843 → prix : <b>4.837</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.46 | 60j 0.01"
@@ -8784,11 +8789,6 @@
    "ts": "2026-12-15T01:16:09.983364+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>TREASURIES-US yield curve flattest in two years on Fed tightening bets</b>\n📰 Metrobank Wealth Insights · Mar 15/12 02:01\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOTnpRNkVJTUEwRUdXY2NNWW1ha1JZQmNnRWtJbWVGbkpIM3ZiUVgzbW9JVFdPMWJ2dTRkbk1TZ2JBb0hGT3pMbjZPY0VNaXdxWHd2enh6cHpianE5NzBPUHhZTlNscm5QV0pWaXJSV2FTMnpsTm1lcGsyUmwyS3cwQW1pMXhyMnZLMWlwR1pIMDM4aHlvZWxzcHVsNkhLVU1HbHRxdDBmUnhwTlRReWxvakNFRG5mUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-15T00:01:37.856441+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Media shareholders greenlight proposed merger with nuclear fusion firm TAE</b>\n📰 Yahoo Finance · Lun 14/12 22:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUXB2cXBlV0tNMmlkdzMyWVA5d0M4cmVzQy0wYk1DeU5EdmdmUURyNlFEOU12emN3Xy0wUXFycTNDNzJYdXMwdTZvTm5TM1BuYnFXNHk1aXhGNmR4N19TaVJuTlU5em1CTVhlbEpGRF9fZUFnZDVUdWN6aC1udlNKd1U3TkpPZDV1R3k1TW56ZExpTHBiUmxialgycHc1TUNlbGE2VTE1SXBEWTQ5elNjTUdwVzZoZDctZF9mSmYxUGdLQ3VZaXZpSjRQSUpyS3kxSUhVU1Vhc2p0dHQ2?oc=5"
   }
  ],
  "daily_forecast": {
