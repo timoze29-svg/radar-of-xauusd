@@ -1056,12 +1056,6 @@
   }
  },
  "seen_news": [
-  "bd3fc321fa74",
-  "0c7a917a88dc",
-  "5c9550152163",
-  "87fbe41b4b13",
-  "0c026db2534a",
-  "8229b2d3de08",
   "4a18145f5f48",
   "065db6c2a127",
   "3c74b1965b18",
@@ -4055,7 +4049,13 @@
   "3c88f2389c33",
   "a1e76ad9f6f8",
   "07c464f8d4f4",
-  "3f518d58eef7"
+  "3f518d58eef7",
+  "7a0920653214",
+  "3f03a570490a",
+  "62a13b8e72d8",
+  "fa5848c16f8e",
+  "129c07d801bf",
+  "b7dcbe09c842"
  ],
  "news": [
   {
@@ -4068,6 +4068,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Tom Lee says conditions are in place for a 20% return as markets weigh Fed tightening",
+   "source": "www.tokenpost.com",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iWXdoUlpmb2E2ZTU3SkpYaGJfcE0wcG9VYmM3WDZCNWtScjA4TTN3aUs2Mi1vS0lXd28zUHBkTGdreE45d25JNFdOcmRaSUhKbl95eEFnZlc?oc=5",
+   "published": "2026-12-15T20:20:26+00:00",
+   "id": "fa5848c16f8e",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6445,23 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Trêve temporaire en Ukraine réduisant immédiatement la prime de risque géopolitique sur l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Trump says G20 summit is focusing on 'mostly peace' as he announces new Ukraine ceasefire",
-   "source": "The National",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaHhqNmxWZF9fZW5mRzdTVFkzYnNIMW9OSlF6Nmw1QnBKa0o3ZWFIZWROOVROUVFfTGJLMDFPcGZwV3J5VXFWaE13T0d4Sy0tbHZKcUFoNlNNMUtsVmY5SURYSXo5TU9fSnN6LS14UUxuME5BdW5sejNzQ0x0bHh1dG9RbkF4NlA5al9ESzdHUnRYR2NEODlsUkJ4bzZ6MnFEUFJfODBRUDRucmlyUFFlVWRNMnpfQ2UzTjhoTUJKS3B0SlV5Z2NaU0d2NUxuMUJwQUJXcFRNZTI4UQ?oc=5",
-   "published": "2026-12-14T19:48:04+00:00",
-   "id": "e57db887fc8b",
-   "impact": -3,
-   "cat": "géopolitique",
-   "raison": "Annonce de cessez-le-feu en Ukraine réduisant immédiatement la prime de risque.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|07cab6e2f599": 1795552293.821742,
-  "news|bab747f4647a": 1795553171.3226743,
   "brk|GOLD|pdh|dn|2026-11-24": 1795553172.333772,
   "big|SILVER|2026-11-24": 1795553173.1713207,
   "rep|recap|2026-11-24": 1795554109.3655982,
@@ -8005,7 +8003,8 @@
   "news|2dacfe0dfdcb": 1797364892.095611,
   "news|bd449b79426c": 1797364895.6827643,
   "news|489ab1cc8cfb": 1797365801.1664321,
-  "news|5f0fff58f8a4": 1797366687.7719908
+  "news|5f0fff58f8a4": 1797366687.7719908,
+  "news|fa5848c16f8e": 1797367571.3643763
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8493,6 +8492,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-15T20:46:11.364464+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Tom Lee says conditions are in place for a 20% return as markets weigh Fed tightening</b>\n📰 www.tokenpost.com · Mar 15/12 21:20\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iWXdoUlpmb2E2ZTU3SkpYaGJfcE0wcG9VYmM3WDZCNWtScjA4TTN3aUs2Mi1vS0lXd28zUHBkTGdreE45d25JNFdOcmRaSUhKbl95eEFnZlc?oc=5"
+  },
+  {
    "ts": "2026-12-15T20:31:27.772089+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>787 killed since US-Israel attacked Iran, says Iran Red Crescent</b>\n📰 New Age BD · Mar 15/12 13:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE53d0dZY2dpMFE0RnhoQl9UWDg2VjBCaUpUZ2JJVEkycmswUWhLalphVGJGZVlmSmR6RXlyRnBMejdfOEZkRVdmTjdjTDYzeERaMXhjY1FhdUZpa0UwSWQtTWFGZ1YxN0p5SFFvZDlJdGhsX1o0YUpsZlJn?oc=5"
@@ -8786,11 +8790,6 @@
    "ts": "2026-12-15T04:01:34.688645+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Tucker Carlson reconnects with Trump, warns Iran war could cost him presidency</b>\n📰 Ynetnews · Mar 15/12 04:23\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKaVhaak9hTHlkUWFTNnRRZTk0NEZsemRCcTg4RzVlZmFxX1AwSFBpSVEzeGo5WE5YamkxZXYyN2dVN2pURk15UU1mRHVQLUpMdHhGTmxB?oc=5"
-  },
-  {
-   "ts": "2026-12-15T04:01:32.587026+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>21-month highs: United States Dollar Index climbs amid hawkish Fed policy</b>\n📰 www.tmgm.com · Mar 15/12 04:51\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaG52RDNLeE5peWZOYS05VHVWWXhKZ2FBVTRjZ1RKLWs5UlR4dU9DTmhobl9BSG9XUGI5UXRsSjV6SmlxWnhJaWlIT3l0bFFzUHkwd1lRZzBjNTVPcTdfanJmRVV5MXZiMXJjbzZsd0w0Z1dTYlViUzlqVUN4cWlsOGhJWjEyWW5kNkU5VVZ5aUk3OEp0S2xySjEyRXBDQmc2R3FMczdpRjM5eXNSRmxxa3kwMklIcjFWamc3XzlMRGtvbVgxbTdLVUE5VWFwNmRSdGNJ?oc=5"
   }
  ],
  "daily_forecast": {
