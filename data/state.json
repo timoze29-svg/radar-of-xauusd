@@ -1056,8 +1056,6 @@
   }
  },
  "seen_news": [
-  "cdde3e626d4d",
-  "94f12437113d",
   "c7ae1fbae9f7",
   "58f79c54c9f5",
   "862b3efac2fb",
@@ -4055,9 +4053,23 @@
   "ec35c4e55830",
   "0167458d2c8a",
   "d534f1dc8973",
-  "b7a8e567319a"
+  "b7a8e567319a",
+  "cbf9c16781c5",
+  "e9024a3b3b31"
  ],
  "news": [
+  {
+   "title": "Ringgit opens lower against US$ amid outlook for prolonged Fed monetary tightening",
+   "source": "KLSE Screener",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX19ZOHJhYVhfVjFabjZjeU0zOHItRHRmX2FlTDBmSUlBeW81bExMVnpFd3l0MFZnSXBpTlFSNGFCSUN5QkRZRjlUX2RSVU93VjFRWFUzdE9WODJBZmttWVppOFo0UVE2Nk1pUVV3Nm9NeXFpZEc0T0JtNy1Xb2twTW9RYjd1N2VrRkRnMzliR19MdmxmM2h3ejFJclZwWnpDNE03aGtPeVhSTkowa2FvQVZjUmdydm1sRC1LZE5MODktNDVMZ0VmY0ZiSQ?oc=5",
+   "published": "2026-12-15T01:44:48+00:00",
+   "id": "e9024a3b3b31",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15",
    "source": "NDTV Profit",
@@ -6445,18 +6457,6 @@
    "cat": "géopolitique",
    "raison": "Anticipations de négociations sur l'Ukraine, réduisant légèrement la prime de risque.",
    "method": "IA"
-  },
-  {
-   "title": "Iran claims drone strike on Kuwait, says it targeted US asset",
-   "source": "The Jerusalem Post",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WkRnbERpQmZNazZCSkw5bi0yYkxtaXNRQ0VrcVVpYmItYzFYSWV1UjdwOVhzc2ZEMjlBa2hZWkkwUnAxdVBrNHNWUnV4aG9NVzF3RUtKNE1zTEYtRFZyc2E2eWl3NDJ0WkE?oc=5",
-   "published": "2026-12-14T03:52:57+00:00",
-   "id": "dac0b70a21c3",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Ciblage délibéré des intérêts américains par Téhéran, achat d'or refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8007,7 +8007,8 @@
   "news|fdb9924dfc6d": 1797292897.8563788,
   "news|bd8370d66c93": 1797297369.983288,
   "news|69b4cb034d21": 1797299173.616344,
-  "news|d534f1dc8973": 1797299177.1407669
+  "news|d534f1dc8973": 1797299177.1407669,
+  "news|e9024a3b3b31": 1797300093.5119205
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8495,6 +8496,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-15T02:01:33.512000+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Ringgit opens lower against US$ amid outlook for prolonged Fed monetary tightening</b>\n📰 KLSE Screener · Mar 15/12 02:44\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxQX19ZOHJhYVhfVjFabjZjeU0zOHItRHRmX2FlTDBmSUlBeW81bExMVnpFd3l0MFZnSXBpTlFSNGFCSUN5QkRZRjlUX2RSVU93VjFRWFUzdE9WODJBZmttWVppOFo0UVE2Nk1pUVV3Nm9NeXFpZEc0T0JtNy1Xb2twTW9RYjd1N2VrRkRnMzliR19MdmxmM2h3ejFJclZwWnpDNE03aGtPeVhSTkowa2FvQVZjUmdydm1sRC1LZE5MODktNDVMZ0VmY0ZiSQ?oc=5"
+  },
+  {
    "ts": "2026-12-15T01:46:17.140858+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Ukraine war briefing: Fresh EU sanctions take aim at Russia’s version of Starlink</b>\n📰 The Guardian · Mar 15/12 02:09\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHBIaWE3S2JEdWVtNXBQYXVnaTFOUGtLclV1alRVTDh3bk1aWWFjc2EtaWV3QVJkVXoxcXJhY2ZUalFoSUhsbTlrdHhjVmpBMjVjZFd4YmlJMnI4WGg5Q0dadmxBbnFndUh1aG1ybmpaRmVEVXo3UVdjWWlnU29iaTM5OFBRM1FiMkpnSHhzSG5yaW9CSk8yaUNBMEhHN3ljQVR2a3ZUdV8wdXE2cElVMHB6cUY3UFVP?oc=5"
@@ -8788,11 +8794,6 @@
    "ts": "2026-12-14T11:31:36.131812+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut sur 20 JOURS\nNiveau : 105.76 → prix : <b>105.77</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.21 | 60j -0.13"
-  },
-  {
-   "ts": "2026-12-14T11:31:32.641443+00:00",
-   "kind": "breakout",
-   "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 105.76 → prix : <b>105.77</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.21 | 60j -0.13"
   }
  ],
  "daily_forecast": {
