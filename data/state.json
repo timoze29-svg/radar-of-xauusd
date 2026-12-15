@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797299155.8164613,
+   "ts": 1797303676.571886,
    "data": [
     {
      "title": "CPI m/m",
@@ -1056,8 +1056,6 @@
   }
  },
  "seen_news": [
-  "37d8cb0da25a",
-  "dd601585f5af",
   "10e25bfa75e7",
   "094ca315dffc",
   "28c2bd45075d",
@@ -4055,9 +4053,23 @@
   "71c6586cd55c",
   "9d17139bcc8f",
   "fd54164e783f",
-  "dcefb2cfc185"
+  "dcefb2cfc185",
+  "d83990dc1cf0",
+  "60ab8cb8d40c"
  ],
  "news": [
+  {
+   "title": "Trump signs trade deal with India, tariff details pending",
+   "source": "Reuters",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+   "published": "2026-12-15T02:38:33+00:00",
+   "id": "60ab8cb8d40c",
+   "impact": 1,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
   {
    "title": "Ringgit opens lower against US$ amid outlook for prolonged Fed monetary tightening",
    "source": "KLSE Screener",
@@ -6445,22 +6457,9 @@
    "cat": "commerce",
    "raison": "Les incertitudes tarifaires persistantes alimentent le risque stagflationniste favorable à l'or.",
    "method": "IA"
-  },
-  {
-   "title": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
-   "source": "Bloomberg.com",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU5SZ3N0M3VpYmM3aFExbGx1Z0J0MEk5OUpvU1JyOG9ZSGdiV2E1WVo0X0V3dm8zTFVrNW81Z3RqaVFEaGM5aEphaDN6bXlSUmFxU1ZlMzlJblViLUV0NFNRWG1GUkJ6SzJlSXRZc0xSUnFtWW05M2hxWUpaZ3lTVWlhLW5jT1RsYlZlNGVVRVN6M1ZBWVFJOGhiYXpkNmZVR0F3bFZuQzByNF9Fb2paMWJHYU5DOG8?oc=5",
-   "published": "2026-12-14T05:06:00+00:00",
-   "id": "8d7e88a0c30a",
-   "impact": -1,
-   "cat": "commerce",
-   "raison": "Accords tarifaires réduisant l'incertitude commerciale globale, léger appétit pour le risque.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|279c56ca57a0": 1795488526.0099022,
   "news|67385995abca": 1795490169.435728,
   "news|033eda690d0f": 1795490170.415913,
   "news|16755feda75a": 1795492071.4804983,
@@ -8008,7 +8007,8 @@
   "news|bd8370d66c93": 1797297369.983288,
   "news|69b4cb034d21": 1797299173.616344,
   "news|d534f1dc8973": 1797299177.1407669,
-  "news|e9024a3b3b31": 1797300093.5119205
+  "news|e9024a3b3b31": 1797300093.5119205,
+  "news|d83990dc1cf0": 1797303698.524999
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8496,6 +8496,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-15T03:01:38.525071+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Middle East latest: Iran claims four tankers ablaze in Strait of Hormuz after hitting mines</b>\n📰 The National · Lun 14/12 05:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxNWERvSTd5SUEzR3d5RUFvOXJYR2tMVE9KVUpWVXNWOGh5dmJpVzlCSmpEeEE2bmdCS0lvTG5ETnE5bjBEUF9UVmRiSUpRY0dWa0NxVTVQeWdNek82RGNXZzBBZEFvUXVmaTkxUGtJYks5eE42cmRsUlM5N0Vnb0hRSE1rX2l1S05ESldKMWo0aWc?oc=5"
+  },
+  {
    "ts": "2026-12-15T02:01:33.512000+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Ringgit opens lower against US$ amid outlook for prolonged Fed monetary tightening</b>\n📰 KLSE Screener · Mar 15/12 02:44\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxQX19ZOHJhYVhfVjFabjZjeU0zOHItRHRmX2FlTDBmSUlBeW81bExMVnpFd3l0MFZnSXBpTlFSNGFCSUN5QkRZRjlUX2RSVU93VjFRWFUzdE9WODJBZmttWVppOFo0UVE2Nk1pUVV3Nm9NeXFpZEc0T0JtNy1Xb2twTW9RYjd1N2VrRkRnMzliR19MdmxmM2h3ejFJclZwWnpDNE03aGtPeVhSTkowa2FvQVZjUmdydm1sRC1LZE5MODktNDVMZ0VmY0ZiSQ?oc=5"
@@ -8789,11 +8794,6 @@
    "ts": "2026-12-14T11:31:36.947714+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MAJEURE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut sur 1 AN\nNiveau : 105.76 → prix : <b>105.77</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.21 | 60j -0.13"
-  },
-  {
-   "ts": "2026-12-14T11:31:36.131812+00:00",
-   "kind": "breakout",
-   "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut sur 20 JOURS\nNiveau : 105.76 → prix : <b>105.77</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.21 | 60j -0.13"
   }
  ],
  "daily_forecast": {
