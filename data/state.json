@@ -1056,7 +1056,6 @@
   }
  },
  "seen_news": [
-  "cbd9864aed4a",
   "29cb5b60cf8e",
   "b5c4e2f0b56d",
   "be0594dd8598",
@@ -4055,7 +4054,8 @@
   "a1724446d7db",
   "9b0dc237fe0c",
   "18b9db15870d",
-  "b5f519ba743c"
+  "b5f519ba743c",
+  "1784f21ba8fe"
  ],
  "news": [
   {
@@ -6460,11 +6460,6 @@
   }
  ],
  "fired": {
-  "news|319a5a1e747a": 1795517414.1121898,
-  "news|bbe01503e1bf": 1795517415.0010898,
-  "news|48f09f35d217": 1795518106.223075,
-  "news|b5153040aa76": 1795519192.338097,
-  "news|49035143bf16": 1795520770.444185,
   "news|d962d4ff1975": 1795524374.4066792,
   "news|caf69f444b30": 1795524376.7492878,
   "news|553609beb256": 1795525307.3919926,
@@ -8008,7 +8003,8 @@
   "news|a550fa658259": 1797318098.1144488,
   "news|c89300ca463c": 1797320773.7571244,
   "news|f790a0bbbab4": 1797331575.4235356,
-  "pre1h|2026-12-15T07:00:00-05:00": 1797331579.61242
+  "pre1h|2026-12-15T07:00:00-05:00": 1797331579.61242,
+  "pre15m|2026-12-15T07:00:00-05:00": 1797335199.8878117
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8496,6 +8492,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-15T11:46:39.887851+00:00",
+   "kind": "pre_event",
+   "text": "⏰ <b>13 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>FOMC Member Bowman Speaks</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
+  },
+  {
    "ts": "2026-12-15T10:46:19.612700+00:00",
    "kind": "pre_event",
    "text": "⏳ <b>DANS 74 MIN — 13:00</b>\n\n🇺🇸 <b>FOMC Member Bowman Speaks</b>  prév. — | préc. —\n🥇 Fed — décision / discours\n\n<b>Scénarios pour l'or :</b>\n🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📌 Contexte : DXY +0.03% aujourd'hui · taux 10 ans +0 pb · biais or -17 (Baissier)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 120$ → attends-toi à des mèches rapides."
@@ -8789,11 +8790,6 @@
    "ts": "2026-12-14T18:16:10.012163+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Burnham to  unreservedly  condemn invasion of Ukraine in meeting with Putin</b>\n📰 glasgowtimes.co.uk · Lun 14/12 18:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.glasgowtimes.co.uk/news/national/26816563.burnham-unreservedly-condemn-invasion-ukraine-meeting-putin/"
-  },
-  {
-   "ts": "2026-12-14T18:01:34.054134+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Dollar Breakout Above 106? These ETFs Could Benefit From a Hawkish Fed and a Stronger Greenback in 2027</b>\n📰 TradingView · Lun 14/12 17:35\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX1ZrdGZIZmtXRGZ4SmlJR1k1ZXNEVGpZemNONFFxRVhUZnR2TGl1ZDhXRUtZZEtRMWs2Ty1jaF9kcGY3WkFVbGRIVUN4UkJjdlJnNm9QR3lnc2wzMF93N3ZPV29kM3JYNmlrS18wem03OHZsaGg0UTFFUFd5RFJFV3I0dXpSZGI1bVd4d3g4alJRQ01MU0lOOV9TaHg0S25XekpGNzVGQzN6cDR3LWs3Z0Y1a19GTEIyN00wUHdMOC03RzA4cTVWa3NZLUljT2JsWENUY3pnQ3pwbkp2dE5wTDl4aXBybkJReTBFckdPaTZKYzA?oc=5"
   }
  ],
  "daily_forecast": {
