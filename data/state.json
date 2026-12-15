@@ -1056,8 +1056,6 @@
   }
  },
  "seen_news": [
-  "aa7cff3b2acc",
-  "c1865a7fa92b",
   "e44426f3467a",
   "90a2470e7e85",
   "458530486f8c",
@@ -4055,9 +4053,23 @@
   "0afabf2c357b",
   "a0765ce1add0",
   "943ccd0eb8f2",
-  "98d79575e07c"
+  "98d79575e07c",
+  "d0c3910bb00a",
+  "54e36d46ccae"
  ],
  "news": [
+  {
+   "title": "Taiwan's DPP criticized for aligning with external forces",
+   "source": "China Daily",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GQTJLb0EyX2lVejNmV2VzNkdZYllFckNZbzllZ1d5Z3hVUVhnRW1mZVpVc0RaSGtya0tvYWxIUmJSRWFyQ0xhVUhmNW1LVzhjTVhfYTBZbWFGeE0wZ1d0REFScE1jTXVaaGRNc2g1b0RFdWZ4djFoS2I4LWNlZw?oc=5",
+   "published": "2026-12-15T08:40:28+00:00",
+   "id": "54e36d46ccae",
+   "impact": 1,
+   "cat": "géopolitique",
+   "raison": "Rhétorique habituelle de Pékin sans escalade militaire concrète, impact de valeur refuge négligeable.",
+   "method": "IA"
+  },
   {
    "title": "US Dollar Index Price Forecast: Hits fresh 21-month highs near 106.00 amid bullish bias",
    "source": "FXStreet",
@@ -4104,6 +4116,18 @@
    "impact": -1,
    "cat": "or",
    "raison": "Article de sentiment prospectif sans catalyseur macroéconomique immédiat.",
+   "method": "IA"
+  },
+  {
+   "title": "Kindling the Light of Hope, Sharing Taiwan’s Love: Christmas Season Humanitarian Outreach Series by the Embassy of the R.O.C. (Taiwan) to the Holy See (1)",
+   "source": "ROC-Taiwan.org",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nMUN0am9lN0hfVGE1dm56Q05FNDlVS3JTOWlCaWowTmViWEktMlRzNDJ2cXAxOVlnYWtCWDN3Wkt5ZVBaeUxyeDV3Rk9yUlc0MEFoV1FXWVNwV0tvT01F?oc=5",
+   "published": "2026-12-15T07:13:09+00:00",
+   "id": "d0c3910bb00a",
+   "impact": 0,
+   "cat": "autre",
+   "raison": "Diplomatie humanitaire et religieuse sans aucune incidence sur les marchés financiers ni l'or.",
    "method": "IA"
   },
   {
@@ -5451,30 +5475,6 @@
    "method": "IA"
   },
   {
-   "title": "Burnham to  unreservedly  condemn invasion of Ukraine in meeting with Putin | Wilts and Gloucestershire Standard",
-   "source": "wiltsglosstandard.co.uk",
-   "theme": "Géopolitique",
-   "link": "https://www.wiltsglosstandard.co.uk/news/national/26816563.burnham-unreservedly-condemn-invasion-ukraine-meeting-putin/",
-   "published": "2026-12-14T17:45:00+00:00",
-   "id": "706dc5b62fd2",
-   "impact": 0,
-   "cat": "géopolitique",
-   "raison": "Condamnation diplomatique symbolique sans conséquence sur les flux de capitaux.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
-   "source": "The New York Times",
-   "theme": "Trump",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5",
-   "published": "2026-12-14T17:35:33+00:00",
-   "id": "c4cb14655a77",
-   "impact": 0,
-   "cat": "autre",
-   "raison": "Opération de fusion d'entreprise sans lien avec les marchés monétaires ou matières premières.",
-   "method": "IA"
-  },
-  {
    "title": "Trump kicks off G20 summit in Miami, touts US growth, defends tariffs",
    "source": "Hindustan Times",
    "theme": "Tarifs",
@@ -5613,10 +5613,10 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
    "published": "2026-12-14T16:49:23+00:00",
    "id": "f37c15330216",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
+   "impact": -4,
+   "cat": "dollar",
+   "raison": "Hausse du dollar et anticipations de Fed hawkish pèsent sur les cours.",
+   "method": "IA"
   },
   {
    "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
@@ -5625,10 +5625,10 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUnVmRklsWWF3Z3ZPN3hvZEdBckFzdzU1Yi1waGY4RFNfYVhSX0R2N3BVRDFWR0JmRms3d3NXamd2c3h2OGpQTGdEaXNzQ0dTR0pXVDZTekN0c0NYWjRjYkVqZVRsM3NhcjhUbjV2MUUwRzc0dF8taTNHRnMycFl3LQ?oc=5",
    "published": "2026-12-14T16:48:22+00:00",
    "id": "dbb0eadd236b",
-   "impact": -6,
+   "impact": -2,
    "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Désescalade temporaire réduisant légèrement la prime de risque géopolitique.",
+   "method": "IA"
   },
   {
    "title": "Trump tells G20: Iran cannot have nuclear weapon",
@@ -5637,10 +5637,10 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONUo2R0xJUjZobldlLXpZRmd3LTlFdHI5RXRpZFFFTDJWbnA1a1loMDE5Zjc4eUpyZU5vU095akwtWS1UaW1qc2VRTFNnbFJFbEJBemE1ejR0MkNXT05OeTZwN3BWbTl1RmU1cmZKam5rTTl1ZjR1RWdpRHZOeHc3YlV4eVIzMFJaYk80MF95SV83ZDR6N3lNSnNR?oc=5",
    "published": "2026-12-14T16:46:00+00:00",
    "id": "8ce12722dd73",
-   "impact": 8,
+   "impact": 2,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Rhétorique ferme contre l'Iran maintenant un soutien géopolitique modéré.",
+   "method": "IA"
   },
   {
    "title": "'Iran cannot have a nuclear weapon': Trump addresses world leaders at Florida G20 summit",
@@ -5649,10 +5649,10 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XRXJSRUF5TEYtbXFCZnFLbUtFQzRpOVNnQ2dTOHVwR0VjX0x6aUEzODE3SGdZR1hSWFZqblZ3aUQwS1dUS1lkODZvemRiblZjWERSLW5nYko1UmNNNlE0?oc=5",
    "published": "2026-12-14T16:44:32+00:00",
    "id": "c986945dbd4d",
-   "impact": 8,
+   "impact": 2,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Tensions diplomatiques persistantes autour de l'Iran, léger soutien refuge.",
+   "method": "IA"
   },
   {
    "title": "Dollar Breakout Above 106? These ETFs Could Benefit From a Hawkish Fed and a Stronger Greenback in 2027",
@@ -5661,10 +5661,10 @@
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX1ZrdGZIZmtXRGZ4SmlJR1k1ZXNEVGpZemNONFFxRVhUZnR2TGl1ZDhXRUtZZEtRMWs2Ty1jaF9kcGY3WkFVbGRIVUN4UkJjdlJnNm9QR3lnc2wzMF93N3ZPV29kM3JYNmlrS18wem03OHZsaGg0UTFFUFd5RFJFV3I0dXpSZGI1bVd4d3g4alJRQ01MU0lOOV9TaHg0S25XekpGNzVGQzN6cDR3LWs3Z0Y1a19GTEIyN00wUHdMOC03RzA4cTVWa3NZLUljT2JsWENUY3pnQ3pwbkp2dE5wTDl4aXBybkJReTBFckdPaTZKYzA?oc=5",
    "published": "2026-12-14T16:35:25+00:00",
    "id": "ddba88740685",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
+   "impact": -3,
+   "cat": "dollar",
+   "raison": "Renforcement du dollar et perspective de Fed hawkish négatifs pour l'or.",
+   "method": "IA"
   },
   {
    "title": "US Treasury Yield Falls to 4.88% as Stocks Set to Rise",
@@ -5673,10 +5673,10 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUm91YVRnWF81S21DczliSnVoN3dxSDBxOWdQTGIwRjYxbUtHc1RWNm1NRlJ4d1dXREk5X1ZlYzkycHpJajZRUklBY0t3SUlBQTlkRWpxSmRfNXk3SElQZEZqNllid2xfOHpteXBheFRDQXBUaGpxOHFobDczWmUtNVJtOGNpdk5wTS1jUg?oc=5",
    "published": "2026-12-14T16:32:22+00:00",
    "id": "4698425b039a",
-   "impact": 5,
+   "impact": 2,
    "cat": "taux",
-   "raison": "haussier or (taux)",
-   "method": "mots-clés"
+   "raison": "Baisse des rendements obligataires américains favorable au coût d'opportunité de l'or.",
+   "method": "IA"
   },
   {
    "title": "Russia confirms three temporary Christmas and New Year ceasefires in Ukraine",
@@ -5685,10 +5685,10 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDhUU09TQ3pEZjRhOXl6TW9xVlItZWNrc296RGhmSVB5TEx5NDlyRm1vaWo2OF9BZ2hRcnhodnJ6VlpiS1F1THhTUVFGQXpMQmJHYXJ1N1pkT0J6TGxxUWtkTzJWZ1VGWVR6elo0Y004eWdISlZvSWlUYmcyeEVrU25rX04yblNjSS1nSm4wODExczdONWhQZllzZEJMemNR0gGgAUFVX3lxTE96RmtkSlZfTFdpdWM2c3hFLW9NdGVsRXl6SjRGaWJZb05ITUhiOGdCcVF1VC1OLTdiR3BLeFJoOEpCalRHbUhtYlhXekFfTVN5dGZYQWwzMmRBaW9VUUJmdU95MXRCc2pOZ2RzaFNCV3UwUkE2OF9lODlVQUlhcUd5MDRwTC1STDVKek4xQXZvWF9uaHZMQnNwTllwZHQwZXM?oc=5",
    "published": "2026-12-14T16:28:12+00:00",
    "id": "414773291eed",
-   "impact": -5,
+   "impact": -2,
    "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Trêves temporaires diminuant la prime de risque géopolitique à très court terme.",
+   "method": "IA"
   },
   {
    "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
@@ -5721,10 +5721,10 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWxMVkFONndhM1pkcG9TcG9jb0hUMDNPNjktQVFSbENGT21uVWlyckFYSHVadThOeUFUbGYzSE9jY0hnZWg3SjQ0WjBiSFRVWXRFV3hMWWx5VHFkOVRIZFVaTWE0bk4yMVVPVVFuUDlJY09VSjJZRV9aRFhEazZ6SnVhcWxVTzVIbUZ6UWcyaTU0OUx3UHE5bTNCMzAwZ1JoUFp5ZTdZdzFRQUczcUl4UTZNZ0FvY1U?oc=5",
    "published": "2026-12-14T15:49:08+00:00",
    "id": "527f3ce0fcc3",
-   "impact": -5,
+   "impact": -3,
    "cat": "dollar",
-   "raison": "baissier or (dollar)",
-   "method": "mots-clés"
+   "raison": "Appréciation du billet vert exerçant une pression baissière directe sur XAUUSD.",
+   "method": "IA"
   },
   {
    "title": "Trump Cuts His Own Tariffs on Vietnam Following Nice Chunk of Cash",
@@ -5733,10 +5733,10 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uZ3lhQ0xNeVp3OHlaZjBMVVdwcS1UUE9ObFJwRFlKZUNNUWpCaGoxbkhMYWdDUTc0R1huVDEwTWtmbGhrOHloeE1BSGw3SEY0US1SRHM1aU9Cb1NzdEFuQXEzQlN5eElncEZ6UzZqdzJyOG1sbEJN?oc=5",
    "published": "2026-12-14T15:49:01+00:00",
    "id": "f2998808b2ca",
-   "impact": 5,
+   "impact": -1,
    "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
+   "raison": "Baisse des tensions tarifaires réduisant le risque inflationniste et le besoin de couverture.",
+   "method": "IA"
   },
   {
    "title": "Gold Weekly Forecast: Central Bank Buying Meets Fed Hike Pressure",
@@ -5805,10 +5805,10 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdmZybGM1TFFzeUFnbGRaSlFkZHZQTnNxLW9RcjlhOEpYLS1fS1o1MzhCNUVjY0JRUWRXb0VMOEllSUg2cXV6bUlaWG5KdGliWXFpUTdFX0ttOEpaZVhZOE12ZFpvWXNmWUxiNGQ2YXZESVBrR3dBMUdfVThLQWQxb2wwRHI2OWxOYWhSY2ZETU10WVRrMXloUVF6Z3p2dUhBdjZHRUVFdU8tbEctY1A2Rk1RVXNiSWJhdkE?oc=5",
    "published": "2026-12-14T15:10:15+00:00",
    "id": "36976cc06e83",
-   "impact": 8,
+   "impact": 3,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Persistance et aggravation des conflits au Moyen-Orient soutenant l'achat refuge.",
+   "method": "IA"
   },
   {
    "title": "Hawkish Fed Adds to Global Market Jitters",
@@ -5817,10 +5817,10 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGItdDlGb2VsaXA5VjFQNy1TSndveTVjVlRjSE5yVGZDUmh1TlQ5UFVwWWRCQU42VzBZNGRwWGF4QW1NdngxeENvSDBLMElqNEFxVUVnX1VKWnM0RkFpQlppMElzTXkwcW1HQ1BNelU3c3BDRGlKVkdSVkt6NkFvUnc3bF9YUk50SW8xY2RYTm9sVEF6ZWt4R3pKSzkwLUhMWUN5cjVlcHh1T2dvb1hHMnNR?oc=5",
    "published": "2026-12-14T14:59:35+00:00",
    "id": "d085c5582c96",
-   "impact": -8,
+   "impact": -3,
    "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
+   "raison": "Craintes d'une politique restrictive de la Fed augmentant les taux réels.",
+   "method": "IA"
   },
   {
    "title": "Russia releases details of Christmas and New Year ceasefires - but issues warning to Ukraine",
@@ -5841,10 +5841,10 @@
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUTdWU3F5aEJVWDRtUnQxdkFfbnY2eUxRUVkzSnpSV1NBUFc5cVJvOTNLRjc2MEE3S1hyaWdFTWNISzM1UEtMa1FyeDRFSnR4R2ZiMllYdjBtNXNlci1pZGZ1Vm5sRjkxeHdNRG9IS0RXejR5aVRtRmJkTzZYWmlWczFNNHBuaEFXM05YOUhEeUx0ZnJkZy0wczk3TWFmZmFZcXlJR2hjano2M0JDWjk4VkExQjl4RlZUUVRjMGNyUWVDMS1yTkwwZGt2ZFR4blZpc3FIeGRxMkJXWUs4dlBLaDk5Y3ZPQXNHenNTbUtIQTIxRjRwX2N0VXF3?oc=5",
    "published": "2026-12-14T14:39:06+00:00",
    "id": "2f9d848d33e6",
-   "impact": 8,
+   "impact": 5,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Menace d'escalade militaire majeure directe stimulant fortement la demande d'or refuge.",
+   "method": "IA"
   },
   {
    "title": "Kuwait slams 'criminal Iranian attacks' as 'dangerous escalation'",
@@ -5853,10 +5853,10 @@
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZTFZEcDBDS0NuMXltRGw2eVZSZlNEVGVFRVcxaHpURkp0NkZWYkdJYUtPZHEtWkYxcGxLRHByWGpDNjZXM3dYSE91REJTbXNDTEFNV2taQjU?oc=5",
    "published": "2026-12-14T14:28:46+00:00",
    "id": "c89300ca463c",
-   "impact": 10,
+   "impact": 4,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Escalade militaire directe dans le Golfe renforçant l'attrait de valeur refuge.",
+   "method": "IA"
   },
   {
    "title": "Beyond the Purse: How Congress Can Restrain Trump’s War with Iran",
@@ -5877,10 +5877,10 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3daRnFSQkFrOV9mV0NISVRIM3VvNEZMcWpiRGJ0eC1ZT2wtejJNSjl2bHBsMG83emtYaFZBdXE0YkdkZ2EzNF82V0dJeTdVdVcwZ1NUMFJMQy01NlBMUXhkLVU2MkFEelNIRzl0VGVSSHhkSkp0cHVQRGlOV25yQXB6Wk9aQdIBiwFBVV95cUxOb3BLNlk1WDFER2VrRThLWWRoZGRQRlJTWUwwZ2NUcUtLQWV6U2tkTVJBYy1UYUhlOWFhTHItTTVmcGlsMmJTcnEySFMyZTk3MFNzMGZHdVZkYmNQZG5TbHZVT29IR1NwYVZPUzdSckVPYUdNYmJROU12NU1HTnhPb1dkeFgwLS1qSGRr?oc=5",
    "published": "2026-12-14T14:23:35+00:00",
    "id": "21afee65df7a",
-   "impact": 8,
+   "impact": 6,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Frappes et menace d'intervention américaine déclenchant un choc de prime géopolitique.",
+   "method": "IA"
   },
   {
    "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays",
@@ -6033,10 +6033,10 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjFmQVdHR0FMMFB3cXIwcmZWQm1KN3NIYXFNSXRqdk4wUXpPSUxWQlhNMkQ3MGNWWTZKQlNlU216SXpUbXhIUEFkdGd1NHoxSUppclV1bmEwbEtWTng4NzNkQUxzV2tkWk9vVGc3aU5RYTFCalZ4ZzNVYWhkTlJTTnlFVXM4VjRLX1R4Rl94ek9yN3M5V0o4SUZwb3VqT3kwVGZ3Sw?oc=5",
    "published": "2026-12-14T13:06:56+00:00",
    "id": "a550fa658259",
-   "impact": 10,
+   "impact": 4,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Menaces sur le détroit d'Ormuz alimentant craintes pétrolières et réflexe refuge.",
+   "method": "IA"
   },
   {
    "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
