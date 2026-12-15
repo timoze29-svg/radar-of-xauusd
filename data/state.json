@@ -1056,8 +1056,6 @@
   }
  },
  "seen_news": [
-  "633dc35814bc",
-  "f1aaa7b71c83",
   "445b2eab534e",
   "73f6fea585dc",
   "12a73dd6490f",
@@ -4055,7 +4053,9 @@
   "46139d1288a6",
   "950f2f5c5d21",
   "bd76ded8c2c5",
-  "69b4eba866e3"
+  "69b4eba866e3",
+  "83170cec7b4c",
+  "6a34431c5e91"
  ],
  "news": [
   {
@@ -4285,6 +4285,18 @@
    "cat": "géopolitique",
    "raison": "Légère hausse des tensions sino-américaines soutenant modestement l'attrait pour la valeur refuge.",
    "method": "IA"
+  },
+  {
+   "title": "Gold's 2027 outlook hinges on a Fed that may be near 'peak hawkishness' – Axel Merk",
+   "source": "Kitco",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVnczc0FoM2UxNmh5b1hkeDBEb2VaaXo4QW56Q05rdk9kTGdCTXNiamV5dTViVmFsLXM3bW1ZMW1iaXl4QnpwLXA4NkNUZXNneGRqT1Y2LVoyakNwT0wzbEpwQTBDOFFqM2JJaENfdGpSVm9zUC1JVV8weUFMZGV4TUpqYmZCeE56cEdfQUhRRVBickZQdkJBVXhQUGJsTXZqN3NJcVIzUXBzUkc0LXFLcFVZcGc?oc=5",
+   "published": "2026-12-14T22:51:02+00:00",
+   "id": "83170cec7b4c",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
   },
   {
    "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
@@ -6445,23 +6457,9 @@
    "cat": "politique US",
    "raison": "Menace explicite de nouvelles frappes militaires renforçant la prime de crise.",
    "method": "IA"
-  },
-  {
-   "title": "Iran war live: Kuwait intercepts ‘hostile drone threats’ as Tehran attacks air base",
-   "source": "Arabian Business",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
-   "published": "2026-12-14T05:11:19+00:00",
-   "id": "a6df68f5ed68",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Combats directs et drones interceptés, hausse rapide de l'aversion au risque.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|67385995abca": 1795490169.435728,
-  "news|033eda690d0f": 1795490170.415913,
   "news|16755feda75a": 1795492071.4804983,
   "news|5f1c2252fcc4": 1795493781.3344417,
   "news|0ef152d2bac7": 1795493782.3382664,
@@ -8008,7 +8006,8 @@
   "news|69b4cb034d21": 1797299173.616344,
   "news|d534f1dc8973": 1797299177.1407669,
   "news|e9024a3b3b31": 1797300093.5119205,
-  "news|d83990dc1cf0": 1797303698.524999
+  "news|d83990dc1cf0": 1797303698.524999,
+  "news|83170cec7b4c": 1797305482.4724226
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8496,6 +8495,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-15T03:31:22.472498+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold's 2027 outlook hinges on a Fed that may be near 'peak hawkishness' – Axel Merk</b>\n📰 Kitco · Lun 14/12 23:51\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxOVnczc0FoM2UxNmh5b1hkeDBEb2VaaXo4QW56Q05rdk9kTGdCTXNiamV5dTViVmFsLXM3bW1ZMW1iaXl4QnpwLXA4NkNUZXNneGRqT1Y2LVoyakNwT0wzbEpwQTBDOFFqM2JJaENfdGpSVm9zUC1JVV8weUFMZGV4TUpqYmZCeE56cEdfQUhRRVBickZQdkJBVXhQUGJsTXZqN3NJcVIzUXBzUkc0LXFLcFVZcGc?oc=5"
+  },
+  {
    "ts": "2026-12-15T03:16:47.788118+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -12)\nMoteurs principaux : Dollar (DXY 5j) (-15), Momentum or (vs MM50) (-14), Taux US 10 ans (5j) (+9)"
@@ -8789,11 +8793,6 @@
    "ts": "2026-12-14T13:03:03.506703+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran claims a drone attack on Kuwait’s Ali Al Salem airbase used by the US military - ABC News</b>\n📰 Breaking News, Latest News and Videos · Lun 14/12 09:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxQRllZV2Fjc2xaQnpUcHZpckV5Z0pZQTRPbjU2Y05NUVJnQlQ1NHNlODJmaHYxbVNqRTBUcmplWlYwMG1LRlczWkZPN1VTeFhOMExGaG9Mb3o2M1lvYmNJUGF5UlF3ZXZ2VGM0WmZBWnM5NnpGZjNBUnRJaGsyb0pRcnBNSUVuZ21tbGx2TUFPRzNtOERYMmFfczNKNzdLXy1K0gGmAUFVX3lxTE53b29TaGRNNXdsZVQ0TXJmaFozMnN4aWRuVzdlYVotS3RVbU90NFBJOEY5SzYycGZpZmNDQzF0Mlp6VDhKTnlmVXNzWUhBTXdWbV9HcFR1djNUakUtQW4wTktNVi1vZmFfODIzSHBhWEVvWlE2SE9GZGI3NkZIbmlKVHI1dmd6cDltSVUtN2xyX1JSWXhxYnVDb0NTVm9JYWxmLU0zYnc?oc=5"
-  },
-  {
-   "ts": "2026-12-14T12:16:15.032150+00:00",
-   "kind": "pre_event",
-   "text": "⏳ <b>DANS 74 MIN — 14:30</b>\n\n🇺🇸 <b>FOMC Member Musalem Speaks</b>  prév. — | préc. —\n🥇 Fed — décision / discours\n\n<b>Scénarios pour l'or :</b>\n🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📌 Contexte : DXY +0.32% aujourd'hui · taux 10 ans +0 pb · biais or -21 (Baissier)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 125$ → attends-toi à des mèches rapides."
   }
  ],
  "daily_forecast": {
