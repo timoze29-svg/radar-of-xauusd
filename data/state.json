@@ -1056,9 +1056,6 @@
   }
  },
  "seen_news": [
-  "61fd895ac0e6",
-  "00cc526c69f8",
-  "f874da13b3a8",
   "fdb8e5646825",
   "594de1fb7651",
   "b745cdcf89ec",
@@ -4055,7 +4052,10 @@
   "0dc39ce88763",
   "b780cce0dce5",
   "33741274a9bd",
-  "07afdf1f760b"
+  "07afdf1f760b",
+  "0b48ccea4840",
+  "a434a2388942",
+  "5ae4c226ba9b"
  ],
  "news": [
   {
@@ -4164,6 +4164,18 @@
    "impact": 6,
    "cat": "fed",
    "raison": "haussier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Hot core inflation lifts United States Dollar Index as Fed rate hike bets strengthen",
+   "source": "www.tmgm.com",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNkNqTDNZbFU1RWFYZDRYU1JlSlJjSmZGV2xMYm9UbUdpTHptZUhIc1gzQ2VtNjM5bFRkeTQ5SHRwOUJCZklOVC00Uzd6ZFY2eGxrcW9QXzV6TG0yZVNycnpVNjZDRkJFS2EzejU1dWFvSUxJLXJZeVNDY3lFOTN6TVdmejY2WU5QNnk0WC1maHdVeTd4V1JpMlY5d0ItTFIxYUF0LUJlclhvNDZBY0Z4Y092Vy1seURVdHJPeXA5Y3F4S295U1k3aURYQ1l2cDRZUkRFeTVjMGNMSUFCNzhjQzAzSmRCOFZT?oc=5",
+   "published": "2026-12-16T02:33:13+00:00",
+   "id": "a434a2388942",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6445,22 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Sanctions accrues confirmant l'enlisement du conflit, soutien marginal à la prime de risque.",
    "method": "IA"
-  },
-  {
-   "title": "TREASURIES-US yield curve flattest in two years on Fed tightening bets",
-   "source": "Metrobank Wealth Insights",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTnpRNkVJTUEwRUdXY2NNWW1ha1JZQmNnRWtJbWVGbkpIM3ZiUVgzbW9JVFdPMWJ2dTRkbk1TZ2JBb0hGT3pMbjZPY0VNaXdxWHd2enh6cHpianE5NzBPUHhZTlNscm5QV0pWaXJSV2FTMnpsTm1lcGsyUmwyS3cwQW1pMXhyMnZLMWlwR1pIMDM4aHlvZWxzcHVsNkhLVU1HbHRxdDBmUnhwTlRReWxvakNFRG5mUQ?oc=5",
-   "published": "2026-12-15T01:01:41+00:00",
-   "id": "bd8370d66c93",
-   "impact": -4,
-   "cat": "taux",
-   "raison": "Hausse des taux courts et attentes hawkish augmentant le coût d'opportunité de l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|4a7d7641e9e9": 1795587368.5846407,
   "news|5350dfee0160": 1795589166.7076733,
   "news|24955e30bfc4": 1795592773.1771762,
   "news|5608e0a139b3": 1795593711.6386003,
@@ -7985,7 +7984,8 @@
   "news|a5ecd8c3eb22": 1797399977.0259256,
   "rep|daily|2026-12-16": 1797400904.3486001,
   "news|0dc39ce88763": 1797401767.386598,
-  "news|07afdf1f760b": 1797401768.1665037
+  "news|07afdf1f760b": 1797401768.1665037,
+  "news|a434a2388942": 1797402694.9401655
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8473,6 +8473,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-16T06:31:34.940247+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Hot core inflation lifts United States Dollar Index as Fed rate hike bets strengthen</b>\n📰 www.tmgm.com · Mer 16/12 03:33\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNkNqTDNZbFU1RWFYZDRYU1JlSlJjSmZGV2xMYm9UbUdpTHptZUhIc1gzQ2VtNjM5bFRkeTQ5SHRwOUJCZklOVC00Uzd6ZFY2eGxrcW9QXzV6TG0yZVNycnpVNjZDRkJFS2EzejU1dWFvSUxJLXJZeVNDY3lFOTN6TVdmejY2WU5QNnk0WC1maHdVeTd4V1JpMlY5d0ItTFIxYUF0LUJlclhvNDZBY0Z4Y092Vy1seURVdHJPeXA5Y3F4S295U1k3aURYQ1l2cDRZUkRFeTVjMGNMSUFCNzhjQzAzSmRCOFZT?oc=5"
+  },
+  {
    "ts": "2026-12-16T06:16:08.166605+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>INDIA BONDS-Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields</b>\n📰 bfsi.economictimes.indiatimes.com · Mar 15/12 23:21\n🧠 haussier or (fed, taux) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTDRwYVgtdnFDSHRUY1FiNWNZSm1laHVHRnRuQmlYWEhEMDhxdkJvbkdQUEVWU2NDVnNxSWVMeEhPVTR2RF94MlBSLS1TSWt1TklMRXc2eWcxSXdsWUZ2Rzk4Z0YzX0JQOVoyUlMyaFI3Z1h3SjdTSHg2MWM1MlkxME91VE1meXgzaUNuMVQ5MTUwNUNCVE04bWxjckxrZFB2R2RoWVhmbEFGY1RIX2E4emNaZ3ljNktYV2hEeUN5SGt0RXVRU21rbnZJNGdacTBaTy1FMzVGc0laQXdpY0Nsdk9aMWLSAeoBQVVfeXFMUEFNTE56ZkYyVDdTUUhubFV1ajFhLVFzT1pkbDNhb2xOYmg4d1RCaGdFblNCV3dpYXpNMXk1WHZlcXJaZjhoTVdEVVpJTTcwQ1pkWXVZc3paTG9kZXZPSWN6YWJSMWxtREV2bkFEVlQ2RlNIZVAtcDlSLVlpT3lFcjh4ZGZDY0ZhRFYyV0hsY1lUR0VmX3FJTEVrQmU5aWRDenQzVUNoVjJUMjk3d01veHpVREx2blpFMnlJcVEwNlU3Z0VCNDdTRmZobHVIMS0tRnJSZ0lobEMxcFR3YWwtRThNaG1YWVh4UUJ3?oc=5"
@@ -8766,11 +8771,6 @@
    "ts": "2026-12-15T11:46:39.887851+00:00",
    "kind": "pre_event",
    "text": "⏰ <b>13 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>FOMC Member Bowman Speaks</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
-  },
-  {
-   "ts": "2026-12-15T10:46:19.612700+00:00",
-   "kind": "pre_event",
-   "text": "⏳ <b>DANS 74 MIN — 13:00</b>\n\n🇺🇸 <b>FOMC Member Bowman Speaks</b>  prév. — | préc. —\n🥇 Fed — décision / discours\n\n<b>Scénarios pour l'or :</b>\n🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📌 Contexte : DXY +0.03% aujourd'hui · taux 10 ans +0 pb · biais or -17 (Baissier)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 120$ → attends-toi à des mèches rapides."
   }
  ],
  "daily_forecast": {
