@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1797372111.4764628,
+   "ts": 1797394581.9278357,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -135,12 +135,11 @@
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.08,
-     "date": "2026-12-14",
-     "chg5": -0.04,
-     "chg20": -0.16,
+     "last": 2.07,
+     "date": "2026-12-15",
+     "chg5": -0.06,
+     "chg20": -0.13,
      "hist": [
-      2.21,
       2.18,
       2.21,
       2.2,
@@ -259,7 +258,8 @@
       2.11,
       2.13,
       2.09,
-      2.08
+      2.08,
+      2.07
      ],
      "gold_rel": 1
     },
@@ -1056,9 +1056,6 @@
   }
  },
  "seen_news": [
-  "032d59abd51d",
-  "449f430cde3b",
-  "fb093590988b",
   "2ece6a9e182f",
   "e677d5818000",
   "2befeb165077",
@@ -4055,7 +4052,10 @@
   "81e5d810e7e9",
   "9643765bb084",
   "28b4cbf16779",
-  "a364c61aedba"
+  "a364c61aedba",
+  "414e76e274b6",
+  "3747d2a73aec",
+  "1bcc9c53157f"
  ],
  "news": [
   {
@@ -4092,6 +4092,18 @@
    "impact": 6,
    "cat": "fed",
    "raison": "haussier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Indonesia Amends US Trade Deal to Ensure Tariffs Don’t Go Higher",
+   "source": "Bloomberg",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMENBYUY4ekhCSzRDSnhiUHNBek93MlJBb28zdENQLTVCaE9CeElZbnNnbUZrcGMtQlBWX3NjdUFxNUJqdXlkV2hUZ082SGwwUE5DWFlTQzRaNldTcEdmVWM1eXQwc25US050TEw2bnRzWmJPdWhLMGNROFpha2JZR3VEeExtZEMxclA2MGx6ZFNKcURfRXFxTUMwTUlra295R1NUdnlCZ2hQT2xwWDlrOFpzMFFzQQ?oc=5",
+   "published": "2026-12-16T02:17:00+00:00",
+   "id": "414e76e274b6",
+   "impact": 1,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
    "method": "mots-clés"
   },
   {
@@ -4477,6 +4489,18 @@
    "cat": "géopolitique",
    "raison": "Incertitude prolongée sur l'apaisement avec l'Iran maintenant une prime de risque.",
    "method": "IA"
+  },
+  {
+   "title": "Kashkari says Iran war limits Fed’s ability to provide rate guidance",
+   "source": "DD News",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEs2cGdsNFdEV0paWldta0hzNzRRZS0xdzNIWGJ3RmVRR20wSHM3TTZqUllUOEQxOW9KSngzcm02RzRLdXdnam42LWkwODZ5QTQxcmRhZnpLOGdIRnVzN3lxWldWOWxuNUhET2NXT0pWd0dXMmVOLVBlTkNTT1htaFhVeDZhd2FuZWN2aWhnU1A2SzFvQXhYOQ?oc=5",
+   "published": "2026-12-15T18:54:07+00:00",
+   "id": "3747d2a73aec",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Bessent Sees Oil as Low as $40 Post-Iran War, Lower Yields",
@@ -6433,36 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Risque d'escalade militaire directe avec l'Iran stimulant la prime de valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Taiwan Is Nearly Quadrupling Funding For US Military Advisers. It Wants Pentagon Expertise Year-Round As Pressure From China Mounts.",
-   "source": "International Business Times",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR2M3dzA0Wl90T29zbnFEWEhfaWJ5ZmVFU2NPdkI3UmkxUHp4cjRJZnAxM1FjcU1ZM0pNOW5pQmhMWHNRUm5NUVdZek9yZWJMLTFaTHdfVlp5aDRRdXlfc2pZLTRJM2N1dUViWmplRktrWUdxVnAxQ2oyTFBjb3JwWFBIcWRjcFhIaFhZRFUxTQ?oc=5",
-   "published": "2026-12-14T23:13:01+00:00",
-   "id": "de5d68505f66",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Légère hausse des tensions sino-américaines soutenant modestement l'attrait pour la valeur refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say",
-   "source": "The New York Times",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVgyVVladmFRTFdiRmNYTXcza20zNjNkVVg0LWRNaGdyOEk1YkJMbHpOWnV1aWdwemNxcnJtTTFSUWk1aFFNMVNHLUFDYzZ5dmFJWjNORzMySlBHS2ZrQzJTT240c09QRTQ5RFBjR0JKWV94eUVrVWJIblYweFhWNVZlaXd6R0xkUG9UekxVdw?oc=5",
-   "published": "2026-12-14T23:07:20+00:00",
-   "id": "3f8d9fd269bf",
-   "impact": -4,
-   "cat": "géopolitique",
-   "raison": "Pause des frappes israéliennes et diplomatie nucléaire diminuant nettement la prime géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|fc3d2a207205": 1795579292.329822,
-  "news|4207083d6c29": 1795579295.9385784,
-  "news|b0b6bd0d2413": 1795580165.0781248,
   "news|53d5b446a971": 1795582896.0025108,
   "news|1ab21ac12437": 1795583768.423481,
   "news|f0fc888c9195": 1795584877.5471117,
@@ -7988,7 +7985,8 @@
   "news|00a9d8309ef8": 1797379306.6374557,
   "news|ca5da2d3bf09": 1797381087.5207086,
   "news|bc9cf455717f": 1797381967.1857128,
-  "news|49bc325a0ca7": 1797391889.323399
+  "news|49bc325a0ca7": 1797391889.323399,
+  "news|3747d2a73aec": 1797394600.2424242
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8476,6 +8474,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-16T04:16:40.242499+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Kashkari says Iran war limits Fed’s ability to provide rate guidance</b>\n📰 DD News · Mar 15/12 19:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEs2cGdsNFdEV0paWldta0hzNzRRZS0xdzNIWGJ3RmVRR20wSHM3TTZqUllUOEQxOW9KSngzcm02RzRLdXdnam42LWkwODZ5QTQxcmRhZnpLOGdIRnVzN3lxWldWOWxuNUhET2NXT0pWd0dXMmVOLVBlTkNTT1htaFhVeDZhd2FuZWN2aWhnU1A2SzFvQXhYOQ?oc=5"
+  },
+  {
    "ts": "2026-12-16T03:31:29.323497+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran-US tensions simmer as Qatari tanker hit in Hormuz, Israel strikes Lebanon's Bekaa</b>\n📰 The New Arab · Mar 15/12 14:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxPM3R2QVlZQVhmV1FEblpBNFBwQWs0RFJFQ1FtLVV3c2dHVGZzVEMzZFd1clk5MWt1V2ZaTnNwdXFCd2ZQdkpmelRvTVFxdGUzcG9jWlhNM2FLNHlVWjk1MGV4ZEVxOEtUek5CSkpneWtmR0dDN01Udmp6NjFHeWJ0MnhVbw?oc=5"
@@ -8769,11 +8772,6 @@
    "ts": "2026-12-15T07:01:34.637891+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say</b>\n📰 The New York Times · Mar 15/12 00:07\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVgyVVladmFRTFdiRmNYTXcza20zNjNkVVg0LWRNaGdyOEk1YkJMbHpOWnV1aWdwemNxcnJtTTFSUWk1aFFNMVNHLUFDYzZ5dmFJWjNORzMySlBHS2ZrQzJTT240c09QRTQ5RFBjR0JKWV94eUVrVWJIblYweFhWNVZlaXd6R0xkUG9UekxVdw?oc=5"
-  },
-  {
-   "ts": "2026-12-15T06:01:49.865105+00:00",
-   "kind": "daily",
-   "text": "☀️ <b>PRÉVISION OR — MARDI 15/12</b>\nPrix : <b>3722.30</b>  ·  Biais du jour : <b>↔️ RANGE / NEUTRE</b> (-10/100)\n\n<b>Pourquoi :</b>\n🔴 Dollar (DXY 5j) : +1.18% sur 5 jours\n🔴 Momentum or (vs MM50) : prix 3722 vs MM20 3700 / MM50 3922\n🟢 Taux US 10 ans (5j) : -14 pb sur 5 jours\n\n🌏 <b>Session Asie</b> (depuis minuit) : +36.2$ · plus haut 3729.8 / plus bas 3673.3 (range 56$)\nDXY +0.05% sur la nuit\n⚠️ Plus bas de la veille (3676) déjà cassé\n\n📏 <b>Range attendu aujourd'hui : ~108$</b> (ATR 120$ × profil du mardi)\nDéjà fait en Asie : 56$ (52% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3806.7 | R1 3748.1 | <b>Pivot 3712.0</b> | S1 3653.4 | S2 3617.3\nVeille : PDH 3770.5 / PDL 3675.8  ·  Semaine passée : 3881 / 3662\n\n📅 <b>Annonces du jour</b>\n🔥 <b>13:00</b> 🇺🇸 FOMC Member Bowman Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Core PPI m/m (prév. 0.2%)\n    🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 PPI m/m (prév. -0.1%)\n🔥 <b>16:00</b> 🇺🇸 FOMC Member Bowman Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n🔥 <b>19:15</b> 🇺🇸 FOMC Member Williams Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📊 <b>Stats réelles</b>\n• Le mardi, l'or a fini en hausse <b>55%</b> du temps (311 jours, ~6.0 ans)\n• Hier : -1.45% → après une veille en FORTE BAISSE, l'or a monté le lendemain <b>59%</b> du temps (216 cas)\n🕐 Le mardi, plus HAUT du jour souvent vers 22h (12%), 2h (10%) · plus BAS vers 0h (12%), 16h (11%) (heure de Paris)\n🔄 Phase 1 (lun→mer) en cours : -34.0$ depuis l'ouverture de la semaine\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — range</b> entre S1 3653 et R1 3748\nJouer les extrêmes, pas le milieu (pivot 3712). Range attendu ~108$.\n\n🔁 <b>Alternatif</b> : cassure franche de PDH 3770 ou PDL 3676 (souvent sur une annonce) → suivre la cassure\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
   }
  ],
  "daily_forecast": {
