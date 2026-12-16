@@ -1056,8 +1056,6 @@
   }
  },
  "seen_news": [
-  "7e5764c05a92",
-  "49964f2dfe94",
   "d864ed937452",
   "e8ef3f5ffae6",
   "e55d4d577571",
@@ -4055,7 +4053,9 @@
   "65243a620586",
   "eb2afd742b4f",
   "3dccf9bcd9a0",
-  "f4ce49d37756"
+  "f4ce49d37756",
+  "6744c4426cb7",
+  "0df042ed5cb1"
  ],
  "news": [
   {
@@ -6460,9 +6460,6 @@
   }
  ],
  "fired": {
-  "news|974132f0d93b": 1795611698.499418,
-  "post|2026-11-25T07:25:00-05:00": 1795611699.7058175,
-  "rep|update|2026-11-25": 1795611701.4840345,
   "pre15m|2026-11-25T08:30:00-05:00": 1795612762.6907868,
   "news|4268dd4cad9e": 1795613486.9837937,
   "brk|US10Y|pdh|dn|2026-11-25": 1795614369.5376732,
@@ -7980,7 +7977,8 @@
   "pre1h|2026-12-16T08:30:00-05:00": 1797423398.947908,
   "news|317115e3f6ec": 1797425173.0967357,
   "news|b97398be7da5": 1797425176.7659113,
-  "pre1h|2026-12-16T09:00:00-05:00": 1797425177.77138
+  "pre1h|2026-12-16T09:00:00-05:00": 1797425177.77138,
+  "rep|update|2026-12-16": 1797426106.64208
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8468,6 +8466,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-16T13:01:45.619145+00:00",
+   "kind": "ny_update",
+   "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3680.70</b>  (-22.6$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-5) → maintenant -14 (Neutre)\n⚠️ Range CASSÉ → suivre la cassure\n📏 Range fait : 60$ sur ~123$ attendus (49%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 Core Retail Sales m/m (prév. -0.1%)\n    🔺 Au-dessus de -0.1% (économie plus forte que prévu) → moins de raisons de baisser les taux → dollar ↑ → <b>or ↓</b>\n    🔻 En dessous de -0.1% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Retail Sales m/m (prév. 0.0%)\n🔥 <b>15:00</b> 🇺🇸 FOMC Member Bowman Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🔴 (-8) United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets | FXStreet\n🟢 (+8) Yashar rejects 'lies and incitement' from Katz, Smotrich after they claim Eisenkot blocked Iran strike\n🟢 (+8) Netanyahu accused Israeli military chiefs of blocking Iran strikes: Report\n🟢 (+6) EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war"
+  },
+  {
    "ts": "2026-12-16T12:46:17.771617+00:00",
    "kind": "pre_event",
    "text": "⏳ <b>DANS 74 MIN — 15:00</b>\n\n🇺🇸 <b>FOMC Member Bowman Speaks</b>  prév. — | préc. —\n🥇 Fed — décision / discours\n\n<b>Scénarios pour l'or :</b>\n🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📌 Contexte : DXY +0.50% aujourd'hui · taux 10 ans +0 pb · biais or -14 (Neutre)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 116$ → attends-toi à des mèches rapides."
@@ -8761,11 +8764,6 @@
    "ts": "2026-12-15T15:31:33.279371+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>Taux US 5 ans</b> casse le plus bas de la SEMAINE PASSÉE\nNiveau : 4.687 → prix : <b>4.682</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.5 | 60j 0.04"
-  },
-  {
-   "ts": "2026-12-15T15:31:32.129649+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran-US tensions simmer as Qatari tanker hit in Hormuz</b>\n📰 The New Arab · Mar 15/12 14:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxPM3R2QVlZQVhmV1FEblpBNFBwQWs0RFJFQ1FtLVV3c2dHVGZzVEMzZFd1clk5MWt1V2ZaTnNwdXFCd2ZQdkpmelRvTVFxdGUzcG9jWlhNM2FLNHlVWjk1MGV4ZEVxOEtUek5CSkpneWtmR0dDN01Udmp6NjFHeWJ0MnhVb9IBiAFBVV95cUxPdlRodmZ6cm9wTzJXenYtT3B6djZienA4UFZabXJWNWZMSUJkWG80RGVBU2s1bXB1VzBObXEzZXJCTmxTN0NEeGpXckk0d3VCUDhnODFFSGJWcHl2SzJjYjNZaEJJaURYOVVUd0pXLXRRbVExdWdnMVU0MXVaeWlKc3FNSVBhT2xS?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8779,8 +8777,8 @@
   "ai": false
  },
  "ny_update": {
-  "date": "2026-12-15T13:01:50.553915+00:00",
-  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3729.60</b>  (+7.3$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-10) → maintenant -14 (Neutre)\n✅ Le range TIENT\n📏 Range fait : 60$ sur ~108$ attendus (56%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 Core PPI m/m (prév. 0.2%)\n    🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 PPI m/m (prév. -0.1%)\n🔥 <b>16:00</b> 🇺🇸 FOMC Member Bowman Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n🔥 <b>19:15</b> 🇺🇸 FOMC Member Williams Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+8) Iran War Sets Up Trump-Congress Clashes for New Year\n🟢 (+8) PolitiFact’s readers chose Trump’s Iran war falsehoods as the 2026 Lie of the Year\n🟢 (+6) Ukraine and Russia to execute largest prisoner swap of the war in U.S.-brokered deal\n🟢 (+6) The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus - ABC News",
+  "date": "2026-12-16T13:01:46.642043+00:00",
+  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3680.70</b>  (-22.6$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-5) → maintenant -14 (Neutre)\n⚠️ Range CASSÉ → suivre la cassure\n📏 Range fait : 60$ sur ~123$ attendus (49%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 Core Retail Sales m/m (prév. -0.1%)\n    🔺 Au-dessus de -0.1% (économie plus forte que prévu) → moins de raisons de baisser les taux → dollar ↑ → <b>or ↓</b>\n    🔻 En dessous de -0.1% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Retail Sales m/m (prév. 0.0%)\n🔥 <b>15:00</b> 🇺🇸 FOMC Member Bowman Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🔴 (-8) United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets | FXStreet\n🟢 (+8) Yashar rejects 'lies and incitement' from Katz, Smotrich after they claim Eisenkot blocked Iran strike\n🟢 (+8) Netanyahu accused Israeli military chiefs of blocking Iran strikes: Report\n🟢 (+6) EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war",
   "ai": false
  },
  "track": [
