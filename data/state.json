@@ -1056,12 +1056,6 @@
   }
  },
  "seen_news": [
-  "ae13cfdb2046",
-  "985363300501",
-  "7afb7240f115",
-  "b699c23af24d",
-  "04d8c9b32b7a",
-  "1e39122eb143",
   "8ca4440f42d8",
   "65848faf854b",
   "eb465130516d",
@@ -4055,7 +4049,13 @@
   "29562e83844b",
   "911653492edb",
   "1d0a0eae4c4b",
-  "477ef78c7d44"
+  "477ef78c7d44",
+  "817d9b9a426d",
+  "db79e0648569",
+  "8d22df40d4e6",
+  "411019c2e656",
+  "7fcb1128e57d",
+  "0a4f6985ca39"
  ],
  "news": [
   {
@@ -4068,6 +4068,30 @@
    "impact": 5,
    "cat": "banques centrales",
    "raison": "haussier or (banques centrales)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump: We May Strike Mount Al-Fas in Iran",
+   "source": "Yemen Online",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWdDhaV3hENnNmSnRzZTVzQTdpb3hXUGJHUkRDYzNLOFNDeTFGUTJBcXlHUTl0WkRFZjZWcGVwWkhiTWlPVG5XblJZMXJMc2cydXdXQg?oc=5",
+   "published": "2026-12-16T13:16:52+00:00",
+   "id": "db79e0648569",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "U.S. Envoys Decline to Call War in Ukraine an Invasion",
+   "source": "WSJ",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3cwaUUwYnZWbDBQVGZEcmJvYlNLbXItNHdoRDc4eFZYWG1XWUc5dU9ySm95R3hhZ2xMaEotTXZVYjFVRGRTTGgtZDY1SlZrTThmSXVzN09oMnFCVlBaS1VzS3VjSjRsRzBmOWE0Sjk0b29YMHpxNjZ0WGwyeDQ0OWw4THdjOE16TkZ5cXFBeWlqdw?oc=5",
+   "published": "2026-12-16T12:47:00+00:00",
+   "id": "0a4f6985ca39",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6433,36 +6457,9 @@
    "cat": "banques centrales",
    "raison": "Signal positif d'achat officiel, mais volume trop faible pour faire bouger le marché.",
    "method": "IA"
-  },
-  {
-   "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
-   "source": "The New York Times",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
-   "published": "2026-12-15T08:45:00+00:00",
-   "id": "240e1deeac4b",
-   "impact": -2,
-   "cat": "commerce",
-   "raison": "Apaisement des tensions tarifaires réduisant la prime de risque et la demande refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Taiwan's DPP criticized for aligning with external forces",
-   "source": "China Daily",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GQTJLb0EyX2lVejNmV2VzNkdZYllFckNZbzllZ1d5Z3hVUVhnRW1mZVpVc0RaSGtya0tvYWxIUmJSRWFyQ0xhVUhmNW1LVzhjTVhfYTBZbWFGeE0wZ1d0REFScE1jTXVaaGRNc2g1b0RFdWZ4djFoS2I4LWNlZw?oc=5",
-   "published": "2026-12-15T08:40:28+00:00",
-   "id": "54e36d46ccae",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Rhétorique habituelle de Pékin sans escalade militaire concrète, impact de valeur refuge négligeable.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|ec3c13057aab": 1795615300.8772333,
-  "post|2026-11-25T08:30:00-05:00": 1795615305.1225514,
-  "news|8086c0234c63": 1795616177.2487788,
   "news|065fa4f62103": 1795617092.3167865,
   "news|3ebbf6863e4c": 1795617969.5785198,
   "news|6333020ddacf": 1795617973.1363041,
@@ -7977,7 +7974,8 @@
   "news|6a11babf4c40": 1797427888.5014167,
   "brk|GOLD|pwh|dn|2026-12-14/2026-12-20": 1797427889.5377467,
   "pre15m|2026-12-16T09:00:00-05:00": 1797428773.5620513,
-  "post|2026-12-16T08:30:00-05:00": 1797429700.5678954
+  "post|2026-12-16T08:30:00-05:00": 1797429700.5678954,
+  "news|db79e0648569": 1797430752.168298
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8465,6 +8463,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-16T14:19:12.168464+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump: We May Strike Mount Al-Fas in Iran</b>\n📰 Yemen Online · Mer 16/12 14:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWdDhaV3hENnNmSnRzZTVzQTdpb3hXUGJHUkRDYzNLOFNDeTFGUTJBcXlHUTl0WkRFZjZWcGVwWkhiTWlPVG5XblJZMXJMc2cydXdXQg?oc=5"
+  },
+  {
    "ts": "2026-12-16T14:01:40.568943+00:00",
    "kind": "post_event",
    "text": "📊 <b>RÉCAP 31 MIN APRÈS L'ANNONCE</b>\n\n🇺🇸 <b>Core Retail Sales m/m</b> : prév. -0.1% (chiffre réel : voir ton calendrier)\n🇺🇸 <b>Retail Sales m/m</b> : prév. 0.0% (chiffre réel : voir ton calendrier)\n\n<b>Réaction :</b>\nDXY -0.04%\nTaux 10 ans +0.2 pb\nOr +3.1$ (extrême +5.5$, range 20.3$)\n\n⚪ Réaction mitigée : pas de lecture claire du marché\n😴 Petite réaction (moins de 25% de l'ATR) : l'annonce n'a pas changé la donne"
@@ -8758,11 +8761,6 @@
    "ts": "2026-12-15T17:31:31.591497+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin defends Russia’s war in Ukraine</b>\n📰 The Foundation for Defense of Democracies · Mar 15/12 17:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMieEFVX3lxTE5NcjI1UnpMMzNQeEdhbXd6amx5a3VDRVhNLWdHNWxNc1NaNngzck5Ob2F1dGJnQ082U3ZRX0Q4b0ZOSnNibzY2eXpQLVM2S2xmYUhEaGxQSllIOGJOWjdrTU0ycGhkZnJyRzV2bTRncTRWaXB6TWJuZg?oc=5"
-  },
-  {
-   "ts": "2026-12-15T17:16:17.331565+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies</b>\n📰 Fox Business · Mar 15/12 14:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxQUzlUNlBEX3lVV2xMekpUZXhsd3BUb2V4b21ubVlpemR6VzlyUV9rMlZsYzVCbmdWZ1Y0ZWVlOHhPQkhfSHQzVlgzWDIwMHU4VVJxZE8xaUR1VzZGdDl6b0RYaVJwck1OTnV2U2V1WndDT3NmNl9yM0tibGxaRVZtUmJDelJXQURjeUpVekExZTRZRmJ0TFc00gGcAUFVX3lxTFBRaXE4dXYySE5kUnVSNmg0YnVWLXFKTFRsMnNOdldyMXdfb0lwcVg1cU9iZ3ZyRUJRc2Rma2RxcEZxUDlmZFRZTkJyUGhvNGVLWG5QUzBHM2tKNE02S1hGY3FaVVdCdEh0SVV4WHUxOXFNcjg3elN4NGVUUFA0b1Aybm12YnVfYkRuOHoxYkl4V3R4UGh2bnE2Q2t1OA?oc=5"
   }
  ],
  "daily_forecast": {
