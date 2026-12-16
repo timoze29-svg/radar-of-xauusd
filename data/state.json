@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797436873.5889204,
+   "ts": 1797440485.4115655,
    "data": [
     {
      "title": "CPI m/m",
@@ -1056,10 +1056,6 @@
   }
  },
  "seen_news": [
-  "141b1dae04c8",
-  "3c7d5624c877",
-  "13e39b1e7127",
-  "1d0a80c035d0",
   "9219383ba0b9",
   "51193693fe0c",
   "f377c6b5df6b",
@@ -4055,7 +4051,11 @@
   "d0c392aabab4",
   "79871d904dc2",
   "54ae3aa7a96f",
-  "b30ff52f02a6"
+  "b30ff52f02a6",
+  "305cbc1b6f74",
+  "e6232902bcc4",
+  "67b3db545e00",
+  "4b14354f796b"
  ],
  "news": [
   {
@@ -5161,6 +5161,18 @@
    "cat": "dollar",
    "raison": "Raffermissement du dollar américain exerçant une pression baissière directe sur le métal jaune.",
    "method": "IA"
+  },
+  {
+   "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
+   "source": "AP News",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
+   "published": "2026-12-16T02:13:00+00:00",
+   "id": "e6232902bcc4",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war",
@@ -6445,23 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Tensions renouvelées au Moyen-Orient soutenant légèrement la prime de risque géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "The US dollar's big comeback shows American exceptionalism is alive, but stocks might pay the price",
-   "source": "Business Insider",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVMzOW5tOVJXZGR5SE9mTi15Z0F5dUROZ3N4NjdJcGpNS0NlblBCWXpRUHpzSnNZXzczRGFwR3pSWXhUQmhCOE1mTDhOSVNqQUdaemY4OWRzbmZUREVqOXlQZnBzV2dKaHZSM21tMEtnLXplNUZ3dUxzZ0RuLWVQZlFRbXp2OGFDeWs5djJHc0dWM3NGVHVGek5Sak1vUzVhVzF1dGJMbnJpUG1UUTR5WUZR?oc=5",
-   "published": "2026-12-15T10:50:00+00:00",
-   "id": "0c1e94b4ea9b",
-   "impact": -3,
-   "cat": "dollar",
-   "raison": "Rebond marqué du dollar américain exerçant une pression baissière mécanique sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|1b7c32bba4cd": 1795624290.0763664,
-  "brk|US10Y|h20|dn|2026-11-23/2026-11-29": 1795624291.11704,
   "brk|DXY|pdh|dn|2026-11-25": 1795626972.7064414,
   "news|b1eb0bc85d06": 1795627888.512046,
   "news|306427de0801": 1795627889.3163512,
@@ -7973,7 +7971,8 @@
   "news|c6f0f9c48e9b": 1797432443.3333588,
   "news|76064e8987e9": 1797433301.0710592,
   "news|564c5cdcbb1b": 1797436893.840026,
-  "news|c3945291de7b": 1797437771.40657
+  "news|c3945291de7b": 1797437771.40657,
+  "news|e6232902bcc4": 1797440506.6489978
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8461,6 +8460,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-16T17:01:46.649090+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does</b>\n📰 AP News · Mer 16/12 03:13\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5"
+  },
+  {
    "ts": "2026-12-16T16:16:11.406687+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Crude oil bounces off four-month lows on escalating Middle East tanker attacks</b>\n📰 TradingView · Mer 16/12 16:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTkU5Ykxta3pObnhlRzIwTkp6VjV5Qi1uRGJSTmRnVF8yWEIxbDBLNkxRQ0pHRTRHR3JCRUNMYmc3MDZQY1RHOVIxWWdYd0didGZDSTVQRkV2cmpCUWpYQnhnWk9KTTJrYUliZ1VrSGR4OVAwZzE2NDk0NGU4OXVOV2pLS0VHOFZDUWhsMmI3Q21GR0h3R3dxMkZsRVZCeWFCVlg3Skk3N1BDUzRCNTZEQ3ZXZDVlYV9EZXN4ZkVBZ1RFeDNWeTVEMGo3UlN2emliRVNLeWRiMDY?oc=5"
@@ -8754,11 +8758,6 @@
    "ts": "2026-12-15T19:31:30.638150+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says he’s ‘proud’ of Iran war, despite effect on oil prices</b>\n📰 CNN · Mar 15/12 20:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVRtV1NQM3d3QXlyeHd6SVhSQkVnY01jSmhxUzU4UmVwYnRKaVhMd1QwNDNYNVpfbDZNOFdFMzNPS0JtQTZtdzJuUW53cFVCMXJfcTE4a1RxUHVpbWhlTUtrS2trZEJZUzdtRFNUeWJMaVVOLXVjQUd6bld4RkJGZWtXdE5CaDRzVlNqZnVod0RGS0Vp?oc=5"
-  },
-  {
-   "ts": "2026-12-15T19:16:24.640984+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz</b>\n📰 EnergyNow.com · Lun 14/12 23:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMDkwVmRyeVVoMDB2N3dYVFFmeERKajZmVWJLWWRaM2ZKMV8zODdGSGFEOHpqWEpHSG1wM1JpOW5CMUV3angxLUtSNzRTMGFwSmJPQUNuUzFnZWUwTlIwRFNpcWk4OE9nZ1l0N2ZvamxZVl9zSE1lVWpyNWthdmJEUXlpeDQtaWd0R0lTbXZ5OWhzbTBNbVd5bC1sTVk2T3dvazFMWTZvUzlybTNOTmRGYWlTM280Ynl5?oc=5"
   }
  ],
  "daily_forecast": {
