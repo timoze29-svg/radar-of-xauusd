@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797396344.524387,
+   "ts": 1797399949.4147813,
    "data": [
     {
      "title": "CPI m/m",
@@ -1056,8 +1056,6 @@
   }
  },
  "seen_news": [
-  "9bca74e36e2d",
-  "ba3d97f2b239",
   "3c47972ca4fc",
   "a6e83928c83f",
   "df0f03918e75",
@@ -4055,9 +4053,23 @@
   "26a97740d3a0",
   "3b33d9d25804",
   "18f1ad49f5cb",
-  "0316679ca987"
+  "0316679ca987",
+  "a5ecd8c3eb22",
+  "c56973963315"
  ],
  "news": [
+  {
+   "title": "Trump Media merges with nuclear fusion firm TAE Technologies",
+   "source": "The Mary Sue",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVkxYZWl6VnlxcVh2cWVTQjAyOHVuNFdPMERSdWRyWnFLS0R3R2RzTWV1bkFnNm9kRFl4MkNRWlZHWl9wQlNya2lzamJDTzVyVmlWRlYyUmxuRDRPaXJxZVlkVVVMNjVmUmx1UERLaGlsMVBaSGZnYzlOU3BrNnJlTVNTbXBjbG9iRXFOVU1YTUtfdzhPeGNEMmhFOTZxemR0RzdCTlM3dnRRVnRZdkVvaEswN3VReTBKU1hYd1VQdjYwazhVakdhR2MwOW02QTFtTmpndFhGdzV6YktvQjl5Ty1ldlppdTgtX0lCeDdVUVQtZlY2?oc=5",
+   "published": "2026-12-16T05:30:00+00:00",
+   "id": "a5ecd8c3eb22",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "US-Iran de-escalation to ease credit strain: Fitch Ratings",
    "source": "Mettis Global",
@@ -6445,22 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Trêve temporaire diminuant légèrement la prime de risque géopolitique sur les valeurs refuges.",
    "method": "IA"
-  },
-  {
-   "title": "World leaders take aim at Trump’s tariffs at G20 summit",
-   "source": "Washington Examiner",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmRxLWZVYW9wU3JBS3V4OS1IUWlZX3Z1R1Q2WEFHOEJKVFZmUDNtZUJGWEkxT0JZcXRFeG9na1RHZFkwaVpOeFliMkxtUm92alZXUldiNDJFMmNQOXpFVFpKVDhZaWJ1d1l5SkpEOUVTNFZQclhHRHRmY0Zxai1BRUFvQWw3eUp6UlJ2d2hlcnk5dkNLMGFqRXBwWEhBZkRZTENN?oc=5",
-   "published": "2026-12-15T00:31:27+00:00",
-   "id": "8faa362b6470",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Incertitudes sur les guerres commerciales et craintes inflationnistes soutenant modérément l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|f0fc888c9195": 1795584877.5471117,
   "brk|GOLD|pdh|dn|2026-11-25": 1795585578.8222976,
   "news|d082a49ff931": 1795586495.22533,
   "rep|daily|2026-11-25": 1795586497.665637,
@@ -7985,7 +7984,8 @@
   "news|bc9cf455717f": 1797381967.1857128,
   "news|49bc325a0ca7": 1797391889.323399,
   "news|3747d2a73aec": 1797394600.2424242,
-  "brk|DXY|pdh|up|2026-12-16": 1797398171.1426582
+  "brk|DXY|pdh|up|2026-12-16": 1797398171.1426582,
+  "news|a5ecd8c3eb22": 1797399977.0259256
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8473,6 +8473,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-16T05:46:17.026007+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Media merges with nuclear fusion firm TAE Technologies</b>\n📰 The Mary Sue · Mer 16/12 06:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVkxYZWl6VnlxcVh2cWVTQjAyOHVuNFdPMERSdWRyWnFLS0R3R2RzTWV1bkFnNm9kRFl4MkNRWlZHWl9wQlNya2lzamJDTzVyVmlWRlYyUmxuRDRPaXJxZVlkVVVMNjVmUmx1UERLaGlsMVBaSGZnYzlOU3BrNnJlTVNTbXBjbG9iRXFOVU1YTUtfdzhPeGNEMmhFOTZxemR0RzdCTlM3dnRRVnRZdkVvaEswN3VReTBKU1hYd1VQdjYwazhVakdhR2MwOW02QTFtTmpndFhGdzV6YktvQjl5Ty1ldlppdTgtX0lCeDdVUVQtZlY2?oc=5"
+  },
+  {
    "ts": "2026-12-16T05:16:11.142711+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 105.96 → prix : <b>106.01</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.19 | 60j -0.14"
@@ -8766,11 +8771,6 @@
    "ts": "2026-12-15T07:46:13.757206+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Kuwait slams 'criminal Iranian attacks' as 'dangerous escalation'</b>\n📰 TRT World · Lun 14/12 15:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZTFZEcDBDS0NuMXltRGw2eVZSZlNEVGVFRVcxaHpURkp0NkZWYkdJYUtPZHEtWkYxcGxLRHByWGpDNjZXM3dYSE91REJTbXNDTEFNV2taQjU?oc=5"
-  },
-  {
-   "ts": "2026-12-15T07:01:38.114595+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor</b>\n📰 CNN · Lun 14/12 14:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjFmQVdHR0FMMFB3cXIwcmZWQm1KN3NIYXFNSXRqdk4wUXpPSUxWQlhNMkQ3MGNWWTZKQlNlU216SXpUbXhIUEFkdGd1NHoxSUppclV1bmEwbEtWTng4NzNkQUxzV2tkWk9vVGc3aU5RYTFCalZ4ZzNVYWhkTlJTTnlFVXM4VjRLX1R4Rl94ek9yN3M5V0o4SUZwb3VqT3kwVGZ3Sw?oc=5"
   }
  ],
  "daily_forecast": {
