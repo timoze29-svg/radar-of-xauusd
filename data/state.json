@@ -1056,11 +1056,6 @@
   }
  },
  "seen_news": [
-  "164cac4ee505",
-  "9bb6024b1397",
-  "4c5b5dfa4625",
-  "e55ccb4cc6b8",
-  "772be885653f",
   "d8c3bb509fc1",
   "f4fccd0c0cf9",
   "e678a213d8ec",
@@ -4055,9 +4050,26 @@
   "bcae21055eec",
   "6608485e18ed",
   "6e179dcdc1b4",
-  "bba39b6e23cf"
+  "bba39b6e23cf",
+  "d9fceec2dad6",
+  "e49357ca7760",
+  "14b7c18f009f",
+  "6082edadd334",
+  "ca5da2d3bf09"
  ],
  "news": [
+  {
+   "title": "Could regional rivalries widen Sudan’s war?",
+   "source": "Al Jazeera",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTGd3SVEtNkdEMWRUd0NJRzJabzF4T0p0Tk56NU9oM3FpUmk3bVFncU1ldGFFckozUHZUeno2S2Vuc1ZnSlA2NVlDbnpNUG1ieWJPLW16NnRvRDBESjhpZF9YS25pQV91NlRyOE9Sejg3MFRtWWc5bEhyQVdCRjEwT1ZHMHhPYnJSa1NF0gGQAUFVX3lxTE5QbVJWdlNYRDRfZnpWNUxNeWtVajBRcmQzZmx0MXNZbFZxMzcwblA1YUZvajV6TDAxbExJaGVGWmJPc1FVQjdrUGVLLS1DNXdBUUc1bHBoNFFPMC1GSFlZVlRORy1GNmFjRzdKakhZcnlCeWVHbnFKVHd1T19rZGE3Z2pHejZxRnJzREJmZFVjbQ?oc=5",
+   "published": "2026-12-16T00:11:45+00:00",
+   "id": "d9fceec2dad6",
+   "impact": 2,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Nigeria Eurobond yields climb on US Fed rate hike",
    "source": "Punch Newspapers",
@@ -4067,6 +4079,18 @@
    "id": "6608485e18ed",
    "impact": -10,
    "cat": "fed",
+   "raison": "baissier or (fed, taux)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Nigeria’s Eurobond yields climb on fed rate hike",
+   "source": "Punch Newspapers",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OUkFDZzF1MUpudUVqZ3plSUV3Y2VJYWJJRE9UTW54YTVuSTVaZkFWdWh1QnhIS0ZVWGRlbkdFR3RKX0VjdmpMV1VHV3NoaVdhMzd0N3h0Y2JKOHFFSlpuT0xxSHhLUnY2UG1vSlJNdlp0dHdSVnR3?oc=5",
+   "published": "2026-12-15T23:58:30+00:00",
+   "id": "ca5da2d3bf09",
+   "impact": -10,
+   "cat": "taux",
    "raison": "baissier or (fed, taux)",
    "method": "mots-clés"
   },
@@ -6433,30 +6457,6 @@
    "cat": "commerce",
    "raison": "Contrats industriels et désescalade douanière soutenant le sentiment de marché pro-croissance.",
    "method": "IA"
-  },
-  {
-   "title": "China's Xi rebukes protectionism after Trump praises tariffs",
-   "source": "Transport Topics",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rNS1pU09Hc1FHazJBbzdZUmtXQ2k3dUZCWExIWk03Ti0tMVNFYlI3OVVJRHBsaHh1enY0RG9XWFJBV200eUtlUkxtOXE5bk9BSVRmLW9WYWxNOHBfYUpkX1JfR0xRWUwx?oc=5",
-   "published": "2026-12-14T21:30:00+00:00",
-   "id": "b53cb69bf463",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Désaccord sino-américain persistant sur le protectionnisme maintenant une incertitude géopolitique sous-jacente.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump says he will sign trade deal with India after months of negotiations",
-   "source": "Yahoo! Finance Canada",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUk5lQm1KVDVzZjlDY1VCaXl6UGtodm1lLW9FOEthOVBIRWpGVzVlMndocUlWSWdOYzdJTjRGVG4tLWZuWnN1SkhVTHlRNzFMcktxQVZGQ0FuODFOZHp5c09aT0RqdUp2NW5vMVViT0M1TTF1anFaTEdYNXd5VDI3Tw?oc=5",
-   "published": "2026-12-14T21:08:29+00:00",
-   "id": "d6804a4543f4",
-   "impact": -1,
-   "cat": "commerce",
-   "raison": "Accord commercial bilatéral apaisant le risque tarifaire et favorisant l'appétit pour le risque.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7997,7 +7997,8 @@
   "news|dd359e7f111c": 1797375701.4503431,
   "news|4cda6cb94d10": 1797378372.7403576,
   "news|6608485e18ed": 1797379305.8840215,
-  "news|00a9d8309ef8": 1797379306.6374557
+  "news|00a9d8309ef8": 1797379306.6374557,
+  "news|ca5da2d3bf09": 1797381087.5207086
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8485,6 +8486,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-16T00:31:27.520778+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>Nigeria’s Eurobond yields climb on fed rate hike</b>\n📰 Punch Newspapers · Mer 16/12 00:58\n🧠 baissier or (fed, taux) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE1OUkFDZzF1MUpudUVqZ3plSUV3Y2VJYWJJRE9UTW54YTVuSTVaZkFWdWh1QnhIS0ZVWGRlbkdFR3RKX0VjdmpMV1VHV3NoaVdhMzd0N3h0Y2JKOHFFSlpuT0xxSHhLUnY2UG1vSlJNdlp0dHdSVnR3?oc=5"
+  },
+  {
    "ts": "2026-12-16T00:01:46.637533+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump claims US 'essentially won the war' in Iran, vows it will 'never' have nuclear weapon</b>\n📰 Anadolu Ajansı · Mer 16/12 00:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxOVG5wNjhJM2pvUEpkbTkyQVdseWxoelJ4Rk5sNEd1cmdvY2tyLXIwM3NPLTFsUVJmdndaMm9hQnZjc04yV1V6X3Itc1NJTHhWYl83VEZMLVRibUxmejdlR1NfX1ByRHJLNzkyajFCdUZfb2VTeWNLWDVMVEppUzVfOTQ1blhadmFQQ0U5OEZINDRJc0dMX1dfTkZ0OTZWTXlRcU9mTzNibGRSZHl5cEtBNWVmSVNOWVFqNl9HOXBLaFc1Nk5RSWdTSTFvZnRnOEU?oc=5"
@@ -8778,11 +8784,6 @@
    "ts": "2026-12-15T06:01:47.532074+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields</b>\n📰 The Economic Times · Mar 15/12 06:02\n🧠 haussier or (fed, taux) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVUFYdlgxcTNPVjZJX093ZlllT19qeF9qVUtscWRHemFBVTAwV1hZdGh3ZVhDTHhoZkxDWW5iUFBsN2gybEs2bjJDOWRPcHBubGtwQllUQl9jazhLVlNwV09oT010R0N4OUNGa2wtMTRPeENQdEthTXZsb2F4S0gyMXNTeGpQWkYzakdPbkdXTWFMQ0FGbThuaExiUGdub2h5T0NPX1lEWnlZWk5FTmVkb3ZqNmM1NXpSaXRsb04yazVqOFgzQUxDYUNUUmZoZXJkek9FTHM4WFBORGhsdGfSAeMBQVVfeXFMTVFwNEdzbUpoWHlLSFg1ZGd2UjFvZ3JNa2w2bVR4Qm1ISWd3QnJ5VGFyYXJkOTdFV1NRTmkxeUJFVlJnQWZ2OG1WVkNGMVpNMzNxWERDcUx1UDd3cGhEaGh4Mm1sS0djQkQ0S01kOUYtTXZIMFhCUG5qQlZlcmp2OXdrd08xVzJOUFpiUlNrVnBpcFExcThaSlViSEY4X2UtTE1FeFE2Q2wwTElvRHY1SndVUDM0WlZfV3RBcWlCbVNLWFFCSTQ5TVpqdHRPNUw2WmZTRUN3UmI3YmFiNTJYSllnU3M?oc=5"
-  },
-  {
-   "ts": "2026-12-15T05:46:16.228784+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Hawkish Fed Adds to Global Market Jitters</b>\n📰 Davy · Lun 14/12 15:59\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGItdDlGb2VsaXA5VjFQNy1TSndveTVjVlRjSE5yVGZDUmh1TlQ5UFVwWWRCQU42VzBZNGRwWGF4QW1NdngxeENvSDBLMElqNEFxVUVnX1VKWnM0RkFpQlppMElzTXkwcW1HQ1BNelU3c3BDRGlKVkdSVkt6NkFvUnc3bF9YUk50SW8xY2RYTm9sVEF6ZWt4R3pKSzkwLUhMWUN5cjVlcHh1T2dvb1hHMnNR?oc=5"
   }
  ],
  "daily_forecast": {
