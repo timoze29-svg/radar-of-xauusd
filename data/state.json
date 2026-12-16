@@ -1056,9 +1056,6 @@
   }
  },
  "seen_news": [
-  "190ded781afe",
-  "3a9c78bdba39",
-  "41114e8c7984",
   "dda9b9d94cf5",
   "ddfaacd1854a",
   "42f75fedbe02",
@@ -4055,9 +4052,24 @@
   "390235a03f74",
   "997799fa9cf7",
   "11b59b092dac",
-  "810c9e1cb637"
+  "810c9e1cb637",
+  "0ab164285fa2",
+  "3f001ab29c8b",
+  "b7e4747c17ce"
  ],
  "news": [
+  {
+   "title": "Trump, Eisenkot to discuss Iran strategy; Saudi Arabia urges free Hormuz passage TV7 Israel 16 Dec.",
+   "source": "TV7 Israel News",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmRHRtUkhaa3hubDVQOE1jd2stM09JX2ZFWkpvVGlLb2JjSjh3YVZhZlJ0QnFQSS1GeFdneXd6UW1QREJiWlpFOVUwRFRKT0FJR01Nb2QwdDdkSG9OSTJ0QUo3elNJdVdyMW9ac0xmSUJoMXRmTHFB?oc=5",
+   "published": "2026-12-16T19:33:13+00:00",
+   "id": "0ab164285fa2",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
    "source": "WTVB",
@@ -6445,18 +6457,6 @@
    "cat": "or",
    "raison": "Résilience technique et rôle de couverture contre une inflation persistante.",
    "method": "IA"
-  },
-  {
-   "title": "Ukraine strikes oil facility in Russia's Tambov Oblast, other military targets, General Staff says",
-   "source": "The Kyiv Independent",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ2E2SmEza054RmJtWVRwZDRCcDg0T3I0TW5tMlM4aWloM3JWb1doSjJjLTZpcWp6V21PbmsxTkdFQmwxUElKLU4zb3RYbmtGb0FIWm1xdVJzU1dOQWNSd01NNHh1Y1NMbmo2bkN6cUZmUXRZMG9zX0tsWWl6MU44Y2I5b0podkpYdkRRd1NFMmxLbXNQcmxFdFNsM1JpcXFfUDNwanlSM0VnWkljUGs3RUw4Q1NEanR3SFd3NTZRTmxHdw?oc=5",
-   "published": "2026-12-15T13:42:11+00:00",
-   "id": "a9f18973887a",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Risque de perturbation énergétique et escalade militaire soutenant la demande refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7973,9 +7973,10 @@
   "news|dfb0218eac88": 1797445887.3627098,
   "news|a436ee03e9f3": 1797446770.6208115,
   "news|390235a03f74": 1797449488.1089354,
-  "news|11b59b092dac": 1797449491.8987076
+  "news|11b59b092dac": 1797449491.8987076,
+  "news|0ab164285fa2": 1797450380.640712
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-05": {
@@ -8461,6 +8462,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-16T19:46:21.991210+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Dollar (DXY 5j) (-17), Momentum or (vs MM50) (-15), Taux réels 10 ans (20j) (+9)"
+  },
+  {
+   "ts": "2026-12-16T19:46:20.640809+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump, Eisenkot to discuss Iran strategy; Saudi Arabia urges free Hormuz passage TV7 Israel 16 Dec.</b>\n📰 TV7 Israel News · Mer 16/12 20:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTFBmRHRtUkhaa3hubDVQOE1jd2stM09JX2ZFWkpvVGlLb2JjSjh3YVZhZlJ0QnFQSS1GeFdneXd6UW1QREJiWlpFOVUwRFRKT0FJR01Nb2QwdDdkSG9OSTJ0QUo3elNJdVdyMW9ac0xmSUJoMXRmTHFB?oc=5"
+  },
+  {
    "ts": "2026-12-16T19:31:31.898807+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Yashar dismisses ex-ministers’ ‘lies’ after they claim Eisenkot blocked Iran strike</b>\n📰 The Times of Israel · Mer 16/12 16:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGdTbHhTVFQ5SHpEd1h0RU9lckhXRkZDTEd5SWxZM3FvVFVuOHFQdVBaeTR4LWlkY2N3OV9FdXdUUThOb3Zha19zNDM5aXAzaXVzb1VWbXRfTUpOZ3NGNkhqSTVCaUVEOF9fdmFEN1Q4RFVEc1Z0X09Ic0RwSFdYS3ZvYlo3RTZEd3ZZYTctM0xOQUZmUHhTTXNwVG05ank2NTluc19KVlZBRnEtSEHSAbMBQVVfeXFMT3doUHRpLUswZlZja2VNZ1M5cG05WjdFQks5Qk42SWlIMHlWM3V4OG9UUXN4am9GM29ITzFTaTNJdERfczUtaXBCSDAtbG80WTNxYldkSkU0c2FqVlFoSUxKbWM2RUFkNkMtZEJJRjFJZnR1YWdYWUpGRldkR1MyMS1CUkxOcjZiazFrZU5CQmUwWUdIYXJXN0JfNS12OUl1cG5COHJRY25xWFBnMVhrdGVwVUU?oc=5"
@@ -8749,16 +8760,6 @@
    "ts": "2026-12-16T00:01:45.884089+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>Nigeria Eurobond yields climb on US Fed rate hike</b>\n📰 Punch Newspapers · Mer 16/12 00:58\n🧠 baissier or (fed, taux) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE1OUkFDZzF1MUpudUVqZ3plSUV3Y2VJYWJJRE9UTW54YTVuSTVaZkFWdWh1QnhIS0ZVWGRlbkdFR3RKX0VjdmpMV1VHV3NoaVdhMzd0N3h0Y2JKOHFFSlpuT0xxSHhLUnY2UG1vSlJNdlp0dHdSVnR3?oc=5"
-  },
-  {
-   "ts": "2026-12-15T23:46:12.740456+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump threatens to strike Iran's Pickaxe Mountain 'if it's needed'</b>\n📰 Israel National News · Mer 16/12 00:17\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE9URVpCWUFHelM3RkQ0bDJteUo0MG1zTjdXQ0JGTGlJcjFubnAzUDlGajlSR2NCNG5nYi1xY2FBNDRfeFVHSm81VFpBamotZ1pBejVhUFppeWRZZw?oc=5"
-  },
-  {
-   "ts": "2026-12-15T23:01:41.450460+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Kevin Warsh’s defiant rate hike: a signal of Trump’s lame-duck presidency</b>\n📰 The Irish Times · Mar 15/12 07:03\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQTXlIRnZMQ2xSTVpOS1picjJ6bGpUNkVWLWNadUFJZVZZYjFVZ2lRQ3drRDF2WmdaS2Z2dXo5QkVaTW02RXZNd19lbXVYWjYtUjdIaFB0bnVEbHFHaWRDY0N3clFEQmoybGxRRTFoM01XaFdYaHhVQURIRnZOMjdOdzRfTWFMcGcyTGd5TXFWUXluUTBuYjRFckRwb2hkU2szMFlPWWIzYy1nUXJ2MHBYV3VsT2M1a2RyNEE?oc=5"
   }
  ],
  "daily_forecast": {
