@@ -1056,12 +1056,6 @@
   }
  },
  "seen_news": [
-  "d8c3bb509fc1",
-  "f4fccd0c0cf9",
-  "e678a213d8ec",
-  "aac4454e89e7",
-  "666b6c8b9898",
-  "934420171877",
   "c63b06017400",
   "3d3471f30e71",
   "931f206253bd",
@@ -4055,7 +4049,13 @@
   "e49357ca7760",
   "14b7c18f009f",
   "6082edadd334",
-  "ca5da2d3bf09"
+  "ca5da2d3bf09",
+  "a9fe65dd0551",
+  "7156caf9d3d6",
+  "496f585fe1bb",
+  "00e59d17ff97",
+  "bc9cf455717f",
+  "3daf954a815c"
  ],
  "news": [
   {
@@ -4066,6 +4066,18 @@
    "published": "2026-12-16T00:11:45+00:00",
    "id": "d9fceec2dad6",
    "impact": 2,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit",
+   "source": "AFP.com",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGFGMnNNbnBvMFNFdy1Ga1o3ZkppNUVhT3FFdGxlS2UzejZza3FCanhrczdJN3A1RUgySDVqbkRuUEo2ZVpCa2xVUTNwY2dSQVJiOHhUa2FRRW1WYmZNcjZKNmlZekFiUWVSVnBMUHVqN3hkNGItOWhvWnBFaTZmTmJwbV9VdUN1?oc=5",
+   "published": "2026-12-16T00:08:05+00:00",
+   "id": "bc9cf455717f",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6445,22 +6457,9 @@
    "cat": "commerce",
    "raison": "Réduction des droits de douane et soutien aux exportations US favorables au dollar.",
    "method": "IA"
-  },
-  {
-   "title": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on American goods",
-   "source": "Spectrum News",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd2RCN2psWkdQMFg2amRKalNUeGVxeUJsdi1XWWlkSkRuVGpfRTE0UUtBakk2MUdDeHJ1VFZUcU1uenJEZF80Z1ZzbzV0UnVtRzByV1MxTXh5SC1jbGs5d3ZyZl92YXV1S1VfNmhrSzhETlZPSFFMc3gwRHhWMUdPWl9ZU0Z0anlPbHZGLWlveVdXQQ?oc=5",
-   "published": "2026-12-14T21:32:00+00:00",
-   "id": "02793f705938",
-   "impact": -2,
-   "cat": "commerce",
-   "raison": "Contrats industriels et désescalade douanière soutenant le sentiment de marché pro-croissance.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|feb30b39cd72": 1795567565.5622337,
   "news|1a783647c772": 1795569363.7898598,
   "news|83bc7ec5b9ce": 1795569364.674637,
   "news|2b2f71607cee": 1795569365.5237052,
@@ -7998,7 +7997,8 @@
   "news|4cda6cb94d10": 1797378372.7403576,
   "news|6608485e18ed": 1797379305.8840215,
   "news|00a9d8309ef8": 1797379306.6374557,
-  "news|ca5da2d3bf09": 1797381087.5207086
+  "news|ca5da2d3bf09": 1797381087.5207086,
+  "news|bc9cf455717f": 1797381967.1857128
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8486,6 +8486,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-16T00:46:07.185794+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump deepens Zelensky rift as Ukraine war hijacks G20 summit</b>\n📰 AFP.com · Mer 16/12 01:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGFGMnNNbnBvMFNFdy1Ga1o3ZkppNUVhT3FFdGxlS2UzejZza3FCanhrczdJN3A1RUgySDVqbkRuUEo2ZVpCa2xVUTNwY2dSQVJiOHhUa2FRRW1WYmZNcjZKNmlZekFiUWVSVnBMUHVqN3hkNGItOWhvWnBFaTZmTmJwbV9VdUN1?oc=5"
+  },
+  {
    "ts": "2026-12-16T00:31:27.520778+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>Nigeria’s Eurobond yields climb on fed rate hike</b>\n📰 Punch Newspapers · Mer 16/12 00:58\n🧠 baissier or (fed, taux) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE1OUkFDZzF1MUpudUVqZ3plSUV3Y2VJYWJJRE9UTW54YTVuSTVaZkFWdWh1QnhIS0ZVWGRlbkdFR3RKX0VjdmpMV1VHV3NoaVdhMzd0N3h0Y2JKOHFFSlpuT0xxSHhLUnY2UG1vSlJNdlp0dHdSVnR3?oc=5"
@@ -8779,11 +8784,6 @@
    "ts": "2026-12-15T06:01:48.517323+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Yemen Armed Forces spokesman : Saudi Arabia launches 174 attacks in 24 hours as aggression escalates</b>\n📰 presstv.co.uk · Mar 15/12 05:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.presstv.co.uk/Detail/2026/12/15/783205/yemen-saudi-arabia-launches-174-attacks-in-24-hours-as-aggression-escalates"
-  },
-  {
-   "ts": "2026-12-15T06:01:47.532074+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields</b>\n📰 The Economic Times · Mar 15/12 06:02\n🧠 haussier or (fed, taux) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVUFYdlgxcTNPVjZJX093ZlllT19qeF9qVUtscWRHemFBVTAwV1hZdGh3ZVhDTHhoZkxDWW5iUFBsN2gybEs2bjJDOWRPcHBubGtwQllUQl9jazhLVlNwV09oT010R0N4OUNGa2wtMTRPeENQdEthTXZsb2F4S0gyMXNTeGpQWkYzakdPbkdXTWFMQ0FGbThuaExiUGdub2h5T0NPX1lEWnlZWk5FTmVkb3ZqNmM1NXpSaXRsb04yazVqOFgzQUxDYUNUUmZoZXJkek9FTHM4WFBORGhsdGfSAeMBQVVfeXFMTVFwNEdzbUpoWHlLSFg1ZGd2UjFvZ3JNa2w2bVR4Qm1ISWd3QnJ5VGFyYXJkOTdFV1NRTmkxeUJFVlJnQWZ2OG1WVkNGMVpNMzNxWERDcUx1UDd3cGhEaGh4Mm1sS0djQkQ0S01kOUYtTXZIMFhCUG5qQlZlcmp2OXdrd08xVzJOUFpiUlNrVnBpcFExcThaSlViSEY4X2UtTE1FeFE2Q2wwTElvRHY1SndVUDM0WlZfV3RBcWlCbVNLWFFCSTQ5TVpqdHRPNUw2WmZTRUN3UmI3YmFiNTJYSllnU3M?oc=5"
   }
  ],
  "daily_forecast": {
