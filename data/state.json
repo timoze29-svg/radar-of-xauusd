@@ -1056,11 +1056,6 @@
   }
  },
  "seen_news": [
-  "5c9654c8f8b4",
-  "43f22c2d38c7",
-  "87af317e98f5",
-  "66eadac9b526",
-  "24d9a6db6d1b",
   "0afacdbca951",
   "0202e03d8359",
   "c69a8f2f6a18",
@@ -4055,9 +4050,26 @@
   "ad1fdd3b6396",
   "88c0640a9f15",
   "807557d44885",
-  "4c05d3fdfb67"
+  "4c05d3fdfb67",
+  "c47e8d37341f",
+  "87e1fe6bad65",
+  "05e7f1e91cf4",
+  "0790376a8153",
+  "8888159b7ecf"
  ],
  "news": [
+  {
+   "title": "Yashar rejects 'lies and incitement' from Katz, Smotrich after they claim Eisenkot blocked Iran strike",
+   "source": "The Times of Israel",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdFRLMGpMTmE1ZnZjbHFBaHppclNFa0FvZFJvQ0NOeWstYVVBV3M3WGtXU3BiZXlELVVIbXBRYjdXUktkaldfM0tvZUV1cXlqcHBxVTNrZWxzblFhc2J3eE9XSWtsdVlBVDJrZE9QbDdmM29FZWswaEF1bThWY3Bsb0d5SVBIbWtjMi1YeFVyOHBTdmtzU0E3anVSVnNER19JMTk1ZVZ0T05IdlBNN2NPQUhaLXpjOUVzcThKcXpMWDRnZnB0Z0dVQk1qWmx0X2w5ZHh3ZF9HYTNoWVNTb3c?oc=5",
+   "published": "2026-12-16T12:08:11+00:00",
+   "id": "87e1fe6bad65",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv",
    "source": "DW.com",
@@ -6445,25 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Dialogue transdétroit apaisant marginalement les tensions géopolitiques régionales.",
    "method": "IA"
-  },
-  {
-   "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
-   "source": "CNBC",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5",
-   "published": "2026-12-15T07:26:04+00:00",
-   "id": "05cf2a76135a",
-   "impact": 5,
-   "cat": "taux",
-   "raison": "haussier or (taux)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|c20a15748dc1": 1795607168.425412,
-  "pre15m|2026-11-25T07:25:00-05:00": 1795608096.2886658,
-  "news|1cd5b702515e": 1795608985.2225456,
-  "pre1h|2026-11-25T08:30:00-05:00": 1795608986.2319233,
   "news|0e1de5250ff8": 1795609938.2147517,
   "news|c20b5477cf78": 1795609941.6896195,
   "news|974132f0d93b": 1795611698.499418,
@@ -7981,9 +7977,11 @@
   "news|e69c84a19a64": 1797410791.0531456,
   "news|823ac0cb1e14": 1797416357.1369152,
   "brk|GOLD|pdh|dn|2026-12-16": 1797418088.283635,
-  "news|41540c0ab554": 1797419960.3654287
+  "news|41540c0ab554": 1797419960.3654287,
+  "news|87e1fe6bad65": 1797423396.8877199,
+  "pre1h|2026-12-16T08:30:00-05:00": 1797423398.947908
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-05": {
@@ -8469,6 +8467,21 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-16T12:16:38.948525+00:00",
+   "kind": "pre_event",
+   "text": "⏳ <b>DANS 73 MIN — 14:30</b>\n\n🇺🇸 <b>Core Retail Sales m/m</b>  prév. -0.1% | préc. 0.6%\n🇺🇸 <b>Retail Sales m/m</b>  prév. 0.0% | préc. 0.2%\n🥇 Consommation\n\n<b>Scénarios pour l'or :</b>\n🔺 Au-dessus de -0.1% (économie plus forte que prévu) → moins de raisons de baisser les taux → dollar ↑ → <b>or ↓</b>\n🔻 En dessous de -0.1% → effet inverse → <b>or ↑</b>\n\n📌 Contexte : DXY +0.50% aujourd'hui · taux 10 ans +0 pb · biais or -14 (Neutre)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 116$ → attends-toi à des mèches rapides."
+  },
+  {
+   "ts": "2026-12-16T12:16:38.071354+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Dollar (DXY 5j) (-16), Momentum or (vs MM50) (-14), Taux US 10 ans (5j) (+10)"
+  },
+  {
+   "ts": "2026-12-16T12:16:36.887807+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Yashar rejects 'lies and incitement' from Katz, Smotrich after they claim Eisenkot blocked Iran strike</b>\n📰 The Times of Israel · Mer 16/12 13:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdFRLMGpMTmE1ZnZjbHFBaHppclNFa0FvZFJvQ0NOeWstYVVBV3M3WGtXU3BiZXlELVVIbXBRYjdXUktkaldfM0tvZUV1cXlqcHBxVTNrZWxzblFhc2J3eE9XSWtsdVlBVDJrZE9QbDdmM29FZWswaEF1bThWY3Bsb0d5SVBIbWtjMi1YeFVyOHBTdmtzU0E3anVSVnNER19JMTk1ZVZ0T05IdlBNN2NPQUhaLXpjOUVzcThKcXpMWDRnZnB0Z0dVQk1qWmx0X2w5ZHh3ZF9HYTNoWVNTb3c?oc=5"
+  },
+  {
    "ts": "2026-12-16T12:01:54.460208+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Dollar (DXY 5j) (-16), Momentum or (vs MM50) (-14), Taux US 10 ans (5j) (+10)"
@@ -8752,21 +8765,6 @@
    "ts": "2026-12-15T15:16:11.446705+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Media group’s merger with nuclear fusion company approved</b>\n📰 Financial Times · Lun 14/12 18:52\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUpwOVVydWxOSjRfeDI5RTlWckZzTTBldGZjXzVlUTBtX21jV3ZGYkFXOVJPcmVXRVhNWUZreTBOcWxPRVJCd2JTUXJKQ1FHMjF2eW1wMml6eS1MLUR1ckJyUk1CSjlzMnQ2R1NVMXJDU1R3cnVNZzRhV2FqZUQ5Mnh2TE8?oc=5"
-  },
-  {
-   "ts": "2026-12-15T14:46:18.632998+00:00",
-   "kind": "pre_event",
-   "text": "⏰ <b>14 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>FOMC Member Bowman Speaks</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
-  },
-  {
-   "ts": "2026-12-15T14:46:14.867849+00:00",
-   "kind": "dollar_pressure",
-   "text": "⚠️ <b>DOLLAR SOUS PRESSION — risque de baisse</b>\n🥇 Lecture : <b>HAUSSIER pour l'or</b>\n\n<b>Sur les 60 dernières minutes :</b>\n✅ DXY -0.12%\n▫️ Taux US 10 ans -0.6 pb\n✅ Pétrole -0.70%\n✅ EUR/USD +0.14%\n▫️ News dollar/Fed : 1 (impact moyen or -3.0)\n   • Gold and silver prices rebound despite hotter-than-expected core PPI – Kitco AM Report\n\n📊 <b>Historique (≈2 ans en H1)</b> : quand on a eu au moins 3 signaux sur 4 dans ce sens,\nle dollar a continué à baisser dans <b>52%</b> des cas sur 2h,\net l'or a monté dans <b>55%</b> des cas (moyenne +1.3$, sur 246 cas).\n<i>Pour comparer : l'or monte 53% du temps sur 2h en général.</i>"
-  },
-  {
-   "ts": "2026-12-15T14:01:48.041641+00:00",
-   "kind": "post_event",
-   "text": "📊 <b>RÉCAP 31 MIN APRÈS L'ANNONCE</b>\n\n🇺🇸 <b>Core PPI m/m</b> : prév. 0.2% (chiffre réel : voir ton calendrier)\n🇺🇸 <b>PPI m/m</b> : prév. -0.1% (chiffre réel : voir ton calendrier)\n\n<b>Réaction :</b>\nDXY -0.00%\nTaux 10 ans -0.4 pb\nOr -20.8$ (extrême -24.3$, range 21.2$)\n\n⚪ Réaction mitigée : pas de lecture claire du marché\n😴 Petite réaction (moins de 25% de l'ATR) : l'annonce n'a pas changé la donne"
   }
  ],
  "daily_forecast": {
