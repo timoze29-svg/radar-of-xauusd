@@ -1056,11 +1056,6 @@
   }
  },
  "seen_news": [
-  "30df0fd6368b",
-  "8f8ef8c70907",
-  "54d8f98ef411",
-  "631afa953eaa",
-  "f4eccfa3d418",
   "cf2813d61559",
   "3625ca0a1b2c",
   "73844681adf1",
@@ -4055,7 +4050,12 @@
   "0cff4e20504c",
   "15ca5e0b7736",
   "48131559bfda",
-  "ca2d4b403b67"
+  "ca2d4b403b67",
+  "5bc4ed6f6cb7",
+  "bc89b47d0f95",
+  "0ec49e712477",
+  "61222b354acb",
+  "0f2c3ed631c1"
  ],
  "news": [
   {
@@ -4065,6 +4065,18 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWHEtWTY3TERSYmlZUWJyUVFqWWk1cDBHM0V5NEM4VDYtSElGTF9jSjc0M01ZME84STZYWHVrOFBXVTN5TkUwWmZDbndxM1FqOVdFUzFnal9GMGI0di1aVFVxYVhIdHZUSFllRUxFZzlmRWRLNFJaZ1U5TjVvU3pGaTN0VQ?oc=5",
    "published": "2026-12-17T15:00:23+00:00",
    "id": "48a44e487953",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "ECB Hikes for Third Time to Combat Iran-War Boost to Inflation",
+   "source": "Bloomberg.com",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkhzc3hvWEUtQ3RKNWRCR1ZvTERGQU1ta1NyNm9rcHBDN3lpYnlaQWo4Zk5GajhjTS13TndVcDFSOGFjZ1lYMUpZQkE3ZXJla1V3dGx1RC1aUzVrSjFIczRuazhPZ09HSWdfdTBHcU9IaGE0Q0o1emk3cDFQRE5ORmR5TmpJRzhPZ2tqTVhXSVpQNXVydHozS0MteEg2MTQ1SmkzZjZ4cmMxVmZzMlNjdzlIQQ?oc=5",
+   "published": "2026-12-17T14:46:28+00:00",
+   "id": "0ec49e712477",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6445,22 +6457,9 @@
    "cat": "taux",
    "raison": "Économie US vigoureuse et appétit pour le risque défavorables à l'or sans rendement.",
    "method": "IA"
-  },
-  {
-   "title": "Trump says Iran war funded through January as Israel warns of chemical weapons development",
-   "source": "WBFF",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdzk5WWxPOGN0d0Zib1hrUFhvOUpyZGlGcUZodmc4T2Ricm5kNnFCRUJuM09JSWIxSUYyNTBmRnZWUU9iakUzc1JvV1k2TXhqX0pzR3pMdnJVYzNNV0ZxZUlGY05XWXl4Y2xjZWFwUXR4cE80M3NKM3p6RnRZMTM5OUZIRFBwaS1kakhvNGpsOVQ3c280Y3NVRThONDBqbmswWGJGbkdUX043WkNrclVWSXBBc3pJRzBEUXlkbl9oNjM5ei11T2JNRWpKQndlUUVkQXV3eUt1RFVGSHlIdWJUWGo2SGY4b3lCWnBxUjVhaHVYenZidWc?oc=5",
-   "published": "2026-12-16T07:39:13+00:00",
-   "id": "842abc969bcd",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Rhétorique belliqueuse sur l'Iran et risque d'escalade régionale stimulant les flux refuges.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|5f22fa985df6": 1795706175.0648053,
   "news|694272255bf0": 1795710686.4675243,
   "news|1906c4ee4cf9": 1795715164.2002757,
   "news|94ae8eb50ad8": 1795716099.3371732,
@@ -7955,7 +7954,8 @@
   "post|2026-12-17T08:45:00-05:00": 1797516623.3988004,
   "news|cee3b7b3fdc2": 1797516964.4150748,
   "news|e3b1792d3245": 1797516965.301534,
-  "news|48a44e487953": 1797520568.663323
+  "news|48a44e487953": 1797520568.663323,
+  "news|0ec49e712477": 1797521674.2245064
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8443,6 +8443,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-17T15:34:34.224620+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>ECB Hikes for Third Time to Combat Iran-War Boost to Inflation</b>\n📰 Bloomberg.com · Jeu 17/12 15:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkhzc3hvWEUtQ3RKNWRCR1ZvTERGQU1ta1NyNm9rcHBDN3lpYnlaQWo4Zk5GajhjTS13TndVcDFSOGFjZ1lYMUpZQkE3ZXJla1V3dGx1RC1aUzVrSjFIczRuazhPZ09HSWdfdTBHcU9IaGE0Q0o1emk3cDFQRE5ORmR5TmpJRzhPZ2tqTVhXSVpQNXVydHozS0MteEg2MTQ1SmkzZjZ4cmMxVmZzMlNjdzlIQQ?oc=5"
+  },
+  {
    "ts": "2026-12-17T15:16:08.663444+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Congressional Leaders Should Make the Moral Case Against the Iran War</b>\n📰 Foreign Policy · Jeu 17/12 16:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxPWHEtWTY3TERSYmlZUWJyUVFqWWk1cDBHM0V5NEM4VDYtSElGTF9jSjc0M01ZME84STZYWHVrOFBXVTN5TkUwWmZDbndxM1FqOVdFUzFnal9GMGI0di1aVFVxYVhIdHZUSFllRUxFZzlmRWRLNFJaZ1U5TjVvU3pGaTN0VQ?oc=5"
@@ -8736,11 +8741,6 @@
    "ts": "2026-12-16T20:47:49.810985+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Said, Again, That We Won the War in Iran</b>\n📰 The Contrarian · Mer 16/12 21:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE1FVjRYcVlRRVpJRlJ6ZjltUnBreHpxcnBYVmF5WG9MczBWOEZCWE5hNkNSV2lrZGVQR19MNjRBd0F2b3E2aGFNYTlMQzk5RG5HTmhZRDRGTEtORThZZXg4UU83Y3VTSWhaUVNWWVZTT1RXU1E?oc=5"
-  },
-  {
-   "ts": "2026-12-16T20:16:19.123895+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>‘It takes two to tango’: Trump says Putin wants to end Ukraine war and Zelensky doesn’t</b>\n📰 The Washington Post · Mer 16/12 20:53\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilwJBVV95cUxNVGM5U0JiNHZpTE54T1NXQlZSTmtVNGZTb29JWDc0V1ZIbkN2NXBlV3pONWdTai1hZVRfYWprYjVmQlgxOGVKRmN4eUhySVdBbDlrTVliYmVCTzNIay12SEx4akVFUW02aTVQZnREWEo5U2ZxZi10MGJRTUZ5blFUV05tZ0VYelhGZldxOWFvaDRNemdIX0hmUXc3TVJDNEVVTGNpdWZ2Y0pmWlBGNnRCaGsyNlVOQS1TTFFrUFlWdVozTDFyc0FTalg0RTJEYjlTOGJ1RFQ0aVRiT05aaTJSM1I1ZlVVRGYwMmhsWnhYU3ZyX1lSNlVMZ25yY3dHemE0NF91ckNQbmpXQ1o4cHd4NV9RaWc5eWM?oc=5"
   }
  ],
  "daily_forecast": {
