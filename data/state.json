@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1797462116.6497712,
+   "ts": 1797484588.7681026,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -1056,8 +1056,6 @@
   }
  },
  "seen_news": [
-  "52b5b77c81ad",
-  "7b4aa36fa356",
   "40e252378b43",
   "940ffbfca78a",
   "30326216b09d",
@@ -4055,9 +4053,23 @@
   "786822372c15",
   "3cbe03e91ce1",
   "ba75880c7ba1",
-  "df2a3921dcd9"
+  "df2a3921dcd9",
+  "284aa4614b44",
+  "bf70f189fbab"
  ],
  "news": [
+  {
+   "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
+   "source": "The National",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
+   "published": "2026-12-17T04:59:10+00:00",
+   "id": "bf70f189fbab",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "US/Israel-Iran war: What UAE residents need to know today (Dec. 17)",
    "source": "Gulf News",
@@ -4080,6 +4092,18 @@
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "‘This isn’t what I want to be a part of’: Air Force officer leaves military over Iran war",
+   "source": "MS NOW",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9USW5hWlFFcTVhYVdvZGpUMHlkS3pJdXN4OHdYQlNBWE93UzFIbHpfT19RRzE2NnVsdEd4Q0dMOVQ3Sjc4bHNJSlFLSmhrSnREZEJPeTlkYWtxWHBzMi03REpSOWdGOWhHNG1ScC14dlR0Szg?oc=5",
+   "published": "2026-12-17T04:06:00+00:00",
+   "id": "284aa4614b44",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6433,36 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Révélations rétrospectives sur des frappes avortées, impact de marché très marginal.",
    "method": "IA"
-  },
-  {
-   "title": "Trump’s media firm shifts focus again, this time to nuclear power",
-   "source": "Los Angeles Times",
-   "theme": "Trump",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjFuUG5vdHliRlV3dUhONDVKMTJLRzNONEZtS1hTbU9WcmRJSHFzNERPRUFPbURRQUhUcVpxVjhmWGM2SlhZYXBwNmktX2RnMjdfSHRYaU1IS19MZklhRXREaUxiVVdPVDdyOVJiVllfaUJ3UDNYSWNQQlh6NXJ6UWd2a3ZaZ2F0czYxdHFRVEpXM19nZG9BU05fUDVweXJITzBsa3lLcjFWa09oa0FEblNlaw?oc=5",
-   "published": "2026-12-15T18:39:17+00:00",
-   "id": "76b121ffedf4",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit",
-   "source": "Audacy",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZVJjQW9VcGpWUmZwSVdfcVl5T1hCdFkyR3liY3F2Nk5oX2tZV1YxM3F0T1gxN3UxNU45Q1Q4NnUyYWJEb0xKUGZ5dWt5OE95Z0c2LUJfWkFjOGs4VTRKdkxCZXFWS2gxbkIxektoYktUTWhvcDlxS1o2NlFfdW50OFpHcEV0Q2RpbDBIa180dl9DTHVka1Jpek9abjJpdno5ODh5RQ?oc=5",
-   "published": "2026-12-15T18:32:00+00:00",
-   "id": "f22ec3d66985",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Frictions commerciales potentielles avec Trump apportant un léger soutien défensif.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "brk|GOLD|pdh|up|2026-11-26": 1795670170.9263413,
-  "cyc_end|2026-11-23/2026-11-29": 1795670171.9742324,
-  "cyc_rev|2026-11-23/2026-11-29": 1795670172.9347937,
   "news|48a2f0fb00c5": 1795671089.3761275,
   "rep|daily|2026-11-26": 1795672918.3658805,
   "news|841ab0b4c6fa": 1795675568.9042687,
@@ -7963,7 +7960,11 @@
   "news|e182776e39d2": 1797475570.4314182,
   "news|a048d7ddcbff": 1797475574.1250017,
   "news|5a1fed83782b": 1797482766.9584208,
-  "news|df2a3921dcd9": 1797483695.1452758
+  "news|df2a3921dcd9": 1797483695.1452758,
+  "news|284aa4614b44": 1797484612.476068,
+  "big|COPPER|2026-12-17": 1797484616.1914823,
+  "cyc_end|2026-12-14/2026-12-20": 1797484617.160672,
+  "cyc_rev|2026-12-14/2026-12-20": 1797484618.1013596
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8451,6 +8452,26 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-17T05:16:58.101409+00:00",
+   "kind": "cycle",
+   "text": "✅ <b>INVERSION HEBDO CONFIRMÉE</b>\nPhase 2 (jeu→ven) : lun→mer = -117.5$, depuis mercredi +58.2$ → inversion en cours ✅\nRetracement actuel : 49.5% du mouvement lun→mer"
+  },
+  {
+   "ts": "2026-12-17T05:16:57.160749+00:00",
+   "kind": "cycle",
+   "text": "🔄 <b>CYCLE HEBDO — FIN DE PHASE 1</b>\n\nLun→Mer : <b>-117.5$</b> (mouvement FORT)\nHistorique : inversion jeu→ven dans <b>52.9%</b> des semaines baissières (53.2% quand le mouvement est fort)\nRetracement médian quand ça inverse : 90.6%\n\n🎯 Zones de retour : 38.2% 3683.69 | 50% 3697.55 | 61.8% 3711.42\n📈 Biais jeu→ven : RETOUR À LA HAUSSE — à confirmer avec le biais macro."
+  },
+  {
+   "ts": "2026-12-17T05:16:56.191539+00:00",
+   "kind": "big_move",
+   "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Cuivre\n+0.1910 aujourd'hui = 1.5× l'ATR\n🥇 🟢 haussier pour l'or"
+  },
+  {
+   "ts": "2026-12-17T05:16:52.476157+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>‘This isn’t what I want to be a part of’: Air Force officer leaves military over Iran war</b>\n📰 MS NOW · Jeu 17/12 05:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE9USW5hWlFFcTVhYVdvZGpUMHlkS3pJdXN4OHdYQlNBWE93UzFIbHpfT19RRzE2NnVsdEd4Q0dMOVQ3Sjc4bHNJSlFLSmhrSnREZEJPeTlkYWtxWHBzMi03REpSOWdGOWhHNG1ScC14dlR0Szg?oc=5"
+  },
+  {
    "ts": "2026-12-17T05:01:35.145345+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US/Israel-Iran war: What UAE residents need to know today (Dec. 17)</b>\n📰 Gulf News · Jeu 17/12 05:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbEs0NGFFUWM5SXJ6NmUxYV9TQWgyb0xJOXM5WHludTVFQ0JUaTc1YTRrT3pnMmwzQTNaU2l0RVFPUnRJWDZuSHlKYTdsS21wOTdfRHJHeDJveHRPa01DRjdGMVNxck12TzJiaTR0ZUgzUHNER2x6NHUySllLRTZvOHV6enU1akpRN3NwbDdQQl9pbFctOWJNYXZ4Yy1lY2xVaGNEYmtoT2ZJd9IBvAFBVV95cUxQT3QwOWY2TUdmY0docEJnb3BNNFE3SE1maTdRLU1BQTFDZ0s2QzZNZlRxaS1TeU5mdW1HZHozcHY5TDFMTW9jRTNrOVRiWDFpMXEyMlZHUFV0UEw0WVlWYzBOdk5JZ2NpdnczY1NMVWNJRWp0UVVud0llc2tpUTNZc0hmR1E0RzhZR2xYdXdqN185TUJjMG5OU2tGY21BSFNjMWd0LVZHc0RtOUlfVFBxTTZzTUluY0stQ0hMWg?oc=5"
@@ -8729,26 +8750,6 @@
    "ts": "2026-12-16T12:16:38.071354+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Dollar (DXY 5j) (-16), Momentum or (vs MM50) (-14), Taux US 10 ans (5j) (+10)"
-  },
-  {
-   "ts": "2026-12-16T12:16:36.887807+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Yashar rejects 'lies and incitement' from Katz, Smotrich after they claim Eisenkot blocked Iran strike</b>\n📰 The Times of Israel · Mer 16/12 13:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdFRLMGpMTmE1ZnZjbHFBaHppclNFa0FvZFJvQ0NOeWstYVVBV3M3WGtXU3BiZXlELVVIbXBRYjdXUktkaldfM0tvZUV1cXlqcHBxVTNrZWxzblFhc2J3eE9XSWtsdVlBVDJrZE9QbDdmM29FZWswaEF1bThWY3Bsb0d5SVBIbWtjMi1YeFVyOHBTdmtzU0E3anVSVnNER19JMTk1ZVZ0T05IdlBNN2NPQUhaLXpjOUVzcThKcXpMWDRnZnB0Z0dVQk1qWmx0X2w5ZHh3ZF9HYTNoWVNTb3c?oc=5"
-  },
-  {
-   "ts": "2026-12-16T12:01:54.460208+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Dollar (DXY 5j) (-16), Momentum or (vs MM50) (-14), Taux US 10 ans (5j) (+10)"
-  },
-  {
-   "ts": "2026-12-16T11:46:01.438093+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Dollar (DXY 5j) (-16), Momentum or (vs MM50) (-14), Taux US 10 ans (5j) (+10)"
-  },
-  {
-   "ts": "2026-12-16T11:19:20.365511+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu accused Israeli military chiefs of blocking Iran strikes: Report</b>\n📰 Türkiye Today · Mer 16/12 10:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1FzOW96TGt4LUV6aGxZbVBkV2s4eEpDZUlyM1pVR2pROURUc1JyWlpPZ3lDdl9qbzY5dmhMWkdTQ3BUWnpfUU5SejhEanJwVkNad2IxdU5mREpHdE8wTzhjbWRlMlpGUUZPdk9DVjVfLW5MYjZSU0tIckpBTEUtSWRlWERiNW5xcTBiay0wNkg4V1N4Y3Z6YTlfUUZkdGtWbDBXX3pMNk5UUGJtUTJ6aWt0RnpKUmhk?oc=5"
   }
  ],
  "daily_forecast": {
