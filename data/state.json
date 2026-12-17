@@ -1056,9 +1056,6 @@
   }
  },
  "seen_news": [
-  "9c49574d3cbc",
-  "898ec74946ca",
-  "eb628d528bcb",
   "b059f9710a5c",
   "462e9b51fcd2",
   "f555f1ff2e30",
@@ -4055,9 +4052,24 @@
   "be004f7c59d5",
   "b7f2fb8fee35",
   "9c80c7d13540",
-  "346b5210cf2b"
+  "346b5210cf2b",
+  "2ddb5d8faa2b",
+  "3143941608af",
+  "770ad966afb1"
  ],
  "news": [
+  {
+   "title": "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador",
+   "source": "CBC",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUi01NUEtTEpISFBoYmJUcHp0NzdiZVZyN0Y1NDgtcUp5R2paUTdVamdFUjgtWTlWS2w4Rmd3T1pxYUxhVVlXUVBwNmVZcEh2U1BNemVrbEpHN2VBVWlOWld3RFhCUnR2SHpXb2FkRnJPNWFCV0VfOTVOSTZNbklwVE5aLXZYUDJfWVVrUnNxNW4?oc=5",
+   "published": "2026-12-17T17:51:56+00:00",
+   "id": "3143941608af",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
   {
    "title": "Iran blockade, Hormuz rhetoric, US funding",
    "source": "TV7 Israel News",
@@ -5583,6 +5595,18 @@
    "method": "IA"
   },
   {
+   "title": "Gold’s Fed-Driven Selloff Exposes the Limits of Central Bank Buying",
+   "source": "Investing.com",
+   "theme": "Banques centr.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbGlBZGtFaG41QVdZSkNYSUd5OEVsaUtMbG02M28wQjU2UHg0MFB3QVY5MUdqS24waDVHcE94aXJoTDVMel9hbXJGMjlrQmoxbGNJajRuU3BoRDluM2x2bzVJVm5xSWwxbWU0aGlqeTlQTXVLXzNQSkdWUkY0M2xtQTZRQWVKczJtaFJIZEhkZ21ub3dvUEI2N1haM0Fub3JVWXZXSVN5cXRxOGI1VVAw?oc=5",
+   "published": "2026-12-16T21:06:17+00:00",
+   "id": "770ad966afb1",
+   "impact": 6,
+   "cat": "banques centrales",
+   "raison": "haussier or (banques centrales)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Dollar now at strongest levels since Trump's April 2025 tariffs",
    "source": "Oninvest",
    "theme": "Tarifs",
@@ -6433,34 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Conflit prolongé en Ukraine maintenant une légère prime de risque géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "Gold Down 16% This Year as South Korea's Central Bank Adds Holdings and Australia's Reserve Bank Cuts Nearly Half Its Gold Reserves",
-   "source": "BigGo Finance",
-   "theme": "Banques centr.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iVTYtb1p2NE5uMGtPQVVfRUF2cVJuWlV0aWFrcnJyX2FyTFNyVmMtMTF4Z3V5WVJ4M25UQ0FKMzE4UkQtU0pEWXlMdE9WZHp4U1V4Qml2REktaTJQTmVCY19Nbktqbm90SU1MdkhCSlZ6bzlBZmc?oc=5",
-   "published": "2026-12-16T09:35:00+00:00",
-   "id": "81f76335235c",
-   "impact": -2,
-   "cat": "banques centrales",
-   "raison": "Ventes signalées de réserves d'or pesant sur le narratif d'achats institutionnels.",
-   "method": "IA"
-  },
-  {
-   "title": "Gold Down 16% This Year as Australia's RBA Sells Half Its Gold Reserves and South Korea's Central Bank Makes First Purchase in 13 Years",
-   "source": "BigGo Finance",
-   "theme": "Banques centr.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iVTYtb1p2NE5uMGtPQVVfRUF2cVJuWlV0aWFrcnJyX2FyTFNyVmMtMTF4Z3V5WVJ4M25UQ0FKMzE4UkQtU0pEWXlMdE9WZHp4U1V4Qml2REktaTJQTmVCY19Nbktqbm90SU1MdkhCSlZ6bzlBZmc?oc=5",
-   "published": "2026-12-16T09:35:00+00:00",
-   "id": "c3cee6d22eb0",
-   "impact": -4,
-   "cat": "banques centrales",
-   "raison": "Vente massive de réserves par une banque centrale pesant lourdement sur le sentiment.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|94ae8eb50ad8": 1795716099.3371732,
   "news|449196f28dc6": 1795716969.9071884,
   "news|c1db5b24fe33": 1795717886.6710696,
   "news|bf749792edbe": 1795717887.654876,
@@ -7959,7 +7958,8 @@
   "news|9d1cc34baf52": 1797525086.8980052,
   "news|27d18cb2149e": 1797527774.2918172,
   "news|2c41d3d9b5ff": 1797528685.770763,
-  "news|b7f2fb8fee35": 1797529601.9196515
+  "news|b7f2fb8fee35": 1797529601.9196515,
+  "brk|GOLD|pdh|up|2026-12-17": 1797530512.8383393
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8447,6 +8447,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-17T18:01:52.838396+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Or (XAUUSD)</b> casse le plus haut de la VEILLE\nNiveau : 3 727.20 → prix : <b>3 728.80</b>\nATR jour : 111.5$ | Pivot hebdo : 3762.4\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE au-dessus dans <b>50%</b> des cas (extension médiane 12$, 776 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
+  },
+  {
    "ts": "2026-12-17T17:46:41.919727+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran blockade, Hormuz rhetoric, US funding</b>\n📰 TV7 Israel News · Jeu 17/12 18:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE5kTUtNN2lDX042bjdEUy00b0VLOE5MLXQ0cnpSRGJpNEtZNkJrQUliczlRWEM1ZEJSZ1dvT1VSbHVYaHJtT0x2N3pvbWlmbFl5QlpSM1VKT0llZFBOQkNJWlJuVG5SNklDRi1yTjR5R09CRTg2a2pZdjJ5QQ?oc=5"
@@ -8740,11 +8745,6 @@
    "ts": "2026-12-17T00:04:06.894070+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says Eisenkot ‘won’t allow Iran to have nuclear weapons,’ praises Israel's new prime minister</b>\n📰 All Israel News · Mer 16/12 13:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxOdFUtR1liemVGX3p5OGduZE9TQUdodWJxenprZDZXMWlwanJPSWU5eHhHcl8tdDBvdXlsZWN6eXlFLTFaSXJZOVdYRWJ4UFhfRkR1cmZxWXRzdXlOMVJDalBhUU81VG5JMExyT2ZlczQzOENDdnRqa1V2MWF5TFd1OUVlVDVVUWJYRmtxSS1ReDc1d0xWcWFfcmpGOVg5SHA5a25zcS1xYlZtTUJkN29hN1pQSmZ1b0h5UkVkeA?oc=5"
-  },
-  {
-   "ts": "2026-12-16T21:46:08.201323+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Pentagon approves first conscientious objector discharge of the Iran war</b>\n📰 Al Jazeera · Mer 16/12 22:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?oc=5"
   }
  ],
  "daily_forecast": {
