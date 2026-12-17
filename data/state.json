@@ -1056,12 +1056,6 @@
   }
  },
  "seen_news": [
-  "8f2f8abf6a4e",
-  "af84f8520918",
-  "b6a40efef247",
-  "c97badca7f51",
-  "9a42b141d052",
-  "6b9a8ba35b1c",
   "15b18d9d6018",
   "4fbec940e7c4",
   "278b7e8cc4f5",
@@ -4055,7 +4049,13 @@
   "2bfabb46bb5b",
   "b77a784cf442",
   "375d075d54b6",
-  "cba034301fde"
+  "cba034301fde",
+  "626610b188b4",
+  "c38009d22d50",
+  "be5dfd8422bf",
+  "6a0805ca91dc",
+  "9888a153e724",
+  "b0e22f499383"
  ],
  "news": [
   {
@@ -4068,6 +4068,18 @@
    "impact": -5,
    "cat": "taux",
    "raison": "baissier or (taux)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Putin’s Closest Ally Claims Russia, Ukraine and Europe Are Tired of War as Russian Invasion Continues",
+   "source": "UNITED24 Media",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeE1OeWxUT3B6WDJLUG1NMXVVcmc2TXgxYWlRTEdTT29qaDNnaThxZ3dZZkxHbHNaQ1RWTVhiVm4xUy0zU0JTRHlOSTRPaERrZnZoa0lIMk5VQW4yeTVFZ1B2d2NFb2FBMVMyQ1I5WnR2Y3FBNE5CTkdiQ25nUDgxdENiTnV0amFfS3RURmxCaGxOMmcwb3NLYzZ1ZlR4N2V2Yl91MG4tMGtmX3JPSmFGR01hME1ldm9IRzFaSFh0X28xSDhJMS1maXFyNWtONW9Pbzdj?oc=5",
+   "published": "2026-12-17T12:27:29+00:00",
+   "id": "6a0805ca91dc",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6445,23 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Attaques sur le sol saoudien menaçant l'énergie et stimulant les achats refuges.",
    "method": "IA"
-  },
-  {
-   "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "source": "NewsBreak: Local News & Alerts",
-   "theme": "Fed",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZW1TdGVqSkJzcmcxOXQ1Y3dHZjJLWGdvUmNxVU5ZMGNqSTBXbmNLdGxGY1ROUExNNWp3LU52UmprLWFVNURVamFLVXQwZFp1RkI0WWp6bTJwU29ZMG9CTURvNFBPLVhoc1VrSGc2dWhVX09XNlZLOWMzZVJxckNFYlpoU2JJYTZNZ3VScjExU2o3VUxEZGVaWVRuOGY2aVFBMW1CZnptTFZBc19JSHRzMXg2WWx4NGZNT2QxTkN6a0p3TGRSVHE3NWdPVm0?oc=5",
-   "published": "2026-12-16T05:43:26+00:00",
-   "id": "6a11babf4c40",
-   "impact": -4,
-   "cat": "fed",
-   "raison": "Anticipation d'un resserrement Fed plus précoce, haussier pour les taux réels.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|be499d2891b2": 1795697191.5580611,
-  "news|08b0eb16947f": 1795697192.4228795,
   "rep|update|2026-11-26": 1795698112.9440186,
   "news|597be2b5576f": 1795698973.4536471,
   "news|33976c91bbc0": 1795700772.2682693,
@@ -7952,7 +7950,10 @@
   "pre1h|2026-12-17T08:15:00-05:00": 1797508901.3276737,
   "news|d5d4a763d617": 1797510697.1633494,
   "news|6b1ecb22422f": 1797510700.8068416,
-  "pre1h|2026-12-17T08:45:00-05:00": 1797510701.952676
+  "pre1h|2026-12-17T08:45:00-05:00": 1797510701.952676,
+  "news|6a0805ca91dc": 1797512493.151325,
+  "pre15m|2026-12-17T08:15:00-05:00": 1797512494.4605489,
+  "rep|update|2026-12-17": 1797512496.517395
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8440,6 +8441,21 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-17T13:01:35.558709+00:00",
+   "kind": "ny_update",
+   "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3703.70</b>  (+8.2$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-16) → maintenant -3 (Neutre)\n❌ Scénario baissier INVALIDÉ (au-dessus de R1)\n📏 Range fait : 38$ sur ~108$ attendus (35%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:15</b> 🇪🇺 Main Refinancing Rate (prév. 2.90%)\n    🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n    🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n🔥 <b>14:15</b> 🇪🇺 Monetary Policy Statement\n🔥 <b>14:45</b> 🇪🇺 ECB Press Conference\n    🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n    🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News\n🟢 (+8) Putin’s Closest Ally Claims Russia, Ukraine and Europe Are Tired of War as Russian Invasion Continues\n🟢 (+8) Trump’s Iran war is not The Apprentice: Dealmaking discredits deterrence\n🟢 (+8) Trump claims fallen soldiers said 'we cannot let Iran have a nuclear weapon' - ABC News"
+  },
+  {
+   "ts": "2026-12-17T13:01:34.460605+00:00",
+   "kind": "pre_event",
+   "text": "⏰ <b>13 MIN — ZONE DANGEREUSE</b>\n\n🇪🇺 <b>Main Refinancing Rate</b>  prév. 2.90% | préc. 2.65%\n🇪🇺 <b>Monetary Policy Statement</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
+  },
+  {
+   "ts": "2026-12-17T13:01:33.151409+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin’s Closest Ally Claims Russia, Ukraine and Europe Are Tired of War as Russian Invasion Continues</b>\n📰 UNITED24 Media · Jeu 17/12 13:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeE1OeWxUT3B6WDJLUG1NMXVVcmc2TXgxYWlRTEdTT29qaDNnaThxZ3dZZkxHbHNaQ1RWTVhiVm4xUy0zU0JTRHlOSTRPaERrZnZoa0lIMk5VQW4yeTVFZ1B2d2NFb2FBMVMyQ1I5WnR2Y3FBNE5CTkdiQ25nUDgxdENiTnV0amFfS3RURmxCaGxOMmcwb3NLYzZ1ZlR4N2V2Yl91MG4tMGtmX3JPSmFGR01hME1ldm9IRzFaSFh0X28xSDhJMS1maXFyNWtONW9Pbzdj?oc=5"
+  },
+  {
    "ts": "2026-12-17T12:31:41.953040+00:00",
    "kind": "pre_event",
    "text": "⏳ <b>DANS 73 MIN — 14:45</b>\n\n🇪🇺 <b>ECB Press Conference</b>  prév. — | préc. —\n🥇 Annonce à fort impact\n\n<b>Scénarios pour l'or :</b>\n🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n\n📌 Contexte : DXY -0.24% aujourd'hui · taux 10 ans +0 pb · biais or -6 (Neutre)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 111$ → attends-toi à des mèches rapides."
@@ -8723,21 +8739,6 @@
    "ts": "2026-12-16T17:16:05.462875+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eisenkot, Netanyahu will continue to clash over whether Iran is imminent threat, strike possibility</b>\n📰 The Jerusalem Post · Mer 16/12 17:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE9yai04bVltbGdicTAySVQ4N2pfZGNLZjhLVEtDaElic1NxSk5NVGxISlktcUZSNURmRlZ6dGlMUGhvc2RyZUt2VzFnTDJ3ZThOdjZxZWFnUFAyajE0VWxHRDNtNjFocFItUDNtdFZYN3hOdERvYW5wczJsQQ?oc=5"
-  },
-  {
-   "ts": "2026-12-16T17:16:04.609924+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch</b>\n📰 Crypto Briefing · Mer 16/12 17:48\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEwwZHNiNG1ubFpTa0V1WlU1SFdoY3ozN1hJbUhGTkRBRUhMRWh5UW5wU2l2Ni1wLUVORDlIb21LeTNwbDNyWkNuYzViZnVSaUs0SzNBWGdKcjdMSHR0NGZhRDlQcWlDeTludG5XWEVEYU14UlZENWl4VnJqanFsSVR4empoWDMxUUU2TGxxWGcwOEVOWmNHNWVXZTBRRFBuY1JRUDVRTHg?oc=5"
-  },
-  {
-   "ts": "2026-12-16T17:01:46.649090+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does</b>\n📰 AP News · Mer 16/12 03:13\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5"
-  },
-  {
-   "ts": "2026-12-16T16:16:11.406687+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Crude oil bounces off four-month lows on escalating Middle East tanker attacks</b>\n📰 TradingView · Mer 16/12 16:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTkU5Ykxta3pObnhlRzIwTkp6VjV5Qi1uRGJSTmRnVF8yWEIxbDBLNkxRQ0pHRTRHR3JCRUNMYmc3MDZQY1RHOVIxWWdYd0didGZDSTVQRkV2cmpCUWpYQnhnWk9KTTJrYUliZ1VrSGR4OVAwZzE2NDk0NGU4OXVOV2pLS0VHOFZDUWhsMmI3Q21GR0h3R3dxMkZsRVZCeWFCVlg3Skk3N1BDUzRCNTZEQ3ZXZDVlYV9EZXN4ZkVBZ1RFeDNWeTVEMGo3UlN2emliRVNLeWRiMDY?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8751,8 +8752,8 @@
   "ai": false
  },
  "ny_update": {
-  "date": "2026-12-16T13:01:46.642043+00:00",
-  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3680.70</b>  (-22.6$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-5) → maintenant -14 (Neutre)\n⚠️ Range CASSÉ → suivre la cassure\n📏 Range fait : 60$ sur ~123$ attendus (49%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 Core Retail Sales m/m (prév. -0.1%)\n    🔺 Au-dessus de -0.1% (économie plus forte que prévu) → moins de raisons de baisser les taux → dollar ↑ → <b>or ↓</b>\n    🔻 En dessous de -0.1% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Retail Sales m/m (prév. 0.0%)\n🔥 <b>15:00</b> 🇺🇸 FOMC Member Bowman Speaks\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🔴 (-8) United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets | FXStreet\n🟢 (+8) Yashar rejects 'lies and incitement' from Katz, Smotrich after they claim Eisenkot blocked Iran strike\n🟢 (+8) Netanyahu accused Israeli military chiefs of blocking Iran strikes: Report\n🟢 (+6) EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war",
+  "date": "2026-12-17T13:01:36.517357+00:00",
+  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3703.70</b>  (+8.2$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-16) → maintenant -3 (Neutre)\n❌ Scénario baissier INVALIDÉ (au-dessus de R1)\n📏 Range fait : 38$ sur ~108$ attendus (35%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:15</b> 🇪🇺 Main Refinancing Rate (prév. 2.90%)\n    🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n    🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n🔥 <b>14:15</b> 🇪🇺 Monetary Policy Statement\n🔥 <b>14:45</b> 🇪🇺 ECB Press Conference\n    🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n    🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News\n🟢 (+8) Putin’s Closest Ally Claims Russia, Ukraine and Europe Are Tired of War as Russian Invasion Continues\n🟢 (+8) Trump’s Iran war is not The Apprentice: Dealmaking discredits deterrence\n🟢 (+8) Trump claims fallen soldiers said 'we cannot let Iran have a nuclear weapon' - ABC News",
   "ai": false
  },
  "track": [
