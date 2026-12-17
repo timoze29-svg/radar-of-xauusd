@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797517865.5927346,
+   "ts": 1797522350.6057673,
    "data": [
     {
      "title": "CPI m/m",
@@ -1056,13 +1056,6 @@
   }
  },
  "seen_news": [
-  "cf2813d61559",
-  "3625ca0a1b2c",
-  "73844681adf1",
-  "e420fd7c5067",
-  "b5675ae68a53",
-  "c2d6461c42a7",
-  "e0b24ce419d4",
   "2e60f494f4d8",
   "ab2381abfa06",
   "4e86759f2f1c",
@@ -4055,7 +4048,14 @@
   "bc89b47d0f95",
   "0ec49e712477",
   "61222b354acb",
-  "0f2c3ed631c1"
+  "0f2c3ed631c1",
+  "ad36a5a2c1ec",
+  "1c005ff99cc6",
+  "ef21f705a294",
+  "c19ac9393285",
+  "5672f9695d1d",
+  "205d3cdeaf75",
+  "abd878595c52"
  ],
  "news": [
   {
@@ -7957,7 +7957,7 @@
   "news|48a44e487953": 1797520568.663323,
   "news|0ec49e712477": 1797521674.2245064
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-06": {
@@ -8443,6 +8443,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-17T15:49:12.663547+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (+10), Dollar (DXY 5j) (-9)"
+  },
+  {
    "ts": "2026-12-17T15:34:34.224620+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>ECB Hikes for Third Time to Combat Iran-War Boost to Inflation</b>\n📰 Bloomberg.com · Jeu 17/12 15:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkhzc3hvWEUtQ3RKNWRCR1ZvTERGQU1ta1NyNm9rcHBDN3lpYnlaQWo4Zk5GajhjTS13TndVcDFSOGFjZ1lYMUpZQkE3ZXJla1V3dGx1RC1aUzVrSjFIczRuazhPZ09HSWdfdTBHcU9IaGE0Q0o1emk3cDFQRE5ORmR5TmpJRzhPZ2tqTVhXSVpQNXVydHozS0MteEg2MTQ1SmkzZjZ4cmMxVmZzMlNjdzlIQQ?oc=5"
@@ -8736,11 +8741,6 @@
    "ts": "2026-12-16T20:47:54.528880+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Top general’s promotion is derailed by Senate amid Iran war fallout, officials say</b>\n📰 The Washington Post · Mer 16/12 21:21\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTRHYlpHMWcxbXNqVDZtNlZWVjBKdmZfNzNoc0M3ams3RTBJOXJqRVotcmprUTVMbThleGFlek5uQVJpX3BfMC11M3lWNjBHMUNiZjNjajk2a0RWbktQenc5QlUzR3R0ZmtrSEwyRVl0NWdoblktUTAxeFFDd3Zvd2FIcVFEaXpCU0JTeXNzOWNhN2MtNElHcFJwWEhVRDlOMjVhQ25ZTHpObFROWURfQXpwZTdQM3BuY0NLTHNDYkR6ZWN4WkhXUlBSMUh0WlVQT19wOWlYdk0?oc=5"
-  },
-  {
-   "ts": "2026-12-16T20:47:49.810985+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Said, Again, That We Won the War in Iran</b>\n📰 The Contrarian · Mer 16/12 21:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE1FVjRYcVlRRVpJRlJ6ZjltUnBreHpxcnBYVmF5WG9MczBWOEZCWE5hNkNSV2lrZGVQR19MNjRBd0F2b3E2aGFNYTlMQzk5RG5HTmhZRDRGTEtORThZZXg4UU83Y3VTSWhaUVNWWVZTT1RXU1E?oc=5"
   }
  ],
  "daily_forecast": {
