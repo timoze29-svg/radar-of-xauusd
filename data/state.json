@@ -1056,7 +1056,6 @@
   }
  },
  "seen_news": [
-  "901de64a17a5",
   "d695dd42aa6d",
   "8062b80e1bef",
   "df7145b62105",
@@ -4055,7 +4054,8 @@
   "fdf95dc6aeb5",
   "143ca1c6490d",
   "420c91c4e3d4",
-  "63e9f6949e95"
+  "63e9f6949e95",
+  "c166ca6a02b5"
  ],
  "news": [
   {
@@ -6460,7 +6460,6 @@
   }
  ],
  "fired": {
-  "news|3c634d601c02": 1795693566.6607804,
   "news|92ea92629e02": 1795694511.7072597,
   "news|daa3caab7baa": 1795696288.6139913,
   "news|e01050cf0724": 1795696292.7019722,
@@ -7952,7 +7951,8 @@
   "news|c6f17274f52a": 1797498151.3919322,
   "news|761701116d55": 1797503645.398629,
   "news|47f5cb694b35": 1797505464.965545,
-  "news|984114d76c4a": 1797507493.5295465
+  "news|984114d76c4a": 1797507493.5295465,
+  "pre1h|2026-12-17T08:15:00-05:00": 1797508901.3276737
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8440,6 +8440,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-17T12:01:41.328142+00:00",
+   "kind": "pre_event",
+   "text": "⏳ <b>DANS 73 MIN — 14:15</b>\n\n🇪🇺 <b>Main Refinancing Rate</b>  prév. 2.90% | préc. 2.65%\n🇪🇺 <b>Monetary Policy Statement</b>  prév. — | préc. —\n🥇 Annonce à fort impact\n\n<b>Scénarios pour l'or :</b>\n🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n\n📌 Contexte : DXY -0.30% aujourd'hui · taux 10 ans +0 pb · biais or -8 (Neutre)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 111$ → attends-toi à des mèches rapides."
+  },
+  {
    "ts": "2026-12-17T11:38:13.529620+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>White House posts so-called 'hype' videos combining real Iran war footage alongside movie, video game clips - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 17/12 10:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGZ3a3Q4R2NnNWJ6TXdGcWNEd0EzUnozYmtiNmI1TC1xcEw2dkMxN09CZDhuN3hDX3k2SkV1M2tjTGt2RHNFVXVmaEQwOVhQZVc4VzhJaHZraHloWWRzR0xoVkhqVmtoc2xPZ0pzWUxOa2ZpdnlrbENWSU1ZeTFha1pCRUlORXBzV2RLR1VhRElJejAyY0FXd2RlMlRnQWFp0gGmAUFVX3lxTFBiOXlWck42MkJWNjhKWDVDQWZXVGdLNm94cEU4b2ZJdlkxWFVyVWJpQkppenhGeW1JWGpESDh4UDFTS2s3WS1qa0c2cXJXLTlWa0pnd2pjZ19WcVZFaFhxRDZqNkI4QURjSGpDd0JUQ1lXSGY0Y3hGRVJrNUQyLUlzeEpTNmVwZmhobmZDeHlsWVk2NktDNEdwWXA2Uld5Z0JBUkhWVGc?oc=5"
@@ -8733,11 +8738,6 @@
    "ts": "2026-12-16T15:01:41.071185+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump claims US ‘essentially won the war’ in Iran</b>\n📰 Yeni Safak English · Mer 16/12 07:22\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXFmaUF4bS1iVzRDUkVpZUZXTUVmZzBIN2w0elZrV0JISnIxTnJZc2lQbUMyenNkdDBOYVJ1Z0VDVjAxOGtKNWcyTUlHUkdYQjlILVh6NFdLQVBxZ0Z6RFhzQ3Q5ZHRuZlVsUDB3bExuUndINnVyNTl1a0c5OUtqc05OZm5KSDdCaDkxb0Nvdw?oc=5"
-  },
-  {
-   "ts": "2026-12-16T14:47:23.333465+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Oil futures: Crude off lows as tanker strikes fuel escalation fears</b>\n📰 Quantum Commodity Intelligence · Mer 16/12 14:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxOR050bHJ5Y1RnRWJsWVI0d0x0M1ZILXctdzdDSW91N1R4eUJQMEk2aXdKQ0xNSS1CcDV1S2QtUnNvU3pBZDFqaGw3MDJadTRkZHlOU0cySlhQbHB6ZlZrc3RwRzFYVTFYZjJSanFLdGNFUlRnRVZpYU5RQ21OM0E5b2JmZFBITl9pdUJSMmhiQkdRd04tSElKNTFHM1IzREx4T3RxT2Vmak1NRmRsSlE?oc=5"
   }
  ],
  "daily_forecast": {
