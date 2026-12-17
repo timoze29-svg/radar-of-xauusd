@@ -859,7 +859,7 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1797446946.539399,
+   "ts": 1797519733.761692,
    "data": {
     "gold_hours": {
      "0": {
@@ -956,73 +956,73 @@
       ]
      },
      "3": {
-      "n": 118,
+      "n": 119,
       "high": [
        [
         0,
-        12.7
+        12.6
        ],
        [
         2,
-        11.0
+        10.9
        ],
        [
         22,
-        9.3
+        9.2
        ]
       ],
       "low": [
        [
         0,
-        14.4
+        14.3
        ],
        [
         16,
-        11.0
+        10.9
        ],
        [
         15,
-        10.2
+        10.1
        ]
       ]
      },
      "4": {
-      "n": 117,
+      "n": 116,
       "high": [
        [
         16,
-        14.5
+        13.8
        ],
        [
         17,
-        11.1
+        11.2
        ],
        [
         0,
-        11.1
+        11.2
        ]
       ],
       "low": [
        [
         0,
-        12.0
+        12.1
        ],
        [
         16,
-        7.7
+        7.8
        ],
        [
         2,
-        6.8
+        6.9
        ]
       ]
      }
     },
     "dollar": {
-     "n_hours": 5966,
+     "n_hours": 5963,
      "horizon_h": 2,
      "base_gold_up": 52.6,
-     "base_dxy_down": 47.5,
+     "base_dxy_down": 47.6,
      "down": {
       "3": {
        "n": 247,
@@ -1039,9 +1039,9 @@
      },
      "up": {
       "3": {
-       "n": 276,
-       "p_dxy": 55.4,
-       "p_gold": 48.9,
+       "n": 275,
+       "p_dxy": 55.3,
+       "p_gold": 48.7,
        "gold_avg": -0.9
       },
       "4": {
@@ -1056,8 +1056,6 @@
   }
  },
  "seen_news": [
-  "b2bc63624956",
-  "53386bea09e4",
   "9671c7305f10",
   "c42b4ddc5260",
   "7ec87f8965be",
@@ -4055,7 +4053,9 @@
   "cd7525982320",
   "1d0c85218359",
   "5ac742fa5ca3",
-  "09308798f758"
+  "09308798f758",
+  "b0b04f0d77e0",
+  "d10bb9f6c576"
  ],
  "news": [
   {
@@ -4153,6 +4153,18 @@
    "cat": "inflation",
    "raison": "Pic d'inflation franchi, réduisant l'attrait de l'or comme couverture contre la hausse des prix.",
    "method": "IA"
+  },
+  {
+   "title": "NFP Prep The fog of war is thicker than usual",
+   "source": "FOREX.com",
+   "theme": "Emploi US",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR2t0am9zbW5YZkhVcGlOYjV3WE9GaC1OUlJLbk93aWx6SGVQUUI0VEhCR2hsYUJwdmREeDQyMzVZOEhndmZuQ0J4MDhyN0pyQVB3QWp1d2doU0RIN0hURXVJSEI0RHpxS1dyOTlsaGNVMG1SNjlMSmRiLWRvWEdvSWlwTUVIRThlT05ocnpBdUxkdnc?oc=5",
+   "published": "2026-12-17T12:51:57+00:00",
+   "id": "b0b04f0d77e0",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "US Treasury yields rise as 10-year rate nears 4.95% amid oil price gains and inflation concerns | Hindustan Times",
@@ -6444,18 +6456,6 @@
    "impact": 3,
    "cat": "géopolitique",
    "raison": "Risque d'action militaire américaine à Cuba, soutien refuge modéré pour le métal précieux.",
-   "method": "IA"
-  },
-  {
-   "title": "Father of trade deal : CTI thanks PM Modi for India - US trade agreement , projects 10 lakh new jobs",
-   "source": "indiagazette.com",
-   "theme": "Géopolitique",
-   "link": "http://www.indiagazette.com/news/279506606/father-of-trade-deal-cti-thanks-pm-modi-for-india-us-trade-agreement-projects-10-lakh-new-jobs",
-   "published": "2026-12-16T07:30:00+00:00",
-   "id": "64fb6882ae11",
-   "impact": -1,
-   "cat": "commerce",
-   "raison": "Apaisement commercial bilatéral réduisant marginalement la demande de valeur refuge.",
    "method": "IA"
   }
  ],
