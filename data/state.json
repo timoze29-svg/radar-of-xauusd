@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1797507103.669852,
+   "ts": 1797529584.443223,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797525955.308364,
+   "ts": 1797529584.5044816,
    "data": [
     {
      "title": "CPI m/m",
@@ -1056,13 +1056,6 @@
   }
  },
  "seen_news": [
-  "23446aea2bdc",
-  "014c29857f1a",
-  "05a1e653d896",
-  "d0eac64b0d4b",
-  "f9359d19ce5e",
-  "f0c665d62166",
-  "39d16dc98878",
   "9c49574d3cbc",
   "898ec74946ca",
   "eb628d528bcb",
@@ -4055,9 +4048,28 @@
   "f18c6d751398",
   "0e622ff9ae24",
   "2c41d3d9b5ff",
-  "9d4e731f5e7e"
+  "9d4e731f5e7e",
+  "65a185765eeb",
+  "6cb39248a5d7",
+  "e280cefc366b",
+  "be004f7c59d5",
+  "b7f2fb8fee35",
+  "9c80c7d13540",
+  "346b5210cf2b"
  ],
  "news": [
+  {
+   "title": "Iran blockade, Hormuz rhetoric, US funding",
+   "source": "TV7 Israel News",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kTUtNN2lDX042bjdEUy00b0VLOE5MLXQ0cnpSRGJpNEtZNkJrQUliczlRWEM1ZEJSZ1dvT1VSbHVYaHJtT0x2N3pvbWlmbFl5QlpSM1VKT0llZFBOQkNJWlJuVG5SNklDRi1yTjR5R09CRTg2a2pZdjJ5QQ?oc=5",
+   "published": "2026-12-17T17:38:27+00:00",
+   "id": "b7f2fb8fee35",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Thousands of shipments of gold, valued at more than $5.8 billion, came to Iran before and during the first six months of the U.S.-Israeli war, records obtained and analyzed by The New York Times show. Iran, frozen out of many of the world’s leading currencies, used gold as an economic lifeline. https://nyti.ms/3XS4OOz",
    "source": "Facebook",
@@ -4212,6 +4224,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+   "source": "BBC",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnM2VMUDBGQUFDQVQxZ3ZrRWJBTmYySzNMN2JzRVJLclQxLU1IamR3R0k3WFV1eG50VGpRQ1NWbnJMV1doNVdnMXMtZWhqcFJFY09yb0UxTXNLUGM?oc=5",
+   "published": "2026-12-17T14:55:05+00:00",
+   "id": "346b5210cf2b",
+   "impact": -6,
+   "cat": "géopolitique",
+   "raison": "baissier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6433,34 +6457,9 @@
    "cat": "banques centrales",
    "raison": "Vente massive de réserves par une banque centrale pesant lourdement sur le sentiment.",
    "method": "IA"
-  },
-  {
-   "title": "Tehran may soon launch preemptive attack on US ships enforcing blockade, Iranian army official says",
-   "source": "The Times of Israel",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdU01cnVmX1psT0FYUEd5TFdoNkJpa2d6dldfc3ZWZlAtbFl4UTh2eTk3SklLWDdzVTgxRzdfaHFESUxBOGZ2aENVNU9uRUo4QkJPQmpSd3IwQ2toNWlXZlR3am0tNVV1b0pqQU40aDJqZVNKWEpCNDlXZ0o0ZkEzNXE1QzhNUG5tZzItWlpqOFUtTlpnNHFGZHBtbGtsRDhoTktld2FpWkdIWk5neVg2NUVOTEVqSDA0RlRVQlNPcXFFdUc0al9rR0tjVDV4VXNqcU0zaHpzTmUzdUJI?oc=5",
-   "published": "2026-12-16T09:34:54+00:00",
-   "id": "fb91854e0a89",
-   "impact": 5,
-   "cat": "géopolitique",
-   "raison": "Menace d'attaque directe contre l'armée américaine générant un afflux refuge immédiat.",
-   "method": "IA"
-  },
-  {
-   "title": "Eurozone economy loses momentum at the end of the year",
-   "source": "ING Think",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kTE9DV2NmZG1rem9jWXlqaUJreF8tNzhQeDJtNUpKU3pFM3BlNldaX2N0NHVqeERTcnFlWTAyM3lxRDZJZVV6RUlaSnUwMkhoT3lkY0NlWVpMeXc?oc=5",
-   "published": "2026-12-16T09:32:28+00:00",
-   "id": "2d7a945f07d7",
-   "impact": -1,
-   "cat": "dollar",
-   "raison": "Ralentissement européen favorisant le dollar face à l'euro, effet modérément baissier sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|1906c4ee4cf9": 1795715164.2002757,
   "news|94ae8eb50ad8": 1795716099.3371732,
   "news|449196f28dc6": 1795716969.9071884,
   "news|c1db5b24fe33": 1795717886.6710696,
@@ -7959,7 +7958,8 @@
   "news|c94ac856626a": 1797525085.9763722,
   "news|9d1cc34baf52": 1797525086.8980052,
   "news|27d18cb2149e": 1797527774.2918172,
-  "news|2c41d3d9b5ff": 1797528685.770763
+  "news|2c41d3d9b5ff": 1797528685.770763,
+  "news|b7f2fb8fee35": 1797529601.9196515
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8447,6 +8447,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-17T17:46:41.919727+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran blockade, Hormuz rhetoric, US funding</b>\n📰 TV7 Israel News · Jeu 17/12 18:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE5kTUtNN2lDX042bjdEUy00b0VLOE5MLXQ0cnpSRGJpNEtZNkJrQUliczlRWEM1ZEJSZ1dvT1VSbHVYaHJtT0x2N3pvbWlmbFl5QlpSM1VKT0llZFBOQkNJWlJuVG5SNklDRi1yTjR5R09CRTg2a2pZdjJ5QQ?oc=5"
+  },
+  {
    "ts": "2026-12-17T17:31:25.770848+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Thousands of shipments of gold, valued at more than $5.8 billion, came to Iran before and during the first six months of the U.S.-Israeli war, records obtained and analyzed by The New York Times show. Iran, frozen out of many of the world’s leading currencies, used gold as an economic lifeline. https://nyti.ms/3XS4OOz</b>\n📰 Facebook · Jeu 17/12 18:25\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOS1sUVRrMkFtbVJRakRSejFxY2QtQXJoQjRlOTQ2ZWhfeWZoQWtJRnBCV2JmdXZfM21GUk5vQ094cjNfbms2VlQ4STM3a0h1eHJ0Z29fLS1fUGJ6ak5qVWI0VDNfNWpCcmxKM3hsdkl2WTl0MzZYWnBiU2hXcmFKLVJ2YV9xUE1HTzN5bVpEV0pxM2Ytb1VXdzlMcEljYjlYNWdBWW81eFJtQUNUbUZXUTdaNVJySlVDZHhkdmhfNVB3VzVkcThtMnpkQl9UTEw1UGdCcg?oc=5"
@@ -8740,11 +8745,6 @@
    "ts": "2026-12-16T21:46:08.201323+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Pentagon approves first conscientious objector discharge of the Iran war</b>\n📰 Al Jazeera · Mer 16/12 22:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?oc=5"
-  },
-  {
-   "ts": "2026-12-16T21:46:07.380685+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Canada spy chief says Iran probably behind attacks on synagogues and US consulate</b>\n📰 theguardian.com · Mer 16/12 22:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
   }
  ],
  "daily_forecast": {
