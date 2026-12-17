@@ -1056,8 +1056,6 @@
   }
  },
  "seen_news": [
-  "d0a102ab5227",
-  "1533d02a2953",
   "4fb7ee9889ad",
   "96ce3153a799",
   "cadd0abc9582",
@@ -4055,9 +4053,23 @@
   "e8c861986df7",
   "151abc492364",
   "802fe88776d7",
-  "f5e6bd3dd847"
+  "f5e6bd3dd847",
+  "c21c2c30cf18",
+  "7ea5c697e7ef"
  ],
  "news": [
+  {
+   "title": "US Dollar Index Price Forecast: Slips to near106.50 after hitting 21-month highs",
+   "source": "FXStreet",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOWhobDdiak43cWZOWVZ4U2xWaUtXM21jQjBrLWtDdDU4TUpGdmdhTEUtLW5pMFlScW5XWVJMQW0weTdBY3pGdkM4UnRLbHVoSVMtS1RyVTExTzZMcTNZMjBTQTI1cGtlbG4yMmhNYjJqQTdpb1VVeTZkOENqR0JuRllHWVdYcWlwa09acTA0UjlBNU1vWUh2QkwzUVpFTmJOeThCdzZHclhFSC01eVBxYVI4Vmc2RjlSZmJ4d3RR?oc=5",
+   "published": "2026-12-17T08:13:06+00:00",
+   "id": "7ea5c697e7ef",
+   "impact": 2,
+   "cat": "dollar",
+   "raison": "Le léger repli technique du dollar américain soutient mécaniquement l'or à très court terme.",
+   "method": "IA"
+  },
   {
    "title": "US War on Iran, Day 294: Israel Kills 4 UN Peacekeepers in Syria",
    "source": "EA WorldView",
@@ -6445,18 +6457,6 @@
    "cat": "fed",
    "raison": "Durcissement attendu de la Fed et appétit pour le risque défavorables à l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Touting expected meeting, Trump calls Eisenkot ‘great warrior’ who won’t let Iran get nukes",
-   "source": "The Times of Israel",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS0ZQQUVsdzhWUkttM3g2MkllZTM3VUxWSUFXVnhERjJ1Q0ZZYUdNWXh2SEtSdnozZmpaOHFuWVdWVDhwOENRNW9QVDc1bl9uRTRDY2otWE81aUlmQVVhbGtabmVicTVvbUdsU1hQMjhGaUhKeW1EN21vWm5qcmUzTFMyenRmUlNDYW1sa2IzQWhtTGhiZWlvS1Q5ei15cUMxX0xFbmhlV2VrUlRmVDhQWkFGc0VqMDQ2dVHSAb8BQVVfeXFMT2R5dmlQekVzMERZV1M0RXE5eW85UVNHSlNaY2l6MjZZZjVod2xJMHVYaTBJbVlCS2gwbFRpMFVHN05ibjBRZXprN29kTFFkOWVDUmJIMWNmRXlKZ3haTkkwbmVIeUZfd3ZQUmZ3bFZqVkxjUHZheW9jdDl4OW1FcUJGeFBCTGc2N1pjQXFMcU9FeTBQMkZuZUd0dFd6djBjRVRfLVdEbDU2SDV3ZHNlSkxlQUtyYjc1ZTcxcG5MU1E?oc=5",
-   "published": "2026-12-15T20:08:00+00:00",
-   "id": "5cb0df15443b",
-   "impact": 1,
-   "cat": "politique US",
-   "raison": "Rhétorique ferme envers l'Iran alimentant de potentielles frictions géopolitiques futures.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7968,7 +7968,7 @@
   "news|32dbddd91e71": 1797493570.869051,
   "news|780f632f7f21": 1797493571.771129
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-06": {
@@ -8454,6 +8454,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-17T08:31:41.831953+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-11), Taux réels 10 ans (20j) (+10)"
+  },
+  {
    "ts": "2026-12-17T08:19:19.820648+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-12), Taux réels 10 ans (20j) (+10)"
@@ -8747,11 +8752,6 @@
    "ts": "2026-12-16T14:19:12.168464+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump: We May Strike Mount Al-Fas in Iran</b>\n📰 Yemen Online · Mer 16/12 14:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWdDhaV3hENnNmSnRzZTVzQTdpb3hXUGJHUkRDYzNLOFNDeTFGUTJBcXlHUTl0WkRFZjZWcGVwWkhiTWlPVG5XblJZMXJMc2cydXdXQg?oc=5"
-  },
-  {
-   "ts": "2026-12-16T14:01:40.568943+00:00",
-   "kind": "post_event",
-   "text": "📊 <b>RÉCAP 31 MIN APRÈS L'ANNONCE</b>\n\n🇺🇸 <b>Core Retail Sales m/m</b> : prév. -0.1% (chiffre réel : voir ton calendrier)\n🇺🇸 <b>Retail Sales m/m</b> : prév. 0.0% (chiffre réel : voir ton calendrier)\n\n<b>Réaction :</b>\nDXY -0.04%\nTaux 10 ans +0.2 pb\nOr +3.1$ (extrême +5.5$, range 20.3$)\n\n⚪ Réaction mitigée : pas de lecture claire du marché\n😴 Petite réaction (moins de 25% de l'ATR) : l'annonce n'a pas changé la donne"
   }
  ],
  "daily_forecast": {
