@@ -1056,10 +1056,6 @@
   }
  },
  "seen_news": [
-  "8173e6442f1b",
-  "ce0ef5fdc4a2",
-  "b18e400ea270",
-  "75a5b7450333",
   "1d2e6d1580d7",
   "c7e5aacfaf1e",
   "d20beb639a2a",
@@ -4055,7 +4051,11 @@
   "f2eeb0b2db0d",
   "ffb637100e4f",
   "9c2e050f4187",
-  "7962f65a708a"
+  "7962f65a708a",
+  "dc1bbfc4e4f4",
+  "ebe31b6c984c",
+  "e8c861986df7",
+  "3486890fa913"
  ],
  "news": [
   {
@@ -4153,6 +4153,18 @@
    "cat": "taux",
    "raison": "Menace de récession soutenant l'or via l'anticipation d'un assouplissement monétaire ultérieur.",
    "method": "IA"
+  },
+  {
+   "title": "Iran official warns of preemptive attacks on US ships",
+   "source": "NHKニュース",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83QmFEU093UVktbmlCUlo4RS1qVGlmTmRMSWdweUpaZ0FvZEVoM0E2Wk1TQndvMlFfYkpJbHNRRkZXbVpRWFk4VTk2b25VNGxBcnhZbnFmQ3JfTEwtMklpYzB2NA?oc=5",
+   "published": "2026-12-17T02:28:02+00:00",
+   "id": "ebe31b6c984c",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Houthis attack Saudi power plant: Power supply disrupted in several areas; US issues alert to citizens acro...",
@@ -6445,23 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Risques accrus de conflit régional stimulant des achats de précaution.",
    "method": "IA"
-  },
-  {
-   "title": "Fitch flags uncertainty over timing of US-Iran de-escalation",
-   "source": "scanx.trade",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcFc0MnhGdDQ1cGZ0M1hYRVhGY3NVb1dYdkR0ZlkxdktIQjFFTVpPT0hDNXAzd3NpaDNiX18wOGlqQzJhMWxPUHppNDlLMWJoaGtudjlCVGxYUHVtWWw0LVVsdVdPenNrU2prbXR5QkM3QXZLQkNuMm1Nb29SQmtUckJJckVpRHpMMVk0cTBMQTVNWmpudkRKSVY3X3czQVY4RnYzT2Y3TUxEUQ?oc=5",
-   "published": "2026-12-15T18:56:11+00:00",
-   "id": "79c116cab41e",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Incertitude prolongée sur l'apaisement avec l'Iran maintenant une prime de risque.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|841ab0b4c6fa": 1795675568.9042687,
-  "news|ea3b5a4783e6": 1795675572.2257483,
   "news|f3a628d7e5b8": 1795677368.8248935,
   "news|239e6fc669de": 1795679167.9416904,
   "news|6226d5dc3aac": 1795680108.4860697,
@@ -7966,7 +7964,8 @@
   "news|4256fd4c24cb": 1797486374.1468825,
   "rep|daily|2026-12-17": 1797487452.7814384,
   "news|3c8e09bb44a8": 1797488166.73272,
-  "news|96d20eda9059": 1797489274.521527
+  "news|96d20eda9059": 1797489274.521527,
+  "news|ebe31b6c984c": 1797490891.57191
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8454,6 +8453,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-17T07:01:31.572011+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran official warns of preemptive attacks on US ships</b>\n📰 NHKニュース · Jeu 17/12 03:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiY0FVX3lxTE83QmFEU093UVktbmlCUlo4RS1qVGlmTmRMSWdweUpaZ0FvZEVoM0E2Wk1TQndvMlFfYkpJbHNRRkZXbVpRWFk4VTk2b25VNGxBcnhZbnFmQ3JfTEwtMklpYzB2NA?oc=5"
+  },
+  {
    "ts": "2026-12-17T06:34:34.521606+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump: China’s Xi Wants Iran War to End, No Nuclear Arms...</b>\n📰 Jordan News · Jeu 17/12 07:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkdfc2VrLXVObkRiX0VMSDFQYkZubDQxeFRyY0RhczhkWVdmSEl1YWZhcnVVZHJ4Nm5tem1WMGN2Z1ZsQ0xKRFhSRmpfb091QjR3UGR2aGRoV29UMThxNWVCRGh6dzl0b2dHb1BMdFNxaTcxOS1lN3B1X1VsMGNNLV91UV9Kei1rU2tvcXJtTXVtTTJiVjhLWG9VRW9hQy00dGhJWg?oc=5"
@@ -8747,11 +8751,6 @@
    "ts": "2026-12-16T13:16:42.024205+00:00",
    "kind": "pre_event",
    "text": "⏰ <b>13 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>Core Retail Sales m/m</b>  prév. -0.1% | préc. 0.6%\n🇺🇸 <b>Retail Sales m/m</b>  prév. 0.0% | préc. 0.2%\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
-  },
-  {
-   "ts": "2026-12-16T13:16:37.962761+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -18)\nMoteurs principaux : Dollar (DXY 5j) (-16), Momentum or (vs MM50) (-14), Taux US 10 ans (5j) (+10)"
   }
  ],
  "daily_forecast": {
