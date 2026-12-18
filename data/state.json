@@ -1056,8 +1056,6 @@
   }
  },
  "seen_news": [
-  "22222faa403e",
-  "b9d2bf608423",
   "bce10f0b952b",
   "340dbc597d6b",
   "7bda1828ded0",
@@ -4055,7 +4053,9 @@
   "e792a8556e97",
   "40269c5dce64",
   "c739db7be999",
-  "8792a8e3b4c1"
+  "8792a8e3b4c1",
+  "ef0491d8072f",
+  "91bf8d521671"
  ],
  "news": [
   {
@@ -4150,6 +4150,18 @@
    "published": "2026-12-18T12:57:16+00:00",
    "id": "e562ffab7ef9",
    "impact": 1,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+   "source": "Al Jazeera",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QwMU5nMVM3SWVwZVNHamkxcUFYdHR4QTNEcGh5dWxRaUVMQVI0LWxFc25pY3RMRU9JVWNmOGxubnNhSU1Id0Z3WkZVanZZX0Npcld1eVRpdVQ0N3prSEpCOU56bzJMVktZTjc3ZGRaSXdEVkJucEFqZG1jbnlHaVpXZEUtdlY5UHE3ZHdOZjZBSUYtdnR2dFU1aFpqQTFGV2d6SnFWUGFfc0FhdE1WcUVnVdIBuAFBVV95cUxPZzNocjNNV1JXOEJ3RHJIRGhhb002U21uMTBFcHBsRG9ZUXRkOGRPR1lObUhENTZxV21maXJUUXdSVDZQY1F1cm5iRExfRUJSOXQ1eG82TjFwV3JGbEphVmZDTDNHNVlaR1I0dlRveXZFTlZtaHRwVDlVN1RscHNJb0k0OG9vRTVwZ0lsQ0xJWEd0YW9HZFpZb29MR05zN1drV3JNN0JoUXhsUWJPY2NRcUxOeE1LTFV6?oc=5",
+   "published": "2026-12-18T12:34:38+00:00",
+   "id": "91bf8d521671",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6445,23 +6457,9 @@
    "cat": "or",
    "raison": "Simple constat de dynamique haussière en Asie, reflétant une demande physique résiliente.",
    "method": "IA"
-  },
-  {
-   "title": "Pentagon identifies all 6 American troops killed in Kuwait amid Iran war - ABC News",
-   "source": "Breaking News, Latest News and Videos",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmp2d20zWUowWS1zZzhIR2hIaC1VLVdzYXgwMDFaMzB3ZHI0YzlyUUpTQmtLeGJDVTJuZnBsaVJvdFp5bUZxbXg5RkxpV1B3LU0weGpvU2FnOW90aE9sYW1CTEhZR3RITEtEUXVCZDQwVjlVZXhVc0hhckFnOVZoeV9nOVh4czlXNFg00gGQAUFVX3lxTE4zYk5MNVJ5RTh3OWEzSjUzTlZuLXh1Z1ptMVY2cVgwSVpBRDlYUWZQdzdFNWFvbDdITk5XWTk0WVhYYld3ZUhoWGo2UjBRbk5lTFJKM0NuZXpfVEQ3UkdfWmtmSmdMU2dDRmFYWC1nSGZNYVVOV3ptdzRPY19BaHJubWVvNzcyR1RGcFJkN0pKYg?oc=5",
-   "published": "2026-12-17T08:22:05+00:00",
-   "id": "761701116d55",
-   "impact": 7,
-   "cat": "géopolitique",
-   "raison": "Pertes militaires américaines directes signalant une escalade majeure, fort choc de valeur refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "big|SILVER|2026-11-27": 1795790768.8978467,
-  "big|COPPER|2026-11-27": 1795790769.8843474,
   "news|6d68f837650d": 1795791705.1709867,
   "news|96d8999df798": 1795793486.253065,
   "brk|US10Y|pdh|up|2026-11-27": 1795794374.1509125,
@@ -7925,7 +7923,8 @@
   "news|9b89d4b7a023": 1797603548.7277985,
   "news|672e282a515b": 1797603553.1186802,
   "news|0ba3ef7f0e1e": 1797604283.9645565,
-  "brk|US10Y|pdh|up|2026-12-18": 1797604285.046731
+  "brk|US10Y|pdh|up|2026-12-18": 1797604285.046731,
+  "news|91bf8d521671": 1797605868.176728
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8413,6 +8412,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-18T14:57:48.176825+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin defends war. Days later, Ukraine hits his prized Crimea bridge</b>\n📰 Al Jazeera · Ven 18/12 13:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QwMU5nMVM3SWVwZVNHamkxcUFYdHR4QTNEcGh5dWxRaUVMQVI0LWxFc25pY3RMRU9JVWNmOGxubnNhSU1Id0Z3WkZVanZZX0Npcld1eVRpdVQ0N3prSEpCOU56bzJMVktZTjc3ZGRaSXdEVkJucEFqZG1jbnlHaVpXZEUtdlY5UHE3ZHdOZjZBSUYtdnR2dFU1aFpqQTFGV2d6SnFWUGFfc0FhdE1WcUVnVdIBuAFBVV95cUxPZzNocjNNV1JXOEJ3RHJIRGhhb002U21uMTBFcHBsRG9ZUXRkOGRPR1lObUhENTZxV21maXJUUXdSVDZQY1F1cm5iRExfRUJSOXQ1eG82TjFwV3JGbEphVmZDTDNHNVlaR1I0dlRveXZFTlZtaHRwVDlVN1RscHNJb0k0OG9vRTVwZ0lsQ0xJWEd0YW9HZFpZb29MR05zN1drV3JNN0JoUXhsUWJPY2NRcUxOeE1LTFV6?oc=5"
+  },
+  {
    "ts": "2026-12-18T14:31:25.046793+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Taux US 10 ans</b> casse le plus haut de la VEILLE\nNiveau : 4.983 → prix : <b>4.987</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.37 | 60j 0.05"
@@ -8706,11 +8710,6 @@
    "ts": "2026-12-17T13:01:35.558709+00:00",
    "kind": "ny_update",
    "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3703.70</b>  (+8.2$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-16) → maintenant -3 (Neutre)\n❌ Scénario baissier INVALIDÉ (au-dessus de R1)\n📏 Range fait : 38$ sur ~108$ attendus (35%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:15</b> 🇪🇺 Main Refinancing Rate (prév. 2.90%)\n    🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n    🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n🔥 <b>14:15</b> 🇪🇺 Monetary Policy Statement\n🔥 <b>14:45</b> 🇪🇺 ECB Press Conference\n    🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n    🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News\n🟢 (+8) Putin’s Closest Ally Claims Russia, Ukraine and Europe Are Tired of War as Russian Invasion Continues\n🟢 (+8) Trump’s Iran war is not The Apprentice: Dealmaking discredits deterrence\n🟢 (+8) Trump claims fallen soldiers said 'we cannot let Iran have a nuclear weapon' - ABC News"
-  },
-  {
-   "ts": "2026-12-17T13:01:34.460605+00:00",
-   "kind": "pre_event",
-   "text": "⏰ <b>13 MIN — ZONE DANGEREUSE</b>\n\n🇪🇺 <b>Main Refinancing Rate</b>  prév. 2.90% | préc. 2.65%\n🇪🇺 <b>Monetary Policy Statement</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
   }
  ],
  "daily_forecast": {
