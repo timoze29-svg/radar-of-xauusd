@@ -1056,10 +1056,6 @@
   }
  },
  "seen_news": [
-  "374fbda114a8",
-  "11821a2e7d3a",
-  "0b8003d834cc",
-  "ec467428879d",
   "e58f6f706aa6",
   "4295ecb2a3fb",
   "bd5197a5a419",
@@ -4055,7 +4051,11 @@
   "a250d73ff792",
   "9b89d4b7a023",
   "c3991583ba2b",
-  "2ae8e2d8786f"
+  "2ae8e2d8786f",
+  "0ba3ef7f0e1e",
+  "2b6cef57ecc5",
+  "2b74150d0688",
+  "616f9c5eb9d0"
  ],
  "news": [
   {
@@ -4116,6 +4116,18 @@
    "impact": -4,
    "cat": "commerce",
    "raison": "baissier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Rand Paul Sees a 2028 Opportunity in the Trump Administration’s Unpopular War and Costly Trade Policies",
+   "source": "National Review",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT2ZIa0ZObDhYbm16VU5LaUNIc3ZacWczdHZ2dmpYUldwcmlYQnBHTXhZa2Q2OTgwWGtYOUxyeGw2bjYyNU9DZ2FiNllzaUZqQVM1MU5uTks2Q3lzTmFYYTQ3bWNFWXdlYTBPc01FN2RLeDREZGJqMzV4dHBqSk1qLUQta2VPWjFoU2NuaG5oQkhhbXd3U01Jb3JyZjlldE1XZmEyQUpsUWd0d3FpOUFBNTFjWTBrN1FWSXppQ1B3SjYwWHI0WDlFWWRHaXQ?oc=5",
+   "published": "2026-12-18T13:27:54+00:00",
+   "id": "0ba3ef7f0e1e",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6445,18 +6457,6 @@
    "cat": "géopolitique",
    "raison": "Escalade militaire critique au Moyen-Orient déclenchant une forte prime de valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "US Dollar Index Price Forecast: Slips to near106.50 after hitting 21-month highs",
-   "source": "FXStreet",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOWhobDdiak43cWZOWVZ4U2xWaUtXM21jQjBrLWtDdDU4TUpGdmdhTEUtLW5pMFlScW5XWVJMQW0weTdBY3pGdkM4UnRLbHVoSVMtS1RyVTExTzZMcTNZMjBTQTI1cGtlbG4yMmhNYjJqQTdpb1VVeTZkOENqR0JuRllHWVdYcWlwa09acTA0UjlBNU1vWUh2QkwzUVpFTmJOeThCdzZHclhFSC01eVBxYVI4Vmc2RjlSZmJ4d3RR?oc=5",
-   "published": "2026-12-17T08:13:06+00:00",
-   "id": "7ea5c697e7ef",
-   "impact": 2,
-   "cat": "dollar",
-   "raison": "Le léger repli technique du dollar américain soutient mécaniquement l'or à très court terme.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7923,7 +7923,9 @@
   "rep|update|2026-12-18": 1797598949.0667224,
   "news|6763e031cabf": 1797600041.8521547,
   "news|9b89d4b7a023": 1797603548.7277985,
-  "news|672e282a515b": 1797603553.1186802
+  "news|672e282a515b": 1797603553.1186802,
+  "news|0ba3ef7f0e1e": 1797604283.9645565,
+  "brk|US10Y|pdh|up|2026-12-18": 1797604285.046731
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8411,6 +8413,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-18T14:31:25.046793+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Taux US 10 ans</b> casse le plus haut de la VEILLE\nNiveau : 4.983 → prix : <b>4.987</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.37 | 60j 0.05"
+  },
+  {
+   "ts": "2026-12-18T14:31:23.964625+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Rand Paul Sees a 2028 Opportunity in the Trump Administration’s Unpopular War and Costly Trade Policies</b>\n📰 National Review · Ven 18/12 14:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxPT2ZIa0ZObDhYbm16VU5LaUNIc3ZacWczdHZ2dmpYUldwcmlYQnBHTXhZa2Q2OTgwWGtYOUxyeGw2bjYyNU9DZ2FiNllzaUZqQVM1MU5uTks2Q3lzTmFYYTQ3bWNFWXdlYTBPc01FN2RLeDREZGJqMzV4dHBqSk1qLUQta2VPWjFoU2NuaG5oQkhhbXd3U01Jb3JyZjlldE1XZmEyQUpsUWd0d3FpOUFBNTFjWTBrN1FWSXppQ1B3SjYwWHI0WDlFWWRHaXQ?oc=5"
+  },
+  {
    "ts": "2026-12-18T14:19:14.130739+00:00",
    "kind": "dollar_pressure",
    "text": "⚠️ <b>DOLLAR EN FORCE — risque de hausse</b>\n🥇 Lecture : <b>BAISSIER pour l'or</b>\n\n<b>Sur les 60 dernières minutes :</b>\n▫️ DXY +0.10%\n▫️ Taux US 10 ans +1.0 pb\n✅ Pétrole +0.87%\n✅ EUR/USD -0.21%\n✅ News dollar/Fed : 4 (impact moyen or -3.2)\n   • United States Dollar Index eyes eighth straight weekly gain amid hawkish Fed outlook\n   • Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report\n\n<i>Pas assez d'historique pour chiffrer cette configuration : à confirmer avec ta technique.</i>"
@@ -8699,16 +8711,6 @@
    "ts": "2026-12-17T13:01:34.460605+00:00",
    "kind": "pre_event",
    "text": "⏰ <b>13 MIN — ZONE DANGEREUSE</b>\n\n🇪🇺 <b>Main Refinancing Rate</b>  prév. 2.90% | préc. 2.65%\n🇪🇺 <b>Monetary Policy Statement</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
-  },
-  {
-   "ts": "2026-12-17T13:01:33.151409+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin’s Closest Ally Claims Russia, Ukraine and Europe Are Tired of War as Russian Invasion Continues</b>\n📰 UNITED24 Media · Jeu 17/12 13:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeE1OeWxUT3B6WDJLUG1NMXVVcmc2TXgxYWlRTEdTT29qaDNnaThxZ3dZZkxHbHNaQ1RWTVhiVm4xUy0zU0JTRHlOSTRPaERrZnZoa0lIMk5VQW4yeTVFZ1B2d2NFb2FBMVMyQ1I5WnR2Y3FBNE5CTkdiQ25nUDgxdENiTnV0amFfS3RURmxCaGxOMmcwb3NLYzZ1ZlR4N2V2Yl91MG4tMGtmX3JPSmFGR01hME1ldm9IRzFaSFh0X28xSDhJMS1maXFyNWtONW9Pbzdj?oc=5"
-  },
-  {
-   "ts": "2026-12-17T12:31:41.953040+00:00",
-   "kind": "pre_event",
-   "text": "⏳ <b>DANS 73 MIN — 14:45</b>\n\n🇪🇺 <b>ECB Press Conference</b>  prév. — | préc. —\n🥇 Annonce à fort impact\n\n<b>Scénarios pour l'or :</b>\n🇪🇺 Chiffre fort → euro ↑ → DXY ↓ → <b>or ↑</b>\n🇪🇺 Chiffre faible → euro ↓ → DXY ↑ → <b>or ↓</b>\n\n📌 Contexte : DXY -0.24% aujourd'hui · taux 10 ans +0 pb · biais or -6 (Neutre)\n💵 Dollar : pas de pression nette sur la dernière heure\n📏 ATR jour de l'or : 111$ → attends-toi à des mèches rapides."
   }
  ],
  "daily_forecast": {
