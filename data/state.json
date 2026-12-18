@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1797552107.0350685,
+   "ts": 1797574588.7562828,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -526,7 +526,7 @@
    }
   },
   "cot": {
-   "ts": 1797531348.5081742,
+   "ts": 1797574589.4670224,
    "data": {
     "date": "2026-12-14",
     "net": 167713,
@@ -1056,13 +1056,6 @@
   }
  },
  "seen_news": [
-  "fd0b13f32608",
-  "3ee60f7ba639",
-  "0d99cc56de6e",
-  "4a01433c04ea",
-  "14bb60b394ce",
-  "aad4519edfac",
-  "963f32bf9f2b",
   "b4bd30c2dd7f",
   "d5796f8cb65b",
   "698f1c94c9bb",
@@ -4055,9 +4048,28 @@
   "90b152162bb1",
   "0953d1e1c600",
   "3e641221bbb8",
-  "2706cb1c0e3f"
+  "2706cb1c0e3f",
+  "b3521f71f909",
+  "0a7770d7e8d9",
+  "4ae2e60f6e52",
+  "882c7b860c9d",
+  "c6deeb7619f5",
+  "74a68a7d7e92",
+  "cfc01b5d1bf7"
  ],
  "news": [
+  {
+   "title": "Oil prices jump by about 4% as attacks on oil tankers in the Middle East escalate",
+   "source": "صوت الإمارات",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTDZCVEFzRUE5R283N05nNGFFSnhJWk1MSS1ZMXhDMnRpOTlOV05jdmdkVDNqNmtmOTZQZjFCdlFVOGlHanprM0NCY3l6TzNhT2ZiWVBadC10WU9sM3JWLTdrbEprM2sxcWs3TTBGcTFRSW5qZnBORFFMNGdiNDRRenl6bXpabGI0Y3VqQmgzUHR3VERDd1VidEhXR0FORmk5cXBVREM4c254Y19JcmVyOGpmamd4Y1MzNzg0al8wQ2R5emZ6SHFfMGRKNFA3V2lDZWc?oc=5",
+   "published": "2026-12-18T06:07:17+00:00",
+   "id": "4ae2e60f6e52",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "UN Special Envoy for Yemen urges Iran to prevent further escalation amid Houthi conflict",
    "source": "ANI News",
@@ -4329,6 +4341,18 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UeWdsZS13Szh3TGdORXAxemdRVW9xQWl3UTlZU2wyRmp1WkhBUm42ZkJLYlVPN2VQN1VCSG5GeFZoSS1sRjA4b3dXRWZneFYtMWdOTU9BZFBzMUkzcGxYWjMzV21Oc2hnVy1n?oc=5",
    "published": "2026-12-17T22:29:38+00:00",
    "id": "68647b2f8d9d",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran War Threatens to Break 65-Year US Defense Bill Streak",
+   "source": "الحرة",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5FOEgyVzNFR3phYjJQcEJLYzA2THdIbWVRV1U0SnFJeXpYY2NQZGxZSU96MGJBTDB5UjdycGJEc2NmUQ?oc=5",
+   "published": "2026-12-17T22:02:17+00:00",
+   "id": "0a7770d7e8d9",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6433,34 +6457,9 @@
    "cat": "taux",
    "raison": "Anticipations de resserrement monétaire en Europe, hausse des rendements réels défavorable à l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-   "source": "Al Jazeera",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUDJ2Nk5DUWxaSkJabFl6OW1xVWNWbVh3ckRJRDZSRGFsLWNHbWxpTWE2RXByd0NucHJjWV9aVDRieTQ5Q3MyWDFpYXkwN21IbGpMc25FLThVQ1VUQUdtUHk3Z253ckRncWJhd2Mzemphay1XckVobmt1aTNnNlRELXh4cmhqSkNMSEJQa2VxYXEyQk9pRXktdjd5aEJGaGc3MzBNaUkxWU3SAa4BQVVfeXFMTU04VlVDOEY2WFF2T1U0c2R5Y3gxR2M3R2ljNG1udEp6aVVtLVlXZVhLMzVna1ZWaUZ0MHVaWTg0UTVpcktsNk8xTWNhWE5RcEtOOVF4b0J5UHJ5ZUI5UUxjNVJQYVhGZmlJVE5JSllRNWplcEZEaWVaVXdHTVVkQ3VWZUo5c2NCdTdUUUd0dG84a0t4QXhVSFZRREswNHctOHVwbExnazl1RmdXWGxR?oc=5",
-   "published": "2026-12-16T20:12:57+00:00",
-   "id": "2f8929c1d117",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Escalade des tensions après une bavure mortelle contre l'ONU, soutien au statut refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "‘It takes two to tango’: Trump says Putin wants to end Ukraine war and Zelensky doesn’t",
-   "source": "The Washington Post",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVGM5U0JiNHZpTE54T1NXQlZSTmtVNGZTb29JWDc0V1ZIbkN2NXBlV3pONWdTai1hZVRfYWprYjVmQlgxOGVKRmN4eUhySVdBbDlrTVliYmVCTzNIay12SEx4akVFUW02aTVQZnREWEo5U2ZxZi10MGJRTUZ5blFUV05tZ0VYelhGZldxOWFvaDRNemdIX0hmUXc3TVJDNEVVTGNpdWZ2Y0pmWlBGNnRCaGsyNlVOQS1TTFFrUFlWdVozTDFyc0FTalg0RTJEYjlTOGJ1RFQ0aVRiT05aaTJSM1I1ZlVVRGYwMmhsWnhYU3ZyX1lSNlVMZ25yY3dHemE0NF91ckNQbmpXQ1o4cHd4NV9RaWc5eWM?oc=5",
-   "published": "2026-12-16T19:53:00+00:00",
-   "id": "9a3a9a003e4c",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Rhétorique de paix réduisant légèrement la prime de risque géopolitique sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|a794f84f3b52": 1795760163.700895,
   "news|17876ac8853f": 1795761087.5479794,
   "news|de6aba584254": 1795761091.0933034,
   "news|e9197d4ba5e3": 1795761091.999033,
@@ -7939,7 +7938,9 @@
   "brk|DXY|pdh|dn|2026-12-18": 1797570984.422445,
   "news|90b152162bb1": 1797572790.2921493,
   "big|USDJPY|2026-12-18": 1797572795.10651,
-  "rep|daily|2026-12-18": 1797573701.0070097
+  "rep|daily|2026-12-18": 1797573701.0070097,
+  "news|4ae2e60f6e52": 1797574605.9212613,
+  "news|0a7770d7e8d9": 1797574609.3513706
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8427,6 +8428,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-18T06:16:49.351470+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran War Threatens to Break 65-Year US Defense Bill Streak</b>\n📰 الحرة · Jeu 17/12 23:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiQkFVX3lxTE5FOEgyVzNFR3phYjJQcEJLYzA2THdIbWVRV1U0SnFJeXpYY2NQZGxZSU96MGJBTDB5UjdycGJEc2NmUQ?oc=5"
+  },
+  {
+   "ts": "2026-12-18T06:16:45.921327+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Oil prices jump by about 4% as attacks on oil tankers in the Middle East escalate</b>\n📰 صوت الإمارات · Ven 18/12 07:07\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTDZCVEFzRUE5R283N05nNGFFSnhJWk1MSS1ZMXhDMnRpOTlOV05jdmdkVDNqNmtmOTZQZjFCdlFVOGlHanprM0NCY3l6TzNhT2ZiWVBadC10WU9sM3JWLTdrbEprM2sxcWs3TTBGcTFRSW5qZnBORFFMNGdiNDRRenl6bXpabGI0Y3VqQmgzUHR3VERDd1VidEhXR0FORmk5cXBVREM4c254Y19JcmVyOGpmamd4Y1MzNzg0al8wQ2R5emZ6SHFfMGRKNFA3V2lDZWc?oc=5"
+  },
+  {
    "ts": "2026-12-18T06:01:40.126888+00:00",
    "kind": "daily",
    "text": "☀️ <b>PRÉVISION OR — VENDREDI 18/12</b>\nPrix : <b>3690.90</b>  ·  Biais du jour : <b>↔️ RANGE / NEUTRE</b> (-10/100)\n\n<b>Pourquoi :</b>\n🔴 Momentum or (vs MM50) : prix 3691 vs MM20 3690 / MM50 3894\n🟢 Sentiment news 24h : 152 news notées, moyenne +0.44\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.71% vs Fed 4.14% → hausses anticipées\n\n🌏 <b>Session Asie</b> (depuis minuit) : -26.6$ · plus haut 3731.8 / plus bas 3688.3 (range 44$)\nDXY -0.12% sur la nuit\n\n📏 <b>Range attendu aujourd'hui : ~109$</b> (ATR 108$ × profil du vendredi)\nDéjà fait en Asie : 44$ (40% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3783.0 | R1 3758.8 | <b>Pivot 3714.9</b> | S1 3690.7 | S2 3646.8\nVeille : PDH 3739.1 / PDL 3671.0  ·  Semaine passée : 3881 / 3662\n\n📅 <b>Annonces du jour</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📊 <b>Stats réelles</b>\n• Le vendredi, l'or a fini en hausse <b>56%</b> du temps (301 jours, ~6.0 ans)\n• Hier : +2.63% → après une veille en FORTE HAUSSE, l'or a monté le lendemain <b>49%</b> du temps (243 cas)\n🕐 Le vendredi, plus HAUT du jour souvent vers 16h (14%), 17h (11%) · plus BAS vers 0h (12%), 16h (8%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -117.5$, depuis mercredi +52.1$ → inversion en cours ✅\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — range</b> entre S1 3691 et R1 3759\nJouer les extrêmes, pas le milieu (pivot 3715). Range attendu ~109$.\n\n🔁 <b>Alternatif</b> : cassure franche de PDH 3739 ou PDL 3671 (souvent sur une annonce) → suivre la cassure\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
@@ -8715,16 +8726,6 @@
    "ts": "2026-12-17T07:31:25.800575+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>PERSPECTIVE: Democratic Sweep Adds New Twist to Markets’ Iran War, AI, and Debt Worries</b>\n📰 EnergyNow.com · Mer 16/12 23:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGNweFB3clFxOWc0ZmpTaGVvVWNBb295a0Y2dVozWnZpdThfMmFlQmp6Mkp3ZmJhNDBjenM0MzRMSHFhZzBFd3NCT1dtbnNhMDFPamtLUGIyX2JndnFISTVVWkxIZ2N2ZHJHWl9ONEpxM2VHN0J6dVRIY2QxZlVfLUJ5U2g2UEhRUWFsc2U3cmh6S0NRUC1QWWZwU2N0MjJfSTU0TFM3Q1hzV0pQbHlTN0FHMmk?oc=5"
-  },
-  {
-   "ts": "2026-12-17T07:01:31.572011+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran official warns of preemptive attacks on US ships</b>\n📰 NHKニュース · Jeu 17/12 03:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiY0FVX3lxTE83QmFEU093UVktbmlCUlo4RS1qVGlmTmRMSWdweUpaZ0FvZEVoM0E2Wk1TQndvMlFfYkpJbHNRRkZXbVpRWFk4VTk2b25VNGxBcnhZbnFmQ3JfTEwtMklpYzB2NA?oc=5"
-  },
-  {
-   "ts": "2026-12-17T06:34:34.521606+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump: China’s Xi Wants Iran War to End, No Nuclear Arms...</b>\n📰 Jordan News · Jeu 17/12 07:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkdfc2VrLXVObkRiX0VMSDFQYkZubDQxeFRyY0RhczhkWVdmSEl1YWZhcnVVZHJ4Nm5tem1WMGN2Z1ZsQ0xKRFhSRmpfb091QjR3UGR2aGRoV29UMThxNWVCRGh6dzl0b2dHb1BMdFNxaTcxOS1lN3B1X1VsMGNNLV91UV9Kei1rU2tvcXJtTXVtTTJiVjhLWG9VRW9hQy00dGhJWg?oc=5"
   }
  ],
  "daily_forecast": {
