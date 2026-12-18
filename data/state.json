@@ -1056,12 +1056,6 @@
   }
  },
  "seen_news": [
-  "4a5428425fae",
-  "a0bc568d9868",
-  "d17dd2f456ea",
-  "b1b84719f4f9",
-  "8eb9fde27ece",
-  "da4d50150b31",
   "155ac822aa47",
   "27a7c18fc54d",
   "7f1cb3b5aacd",
@@ -4055,7 +4049,13 @@
   "a200283980cf",
   "77f5a41c33f1",
   "d8542bf287a0",
-  "69aa51a5e898"
+  "69aa51a5e898",
+  "3c62168064c6",
+  "33ff253b3ae9",
+  "a4cd3ebd2627",
+  "ac83fb68204c",
+  "95259e77303d",
+  "ded09f7ed6c6"
  ],
  "news": [
   {
@@ -4092,6 +4092,18 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Why is India still making trade deals with Trump?",
+   "source": "Tomorrow's Affairs",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdjduemVSNzFnMHJ1UmtYQWxZanlxbjkwcUFsSXY1VmQtVXF1RlFrQ2FfT0dlQ3B3X2w2NjZQWUpFc0c0d2pyTV9nV3M4ZG5nYTFfU1hHRkU1YkdiV0NEUXZWTFJEMHljX2t6dmpGWVZOeDEwZzNEaXBhWUoxX2dvN2F4SQ?oc=5",
+   "published": "2026-12-18T20:08:32+00:00",
+   "id": "a4cd3ebd2627",
+   "impact": -2,
+   "cat": "commerce",
+   "raison": "baissier or (commerce)",
    "method": "mots-clés"
   },
   {
@@ -4140,6 +4152,18 @@
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Gold Slumps Amid Intensifying Fed Rate Hike Expectations, Profit-Booking",
+   "source": "Nasdaq",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMFpvR1ByUTRKbk9aSURYLXd0TjB6aU5wb1RYNmFSdjZDNWNGSnNkTHQ5Z2FKMHJUWDFzdG42azJKZkoxTG1DS3Y4WkF4UE5ZaHVwWkl6d2tTNk1yeVlvaUZ2SnlUSVh6YnhoUnNRZmlEX285V1VwU2JmNzdvWGZ5bm90N2pNa2JHc3U2RGtsbVdVTTluUVdPenpLeFRBWGR2WU0wWkFB?oc=5",
+   "published": "2026-12-18T18:34:00+00:00",
+   "id": "3c62168064c6",
+   "impact": -10,
+   "cat": "or",
+   "raison": "baissier or (fed, or)",
    "method": "mots-clés"
   },
   {
@@ -6433,34 +6457,9 @@
    "cat": "politique US",
    "raison": "Instabilité politique à Washington liée au dossier iranien, impact haussier minime.",
    "method": "IA"
-  },
-  {
-   "title": "Saudi Arabia holds firm as Trump gambles on nuclear deal to win Israel normalization - analysis",
-   "source": "The Jerusalem Post",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5raXZYUzlFYi1RVVU1UkU3M1JVdlY4MDc1R3AteXlqWkNTVUN0SXdxenl0dGlLZGJTMlN6SksxNGxCWVNKM0x6eHpjQW91SHFHWmpHYjJfRFdFbFhnOXBWLTl5bGltaVBIU3pKX2FsTGxnZw?oc=5",
-   "published": "2026-12-17T11:02:20+00:00",
-   "id": "930b45e7d2cd",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Blocage des négociations au Proche-Orient préservant une prime de risque modérée.",
-   "method": "IA"
-  },
-  {
-   "title": "Gold faces renewed pressure as traders price in January rate hike",
-   "source": "Businessamlive",
-   "theme": "Banques centr.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDYwdkRMYTdOTk5UWWpUWWNBd1hueWpGZ2M4aDVkakRSaUMtbXV1MDBFaEZMaFAwUm1fU0hOOXpTekstakdPek1sd3RKc0xrSzV1TFljSzNRU0NNWW5jajE1LThqY1RVQlkzWnVvckVIT1B3S2NFUHNVMEI0dkt6ZUd0VloteXlONmxNS3d6NnRKTjRCdm1tUg?oc=5",
-   "published": "2026-12-17T10:59:21+00:00",
-   "id": "1f9a1fd89cd7",
-   "impact": -4,
-   "cat": "fed",
-   "raison": "L'anticipation d'une hausse des taux renforce le dollar et pèse lourdement sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "rep|recap|2026-11-27": 1795813302.8951564,
   "news|75ca0d666d4b": 1795815969.7482169,
   "news|ff2f3c3a6ca8": 1795819575.583384,
   "news|3da51d50b0ca": 1795819579.063217,
@@ -7928,7 +7927,9 @@
   "news|b86e1b104d47": 1797622356.9498212,
   "news|40204dd5f20c": 1797624968.9004467,
   "news|6638eb9ba9f6": 1797625886.5759976,
-  "news|a200283980cf": 1797626776.4981506
+  "news|a200283980cf": 1797626776.4981506,
+  "news|3c62168064c6": 1797627708.0394948,
+  "rep|recap|2026-12-18": 1797627710.344339
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8416,6 +8417,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-18T21:01:49.402468+00:00",
+   "kind": "recap",
+   "text": "🌙 <b>BILAN DU JOUR — VENDREDI 18/12</b>\nOr : <b>-48.1$</b> depuis minuit · plus haut 3731.8 (02h45) / plus bas 3644.2 (16h00) · range 88$\n\n<b>✅ PRÉVISION JUSTE</b>\nPrévu ce matin : ↔️ RANGE / NEUTRE (-10) à 3690.9 → maintenant 3669.4 (-21.5$)\nRange : 88$ réalisé vs ~109$ attendu (80%)\nNiveaux touchés : P, S1, S2, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 57% de bonnes directions (27 ✅ / 20 ❌ / 3 ➖ sur 50 jours)\n20 derniers jours : 42%  ·  ❌➖❌❌❌❌✅✅❌✅\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +0.33% · Taux 10 ans +0.8 pb · Pétrole +0.46% · EUR/USD -0.61% · S&P 500 +1.46% · Argent -1.45%\n\n📰 <b>Ce qui a fait bouger</b>\n🔴 (-10) Gold Slumps Amid Intensifying Fed Rate Hike Expectations, Profit-Booking\n🟢 (+8) Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Tests New Highs As Iran Attacks Tankers\n🔴 (-8) Fed Officials Signal More 2027 Rate Hikes to Fight Inflation\n🟢 (+8) Gunman kills 4 in attack at mosque in Iran\n\n📅 <b>Semaine prochaine</b> : calendrier complet dans la prévision de lundi 7h. Bon week-end 🍻"
+  },
+  {
+   "ts": "2026-12-18T21:01:48.039574+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>Gold Slumps Amid Intensifying Fed Rate Hike Expectations, Profit-Booking</b>\n📰 Nasdaq · Ven 18/12 19:34\n🧠 baissier or (fed, or) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxOMFpvR1ByUTRKbk9aSURYLXd0TjB6aU5wb1RYNmFSdjZDNWNGSnNkTHQ5Z2FKMHJUWDFzdG42azJKZkoxTG1DS3Y4WkF4UE5ZaHVwWkl6d2tTNk1yeVlvaUZ2SnlUSVh6YnhoUnNRZmlEX285V1VwU2JmNzdvWGZ5bm90N2pNa2JHc3U2RGtsbVdVTTluUVdPenpLeFRBWGR2WU0wWkFB?oc=5"
+  },
+  {
    "ts": "2026-12-18T20:46:16.498225+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US/Israel-Iran war: What UAE residents need to know today (Dec. 18)</b>\n📰 Gulf News · Ven 18/12 05:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXpwam5iSUNra0pRTndZUG5LTHg3R2RwbVFwSEhETElfU2l5QnBMV056Q1ZNeEh6a2xfN20ydTZRQllyT3lsenM0TDhWY3o1OG93MHNQT0FXbkZiVHQxMTI3UDRiM1FaQUNXeUlidjg1ZEVKMFNIdVBSLW1aa05kTXF6Zm1yMmhmeXdKTG5zOGRnS0MyR01HMUMtTm8zXzQx0gGwAUFVX3lxTE9jMlhYeTYwQ0hGX2ZKQ2swUmtYT1JTYi1qcTc1eXNwSG1oM0VZTnNpN0Z5a0hfeWJTTDd2aXZ1cHpRdE5IRmxKYkZsWEhBZk14MURHcVFNMGRJZUlka1U2dHN5TVZoZ1hOSnJ6WWRzNnp1WjNNa250dGluS25OSmN6MlA5NmtQdzF1ZDlDdEpVUnVwZThUQ3QteTl5TkxkN2g1ZzZIVklpUFAtM1M1V1dv?oc=5"
@@ -8704,16 +8715,6 @@
    "ts": "2026-12-17T17:16:14.291911+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US Air Force officer first to be discharged for opposing Iran war</b>\n📰 Al Jazeera · Jeu 17/12 16:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeUpVTzc3ajZ4SS1Lc0pjbXhnTlEtd2JrVXc3UGVMbC1nb242ZUNuZEtJVnd2R0k2RTBGamozeVFxcUYzVVJwdnpBZjdaVUlZT01KUkx6WGNkSzRmaUozaGE0XzVfb3hmQk8wZFZ5V2lCMDhTVzd6V1dFYnUyNkpPdFBOV0JkMFVGMDJKTzdxV0V2OVViLXFvMmdRS25BWXNRVWxZTGVVNVBfQmlOdUdzby1qY09QakxQ0gG-AUFVX3lxTFBWdXZxaks1S24xQmV2N2QtZV9EdWlSczR4N3MzNlV1dWxUcXJMSnpmOVlxR3NaVFd1NkVwdDZGUVJpbnpqNGFORjhwQUNBazE2aHlvSEkzZ2dYZ2k4ZHpCeTBWRW91bjJNT2duZ2ZTVzhOazdyUXVQVk9VNTEwenhxbkw4a0RkQlJJZHA4ZU5DZGoxdDktZGRHZVhSdm5JV2czQWRjWS1vS3lHY25CLVMtc0g4Y3UtWm5hRWFmM0E?oc=5"
-  },
-  {
-   "ts": "2026-12-17T16:31:26.898105+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>‘No Good Options’ for Iran War After President Trump’s Midterm Defeat</b>\n📰 The Media Line · Jeu 17/12 13:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxPZkJJSlAtaXIwMTlkMXV2V1BXUGo0Z20yYXBwTUpRNm5BMGtiUFNSVUFBc0laamVJVTAwamtXSVJPMWkxcjRaOXdkeVFrSG1DQkhKU08wSXY1S1hKdXR6VHM3SHpOZ0FMNHJ3d2sxSXVwbFBMU1FyVnkzVm1SWmZJSHhqMlZXYWhyY3FsclUwc09MckhHSDJiRGlFR28zWGs0T1dBR0Utdw?oc=5"
-  },
-  {
-   "ts": "2026-12-17T16:31:25.976446+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>ECB Hikes for Third Time as Iran War’s Inflation Boost Lingers</b>\n📰 Bloomberg · Jeu 17/12 15:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkhzc3hvWEUtQ3RKNWRCR1ZvTERGQU1ta1NyNm9rcHBDN3lpYnlaQWo4Zk5GajhjTS13TndVcDFSOGFjZ1lYMUpZQkE3ZXJla1V3dGx1RC1aUzVrSjFIczRuazhPZ09HSWdfdTBHcU9IaGE0Q0o1emk3cDFQRE5ORmR5TmpJRzhPZ2tqTVhXSVpQNXVydHozS0MteEg2MTQ1SmkzZjZ4cmMxVmZzMlNjdzlIQQ?oc=5"
   }
  ],
  "daily_forecast": {
@@ -9123,11 +9124,19 @@
    "mv": 28.0,
    "range": 68.1,
    "exp": 108.1
+  },
+  {
+   "date": "2026-12-18",
+   "dir": "range",
+   "res": "hit",
+   "mv": -21.5,
+   "range": 87.6,
+   "exp": 109.2
   }
  ],
  "evening_recap": {
-  "date": "2026-12-17T21:01:33.981273+00:00",
-  "text": "🌙 <b>BILAN DU JOUR — JEUDI 17/12</b>\nOr : <b>+47.7$</b> depuis minuit · plus haut 3739.1 (19h25) / plus bas 3671.0 (02h00) · range 68$\n\n<b>❌ PRÉVISION FAUSSE</b>\nPrévu ce matin : 📉 BAISSIER (-16) à 3695.5 → maintenant 3723.5 (+28.0$)\nRange : 68$ réalisé vs ~108$ attendu (63%)\nNiveaux touchés : R1, PDH\n\n📈 <b>Fiabilité des prévisions</b> : 57% de bonnes directions (26 ✅ / 20 ❌ / 3 ➖ sur 49 jours)\n20 derniers jours : 42%  ·  ❌❌➖❌❌❌❌✅✅❌\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.53% · Taux 10 ans +7.6 pb · Pétrole +2.30% · EUR/USD +0.57% · S&P 500 +3.27% · Argent +2.34%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+8) Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt\n🟢 (+8) Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management'\n🟢 (+8) Iran attacks most tankers in single day since start of war\n🟢 (+8) Eisenkot meets Huckabee ahead of US visit; Trump warns of new Iran strikes TV7 Israel News - 17 Dec.\n\n📅 <b>Demain (vendredi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.",
+  "date": "2026-12-18T21:01:50.344303+00:00",
+  "text": "🌙 <b>BILAN DU JOUR — VENDREDI 18/12</b>\nOr : <b>-48.1$</b> depuis minuit · plus haut 3731.8 (02h45) / plus bas 3644.2 (16h00) · range 88$\n\n<b>✅ PRÉVISION JUSTE</b>\nPrévu ce matin : ↔️ RANGE / NEUTRE (-10) à 3690.9 → maintenant 3669.4 (-21.5$)\nRange : 88$ réalisé vs ~109$ attendu (80%)\nNiveaux touchés : P, S1, S2, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 57% de bonnes directions (27 ✅ / 20 ❌ / 3 ➖ sur 50 jours)\n20 derniers jours : 42%  ·  ❌➖❌❌❌❌✅✅❌✅\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +0.33% · Taux 10 ans +0.8 pb · Pétrole +0.46% · EUR/USD -0.61% · S&P 500 +1.46% · Argent -1.45%\n\n📰 <b>Ce qui a fait bouger</b>\n🔴 (-10) Gold Slumps Amid Intensifying Fed Rate Hike Expectations, Profit-Booking\n🟢 (+8) Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Tests New Highs As Iran Attacks Tankers\n🔴 (-8) Fed Officials Signal More 2027 Rate Hikes to Fight Inflation\n🟢 (+8) Gunman kills 4 in attack at mosque in Iran\n\n📅 <b>Semaine prochaine</b> : calendrier complet dans la prévision de lundi 7h. Bon week-end 🍻",
   "ai": false
  },
  "dp_last": {
