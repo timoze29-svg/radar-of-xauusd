@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797633952.3490307,
+   "ts": 1797637554.198195,
    "data": [
     {
      "title": "CPI m/m",
@@ -1056,11 +1056,6 @@
   }
  },
  "seen_news": [
-  "50074afcf30f",
-  "9f2fa58a107a",
-  "fb75298d3e3c",
-  "9f664574b9d9",
-  "51c87be621df",
   "043f3c72f4b4",
   "5353d812b666",
   "e44737b76748",
@@ -4055,7 +4050,12 @@
   "a2893bbbb64b",
   "7e1d0d3cd4a6",
   "f71bef8db6c9",
-  "da0a56b84a91"
+  "da0a56b84a91",
+  "eb7ff6abd35a",
+  "71403015a28f",
+  "75f1f4c78b08",
+  "209ce5a43f2e",
+  "74317f0e6875"
  ],
  "news": [
   {
@@ -4417,6 +4417,18 @@
    "cat": "géopolitique",
    "raison": "Accident sur un site stratégique russe, léger réflexe refuge sans embrasement géopolitique avéré.",
    "method": "IA"
+  },
+  {
+   "title": "Dollar Firms on Hawkish Fed President Williams",
+   "source": "TradingView",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2FLLUV1NEtUT3V2Mm1TOXV5MURfSjZBaVUxWE4yczg2clo3OXJyRFNJRzlCNlRfNHNmVUUyZnN5V3dHcEtEM2RPTU9BdG9mNUdGR2ctOG1GSE0zbjV6c3czeXdOSFdqRklabG1KeURoaW1ab2dyYVdMVmhCelg2VjNPVjB1bTJTWG1mTnJ1OGdjaVVFWEZGS08yUTh1REtDbWlwekZFOXg?oc=5",
+   "published": "2026-12-18T15:32:51+00:00",
+   "id": "71403015a28f",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
   },
   {
    "title": "Trump lashes out at his hand-picked Fed chair Kevin Warsh and fumes over interest rate hikes: 'I'm very disappointed'",
@@ -6445,22 +6457,9 @@
    "cat": "géopolitique",
    "raison": "Poursuite des violences en Ukraine maintenant une prime géopolitique modérée mais constante.",
    "method": "IA"
-  },
-  {
-   "title": "Watch Ukraine, Russia Trade Prisoners with Witkoff, Kushner Overseeing",
-   "source": "Bloomberg.com",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjVmUFR5dHRBUlhmTzJ2QjdMWl9WYmdQbWM5WDVLWHZQMUM5YVktUFg2SFpZb3VyVi1mbmNyNEFMWnV1NHd3SFdSeEhReFk5WnlFUGV2STFEWGJZYnBGZy1CYk91T0xWQTMybkxjWXFvc0RUcW13SU9pX2JTUllyc0FNamFuWWRLYWJEbXAxem9fdXhPcF9QUmhBc0UtOXRLQkU3THRlb1VEdw?oc=5",
-   "published": "2026-12-17T12:05:33+00:00",
-   "id": "a6932314c1dc",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Signal mineur de canal diplomatique réduisant légèrement la prime de risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|3589e1c2c597": 1795823170.0956986,
   "news|dfb8cbf4f1d1": 1795825888.5367882,
   "news|0f1fef19792c": 1795825892.6735148,
   "news|aea97ea1cddd": 1795826770.9094074,
@@ -7926,7 +7925,8 @@
   "news|3c62168064c6": 1797627708.0394948,
   "rep|recap|2026-12-18": 1797627710.344339,
   "news|0a124175f44c": 1797630367.6249175,
-  "news|5d4ecdd6132f": 1797635777.5256736
+  "news|5d4ecdd6132f": 1797635777.5256736,
+  "news|71403015a28f": 1797637576.0774012
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8414,6 +8414,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-18T23:46:16.077493+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Dollar Firms on Hawkish Fed President Williams</b>\n📰 TradingView · Ven 18/12 16:32\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2FLLUV1NEtUT3V2Mm1TOXV5MURfSjZBaVUxWE4yczg2clo3OXJyRFNJRzlCNlRfNHNmVUUyZnN5V3dHcEtEM2RPTU9BdG9mNUdGR2ctOG1GSE0zbjV6c3czeXdOSFdqRklabG1KeURoaW1ab2dyYVdMVmhCelg2VjNPVjB1bTJTWG1mTnJ1OGdjaVVFWEZGS08yUTh1REtDbWlwekZFOXg?oc=5"
+  },
+  {
    "ts": "2026-12-18T23:16:17.525757+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Ron DeSantis expects Democratic votes in January to stop tariffs, Iran war funding</b>\n📰 The Miami Times · Ven 18/12 20:55\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgJBVV95cUxNOW1QYWFYZWdjNm43cFZmN2xRT1E1TUtqNUxNcUVnb2Q4d0JDOVNpaTNNV0pBVndSS3U5OW04ajRGZHYzUkZveWtwM1RLdEtkUTF1WjhsU3I4S2VZam16UmxsQVV2THNqN2pyNGQ4NzYxbFhYR0lyeWE3bmRIazRsNkdEUkd4enZBMVNZN2cxS2gxemVEUTNURERLQVRpa3BYbm94eWlqZVZxWlRzZ2wxSFZMUHhhaHVFeXFjbTZqUWY3ZG50MXVHTHVzcm55ZGdvcWtCcjNpN3lORVdweXktanc3alNqWHZSRkllV1pURHg2eXM5NkxwVzc5WkdUaHYzRUFUcW9uUV9MY0NNXzB2TkNn0gGXAkFVX3lxTE1LNWN3QnpDRjJKLVlwTkZ3bkRTUTBQX3FIeTV1VXJleHJkWlNfYVFSVE5lS01EbzZjbjUzM0JkWTdBM1JSR25RRnRna2YwSmJvVnFHVGJmUnpKQk9GWHQ5emNTUU5XN0FNZUhRczFveElPbVhUWnlRXzRueWxLeUZhYzdmSVh5QXdvNjZNWU5JQWt1WTd0VHJxOEg2aDJzaVlFdTU2WlZLSnpjYVhJYVpLVU1tdzFhcHZNZ2FPZEJLemdLWnAtM2d5YTdnQVdkZE5lUHo2T0JGaFgtNlo5VTlkSGZxSzNranpkVDdEUXFYZ0JxN2s3ekRTTWlqT2ttSXI1SWN0MGRLTzhDZGVIMUJEOUs1NHBIbw?oc=5"
@@ -8707,11 +8712,6 @@
    "ts": "2026-12-17T18:01:52.838396+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Or (XAUUSD)</b> casse le plus haut de la VEILLE\nNiveau : 3 727.20 → prix : <b>3 728.80</b>\nATR jour : 111.5$ | Pivot hebdo : 3762.4\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE au-dessus dans <b>50%</b> des cas (extension médiane 12$, 776 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
-  },
-  {
-   "ts": "2026-12-17T17:46:41.919727+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran blockade, Hormuz rhetoric, US funding</b>\n📰 TV7 Israel News · Jeu 17/12 18:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE5kTUtNN2lDX042bjdEUy00b0VLOE5MLXQ0cnpSRGJpNEtZNkJrQUliczlRWEM1ZEJSZ1dvT1VSbHVYaHJtT0x2N3pvbWlmbFl5QlpSM1VKT0llZFBOQkNJWlJuVG5SNklDRi1yTjR5R09CRTg2a2pZdjJ5QQ?oc=5"
   }
  ],
  "daily_forecast": {
