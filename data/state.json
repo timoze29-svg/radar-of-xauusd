@@ -1056,9 +1056,6 @@
   }
  },
  "seen_news": [
-  "d247e0c075cb",
-  "161c4a0cdb1d",
-  "32fd0a460fd9",
   "8913353282ee",
   "4862349d0b8f",
   "805fe32d610b",
@@ -4055,7 +4052,10 @@
   "ece54bcdd2f6",
   "5cec546a5e2e",
   "3b8631ba3811",
-  "50d7de01d3a2"
+  "50d7de01d3a2",
+  "51886e85e480",
+  "31b3efa660fc",
+  "661a266e862d"
  ],
  "news": [
   {
@@ -4116,6 +4116,18 @@
    "impact": 2,
    "cat": "géopolitique",
    "raison": "Légère prime de risque géopolitique liée à l'escalade militaire en Ukraine.",
+   "method": "IA"
+  },
+  {
+   "title": "Gold Heads for Second Weekly Decline as Inflation and Fed Signals Weigh",
+   "source": "PrimeXBT",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZGFVVjYydC1kYkRwVi03UEJFX2R5Y2N1d09tSElXSW4zXzRPTExwZHM0NXJrWGRyU0Y2cVJDTW0ydzhIdTZ3eHpvTFBuVnliN0ZLT3dsOHBjbWYzb0MycjJOLUR3ZjlNYlV1aGNWV25xSWZCZ1BnVUZfb3YxdXRTRnl4andZWU5NbndoQkl4LTVSRE9UVWJUUVpzUWEzNDg?oc=5",
+   "published": "2026-12-18T08:02:00+00:00",
+   "id": "51886e85e480",
+   "impact": -3,
+   "cat": "fed",
+   "raison": "Pression des taux réels élevés et rhétorique restrictive de la Fed pesant sur l'or.",
    "method": "IA"
   },
   {
@@ -4188,18 +4200,6 @@
    "impact": 0,
    "cat": "taux",
    "raison": "Mouvement spécifique au dollar canadien, impact nul sur la dynamique globale de l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Why is the Canadian Dollar rising despite rising odds of BoC rate hike?",
-   "source": "FXStreet",
-   "theme": "Inflation US",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTlZCN0VLYjVVdHpUUGlxYmF4M1hsUUNnNTJQX0J2c2Z3UVplc2dIX1BlWHlEZlpWNXhWeGRyanFwU2xSeE9IWTc3cGxpZklaTlpPTFVqSlhOZV94Qko5dzVHbjN0V0lnN2R2TXpqNmNGVGFNUHVUMmRrZXlVWHNVbi12S3E3Y3hYMGl0T1AwbHhvNHN3NzE1NGdweERoMkU2OTFNRWw2dlVuZzU4OXY2dkJPOA?oc=5",
-   "published": "2026-12-18T06:31:34+00:00",
-   "id": "85bc1bfcd485",
-   "impact": 0,
-   "cat": "taux",
-   "raison": "Analyse technique et macro centrée sur le CAD, sans portée pour le XAUUSD.",
    "method": "IA"
   },
   {
@@ -4311,18 +4311,6 @@
    "method": "IA"
   },
   {
-   "title": "United States Dollar Index edges lower despite expectations for more Fed tightening next year",
-   "source": "www.tmgm.com",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdFlxZzVmbFBBTGxBU0FLcWpSZFdzT3hFUi1FZmJiMmdud3BKTW9iOFZ5eHFZcDlOZWtDRW1yYl85NTdHOEVaeE1tblJhcFZmV1FvTHUxajQ4Y0JtMkllSVVBcUthTG5ZSWdRR0NfbTlsbk4xeS1WTHlZWllnOWR5RWlvWU9CamsxZTNrVWxFSG8yOWtlblY0dDFUQlJTOTRrZnV0eWphc29nS0tpTEhJTU9PZDQ4UHQtcjJIR00xZ043VC1waGhnVHRiVnpLcS02Y3J4Yjk4cW90cmREak9GanhhU0FEd2s?oc=5",
-   "published": "2026-12-18T03:12:00+00:00",
-   "id": "1122d64af9cc",
-   "impact": 0,
-   "cat": "dollar",
-   "raison": "Baisse ponctuelle du dollar neutralisée par les anticipations de resserrement monétaire persistant.",
-   "method": "IA"
-  },
-  {
    "title": "Despite expectations of further Fed tightening next year, United States Dollar Index edges lower",
    "source": "www.tmgm.com",
    "theme": "Dollar",
@@ -4356,18 +4344,6 @@
    "impact": 2,
    "cat": "dollar",
    "raison": "Menace sur l'hégémonie du pétrodollar renforçant l'attrait de l'or comme actif de réserve.",
-   "method": "IA"
-  },
-  {
-   "title": "A Gas Crisis Is Keeping Schools Closed and Turning Lights Out in Iran",
-   "source": "WSJ",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb3pmZTN4OEp4Nmo1TGhMOXE3V19FQmJFa3UtMW9CWVdfWkY0T2ZJeHE2VDlkLWxfME9QRFdMbUEyb0RXdUd1RWpWeDdXTzYwUmdac1J2aHJZclZFUU1VUS12SXd3NFM3d0wwTWdWVmVHdzNNYjlLeWsxamJ5MjIzR3BtNl9uRVh4dkJEU2swNl9vT0xyRktKbEdjWEVNcTg4a3NuMTNWc2hucFNJSFFRUmZGb3o1NUk?oc=5",
-   "published": "2026-12-18T02:00:00+00:00",
-   "id": "3b8631ba3811",
-   "impact": 0,
-   "cat": "autre",
-   "raison": "Crise énergétique interne iranienne sans impact macroéconomique ni risque systémique sur l'or.",
    "method": "IA"
   },
   {
@@ -4464,6 +4440,18 @@
    "impact": -1,
    "cat": "commerce",
    "raison": "Pause tarifaire réduisant le risque inflationniste et stimulant les actifs risqués.",
+   "method": "IA"
+  },
+  {
+   "title": "The Iran War Cannot Be Separated from the Middle East’s Numerous Conflicts",
+   "source": "Democracy for the Arab World Now",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOakxzZ1JPbW8teGFTckFHVml4ckYtYklybmFxYlBhRUJ0dTk0Y2Z0d19XTE5KSndLQ0lXWTByclNJOXd2MjJ3dFlITlFBRTVkRElQRXoyQnBoVEZaX1Z1QkhZMGo1ejB2cWZCTDI5NHFkQ01BY2k2Y2J6ZWZiNVZMUmU2YktiTzZjYmlFa1Q0aUtmemFTRTNacnNSOA?oc=5",
+   "published": "2026-12-18T00:00:10+00:00",
+   "id": "31b3efa660fc",
+   "impact": 2,
+   "cat": "géopolitique",
+   "raison": "Tensions persistantes au Moyen-Orient maintenant une légère prime de risque refuge.",
    "method": "IA"
   },
   {
@@ -5136,6 +5124,18 @@
    "impact": -4,
    "cat": "taux",
    "raison": "Hausse des rendements obligataires mondiaux pesant directement sur l'actif non rémunéré.",
+   "method": "IA"
+  },
+  {
+   "title": "Nonfarm Payrolls Preview 8 January 2027: Jobs Rebound?",
+   "source": "Admirals",
+   "theme": "Emploi US",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZUpXTWZNX25LTm1mbXZ5d21MUEtnQnRxcWlBMFdqYlI0UDh5QWdIazQ3dFlZRWRRTWRSN1R6YXJCblNneGhzdHFwS0dGN0V2WjdrV2ozVFkyVUhNdVMzamFiRm0xQ3JoWjhyNDVZNFZEdUt3NDE5eXlXLTQyQUhheFBScGNrNWZyTU00LVlrOUhIUjA?oc=5",
+   "published": "2026-12-17T14:20:43+00:00",
+   "id": "661a266e862d",
+   "impact": -1,
+   "cat": "emploi",
+   "raison": "Anticipation d'un rebond de l'emploi américain soutenant les rendements obligataires et le dollar.",
    "method": "IA"
   },
   {
