@@ -1056,11 +1056,6 @@
   }
  },
  "seen_news": [
-  "ca7252b747fd",
-  "e784612098f4",
-  "896272d9071f",
-  "5577eb67a524",
-  "fd3b2dc762c9",
   "b6ba4e6e9331",
   "41b17f13a4cb",
   "419afd44eb0e",
@@ -4055,7 +4050,12 @@
   "363a6777ea5f",
   "b86e1b104d47",
   "393234197e07",
-  "0b05f6f8372a"
+  "0b05f6f8372a",
+  "40204dd5f20c",
+  "34ade55e6fda",
+  "2a2f6bed8429",
+  "a68aad2eb5c3",
+  "df558df5003d"
  ],
  "news": [
   {
@@ -4093,6 +4093,18 @@
    "cat": "banques centrales",
    "raison": "Prévisions haussières portées par les achats massifs continus des banques centrales.",
    "method": "IA"
+  },
+  {
+   "title": "Gunman kills 4 in attack at mosque in Iran",
+   "source": "The Times of Israel",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSWUtTmxFWVp4d1BSYndBX2RSQm9UVWlpcjE4NE5TbElUZ1RpbXdRc1dMTFJSeGJPYkxxMlM2ZkZoeE9uRW5DSWNUTkF0LW5yUWxUcDVVM3NkOVdieDlLajIxOGQydm04YkpLTm9mYk52Qng2Y29OMEFuQ0FxVVQ5T09UdjVtUUxPNXU4UDhzajR4Zw?oc=5",
+   "published": "2026-12-18T17:00:55+00:00",
+   "id": "40204dd5f20c",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Gold price set for second weekly fall as hawkish Fed keeps investors wary",
@@ -6445,18 +6457,6 @@
    "cat": "géopolitique",
    "raison": "Durcissement des sanctions financières incitant les banques centrales à dédollariser via l'or.",
    "method": "IA"
-  },
-  {
-   "title": "U.S. and China working to extend trade truce, Beijing says",
-   "source": "NBC News",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw?oc=5",
-   "published": "2026-12-17T10:21:32+00:00",
-   "id": "0beb336132ab",
-   "impact": -2,
-   "cat": "commerce",
-   "raison": "Désescalade commerciale USA-Chine réduisant l'aversion au risque et la prime de refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7927,7 +7927,8 @@
   "news|a45540a748ec": 1797612372.543681,
   "news|2d84bdfc60dd": 1797614176.5017512,
   "news|37cf4740bdd2": 1797618712.4307456,
-  "news|b86e1b104d47": 1797622356.9498212
+  "news|b86e1b104d47": 1797622356.9498212,
+  "news|40204dd5f20c": 1797624968.9004467
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8415,6 +8416,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-18T20:16:08.900543+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Gunman kills 4 in attack at mosque in Iran</b>\n📰 The Times of Israel · Ven 18/12 18:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNSWUtTmxFWVp4d1BSYndBX2RSQm9UVWlpcjE4NE5TbElUZ1RpbXdRc1dMTFJSeGJPYkxxMlM2ZkZoeE9uRW5DSWNUTkF0LW5yUWxUcDVVM3NkOVdieDlLajIxOGQydm04YkpLTm9mYk52Qng2Y29OMEFuQ0FxVVQ5T09UdjVtUUxPNXU4UDhzajR4Zw?oc=5"
+  },
+  {
    "ts": "2026-12-18T19:32:36.949908+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Tests New Highs As Iran Attacks Tankers</b>\n📰 FXEmpire · Ven 18/12 20:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkNhYUJVSFFjVHhKSEc4VjAxaFdYVEZDaE9LUFE2OVBVLXR4Smt2TlZVM0JNT1p0VmN6SE9nME4tQXA3cXNoNW14X29QVDRnby1GelF1TmZkQ1NNZUJiZEZSR2NYdmM3Z1VOcl9kRGVXenROVGwyRVFBTnp3U2g1TW1oS2Flbl84RmpCMERqZW5zR2xSYkxfdDFaZlZmbWxwX05iWkNfc0FiaUd4dXd4QjZkb2U5NmJQZEptNFBBUzBrS280eU15STFfZEk2OHM?oc=5"
@@ -8708,11 +8714,6 @@
    "ts": "2026-12-17T15:49:12.663547+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (+10), Dollar (DXY 5j) (-9)"
-  },
-  {
-   "ts": "2026-12-17T15:34:34.224620+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>ECB Hikes for Third Time to Combat Iran-War Boost to Inflation</b>\n📰 Bloomberg.com · Jeu 17/12 15:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkhzc3hvWEUtQ3RKNWRCR1ZvTERGQU1ta1NyNm9rcHBDN3lpYnlaQWo4Zk5GajhjTS13TndVcDFSOGFjZ1lYMUpZQkE3ZXJla1V3dGx1RC1aUzVrSjFIczRuazhPZ09HSWdfdTBHcU9IaGE0Q0o1emk3cDFQRE5ORmR5TmpJRzhPZ2tqTVhXSVpQNXVydHozS0MteEg2MTQ1SmkzZjZ4cmMxVmZzMlNjdzlIQQ?oc=5"
   }
  ],
  "daily_forecast": {
