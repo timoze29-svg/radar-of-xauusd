@@ -1056,12 +1056,6 @@
   }
  },
  "seen_news": [
-  "8e57f30ff260",
-  "e4daf0475991",
-  "3dbaa01abf4d",
-  "f32625dd0b2a",
-  "cd1986f59df9",
-  "7796b0c43927",
   "10134de40f7b",
   "ac83fb68204c",
   "a5b478a1afd5",
@@ -4055,7 +4049,13 @@
   "f3cacb56880b",
   "b53d47318bc9",
   "28b581601571",
-  "c199961fb688"
+  "c199961fb688",
+  "e23030896a93",
+  "75f5555966c7",
+  "211748666428",
+  "f472cf89fc1a",
+  "2732a0b57a6b",
+  "6dc82ef6dcd8"
  ],
  "news": [
   {
@@ -4693,6 +4693,18 @@
    "cat": "géopolitique",
    "raison": "Escalade militaire et hausse du pétrole stimulant l'inflation et la valeur refuge.",
    "method": "IA"
+  },
+  {
+   "title": "UN Security Council convenes for emergency meeting after US-Israel strike on Iran",
+   "source": "KEYE",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOdnVuME1Fc3NwSnc5YkR3bHJpbmpFYXYwc0RPcnBxOTEyWW1jbmJvTElNbk9JTkZUVmE5Sm81RmpGTUs1dXByZUdEZ0xwYjlLTzNLQVpDZzFZZEdxVVJlME1Rb3BaenFteGE1VURTTGlTVmpSTGJfWldSYlpuMHVNLXJLUklPaS0xcVFWVGNNY0lSb21ZZ3Z1ZW5yWmZRNmtiRW9RNmIyWldXUnhldE9RUWRueDJmaE9mZF9xcEJjRDJQTnA4R19xc1dXYUFmTTJ3NUxzSlh1XzRtYVR0UF9wcDRGRmJObWFDU3BWV0NMSi1mU2Q3djluN3RxdURRZzZvVVh1Z28yaHNlSHBIM0gxOXFERDVKSjJndkVUaV9PZ0g0UWd3WmJYdFVZSHY2NnhiOW1kUHA4TEZCQjU2NXNhZUlCMDRUMk5VRmE4ZldNTk5GeUZucExoX01XMzNLbTZGWmVKdHNYZHIyeUZBMU5UNTduLVlzbGFrdE45RQ?oc=5",
+   "published": "2026-12-17T16:31:22+00:00",
+   "id": "211748666428",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says",
@@ -6445,24 +6457,9 @@
    "cat": "fed",
    "raison": "Perspective d'une hausse de taux de la Fed, haussière pour les rendements et dollar.",
    "method": "IA"
-  },
-  {
-   "title": "Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch",
-   "source": "Crypto Briefing",
-   "theme": "Fed",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEwwZHNiNG1ubFpTa0V1WlU1SFdoY3ozN1hJbUhGTkRBRUhMRWh5UW5wU2l2Ni1wLUVORDlIb21LeTNwbDNyWkNuYzViZnVSaUs0SzNBWGdKcjdMSHR0NGZhRDlQcWlDeTludG5XWEVEYU14UlZENWl4VnJqanFsSVR4empoWDMxUUU2TGxxWGcwOEVOWmNHNWVXZTBRRFBuY1JRUDVRTHg?oc=5",
-   "published": "2026-12-16T16:48:36+00:00",
-   "id": "732b9780a724",
-   "impact": 1,
-   "cat": "fed",
-   "raison": "Inquiétudes stagflationnistes favorables au métal jaune comme réserve de valeur.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|2415d83745ac": 1795748505.677666,
-  "news|cedea3a033f7": 1795749368.5492275,
-  "news|cb75e349f74c": 1795751169.366597,
   "news|2581aee794b2": 1795751173.443142,
   "news|c5534bc8e72c": 1795753887.779341,
   "news|25f75c112fdb": 1795753891.084975,
@@ -7948,7 +7945,8 @@
   "news|ac72606db090": 1797548502.6946745,
   "news|c56242f2c907": 1797556568.1058035,
   "news|3bcb717bf3fc": 1797561980.4163346,
-  "news|ec3f4e99ccc2": 1797562905.460952
+  "news|ec3f4e99ccc2": 1797562905.460952,
+  "news|211748666428": 1797565572.0198827
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8436,6 +8434,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-18T03:46:12.019998+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>UN Security Council convenes for emergency meeting after US-Israel strike on Iran</b>\n📰 KEYE · Jeu 17/12 17:31\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_AJBVV95cUxOdnVuME1Fc3NwSnc5YkR3bHJpbmpFYXYwc0RPcnBxOTEyWW1jbmJvTElNbk9JTkZUVmE5Sm81RmpGTUs1dXByZUdEZ0xwYjlLTzNLQVpDZzFZZEdxVVJlME1Rb3BaenFteGE1VURTTGlTVmpSTGJfWldSYlpuMHVNLXJLUklPaS0xcVFWVGNNY0lSb21ZZ3Z1ZW5yWmZRNmtiRW9RNmIyWldXUnhldE9RUWRueDJmaE9mZF9xcEJjRDJQTnA4R19xc1dXYUFmTTJ3NUxzSlh1XzRtYVR0UF9wcDRGRmJObWFDU3BWV0NMSi1mU2Q3djluN3RxdURRZzZvVVh1Z28yaHNlSHBIM0gxOXFERDVKSjJndkVUaV9PZ0g0UWd3WmJYdFVZSHY2NnhiOW1kUHA4TEZCQjU2NXNhZUlCMDRUMk5VRmE4ZldNTk5GeUZucExoX01XMzNLbTZGWmVKdHNYZHIyeUZBMU5UNTduLVlzbGFrdE45RQ?oc=5"
+  },
+  {
    "ts": "2026-12-18T03:01:45.461024+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>United States Dollar Index eases despite of expected further Fed tightening next year</b>\n📰 FXStreet · Ven 18/12 03:36\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOMl9BRHItWlpCd0tHYVk2QmYyX000c05lWVN4cFpYMDNCVmg2QWxSXzlQMDJQdEVvbTFWWFEyYUlMODVOY3J0Y3JTcnRyN1ZTeV80LUZtblRzYUxOTmxHaWJERUloU1A2Nk15OEppT1BkYWxDdXZiZkJJeUVPWkl2cXZDb2FrcHFycjJGRG9JMnlwR3V4U3FEUElVdG5tVS1DcVF2WWpnTWppVjBhSDZ2bFNVbnRGX3lEb2ptbjdyZXVrUmwwbEp3?oc=5"
@@ -8729,11 +8732,6 @@
    "ts": "2026-12-17T06:04:08.038949+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -16)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-12), Taux réels 10 ans (20j) (+10)"
-  },
-  {
-   "ts": "2026-12-17T05:46:14.147005+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump’s tariff war: Israel’s push to protect billions of dollars in exports</b>\n📰 Ynetnews · Jeu 17/12 06:19\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wQkI2VTdXR29nTl9ONW9uLThWMGY0eWE0Zm91aldnRTJoQUZVNzhPUWpKUUlta0pXZnVmSTZydWNENDNoNGJOQ1Z5Q3BCS1Uya2RybVRSU09XdDZXQmFWbmVNWEo?oc=5"
   }
  ],
  "daily_forecast": {
