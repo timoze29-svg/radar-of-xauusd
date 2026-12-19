@@ -796,9 +796,6 @@
   }
  },
  "seen_news": [
-  "7dc5fadc71d4",
-  "0bf4c451c456",
-  "16c5f4de3458",
   "c99c96d9d81e",
   "c00a151e3ed7",
   "d070b52b3bd9",
@@ -3795,9 +3792,24 @@
   "b0c33596e479",
   "5b8feb0b9196",
   "93c1a025f823",
-  "5bc506729f60"
+  "5bc506729f60",
+  "a152a1d086d4",
+  "79bd4a519c3e",
+  "c3e82322c50d"
  ],
  "news": [
+  {
+   "title": "Former Trump Aide Makes Conservative Crowd Go Wild by Calling Iran War a ‘Big, Fat Mistake’: ‘USA! USA!’",
+   "source": "Mediaite",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWZKOFc3cm9kRUxMMHdXTWxWdWFqNFhvOWYtZ2VZSnoyZkVYa29pQ2FzWER4WGJ3cTNfWXdmcGM3eUJmNnVqUmlNbmNxRm9LZ1g5a2pHbmxGSk55em5OazVWbm5oODJRblZ3aExIYlh4YV8wNTVpX0xEQjRYdFpnR29vSVMzLXBHblJGak45OVM0MFdaTWRQOVk1eEt3Slltak1wVHcwMUsxeFpMV3M5aFRtc1BxT2ZYY20zdDhRRlRHdkp1VGEyQXA4VQ?oc=5",
+   "published": "2026-12-19T02:37:00+00:00",
+   "id": "a152a1d086d4",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Jeffries sets Democrats' first 100 hours: Medicaid, tariffs, and Iran war in focus",
    "source": "WXLV",
@@ -6185,18 +6197,6 @@
    "cat": "dollar",
    "raison": "Baisse du dollar soutenant mécaniquement l'or, malgré un regain d'appétit pour le risque.",
    "method": "IA"
-  },
-  {
-   "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-   "source": "BBC",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnM2VMUDBGQUFDQVQxZ3ZrRWJBTmYySzNMN2JzRVJLclQxLU1IamR3R0k3WFV1eG50VGpRQ1NWbnJMV1doNVdnMXMtZWhqcFJFY09yb0UxTXNLUGM?oc=5",
-   "published": "2026-12-17T14:55:05+00:00",
-   "id": "346b5210cf2b",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Tensions diplomatiques persistantes autour de l'Ukraine maintenant l'incertitude géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7663,7 +7663,8 @@
   "news|71403015a28f": 1797637576.0774012,
   "news|d7400bb1f3dd": 1797641172.6366546,
   "news|d80f54832ddb": 1797647496.4210794,
-  "news|2a7a4e4fe147": 1797647500.3809958
+  "news|2a7a4e4fe147": 1797647500.3809958,
+  "news|a152a1d086d4": 1797649298.8645644
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8151,6 +8152,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-19T03:01:38.864639+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Former Trump Aide Makes Conservative Crowd Go Wild by Calling Iran War a ‘Big, Fat Mistake’: ‘USA! USA!’</b>\n📰 Mediaite · Sam 19/12 03:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWZKOFc3cm9kRUxMMHdXTWxWdWFqNFhvOWYtZ2VZSnoyZkVYa29pQ2FzWER4WGJ3cTNfWXdmcGM3eUJmNnVqUmlNbmNxRm9LZ1g5a2pHbmxGSk55em5OazVWbm5oODJRblZ3aExIYlh4YV8wNTVpX0xEQjRYdFpnR29vSVMzLXBHblJGak45OVM0MFdaTWRQOVk1eEt3Slltak1wVHcwMUsxeFpMV3M5aFRtc1BxT2ZYY20zdDhRRlRHdkp1VGEyQXA4VQ?oc=5"
+  },
+  {
    "ts": "2026-12-19T02:31:40.381120+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Indonesia, Japan, Philippines paying price for hawkish Fed turn</b>\n📰 Asia Times · Ven 18/12 16:20\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxPal95UFVJU1lIanJWWHFrYnJRUnZSczk5cmRSYmcwajB3S1RoSHpqaHNTcks4enRWWE9pWUZaWldrS2NYWlg1TnBNZVZ4ajhaQURBWDJ2UjZqNnAyOHBaUEJBc0VkNmF3QXcwQUZvOF9Wc0ZQUExqMkRvbVpnNWlPNnBTWC1DZG5wZV9HQVFUQnNjWVRWOW1ISElsUQ?oc=5"
@@ -8444,11 +8450,6 @@
    "ts": "2026-12-17T19:46:12.739290+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eisenkot meets Huckabee ahead of US visit; Trump warns of new Iran strikes TV7 Israel News - 17 Dec.</b>\n📰 TV7 Israel News · Jeu 17/12 20:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE05aEFNTS1mb1pxNVpSU1J5REZ6LXQ5dnBISlJRd1FXWHVYNDJzd051VVFQTlUwdUFKN3FYY0RLVkhPS3BHOUFTTF96U24tTUJVNEZmVWVpSG55OFRPZHJmOXM2WlprZUI0aUlMcG11dHU0bm45bVFB?oc=5"
-  },
-  {
-   "ts": "2026-12-17T19:01:29.399666+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Extends Rally as Iran Steps Up Attacks on Shipping</b>\n📰 WSJ · Jeu 17/12 18:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnJfWENLRC1GX0NpQS15S0dfWWFOeXJScy1FNWZBamZhd2lLUXcybm9HTDFER241V0M5Zlk0bTVKVGF5SndLWHJValRoY21MVVVVdXR3dHIzdGEzQWxNZERIYzd0NVloYXMzczh0emZGRy10T2xXdE1ZcTBXLV8yWDBrZ1huUHpXMWFBeW5RbmFCTDIyUDZ3a2Y5b0RINmhYVXNfNmlEOG1TLXozTkpaTmx2X0FMTmtfcEZ2akZrUmJrS2Vh?oc=5"
   }
  ],
  "daily_forecast": {
