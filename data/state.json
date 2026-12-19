@@ -666,10 +666,6 @@
   }
  },
  "seen_news": [
-  "6ee7578248bf",
-  "5e47a4a65fa8",
-  "f442d376e2c1",
-  "efca1e484ce3",
   "c20f0e2a037a",
   "d2b8049c6d38",
   "b93bb789c46d",
@@ -3665,7 +3661,11 @@
   "7df83fbf594c",
   "3251dfa53575",
   "994380d0a887",
-  "ab5087232e0b"
+  "ab5087232e0b",
+  "3145d9f571d8",
+  "e493990c0c84",
+  "3ba4f2955c53",
+  "656fa75d722b"
  ],
  "news": [
   {
@@ -3675,10 +3675,10 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUR2S08wOFp2SjF1WllUdTlqbHdsMU9zYndyYlR5SEFreXlTZUZydU1GNXhRQXNzclhGZDRPSHdna0l4TUpuUFk1TW1GdnVXUHhVeTBBbktZLVo3SDUzaUNfYjF6RktnbnQxQjNrY0otZG12T3dGN2QyeURvQlhCTGxUNXhFczVyZDJiT2hNbmQ2VU5zeXlwdlpXZTk3NGhXSFFIVEwtTGpnV3dJeXktYWJlXzVGd2vSAbwBQVVfeXFMTlRoQ3NoTXNQYnBLaGFsYThEelYwUmJsZDl1c1J4elZPdHlnRUhFM3RsVHdXdTllTTg3RnNkZ2NlUWdGOUZqLVMyMXkyY2xlUkxxYjB0c3NWdWt6aWVueXc1c3ZERFVKRWNab1NGY3p4YVVTOEozQnRDSmJsTnUzS3ZHMm9yWnhQUUtDdGhHNmJqSV9kSkhhbDZxaURfX3JqUXJrd1Z3WE5CMEhIaU1jSzR4YnhRMTVGcm4yNlo?oc=5",
    "published": "2026-12-19T08:54:18+00:00",
    "id": "3251dfa53575",
-   "impact": 0,
-   "cat": "autre",
-   "raison": "aucun déclencheur",
-   "method": "mots-clés"
+   "impact": 1,
+   "cat": "géopolitique",
+   "raison": "Tension persistante au Moyen-Orient mais impact macroéconomique et refuge quasi nul.",
+   "method": "IA"
   },
   {
    "title": "Nasdaq Forecast: Tech Stocks Rebound Despite Trump Tariff Risks",
@@ -3687,10 +3687,34 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQlIxbFdXSUZtSjJIWWpYdEdOVlI4R1hJUWF4NTRSZHcwZ19XNEEydzVvMGE5U3NIZ1VKYWdfMmJBNlY5OUZRSVV0NVVfMjA1OGF1azBsZEJCWGZFTG1mVlEtUFdObmg0dFVOX1h1M0lyakZOd3BscXpGYTBoN2R5VFdfcU11SUxHY0hLaEp6MVVhMG12Wm9Ka05CckdvVXY3ZFhtWlV1N2d3NkNCdW1VY01qRQ?oc=5",
    "published": "2026-12-19T08:46:20+00:00",
    "id": "994380d0a887",
-   "impact": 5,
+   "impact": -1,
    "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
+   "raison": "Le rebond des actions et le risk-on pèsent marginalement sur le métal jaune.",
+   "method": "IA"
+  },
+  {
+   "title": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion",
+   "source": "Bloomberg",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
+   "published": "2026-12-19T08:44:06+00:00",
+   "id": "656fa75d722b",
+   "impact": 1,
+   "cat": "commerce",
+   "raison": "Tensions technologiques USA-Chine persistantes, mais impact marginal et localisé sur l'or.",
+   "method": "IA"
+  },
+  {
+   "title": "Ukraine faces loss of key US-affiliated satellite support amid tensions between Trump and Zelenskyy - ABC News",
+   "source": "Breaking News, Latest News and Videos",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2MwekRHZ0dmM2x0a0dCNTJGb2hMXy0yRk40bmpGM2NOZ19PdVhyUkU0WFhRcDR3RzJPdktid0VzbDJkTmNFM1o1T2R3S0Jmb0FvTm05aF93elAyUTBITnBxYmoxdWc0R2tJb2RjYzg0SHkzNFpQWmFCcTF6cmJwdjJuUlBUQnRMTDgwOEgxakp3Z1pKSzRNWnFUa2VZMFBjZ201ctIBqgFBVV95cUxOTmtEWV9mWkJ4bnAzN1BocVZoOWw0UkxkRzJCM2xNSU1ycXh1ZW5hVWdRZ1NSVklFZ19ITmUzdF92dzIxemZUVEk5Ukx4U1dLUVRWVzFlMTN0RkptaHlQdnRoSGRVYmdPNHFSN2d5N2ttMVBCVHpHMzBMblJFbzdtc3ZPenU2SWxIbElEV1VKN0R0TU9rSy1objdzSkhaMWQ5YkxsYWplaUZZQQ?oc=5",
+   "published": "2026-12-19T08:29:45+00:00",
+   "id": "3ba4f2955c53",
+   "impact": 2,
+   "cat": "géopolitique",
+   "raison": "L'incertitude sur le soutien américain à Kiev alimente modérément la prime de risque géopolitique.",
+   "method": "IA"
   },
   {
    "title": "Oil Set for Weekly Gains After Tanker Attacks in Middle East...",
@@ -3724,9 +3748,9 @@
    "published": "2026-12-19T07:52:22+00:00",
    "id": "ab5087232e0b",
    "impact": 0,
-   "cat": "autre",
-   "raison": "aucun déclencheur",
-   "method": "mots-clés"
+   "cat": "géopolitique",
+   "raison": "Statistique de guerre routinière sans impact direct sur la prime de risque géopolitique.",
+   "method": "IA"
   },
   {
    "title": "Rate Hikes Hit Gold and Silver | Dec 2026",
@@ -3849,30 +3873,6 @@
    "method": "IA"
   },
   {
-   "title": "Former Trump Aide Makes Conservative Crowd Go Wild by Calling Iran War a ‘Big, Fat Mistake’: ‘USA! USA!’",
-   "source": "Mediaite",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWZKOFc3cm9kRUxMMHdXTWxWdWFqNFhvOWYtZ2VZSnoyZkVYa29pQ2FzWER4WGJ3cTNfWXdmcGM3eUJmNnVqUmlNbmNxRm9LZ1g5a2pHbmxGSk55em5OazVWbm5oODJRblZ3aExIYlh4YV8wNTVpX0xEQjRYdFpnR29vSVMzLXBHblJGak45OVM0MFdaTWRQOVk1eEt3Slltak1wVHcwMUsxeFpMV3M5aFRtc1BxT2ZYY20zdDhRRlRHdkp1VGEyQXA4VQ?oc=5",
-   "published": "2026-12-19T02:37:00+00:00",
-   "id": "a152a1d086d4",
-   "impact": 0,
-   "cat": "politique US",
-   "raison": "Rhétorique partisane interne sans effet direct sur les flux financiers mondiaux.",
-   "method": "IA"
-  },
-  {
-   "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
-   "source": "Reuters",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
-   "published": "2026-12-19T02:15:49+00:00",
-   "id": "a71e8ce2a6f8",
-   "impact": 0,
-   "cat": "géopolitique",
-   "raison": "Fait d'actualité militaire sans répercussion macroéconomique sur les marchés.",
-   "method": "IA"
-  },
-  {
    "title": "Jeffries sets Democrats' first 100 hours: Medicaid, tariffs, and Iran war in focus",
    "source": "WXLV",
    "theme": "Tarifs",
@@ -3906,18 +3906,6 @@
    "impact": -2,
    "cat": "géopolitique",
    "raison": "Espoirs de cessez-le-feu réduisant modérément la prime de risque géopolitique sur l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump Media is merging with a cash-strapped nuclear fusion company — a savvy move from the President, or just chasing the latest fad?",
-   "source": "TechRadar",
-   "theme": "Trump",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObUVzUGJzeUUtWFpEWUdIUmNVcVNyQTdQZHMyaGZqMV9xcFh2eHUyNkFJSmhwZzMtc2ZXbTdMQUFVMmhtaUVUeDdpNFdIUHh3ekEtYlVsb2RvcjFRUXRtNW80S0RTYzE5RmpzcGg0eldJeTcwZW9VMGpadmo5cnJjQ2JCQVFWb1hhS1ZXLXpadFBETWJORGdfUmJGSHNWazh0QTZvQmJRVHJxakdYWGtCTVh6UVVRdHpnTl9hYlVQVHJBV2hBeW9tQzR4bHFkb1lNR2xOSFVxZjRzakVsbzlhWlc4aXl6RTdyNUluUWo0dFQ?oc=5",
-   "published": "2026-12-19T01:07:36+00:00",
-   "id": "b0c33596e479",
-   "impact": 0,
-   "cat": "autre",
-   "raison": "Fusion d'entreprise privée sans lien avec les moteurs macroéconomiques du métal.",
    "method": "IA"
   },
   {
@@ -4146,6 +4134,18 @@
    "impact": -2,
    "cat": "géopolitique",
    "raison": "La perspective d'une désescalade réduit la prime de risque géopolitique sur l'or.",
+   "method": "IA"
+  },
+  {
+   "title": "Gold Slides for a Second Week as Global Rate Hikes Bite",
+   "source": "Yahoo Finance",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREdMYndWLWlHTUJ2cHA4dmkxWlotVVlRdWJZZzJReUtUYVhVWXlhUFE1R1NpU01HMEFmTkxGeGJLQkJDd1NrRlpSdlFZc3llbFkxRVp4aldrUGxOb1JCV3Z6XzhLY0NnOUYzMWExUGs1VVVPVWxYR2NmNnFLTk9ZLV9ib0htVnY4NXdWcFh5ejNoRTcybTQ4YXYzRjdNaXVBRWc?oc=5",
+   "published": "2026-12-18T20:03:40+00:00",
+   "id": "3145d9f571d8",
+   "impact": -3,
+   "cat": "taux",
+   "raison": "La hausse des taux réels mondiaux pénalise directement la détention d'or sans rendement.",
    "method": "IA"
   },
   {
