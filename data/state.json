@@ -796,9 +796,6 @@
   }
  },
  "seen_news": [
-  "508661177eef",
-  "dee4da51d702",
-  "c4b69c64f064",
   "6e1493f223d4",
   "b794b4968857",
   "eeb6e16c50ad",
@@ -3795,9 +3792,24 @@
   "fa9e7752da9e",
   "52c13a2081a6",
   "0e4446a7cdac",
-  "987f42746174"
+  "987f42746174",
+  "e5c228c79910",
+  "f042f0c4e5c0",
+  "78e2ca0dda94"
  ],
  "news": [
+  {
+   "title": "Killing Trump's tariffs, ending Iran war top Democrats' early 2027 agenda",
+   "source": "CBC",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rbjlRajFRMmlBRU5RMmRhWGdVVGFQUlg0Y3dGT2RaNllEM1M2cVNBazBtTklmMnllVTc3N1BocExyaHJwRnlGQmtkTGhtR3dueWJDdGhCUGJpdw?oc=5",
+   "published": "2026-12-19T03:36:49+00:00",
+   "id": "e5c228c79910",
+   "impact": 10,
+   "cat": "commerce",
+   "raison": "haussier or (commerce, géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Former Trump Aide Makes Conservative Crowd Go Wild by Calling Iran War a ‘Big, Fat Mistake’: ‘USA! USA!’",
    "source": "Mediaite",
@@ -4036,6 +4048,18 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments",
+   "source": "TradingView",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGVCbHpOSmZOci01QlhIZ0VuM3ZhTHhxN19XMHpzU3dPaXQ5WGpFbHJ4VDVnc0x0NG9YNWstUno2aS10LTJTZ2dxSTRKUWtCZ0dRN25KcUZSZnpFdnRjcDhaYWx1alVkNW5MQlY1MUhNZHFoR01iZlRwcml1Z0dPTVZ3ZWV2WlV4dlU1NDRTVUZRQWdXU0lXQ2toRTE1RGVSLUhKVTVENDNlajVfd2lra0xQWGFyLTE0LWlIVTJB?oc=5",
+   "published": "2026-12-18T20:33:47+00:00",
+   "id": "f042f0c4e5c0",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6173,34 +6197,9 @@
    "cat": "géopolitique",
    "raison": "Frappes directes sur l'Iran provoquant un choc géopolitique majeur et une ruée refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says",
-   "source": "Global News",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01VEhMQTVSUDRYN2VGa1dvYlEyS3hOODRic1R1b0x3ZVNDdWxXeDUwMDV1MzlTTWxpVHJHdW9vbzRVN0t4UlVxNmRSaHZzd1ROdUlwcHBTbnNxSi1DdXpsX3RvVHJralVzQzFZSzVvbEdHUHB5YlRXNw?oc=5",
-   "published": "2026-12-17T16:28:50+00:00",
-   "id": "365793beed5a",
-   "impact": -1,
-   "cat": "commerce",
-   "raison": "Perspective d'apaisement tarifaire réduisant temporairement la prime d'incertitude commerciale.",
-   "method": "IA"
-  },
-  {
-   "title": "US Military Unlawfully Moved Troops to Civilian Areas During Iran War",
-   "source": "Truthout",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSFJ4ampzX3FMMHRsU3pmU0xEeklkaTlLMUwxTVpzOTBJeUlXQnBlYmpMejl2YjBLM2JWeG1TVERtejA2SW1GVTBKRG51bmtCTFN6bWtleENoaGVTcmxHUzdYZkNKQm1pVmJJT2VTYVVhMHZoSHdGMmdFeWhNV2pZNVNPVHpNdWV5OXY5UHVKcGQ3RlBJQXNuam05VmtydElscEE?oc=5",
-   "published": "2026-12-17T16:24:06+00:00",
-   "id": "af1e438bfe44",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Débats juridiques sur le déploiement militaire, effet de marché quasi négligeable.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|38ab9777dbc4": 1795840282.640624,
   "news|b86040c601d4": 1795842095.5194747,
   "news|b1db3cedf9cf": 1795842977.8874788,
   "news|e9631ca8bc48": 1795843903.551411,
@@ -7657,7 +7656,9 @@
   "news|a152a1d086d4": 1797649298.8645644,
   "news|3f6f56b9b0cf": 1797651081.5515254,
   "news|78e573aa5756": 1797652896.96317,
-  "news|fa9e7752da9e": 1797653769.5775208
+  "news|fa9e7752da9e": 1797653769.5775208,
+  "news|e5c228c79910": 1797655572.069432,
+  "news|f042f0c4e5c0": 1797655575.5019572
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8145,6 +8146,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-19T04:46:15.502070+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments</b>\n📰 TradingView · Ven 18/12 21:33\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGVCbHpOSmZOci01QlhIZ0VuM3ZhTHhxN19XMHpzU3dPaXQ5WGpFbHJ4VDVnc0x0NG9YNWstUno2aS10LTJTZ2dxSTRKUWtCZ0dRN25KcUZSZnpFdnRjcDhaYWx1alVkNW5MQlY1MUhNZHFoR01iZlRwcml1Z0dPTVZ3ZWV2WlV4dlU1NDRTVUZRQWdXU0lXQ2toRTE1RGVSLUhKVTVENDNlajVfd2lra0xQWGFyLTE0LWlIVTJB?oc=5"
+  },
+  {
+   "ts": "2026-12-19T04:46:12.069527+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Killing Trump's tariffs, ending Iran war top Democrats' early 2027 agenda</b>\n📰 CBC · Sam 19/12 04:36\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rbjlRajFRMmlBRU5RMmRhWGdVVGFQUlg0Y3dGT2RaNllEM1M2cVNBazBtTklmMnllVTc3N1BocExyaHJwRnlGQmtkTGhtR3dueWJDdGhCUGJpdw?oc=5"
+  },
+  {
    "ts": "2026-12-19T04:16:09.577611+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>\"Justice cannot have a double standard\": Iran links Epstein transparency push to demand probe into Minab strike</b>\n📰 ANI News · Ven 18/12 20:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdkVNQXlXdFBjMkFjOUx0Q0JEdm9oSXhsX0RXbUJ1X2NGUndocEZxeFBGckdJVnVMS2YxaGt2VUR2QmF1WUVwOUMtRWMzbXVxNWJzOHpSZFNLTzhCUkk1TjM0VU54dXEwQjQ0X3pHd1ZNMm12U3drQTgxRzYwY2cxd2ttazYyT3ZGUzRlU3lEY2Q4Zmt4V3V0d1ltakVJcmg0TTZxV19JczZJanU5LTR0eUhoSFBkOWJlckl6eExtbTlmUWpfMDhQZXNOX093X2VUOUYtbDlrN3VyNlYxQ0V3TE51a29ERkZ0WVhHYmRySVhxRnNoTHlQTEstRUM0dw?oc=5"
@@ -8433,16 +8444,6 @@
    "ts": "2026-12-17T21:31:28.127459+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine</b>\n📰 AP News · Jeu 17/12 18:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVF4Rm9oenFRTHptVTZGTDdpMnJTak1McDVKTUd0R2VLU093WFJnNndFYnNtRXUzNmVlVGFUWlA1bkJCTVBfMVJvX0R4cDgxR3k4TEk5OGdaRmh1WE83ZGE4SDhseU1ibFBaOUt0aWlmWmU5VDEzTkc2dGg0b00yVEllQ1VHVGxtbC1HYkpBWkJxV3JaWVItbjI5Y0RLSS0xdU04?oc=5"
-  },
-  {
-   "ts": "2026-12-17T21:01:33.099024+00:00",
-   "kind": "recap",
-   "text": "🌙 <b>BILAN DU JOUR — JEUDI 17/12</b>\nOr : <b>+47.7$</b> depuis minuit · plus haut 3739.1 (19h25) / plus bas 3671.0 (02h00) · range 68$\n\n<b>❌ PRÉVISION FAUSSE</b>\nPrévu ce matin : 📉 BAISSIER (-16) à 3695.5 → maintenant 3723.5 (+28.0$)\nRange : 68$ réalisé vs ~108$ attendu (63%)\nNiveaux touchés : R1, PDH\n\n📈 <b>Fiabilité des prévisions</b> : 57% de bonnes directions (26 ✅ / 20 ❌ / 3 ➖ sur 49 jours)\n20 derniers jours : 42%  ·  ❌❌➖❌❌❌❌✅✅❌\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.53% · Taux 10 ans +7.6 pb · Pétrole +2.30% · EUR/USD +0.57% · S&P 500 +3.27% · Argent +2.34%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+8) Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt\n🟢 (+8) Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management'\n🟢 (+8) Iran attacks most tankers in single day since start of war\n🟢 (+8) Eisenkot meets Huckabee ahead of US visit; Trump warns of new Iran strikes TV7 Israel News - 17 Dec.\n\n📅 <b>Demain (vendredi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux."
-  },
-  {
-   "ts": "2026-12-17T20:46:17.261212+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt</b>\n📰 San Luis Obispo Tribune · Jeu 17/12 21:37\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE9GRUpzNDZGVmVpOGMwenZIZWtTbGlaYktWQmFxWWNJR0xhSkh3QTZxNnlBd2xBWjNpLXhUeWhPZG82VVpCM2VLZUhnTUFMLWhNTmxVVUJlTURxVzdSRjNIS05ZMjkyRGFhbHV6ZjFvRU1nM2c?oc=5"
   }
  ],
  "daily_forecast": {
