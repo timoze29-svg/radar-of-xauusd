@@ -666,9 +666,6 @@
   }
  },
  "seen_news": [
-  "1a2eb401c6ae",
-  "1259e56b7c62",
-  "5bb4c6e56a19",
   "cc85099d1d02",
   "623d103fcb96",
   "636caa0ac72c",
@@ -3665,7 +3662,10 @@
   "a49dd21d5438",
   "2bc0fc469f8d",
   "f779914e86bd",
-  "101f2f25364b"
+  "101f2f25364b",
+  "b79576a89e5c",
+  "325659a6f98d",
+  "4615606f5f5c"
  ],
  "news": [
   {
@@ -3690,6 +3690,18 @@
    "impact": 6,
    "cat": "emploi",
    "raison": "haussier or (emploi)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Embattled Iran expands range of strikes in Gulf",
+   "source": "JNS",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWDVzaGVLSV9VNmdtS0lTSmNYc3Vvb001S0RpM2FBTFhwR3pyZmpZYXdiOG9yS3BZMkNURnhuYzRRc2o4ZHFCVVUtUms1dzBHbC1jWmd3VmI2ektRcFpzbjBoOVFQUk1Ka0k4b1N5ZkZMeDFDRlZsV19zcW5UbkRtUl95TGs?oc=5",
+   "published": "2026-12-19T18:44:58+00:00",
+   "id": "b79576a89e5c",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6055,18 +6067,6 @@
    "cat": "or",
    "raison": "Rappel de sous-performance historique limitant le momentum acheteur à très court terme.",
    "method": "IA"
-  },
-  {
-   "title": "Lebanon in turmoil as regional conflicts threaten global stability",
-   "source": "ArabAmericanNews",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdTJHbVVSb09aU2FLTGFBT3cyYUNpVDh4MldKczgxUGhHX0lCZWhVaWNIVzRrUnJ5R2xJMmxCZTlwVGsxYXNKd2tXNmVQRzNFUkxqQlMxM2E2djY5c01Xc2I3TUhHRVFaYUxGbFZGWUd5eE85bnFLQjhabE1pdE14LVhpTG8tTUdjdUQzNzNKQm9QMk1GTHdkODlaV1RUTWdrUV9iMWhvQm9Zc3l2b3RldGEyUHR1Z2JKZFl1RVdxVDc3WDRrYVh2V21OLUVqblVLMmFKdUtqNU9TOUc5ZTln?oc=5",
-   "published": "2026-12-18T08:26:50+00:00",
-   "id": "ac566d408a2e",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Soutien refuge classique face aux tensions régionales persistantes au Moyen-Orient.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7498,7 +7498,8 @@
   "news|e2afd6008808": 1797701500.4780562,
   "news|c9eba0f2a9ec": 1797705968.2483687,
   "news|6a975d21d6da": 1797707778.8876944,
-  "news|652928f3436a": 1797709326.3899493
+  "news|652928f3436a": 1797709326.3899493,
+  "news|b79576a89e5c": 1797711368.946796
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7986,6 +7987,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-19T20:16:08.946882+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Embattled Iran expands range of strikes in Gulf</b>\n📰 JNS · Sam 19/12 19:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxQWDVzaGVLSV9VNmdtS0lTSmNYc3Vvb001S0RpM2FBTFhwR3pyZmpZYXdiOG9yS3BZMkNURnhuYzRRc2o4ZHFCVVUtUms1dzBHbC1jWmd3VmI2ektRcFpzbjBoOVFQUk1Ka0k4b1N5ZkZMeDFDRlZsV19zcW5UbkRtUl95TGs?oc=5"
+  },
+  {
    "ts": "2026-12-19T19:42:06.390059+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>The US Senate will investigate how Trump dragged the US into a war with Iran - media</b>\n📰 Українські Національні Новини (УНН) · Sam 19/12 20:35\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxNMUwzcnpMeUJER0Y0UVptbmtwcXQyeVFXTTMxb3piMnoxbVRCM2NPU0FvZnNETm8xX0JZdzN3VVRQcEowemR3bHVPSzJjMmU5NTNmSTRHMF9HcG5ublRIMHBabmtKendIX1NqX0NrQ004VDlTT2Z4bjd0aTEwcml2YV85b3NXR0VuQXZ4WnpaeWJ0OVpqSi1yNDN4V2dhc19jY3JSbtIBowFBVV95cUxOU2p6WmZUNW9kZ0stREtOaEplYW8tbV8yUGZFM0haYjdSRndlSlRIQU1ra21fVFdkSlhqRXAwNW1kTG1sV25WRUprZFRnOEdrUHJNZ1hoT09vY2NJSEltYlF1M0N1VGlZeEUza3FmRkVyVVpkcHBOQW1oVG9kYzZrQVJXbVdQaHNQQnh5eEN0aE5MaWtuaEZNQ2Jsakk4aGh4Z21Z?oc=5"
@@ -8279,11 +8285,6 @@
    "ts": "2026-12-18T11:51:27.976090+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>Iran attacked eight oil tankers in the Middle East over the past 24 hours, according to Reuters</b>\n📰 UA.NEWS · Ven 18/12 12:34\n🧠 Escalade militaire majeure au Moyen-Orient stimulant la demande immédiate de valeur refuge. [IA]\n🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEFKMkZ3emVuY2NsQ1NtRy1sQ3I4ZUZWaUlrWWpmNlFhRWQ1elN0U042SVVOd0JzZThwaXY3VGh3Zk5pVEFJRTlGWFRGRkVvR0J1TksxUkhVMEtzM2NzQTVaN1gtRzdDOTVXblE5RjZpaDRtSTJYZ0NBd3NjbHZEVFVwcGdNamdoSHdFdlBCS1FUTktoT0E4bUFlNUd2X2c?oc=5"
-  },
-  {
-   "ts": "2026-12-18T09:48:22.814930+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>Iran attacked eight oil tankers in 24 hours. The biggest escalation since the war broke out</b>\n📰 Defence24.com · Ven 18/12 10:20\n🧠 Escalade militaire majeure au Moyen-Orient stimulant fortement la prime de valeur refuge. [IA]\n🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNclNHUEltTDFwaHpPNFdzTGYzVFYzUzJfdDA0QlJLckFBMm5YNHFWdUlMRkhZU0dFWjBfd2pYbTlOTHoza2JaTXRjc29SWXpOZFJnNDdFVXU3RDYwMG1WcTFrSjhtdWVRNUJSMHJsaWw4ZmJKbjBYTTBxeWdGV0lnVlByd1ZEVU9LUnNBR2NQN2pQNlAxMXhMSEM5Y2o5ZTlXbTlXSU84Tzg3V1d1NlplZGlJanRJUzRiblZkY2VLVGJXQQ?oc=5"
   }
  ],
  "daily_forecast": {
