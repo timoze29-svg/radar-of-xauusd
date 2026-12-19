@@ -926,10 +926,6 @@
   }
  },
  "seen_news": [
-  "f34d74208772",
-  "d3924436d45f",
-  "4d74b9dd49c6",
-  "701d5afaa5e5",
   "328293355356",
   "f38b2f7ac997",
   "0f884c120e7e",
@@ -3925,7 +3921,11 @@
   "fa49df5fdd23",
   "a9aef192b45e",
   "cde17771b4af",
-  "bff5c8942962"
+  "bff5c8942962",
+  "cf783ec8bd0a",
+  "4b541f3e2a2c",
+  "179a34abf7f9",
+  "e2afd6008808"
  ],
  "news": [
   {
@@ -3953,27 +3953,15 @@
    "method": "mots-clés"
   },
   {
-   "title": "Did Trump just call Taiwan part of China?",
-   "source": "CNN",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
-   "published": "2026-12-19T16:49:00+00:00",
-   "id": "5f7bac9b248c",
-   "impact": 0,
-   "cat": "autre",
-   "raison": "aucun déclencheur",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Virtus Seix High Yield Fund Q3 2026 Commentary (SAMHX)",
-   "source": "Seeking Alpha",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbDdJaTBSVlNPcnZzSDNtaVI2cVRfa1Q0eXU1eVdhWHdmekFMSzh5d0MzVmszU3dwSzFaMGhhNVoyQW9tZ2hDVHliRXpUVThyX1pwT2x4cTNveHhWc2M5Q0dBWVNoQnJqQWN1ODNraUV1RllaU3UxOW1zdE1PNWhMOXEyTWJyN1NEMWxkQkNVRkdLZnBKUHdZVXlEVjZ5M24zM0NzU3M3RUg0UQ?oc=5",
-   "published": "2026-12-19T16:30:00+00:00",
-   "id": "51b2d3c75581",
-   "impact": 0,
-   "cat": "autre",
-   "raison": "aucun déclencheur",
+   "title": "Chris Coons to lead Senate probe into Donald Trump's Iran war decision",
+   "source": "The Business Standard",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEpvNjRJcGRJdFhIVG9QM1BuRjlaUHdRY3JWVVNPU0dsbXFuWloyQ0ZiR0pJTXF1QkI3czVHbmphUE5kc2VIRVZXMHJELTVRODBoSlMwazUtbU9IWVNpaWtpTmE0UFd1UHA3Y0FPMUN2ZmExbmNRQ3VjWUQ2UnNuUDhNdVM1eWZJV2NnV0dUYWJ6VmVIQmdaU3dHWEo4b1UxcEEybjllNVNYd21NdFZYWkdn?oc=5",
+   "published": "2026-12-19T17:00:00+00:00",
+   "id": "cf783ec8bd0a",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -5213,6 +5201,18 @@
    "method": "IA"
   },
   {
+   "title": "The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027",
+   "source": "24/7 Wall St.",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdxYk1LeG1pVFZyUUR1bUs4ajd6WXRGQjNyODk5cC14d2xhNWU2bUVIeUZURVEzV3VMeFpmYWlBSl9aYjFIdHNHSFJzZmZKeDMydml2LS1HRlFvSTMweS1aTkVCS0FBVkdaNF9iMFZmRkl4dkFFUU44a3VtSllYSkhLTVFBTHhVNXY4NTNwNDI1UHltdzNCVUVpYw?oc=5",
+   "published": "2026-12-18T17:43:00+00:00",
+   "id": "e2afd6008808",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Iran, US-Israel War Highlights | We will keep 'security zone' in Lebanon as long as necessary: Israel's Netanyahu",
    "source": "Deccan Herald",
    "theme": "Iran / Israël",
@@ -6330,9 +6330,6 @@
   }
  ],
  "fired": {
-  "news|6acf6f06156b": 1795884371.6606004,
-  "news|0137d59812a8": 1795886169.9377277,
-  "news|84d6ab8b30e5": 1795886170.6875665,
   "news|02f388b86291": 1795888896.4350533,
   "news|2e2d3f771e01": 1795888900.0933833,
   "news|8165fc94b60c": 1795892496.5832927,
@@ -7759,7 +7756,9 @@
   "news|c85a36dc287e": 1797694300.7482967,
   "news|e3e89e4191dc": 1797694304.54626,
   "news|c1693c01fcee": 1797695237.4937193,
-  "news|365ac73a9ad8": 1797696973.6301842
+  "news|365ac73a9ad8": 1797696973.6301842,
+  "news|cf783ec8bd0a": 1797701497.107254,
+  "news|e2afd6008808": 1797701500.4780562
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8247,6 +8246,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-19T17:31:40.478161+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027</b>\n📰 24/7 Wall St. · Ven 18/12 18:43\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdxYk1LeG1pVFZyUUR1bUs4ajd6WXRGQjNyODk5cC14d2xhNWU2bUVIeUZURVEzV3VMeFpmYWlBSl9aYjFIdHNHSFJzZmZKeDMydml2LS1HRlFvSTMweS1aTkVCS0FBVkdaNF9iMFZmRkl4dkFFUU44a3VtSllYSkhLTVFBTHhVNXY4NTNwNDI1UHltdzNCVUVpYw?oc=5"
+  },
+  {
+   "ts": "2026-12-19T17:31:37.107330+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Chris Coons to lead Senate probe into Donald Trump's Iran war decision</b>\n📰 The Business Standard · Sam 19/12 18:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEpvNjRJcGRJdFhIVG9QM1BuRjlaUHdRY3JWVVNPU0dsbXFuWloyQ0ZiR0pJTXF1QkI3czVHbmphUE5kc2VIRVZXMHJELTVRODBoSlMwazUtbU9IWVNpaWtpTmE0UFd1UHA3Y0FPMUN2ZmExbmNRQ3VjWUQ2UnNuUDhNdVM1eWZJV2NnV0dUYWJ6VmVIQmdaU3dHWEo4b1UxcEEybjllNVNYd21NdFZYWkdn?oc=5"
+  },
+  {
    "ts": "2026-12-19T16:16:13.630271+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Avigdor Liberman pushes missile corps to hit Iran in minutes as critics cite Air Force</b>\n📰 The Jerusalem Post · Sam 19/12 17:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zTVAyTVZhcnhOQl81RzBUVjl5QzAyUS1LVkwtdUlyeHAyNTlfZkNfLXVXV3FsSTNrek9jZHVzN3lCQldVMVZTcV9RZldwVFJ5ZDNyeXV5cUU0akIy?oc=5"
@@ -8535,16 +8544,6 @@
    "ts": "2026-12-18T08:02:56.438967+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Momentum or (vs MM50) (-14), Sentiment news 24h (+10), Dollar (DXY 5j) (-9)"
-  },
-  {
-   "ts": "2026-12-18T07:01:54.581550+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>Canadian Dollar strengthens despite rising odds of BoC rate hike pause</b>\n📰 www.tmgm.com · Ven 18/12 07:40\n🧠 baissier or (dollar, fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYzh4VFRUM1dqR3gxLWk2aUJEMDNNelRZU1QyX1Rsb2ZHVXpVekN1dWN2Wm1nREY5NFZ5cTZqQWFxNHJWYzBGNnMxbVNUaWdnQjN2RGtmblJUOWp6VlpxUGZCNnJvak9UekZFSnlDZ1A0S0Z0S3pmWnY2a3M1a3A0ajhpMGk1NWpucUVWTmQ3SkZZS0luU2xEaUx3ZU1kN2tsN1hMYzZUc3RwUjQzeFVORVpWYTB5V3pEVGNIYzVibmJnZm4zWEg2WVk3OEF5NEpTdUUzX0R3?oc=5"
-  },
-  {
-   "ts": "2026-12-18T06:46:12.649592+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says</b>\n📰 Middle East Eye · Jeu 17/12 20:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU92NWh1M3RPcmpRMk91QUdHZnh2S1NqQ0RyNXBsTE5sN1ZNNmV5Q2tiWF9ad3dhNndWNXFBNUM0OE82M1dRNld0aF9uUUZYekR0V2U0M0NBVUF5VUtVRTJVR2N1VnRzakl0b3N4RVZFbGVjSXhUR1h0MzhISWRHOEFjczVSWnVUeDRFUHVySE5waUJZbUlMa3FVSkxIYnp0X2NOQTQwQ2tPbE91OUU4?oc=5"
   }
  ],
  "daily_forecast": {
