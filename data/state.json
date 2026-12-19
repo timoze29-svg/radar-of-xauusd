@@ -796,8 +796,6 @@
   }
  },
  "seen_news": [
-  "755b10cfcea4",
-  "130e2500b5f9",
   "251590140d48",
   "cc453d7ed9fe",
   "508661177eef",
@@ -3795,7 +3793,9 @@
   "3bcb93016a98",
   "78e573aa5756",
   "d198b0800bd0",
-  "a71e8ce2a6f8"
+  "a71e8ce2a6f8",
+  "fa9e7752da9e",
+  "52c13a2081a6"
  ],
  "news": [
   {
@@ -4120,6 +4120,18 @@
    "impact": 10,
    "cat": "commerce",
    "raison": "haussier or (commerce, géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "\"Justice cannot have a double standard\": Iran links Epstein transparency push to demand probe into Minab strike",
+   "source": "ANI News",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdkVNQXlXdFBjMkFjOUx0Q0JEdm9oSXhsX0RXbUJ1X2NGUndocEZxeFBGckdJVnVMS2YxaGt2VUR2QmF1WUVwOUMtRWMzbXVxNWJzOHpSZFNLTzhCUkk1TjM0VU54dXEwQjQ0X3pHd1ZNMm12U3drQTgxRzYwY2cxd2ttazYyT3ZGUzRlU3lEY2Q4Zmt4V3V0d1ltakVJcmg0TTZxV19JczZJanU5LTR0eUhoSFBkOWJlckl6eExtbTlmUWpfMDhQZXNOX093X2VUOUYtbDlrN3VyNlYxQ0V3TE51a29ERkZ0WVhHYmRySVhxRnNoTHlQTEstRUM0dw?oc=5",
+   "published": "2026-12-18T19:49:00+00:00",
+   "id": "fa9e7752da9e",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6185,23 +6197,9 @@
    "cat": "géopolitique",
    "raison": "Débats juridiques sur le déploiement militaire, effet de marché quasi négligeable.",
    "method": "IA"
-  },
-  {
-   "title": "UN Yemen envoy seeks Iran’s support to avert further escalation, revive peace talks",
-   "source": "Arab News",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUGJId21QdzhZVnpra2h1aXdlaElHbUdOaHVlUDJfVzZ2ZmZKRXppeTJQSXMwOHZLOV9CREw5RUdsRksybUxkRjd4MnlONTZVVmtXeXhiRTBrZUk2QXlJVzVTc2FfU0ZjTXdWRVJXWXVxSVpPQktSVUUxTkh5WUhWVEVZZU9xdWMtUUFRTDFGVml2cDZYUW5URUlZNi1lREJ1TkVZTmhRUlNYX1hzczZ3cEZfZmx1eEJlMXRwNmFHcE1rSF9r?oc=5",
-   "published": "2026-12-17T16:20:13+00:00",
-   "id": "7dbcdb69f2d2",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Efforts diplomatiques régionaux susceptibles de détendre marginalement les tensions au Yémen.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|752fcc55adbe": 1795838500.007987,
-  "news|26f7bb605bf4": 1795839369.2490516,
   "news|38ab9777dbc4": 1795840282.640624,
   "news|b86040c601d4": 1795842095.5194747,
   "news|b1db3cedf9cf": 1795842977.8874788,
@@ -7658,7 +7656,8 @@
   "news|2a7a4e4fe147": 1797647500.3809958,
   "news|a152a1d086d4": 1797649298.8645644,
   "news|3f6f56b9b0cf": 1797651081.5515254,
-  "news|78e573aa5756": 1797652896.96317
+  "news|78e573aa5756": 1797652896.96317,
+  "news|fa9e7752da9e": 1797653769.5775208
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8146,6 +8145,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-19T04:16:09.577611+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>\"Justice cannot have a double standard\": Iran links Epstein transparency push to demand probe into Minab strike</b>\n📰 ANI News · Ven 18/12 20:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdkVNQXlXdFBjMkFjOUx0Q0JEdm9oSXhsX0RXbUJ1X2NGUndocEZxeFBGckdJVnVMS2YxaGt2VUR2QmF1WUVwOUMtRWMzbXVxNWJzOHpSZFNLTzhCUkk1TjM0VU54dXEwQjQ0X3pHd1ZNMm12U3drQTgxRzYwY2cxd2ttazYyT3ZGUzRlU3lEY2Q4Zmt4V3V0d1ltakVJcmg0TTZxV19JczZJanU5LTR0eUhoSFBkOWJlckl6eExtbTlmUWpfMDhQZXNOX093X2VUOUYtbDlrN3VyNlYxQ0V3TE51a29ERkZ0WVhHYmRySVhxRnNoTHlQTEstRUM0dw?oc=5"
+  },
+  {
    "ts": "2026-12-19T04:01:36.963271+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran, US-Israel War Highlights | We will keep 'security zone' in Lebanon as long as necessary: Israel's Netanyahu</b>\n📰 Deccan Herald · Ven 18/12 18:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi8wNBVV95cUxQM1RQMHJsbFY5b0daZkRJV1V2NFFkTURNREVNbHh4cS1XRjNkWlFIZXUzaTZ0V2h4ZmI5VEJ0MkNhMFpKRWdBRXh2alpJZi1IcnVEWExKM093UzJ6aFZBSC1Dak5MMnlTRS16dDl4TU5sVVhpRDVOOXFmQjJZcEF5V1hJbHYyMkRmVDJjMkxMTHJOaGt4NW1zNzAyMlk4MVNwUVpScndaZnJYazFGMEtrVnZOR2xqMEo5cUdxYVh5WDBiT3pxcW1helJhc2xlZHJjLTEtcGllRk96c2hGVHFmeEQ4U3JTWFRsaTdGN2k1NHh0a2hmQXJsY1plRWNrUHhjS1Z2c1NtYVlqUW90dVI5SmYza0FKMnJMYXNGMk5MM09VVm1YeXlVSjJESzdEOHpWVFVMWFp0TzVUR0p6dnRpa1U5SEY3LW9WeDFyY1haNlhZUjJRek5wU3psWklxWlBwUTUxQ2N4cUd0YjJRM1JZUG5QNENabGJEWnlld204QkVJTk9EcGhtWUNoMXZUdzR6ejNIRTF0b2ZUU2xQLVhRUV95eHJQWUNyZW5kVzVuNm1DVUpwejlNcnE5Y2d0QmZ2X2ROOEMyUmlINFhVMnotYXAzV29nbmFqcUd3SWJBVndOOWVWcURvSmM3WWdYaFNoOXBj?oc=5"
@@ -8439,11 +8443,6 @@
    "ts": "2026-12-17T20:46:17.261212+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt</b>\n📰 San Luis Obispo Tribune · Jeu 17/12 21:37\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE9GRUpzNDZGVmVpOGMwenZIZWtTbGlaYktWQmFxWWNJR0xhSkh3QTZxNnlBd2xBWjNpLXhUeWhPZG82VVpCM2VLZUhnTUFMLWhNTmxVVUJlTURxVzdSRjNIS05ZMjkyRGFhbHV6ZjFvRU1nM2c?oc=5"
-  },
-  {
-   "ts": "2026-12-17T20:34:15.459862+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management'</b>\n📰 New York Post · Jeu 17/12 21:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHZ6M3NveUlTVm5vVVZMc1JqLS1ZdTdLVzNyeVRDOUpDLXlGWWsxNFdFWjcwQmF1NFU1dDc4OUFaRjVDYnVFRWthUmJWbXgtMU1zNHNUYVV3YURCLU1ORXdNSUJXZEZXek9yLUthRkloejF4eVgwRDljelVKdURGTlF6dnJERVZHZ1QyaXl1MEFWTU1tOWFnMGZPVjBmM3ExTzlXZWJZMW5fRXdDcncwYndSeFJ4Tml2XzFUTmpFd3NNN2JTemZDZzM2cTFESXkx?oc=5"
   }
  ],
  "daily_forecast": {
