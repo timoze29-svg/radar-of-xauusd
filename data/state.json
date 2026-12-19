@@ -926,8 +926,6 @@
   }
  },
  "seen_news": [
-  "f68d3db3f68c",
-  "a5e740170526",
   "d26d2ddc87dd",
   "6761212b2f37",
   "629b5eb9828e",
@@ -3917,15 +3915,17 @@
   "2e6dde0aefc6",
   "2f5e6414bff7",
   "e3e89e4191dc",
-  "a0cbe8f93a75",
+  "db2774e50171",
   "16a49782f7ce",
-  "60b392317171",
+  "c1ceecf42992",
+  "422f6d6220a4",
   "c1693c01fcee",
   "b3593158ab50",
+  "2d34b94f9a63",
+  "31fdf1d06e79",
   "c9c31b39fc8d",
   "92458e1d1ecc",
-  "8278c69f3f7d",
-  "6b539bb09bfd"
+  "8278c69f3f7d"
  ],
  "news": [
   {
@@ -4107,6 +4107,18 @@
    "cat": "géopolitique",
    "raison": "Intensification des frappes à Gaza ravivant modérément la demande d'actifs refuges.",
    "method": "IA"
+  },
+  {
+   "title": "Ramstad: Why this Minnesota Republican businessman believes in tariffs, trade restrictions",
+   "source": "Star Tribune",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMi16WWRSdkhtV255MEo0bUY3MU9INEdJS2ZONUY1T0ZVeThvS0lXR0NRb2N0V1YwNi1ySUFvNkJwQXFKRWltc1h0ME5HYWRnM2l6b2ZRZFRJcElIZ3ZQbEwwTmF6MmktTzFLclUtZ216eFNSV1FSbXJxWjRWN3d6VzVHNkliT2RVemVodnV1ODhVYjlmRW9ZXzhIUGY5eUhCTFR6QlcxVnp3dFNCNkMxZWFRalpCTFk5VTBTX2hHdWpDVUZp?oc=5",
+   "published": "2026-12-19T12:00:00+00:00",
+   "id": "422f6d6220a4",
+   "impact": 4,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
   },
   {
    "title": "US Senate to probe Trump’s decision to enter Iran war as Democrats prepare tougher oversight",
@@ -5225,6 +5237,18 @@
    "method": "IA"
   },
   {
+   "title": "Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner",
+   "source": "NewsBreak: Local News & Alerts",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnhfMzBRRVIzNThkRFVTMWJCNEhuNDBvUkhMYjA1SVhZeDhnbVVwenNnU0NlSGR0cmFrMVQtSy1wclhNVXdfbE8ycXczV2RleS1wN25TLUV6ejEwdTJzRVVrcWJ0SmFXNF9KdWN2eGJYNGFEUDJTUUpKS3ZKbUp2RlZ4NHcyZ1p3QllWdkVtZEp3VU1KWHNNQWtGRmpXdmVZQjl5bkxjUHhmVEN5WmNoNlpzbUFKQQ?oc=5",
+   "published": "2026-12-18T16:59:12+00:00",
+   "id": "2d34b94f9a63",
+   "impact": -6,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Gold price set for second weekly fall as hawkish Fed keeps investors wary",
    "source": "Mining.com",
    "theme": "Or",
@@ -6315,18 +6339,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "President Trump Signs Reciprocal Trade And Tariffs Memorandum",
-   "source": "Legal 500",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSW5iX3FSMG9TdkJlV2w4UnpwZENtX0RrZ0UwV00tSEI3MVZHM01qdEhyU0lWaHBhaU1jRmlDcmlDckFOYnhKWFdqVTQ2NHduZzBNTVdHdmVZM2J0YXI1amoxTkVEanZUM0tBU1VwUE9qSVlwVXFVN1BabkM5RGh2MlpLbnZnYkpjV1F0Q2ZvbTJxaE5GYk9OVVo2SkZtazloZ0tpdlNrOGtZc1FDNVJTeFBEUHg2M2wzOUlhbXRYLWRGRjFwM2owLTFDTQ?oc=5",
-   "published": "2026-12-18T04:31:50+00:00",
-   "id": "cd23dce1eabf",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Incertitudes protectionnistes et risque stagflationniste favorables à l'or, malgré un dollar potentiel ferme.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7764,7 +7776,7 @@
   "news|e6b93ff52434": 1797691575.6786814,
   "news|c85a36dc287e": 1797694300.7482967,
   "news|e3e89e4191dc": 1797694304.54626,
-  "news|c1693c01fcee": 1797695182.8296108
+  "news|c1693c01fcee": 1797695237.4937193
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8252,7 +8264,7 @@
  },
  "alerts": [
   {
-   "ts": "2026-12-19T15:46:22.829685+00:00",
+   "ts": "2026-12-19T15:47:17.493877+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Indonesia Not Alone In Paying The Price For The Hawkish Fed Turn</b>\n📰 Mena FN · Ven 18/12 17:31\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWwwWXJsSFN4c09PT0J0QzZkVTNPelFYejJJd3VLOVZiRzNybFBMS1VEYTNNZ1JQdzJ2WnBzaDNqaGYtVDlQLVk4VE5ZTVFfM29vRndyUGx5bFNqX3JsNmVTMHk2bmF5Ri1LcWVQd3JUejNuM0I0RGxJY2ZRWF9EWVc5dXRrZTVmblBsdUFjMEtnT2NMTjJNYjBB?oc=5"
   },
