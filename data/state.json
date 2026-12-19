@@ -4455,10 +4455,10 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPal95UFVJU1lIanJWWHFrYnJRUnZSczk5cmRSYmcwajB3S1RoSHpqaHNTcks4enRWWE9pWUZaWldrS2NYWlg1TnBNZVZ4ajhaQURBWDJ2UjZqNnAyOHBaUEJBc0VkNmF3QXcwQUZvOF9Wc0ZQUExqMkRvbVpnNWlPNnBTWC1DZG5wZV9HQVFUQnNjWVRWOW1ISElsUQ?oc=5",
    "published": "2026-12-18T15:20:19+00:00",
    "id": "2a7a4e4fe147",
-   "impact": -8,
+   "impact": -3,
    "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
+   "raison": "Fed hawkish et dollar fort augmentent le coût d'opportunité pesant sur l'or.",
+   "method": "IA"
   },
   {
    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -4863,10 +4863,10 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQllkYldHb0pzcktBMWNmOUxFTE1QTFZmZlk4SVNQQ0kwT0JNWVh4OUk1UFpxUGpZNGdkX083MF9iNWttcFdFZ3MwTUdrMTZHWm94MXlmVkFUOXJZdWx1ZjNjRXdqcVo0YWFwWWtFeXl3RHlDWG1iU24yOEdTNVlQUEFZTFQ0SXBnVUVGTmNHUVlNdmlPZ3hVRmJoR3Rfemt5SER6d3llNHhvb3c?oc=5",
    "published": "2026-12-18T10:48:00+00:00",
    "id": "54f48d4950a1",
-   "impact": -6,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
+   "impact": -2,
+   "cat": "dollar",
+   "raison": "L'écart de rendement persistant soutient le dollar, exerçant une pression baissière sur l'or.",
+   "method": "IA"
   },
   {
    "title": "Ukraine reportedly strikes Kerch Bridge linking occupied Crimea with Russia",
@@ -7526,7 +7526,7 @@
   "news|f2a38401eac7": 1797658286.38391,
   "news|253efde6e4c8": 1797664571.6465971
  },
- "last_bias_label": "FORTEMENT BAISSIER",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-11-09": {
@@ -8012,6 +8012,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-19T08:32:39.898282+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-19), Dollar (DXY 5j) (-17), Taux US 10 ans (5j) (-9)"
+  },
+  {
    "ts": "2026-12-19T08:18:47.612573+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -40)\nMoteurs principaux : Momentum or (vs MM50) (-19), Dollar (DXY 5j) (-17), Taux US 10 ans (5j) (-9)"
@@ -8305,11 +8310,6 @@
    "ts": "2026-12-17T23:01:42.694746+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Israeli Soldiers, Colonizers Escalate Attacks Across West Bank -</b>\n📰 IMEMC News · Jeu 17/12 23:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPRGl6ODNPNzF3MEg2a28tdThhaVpKMFN2T1lDMkx1WVNCMXRQZlh0TXNuMk1sYUJFbkgyNnRkR1FSSFM4bFZpbWUtX2FhdEk3bGFsQkNaYklRdTc5Z2lvSW8yZ0otNjBXbUlWOXM0VmwzWU94blFWdFFuY0tpWnowQ1p2Zkt3SkxNZWNNYzQ1Z2VKLWRv?oc=5"
-  },
-  {
-   "ts": "2026-12-17T22:43:35.773466+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Report Exposes Corporate Profiteers of Trump's Illegal War on Iran</b>\n📰 Common Dreams · Jeu 17/12 23:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMia0FVX3lxTE9UeWdsZS13Szh3TGdORXAxemdRVW9xQWl3UTlZU2wyRmp1WkhBUm42ZkJLYlVPN2VQN1VCSG5GeFZoSS1sRjA4b3dXRWZneFYtMWdOTU9BZFBzMUkzcGxYWjMzV21Oc2hnVy1n?oc=5"
   }
  ],
  "daily_forecast": {
