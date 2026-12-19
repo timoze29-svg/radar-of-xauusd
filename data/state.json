@@ -666,10 +666,6 @@
   }
  },
  "seen_news": [
-  "c4ff3279da4f",
-  "f8c5c4268c69",
-  "a0f8f2615035",
-  "b38b4ba26e8b",
   "0aca9070ad9d",
   "fe4b52b25a5e",
   "ed280434a29a",
@@ -3665,7 +3661,11 @@
   "f2e897a17762",
   "9ca049d5619a",
   "37705ee85bc6",
-  "89634f880cea"
+  "89634f880cea",
+  "ac21b82a5830",
+  "192ecf990a77",
+  "04d362f4665e",
+  "881f3e9747a7"
  ],
  "news": [
   {
@@ -3724,6 +3724,18 @@
    "published": "2026-12-19T19:35:36+00:00",
    "id": "652928f3436a",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank",
+   "source": "Pittsburgh Post-Gazette",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQlE3V0hFenJsWjliNlRSa0RjTkNYNHZqb1dMcUxKZ1k0cGZOUF9la3N5bGtKLTRkeDI2cU1kV2pKazQ0TFpWUkRxdHRoeWZYd2twc3NhNEQ4Nm1fYVVsdW4xaTJJaGVTTmIxWnVsSk96SnNBOFpGZ3NyaTRvOGdrSG5tc3YyaVA4Y29XVmlzVlF3SWJPWHplMlRqVEhLejBSb1E?oc=5",
+   "published": "2026-12-19T19:19:00+00:00",
+   "id": "ac21b82a5830",
+   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -4735,6 +4747,18 @@
    "cat": "politique US",
    "raison": "Incertitude politique américaine potentiellement favorable à l'or refuge, mais trop vague.",
    "method": "IA"
+  },
+  {
+   "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher - OIR 181226",
+   "source": "Proshare",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc3pzcmg4YUk2SHM2Q3ZPcjJxMHRRd3k4YTVMaDFGWjNEYkg1eVZwNEN1Z05lbll2bDZYR1R3c0Z4Z1FEektRYVZ4UVYxcFlWanFpeGtsblFUNXNMZF9aSm84RE1oT09LTXFtbUVOUzhBYjQwV2pWTTlUWlF2eDM2Z0Fha2RJajZYNS1MUGp1UkhFUzdmMmRZbTFKcWkyYXFuT3U5TmZDa01NR1c1V1pYcHgxb2lFZF9GWGEwTjBQcmNGOUN0U1JGMXJIcFp5cmc3M29WNTJhUkxfZkRNUE1qamYzb3pXVHFKWVdn?oc=5",
+   "published": "2026-12-19T01:29:40+00:00",
+   "id": "04d362f4665e",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "[Morning Economic Briefing] December 19th… Record-High Government Debt, Bank of Japan Rate Hike, NVIDIA Shares Surge, and More",
@@ -6043,35 +6067,9 @@
    "cat": "fed",
    "raison": "Anticipations de resserrement monétaire accru par la Fed, haussières pour les rendements réels.",
    "method": "IA"
-  },
-  {
-   "title": "Wyden Targets Trump Tariffs Before He Takes Senate Finance Gavel",
-   "source": "Bloomberg Law News",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdVFsaGhvTUFFV1NMZzA3MHRPTmNGcUpVbTJZX1pJUVBpVWcycmNqaTdkVnBkQ2V2aUs1ejI1aS1QLV82Tko5LVBndlJ5ZlZiTU5XQmVPUDhHNk5VUUVyRjNTaVpBUF9EVjV0UURmRWRHWnotNnRHakVWXzJwNi10akJocGc5TWFYak5qVlBhQ3B0amVheGNKTWZsVUFWSUVOdGJQRUszR2FhdXFsUmtseUh4aw?oc=5",
-   "published": "2026-12-18T10:00:00+00:00",
-   "id": "51d5dfbfbe51",
-   "impact": -1,
-   "cat": "commerce",
-   "raison": "Opposition politique aux tarifs réduisant marginalement le risque d'escalade commerciale globale.",
-   "method": "IA"
-  },
-  {
-   "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
-   "source": "WSJ",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXZyY1k5YnZLQkNYX0dsU0hkbTg4amlWQTFGbWtrSm1SeTlKbzF2T2FvNThHVFk1RVZOb045ZC16RFkxVGd4UmswaDcxQUZYdHliQUtQenRGYzU0SXQzX1dQN1phSUtwallSVHV2Y2NCQlplVlB5VVdHeTJ0ZUtwX0p0N3kteW5VRXMzS0gtZnZsanlqMV9rTllwMVBBeFNjVG1mRUY4VG9ucTA?oc=5",
-   "published": "2026-12-18T09:59:00+00:00",
-   "id": "9251411d0d15",
-   "impact": 1,
-   "cat": "taux",
-   "raison": "Légère baisse des rendements européens avec taux US stables, soutien marginal pour l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|87ff115d1fe4": 1795902361.1653035,
-  "news|96584542de5e": 1795904170.2275891,
   "news|04899b727459": 1795906897.0860806,
   "news|66435493310a": 1795909573.3678708,
   "news|d338ea946206": 1795909577.2013748,
@@ -7498,7 +7496,8 @@
   "news|652928f3436a": 1797709326.3899493,
   "news|b79576a89e5c": 1797711368.946796,
   "news|83d79ffc3382": 1797714112.030208,
-  "news|ad5ed9e03276": 1797714115.7075098
+  "news|ad5ed9e03276": 1797714115.7075098,
+  "news|04d362f4665e": 1797719483.9580758
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7986,6 +7985,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-19T22:31:23.958169+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran’s Escalation Threatens to Send Oil Prices Even Higher - OIR 181226</b>\n📰 Proshare · Sam 19/12 02:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc3pzcmg4YUk2SHM2Q3ZPcjJxMHRRd3k4YTVMaDFGWjNEYkg1eVZwNEN1Z05lbll2bDZYR1R3c0Z4Z1FEektRYVZ4UVYxcFlWanFpeGtsblFUNXNMZF9aSm84RE1oT09LTXFtbUVOUzhBYjQwV2pWTTlUWlF2eDM2Z0Fha2RJajZYNS1MUGp1UkhFUzdmMmRZbTFKcWkyYXFuT3U5TmZDa01NR1c1V1pYcHgxb2lFZF9GWGEwTjBQcmNGOUN0U1JGMXJIcFp5cmc3M29WNTJhUkxfZkRNUE1qamYzb3pXVHFKWVdn?oc=5"
+  },
+  {
    "ts": "2026-12-19T21:01:55.707640+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’</b>\n📰 The Hill · Sam 19/12 21:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIBlwFBVV95cUxPSjVVcElZbzYzTHo3alFVcFdnS0RDcHJxdnYzMkxCaEVhX0UyMUVlWjVYcjFINDdoN3NjcUEweDdkYThfeXlNVm4wcGhTSVdDVDM1cjVOTlF4dEpZd0JMeE5ZN1RaTHJvQXVHT2Rfd2dkMUxDYjdGSC1LMWIyT2hidklTa1J2bmNnY2liMmE4bEEtQVFSdjg4?oc=5"
@@ -8279,11 +8283,6 @@
    "ts": "2026-12-18T14:19:08.727875+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>United States Dollar Index eyes eighth straight weekly gain amid hawkish Fed outlook</b>\n📰 FXStreet · Ven 18/12 15:05\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxNRzNRVk9OVVVkVGdrdlFzdGZsd3NuNlRSZ19kVk1uRjNUQnNJTHZEZUxxSUNpeHZidXh5dXk2RWRLdC1lay1BUXlXQUp0TkRMU0pLb2NoQ0VxS1FoM3ZJX3Yzb3NISUotSGsxT1kzcEpLU3ZVZWh0Nm1rZXpWUEQ4VElMZy0yZWJtRkkzZU5hWFZaaXN2UmU5UU5qOGd2cldaS0pKODMyTmZDbWpBY0s5ZlBnMmp0cUZiYndNZWItTzFlOFkwTkE?oc=5"
-  },
-  {
-   "ts": "2026-12-18T13:20:41.852236+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Holiday spending, Dunesday, and Trump Media goes nuclear : The Indicator from Planet Money</b>\n📰 NPR · Ven 18/12 09:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGdyeXYxTXRLTThZemhnNXk1MWRKRzNBdDNnZnlvRjdmYXpBQVRfVG5EM3NhVnBiWkM0UHlSaUEzdjB1WExjMzd5ajFYS3RYMHBXWS05UDVFa2NvdGlHQ3ZSc2FCMU9CalJpd3BfMFlseks2VVpSaVkzQWx0YUlmVGJxbVRPTlRCRE1VanMxcm5wcGtBV0pmc0NUT1FmYWFS?oc=5"
   }
  ],
  "daily_forecast": {
