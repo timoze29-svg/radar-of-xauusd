@@ -666,11 +666,6 @@
   }
  },
  "seen_news": [
-  "9a526afb9ac3",
-  "bd247df76123",
-  "c4c8f62a57f6",
-  "b8d9c34f9369",
-  "ea45ae610ff1",
   "4d6b84854ec9",
   "e7ad1b8837ab",
   "5486f3ba2845",
@@ -3665,7 +3660,12 @@
   "0779b77e1cb6",
   "37cd7f1d993f",
   "2724ef2dc87f",
-  "2ad08276f5bc"
+  "2ad08276f5bc",
+  "5e5653c79a96",
+  "c15f8a7346c6",
+  "a107f30bd42b",
+  "4543990bacd6",
+  "9b1b41ad5990"
  ],
  "news": [
   {
@@ -3690,6 +3690,18 @@
    "impact": -5,
    "cat": "taux",
    "raison": "baissier or (taux)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "U.S. Senate will probe how Trump took Washington to war in Iran",
+   "source": "The Japan Times",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPazhoRHNjQ0dselZKRjNod2ZySHFuUEp3Z0FJMGUtLVZyQmM4TjdYVXF0OUJfOVZjekZxQ1dFMDBxTkFNN2ZnQXdxdDJDZFVHOUVXY05DRWhsaDhuUzlCSzdHbUk4UmVhQ3Q4aUZNanM4UmFVcm9UWWZxMExfTVhjYnEzRzlod1Q2RzNEYTgxSVJ1enpvSkE?oc=5",
+   "published": "2026-12-19T23:06:00+00:00",
+   "id": "c15f8a7346c6",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -4075,6 +4087,18 @@
    "cat": "géopolitique",
    "raison": "Frappe ciblée routinière maintenant une prime de risque modérée sans réelle escalade régionale.",
    "method": "IA"
+  },
+  {
+   "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
+   "source": "Bloomberg",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
+   "published": "2026-12-19T13:17:31+00:00",
+   "id": "9b1b41ad5990",
+   "impact": 4,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Trump to reportedly sound out Eisenkot on Iran strikes in first meeting",
@@ -6043,35 +6067,9 @@
    "cat": "géopolitique",
    "raison": "Perturbation logistique militaire russe augmentant modérément l'aversion au risque à court terme.",
    "method": "IA"
-  },
-  {
-   "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-   "source": "The Globe and Mail",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPY0VEdGxSbjBiTUxYRm90TVhQZ0VuY3Y1S19qaTEyYlY5blItRnJCX1VkbWZxWThGblJwSVN6MjlqSFZCNEsxMF80aXlybUdrYzNwQTVzNDZSMFpzSzFqYlNtN3BGM3h2YS1wQl9qTnVubDBDXzBVaW9ZaE5XdzFIalMwLWRITVgzY1BjRThldDhUSktybTBYZHl3YXY4dXNPUzZIY195ZDFBdWljNS1CMHJ2RXhydWFNSzc3UXBWZ1czbkg4UVNPOU1KbkZDX3huTFVxNTJXUFUxY1hOQlMzMHN1U0lOcWxmb1hieFhORzlyVExE?oc=5",
-   "published": "2026-12-18T10:27:38+00:00",
-   "id": "6d989c9da275",
-   "impact": -1,
-   "cat": "autre",
-   "raison": "Appétit pour le risque sur les actions réduisant légèrement l'intérêt pour l'or refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Treasury yields are little changed as 10-year hovers under 5%",
-   "source": "CNBC",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xeG1YR3FfWTJncmYtX3o4TGItamdQdWlHZmRSNFQzR0RwbWtWRVZ2Z3FsVnFnVXhwOEVpY3VEN2lFYWNIa19SUGh3TmdHNk5aRVpnV0JrZVpmbXNlZ0tPMUl0czFfTGJPVUdsX295NNIBdEFVX3lxTE9IZFNqYTJYQWFGalFiVlhKd1RvekpSZmRQZ1IxRHlBbWJITUJTNFNZcVpCRTNaZUJHLVBmTmpMQW1teFVMeGlscE9FeE1RYU9BcHJtYnFZNVU2aThyVUlRaFczZlBpZnVNUWFIanozTGx1bEZn?oc=5",
-   "published": "2026-12-18T10:24:07+00:00",
-   "id": "a1183096977f",
-   "impact": -1,
-   "cat": "taux",
-   "raison": "Rendements élevés proches de 5% défavorables à l'or, mais stabilité neutralisant l'effet immédiat.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|49a3ed728812": 1795916771.7031045,
-  "news|c7edab0791f8": 1795917705.0760486,
   "news|8921366ce444": 1795919488.9962225,
   "news|b4ed7f85fdd3": 1795920365.1425571,
   "news|6e3856651e2d": 1795921296.6306868,
@@ -7496,7 +7494,8 @@
   "news|39d52d4afafe": 1797720940.3264115,
   "news|8252a21a2933": 1797725780.387017,
   "news|96e5b6b76d1d": 1797725783.8591928,
-  "news|f241af85572d": 1797731171.2379148
+  "news|f241af85572d": 1797731171.2379148,
+  "news|c15f8a7346c6": 1797732105.4671087
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7984,6 +7983,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-20T02:01:45.467174+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>U.S. Senate will probe how Trump took Washington to war in Iran</b>\n📰 The Japan Times · Dim 20/12 00:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxPazhoRHNjQ0dselZKRjNod2ZySHFuUEp3Z0FJMGUtLVZyQmM4TjdYVXF0OUJfOVZjekZxQ1dFMDBxTkFNN2ZnQXdxdDJDZFVHOUVXY05DRWhsaDhuUzlCSzdHbUk4UmVhQ3Q4aUZNanM4UmFVcm9UWWZxMExfTVhjYnEzRzlod1Q2RzNEYTgxSVJ1enpvSkE?oc=5"
+  },
+  {
    "ts": "2026-12-20T01:46:11.238000+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli intel fed US assessment of Iranian dirty bomb, chemical threat to Washington - report</b>\n📰 The Jerusalem Post · Sam 19/12 21:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxUmJCTU8yaWdVbXktdnpiVEZCd205RDBqNk9DNldBa2hnLTdWZVd3di03WFk2aFdsaDRTVGt6bm1Yb05vWGNGa29YVmdYZzZMcWVFVlJjT3NXd1ZnLTNv?oc=5"
@@ -8277,11 +8281,6 @@
    "ts": "2026-12-18T14:57:48.176825+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin defends war. Days later, Ukraine hits his prized Crimea bridge</b>\n📰 Al Jazeera · Ven 18/12 13:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QwMU5nMVM3SWVwZVNHamkxcUFYdHR4QTNEcGh5dWxRaUVMQVI0LWxFc25pY3RMRU9JVWNmOGxubnNhSU1Id0Z3WkZVanZZX0Npcld1eVRpdVQ0N3prSEpCOU56bzJMVktZTjc3ZGRaSXdEVkJucEFqZG1jbnlHaVpXZEUtdlY5UHE3ZHdOZjZBSUYtdnR2dFU1aFpqQTFGV2d6SnFWUGFfc0FhdE1WcUVnVdIBuAFBVV95cUxPZzNocjNNV1JXOEJ3RHJIRGhhb002U21uMTBFcHBsRG9ZUXRkOGRPR1lObUhENTZxV21maXJUUXdSVDZQY1F1cm5iRExfRUJSOXQ1eG82TjFwV3JGbEphVmZDTDNHNVlaR1I0dlRveXZFTlZtaHRwVDlVN1RscHNJb0k0OG9vRTVwZ0lsQ0xJWEd0YW9HZFpZb29MR05zN1drV3JNN0JoUXhsUWJPY2NRcUxOeE1LTFV6?oc=5"
-  },
-  {
-   "ts": "2026-12-18T14:31:25.046793+00:00",
-   "kind": "breakout",
-   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Taux US 10 ans</b> casse le plus haut de la VEILLE\nNiveau : 4.983 → prix : <b>4.987</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.37 | 60j 0.05"
   }
  ],
  "daily_forecast": {
