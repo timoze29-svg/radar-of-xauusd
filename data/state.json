@@ -136,7 +136,7 @@
    }
   },
   "cot": {
-   "ts": 1797706876.9957418,
+   "ts": 1797750078.0937824,
    "data": {
     "date": "2026-12-16",
     "net": 168557,
@@ -457,8 +457,6 @@
   }
  },
  "seen_news": [
-  "5a485f3a4a00",
-  "8171bd7fd3bb",
   "409aae65207f",
   "4f0d4e0b90d9",
   "2b4a802767c7",
@@ -3456,7 +3454,9 @@
   "d17a9f90e00c",
   "ded9e69870cd",
   "a18082e63579",
-  "31d7e8afd6db"
+  "31d7e8afd6db",
+  "5deeee1ae855",
+  "427968121954"
  ],
  "news": [
   {
@@ -3517,6 +3517,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "US Democrats lay out ambitious 100-day agenda for Congress, targeting tariffs and Iran war",
+   "source": "The News International",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObm9sVVNWTXpRTTFZZzRDT3JTbFYxMDBfUG9WcWxzck0wZUVOMWdjWUh2ZU1fVW13WWx4bEdMcTRVOGYwek1xQVhaWTRlTHgta3lRMnJ0dmk0NFU4RDNvdDFVa1pCQlRWR0hySEtkV2JjRzBnVDZ1Q0tPMVhGb0p6VG9OMHVhRVZ4LUFkTUVONGJoVzV6X2k5aFNpdkZoSi1nTlhlRzlVclFrcUJCb0NjRXJWNjFZN3RPMEw0TXdBOGlZZGZXcnBrbkNMSdIBxwFBVV95cUxNSnRPVG9LODhxQ0tLQXdjZGduREdlb2hmenJaUDZyQjNoTllFYms2UDhOampBdjFlWnpVQ2tJb3FZMExHUGIxczRKM1ZOVUNTa2p4MGd1Q3NIZGRZM0VlNXZNeHdOVml6YlJ6aEhyX1lJbmJfbDFoWGtqMkdILXNhZHkwc2l6REFYTXdlNGhWWlhGazJOWjFuOXFkQnVCZG5nUV9Dd0VWbVpLdmNHQ3JTOFFUbE4xSTlnRV9wN1hGaDduMGlNbTFn?oc=5",
+   "published": "2026-12-20T05:09:00+00:00",
+   "id": "427968121954",
+   "impact": 10,
+   "cat": "commerce",
+   "raison": "haussier or (commerce, géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -5846,24 +5858,9 @@
    "cat": "géopolitique",
    "raison": "Tensions accrues au Moyen-Orient soutenant modérément la demande d'or comme valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "More than 400,000 displaced as hostilities escalate in western Yemen | Middle East News",
-   "source": "Yeni Safak English",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVI4aVlYVDJwSXlCNnJUTmxob0dxazFlcjBaNmpHb3JPc0dTTG1aR1hLTGZ5NFExREFpYnJReEQ2ay1jcmhLcnpSbk84TFBQTER3YVc4Um40dDlYYWF6d08xTFg3Y2szSDBWU3VQX0p0NmVicWo3WU5JdFRiRFBiOE1nckZnZmNGaGEzNVlNaTNXdmlfNkpEbDJwOUlTbzdQOHNxR3RTTVB0dw?oc=5",
-   "published": "2026-12-18T12:30:10+00:00",
-   "id": "3e592ee2f986",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Escalade militaire au Yémen maintenant une légère prime de risque géopolitique au Moyen-Orient.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|aa83c5f2b531": 1795933886.1199338,
-  "news|2679364a6157": 1795934769.2442842,
-  "news|8109876a61d4": 1795934770.2476835,
   "news|e24dbdef18b2": 1795936567.4566207,
   "news|c8967d3fee32": 1795937502.12548,
   "news|3924c30f00ce": 1795937503.0442276,
@@ -7267,7 +7264,8 @@
   "news|038ef0169df1": 1797738377.1347322,
   "news|eefe0d01d3b6": 1797744687.905169,
   "news|894a7d302be1": 1797745583.518541,
-  "news|07a18728a802": 1797746509.5371065
+  "news|07a18728a802": 1797746509.5371065,
+  "news|427968121954": 1797750105.1543696
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7755,6 +7753,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-20T07:01:45.154457+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>US Democrats lay out ambitious 100-day agenda for Congress, targeting tariffs and Iran war</b>\n📰 The News International · Dim 20/12 06:09\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxObm9sVVNWTXpRTTFZZzRDT3JTbFYxMDBfUG9WcWxzck0wZUVOMWdjWUh2ZU1fVW13WWx4bEdMcTRVOGYwek1xQVhaWTRlTHgta3lRMnJ0dmk0NFU4RDNvdDFVa1pCQlRWR0hySEtkV2JjRzBnVDZ1Q0tPMVhGb0p6VG9OMHVhRVZ4LUFkTUVONGJoVzV6X2k5aFNpdkZoSi1nTlhlRzlVclFrcUJCb0NjRXJWNjFZN3RPMEw0TXdBOGlZZGZXcnBrbkNMSdIBxwFBVV95cUxNSnRPVG9LODhxQ0tLQXdjZGduREdlb2hmenJaUDZyQjNoTllFYms2UDhOampBdjFlWnpVQ2tJb3FZMExHUGIxczRKM1ZOVUNTa2p4MGd1Q3NIZGRZM0VlNXZNeHdOVml6YlJ6aEhyX1lJbmJfbDFoWGtqMkdILXNhZHkwc2l6REFYTXdlNGhWWlhGazJOWjFuOXFkQnVCZG5nUV9Dd0VWbVpLdmNHQ3JTOFFUbE4xSTlnRV9wN1hGaDduMGlNbTFn?oc=5"
+  },
+  {
    "ts": "2026-12-20T06:01:49.537170+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Intelligence Reports Suggest Iran Plotting Chemical or ‘Dirty Bomb’ Attacks on US Officials</b>\n📰 ASHARQ AL-AWSAT English · Dim 20/12 06:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMlQ0NjhmRHptZUZ2cW84U3VhRG5INTk2MGtfQkR6RmUwWEpDb0NkUVFWQ3dEeUZxdWdxNHFVTDFrdHBsaDBxdlVmUGpEVkM0cGpFQkV2bjYydXlmNTljN08zNm55dUFPb2dZOXlTOFZ5QXFtVlh0VWl3Y3ZlNy1iWVQ5U3VaTjZ6SmpPODVySDc3Q3Q1SFZsS1RMMG9FMGd2NzgxR203bW11TUhad0toZkRRcmg2YmxaM0NDbUpFT0MwOVhjRXhYZ3U4ME9KZ0Zf?oc=5"
@@ -8048,11 +8051,6 @@
    "ts": "2026-12-18T16:32:03.713666+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>S&amp;P 500</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 7 287.5 → prix : <b>7 297.9</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.63 | 60j 0.49"
-  },
-  {
-   "ts": "2026-12-18T16:16:32.621338+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts.</b>\n📰 24/7 Wall St. · Ven 18/12 17:14\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxONXk1eXJPSFJpZHNkNkZpMk4xLWpHZkM1d2tfc3FvVEppWHlzR0Ewal9QWlFRMm5hSnNmMjFrazlSLTZscklFZWZJLXZ5c0pPOGtfdXByeTZLdEtCLXNiTzJBaHdjMndKcGx1WUthZHNLRENURTdpX0t2TG9ERDdSUTBIdzI0d0hhaWUzS0hERW5ZUjVmUXZsZnYwTnNZalo5SlpfQ0l0bmpSX01Ea2w0TEFYdWFUVkZjcEQ4Wl9SS0hVREZnWUZIMGV0Nm1ybXVlT1dQNkdOajdaNnBRWEJ5TUZxOE4?oc=5"
   }
  ],
  "daily_forecast": {
