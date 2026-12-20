@@ -457,8 +457,6 @@
   }
  },
  "seen_news": [
-  "73046d02e660",
-  "abcbc658e3a7",
   "e48a8e727266",
   "cfeb7cf05d54",
   "334a36ad85e1",
@@ -3456,7 +3454,9 @@
   "1a594d87d17d",
   "bd2e73397291",
   "38137554cf3b",
-  "8e196892cf57"
+  "8e196892cf57",
+  "ec2ee96dbecf",
+  "3bcf7d4a0eeb"
  ],
  "news": [
   {
@@ -3469,6 +3469,18 @@
    "impact": 4,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Will U.S. 10-Year Treasury Yield Become Entrenched at 5%? AI-Driven Inflation Strengthens Case for Further Tightening",
+   "source": "아시아경제",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MZTlaM1dPLXdES2lGajRZSXBlNnlVMERMdHYtc0RCM3E3c1I2T1BpdG1SVmg5RTZCVDJWNWQydmI1YWlDTzJCeWVsSXhfeGNjckRUQmJvdmRCTi1HNVB6eUk2VF8?oc=5",
+   "published": "2026-12-20T22:46:08+00:00",
+   "id": "3bcf7d4a0eeb",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -3539,6 +3551,18 @@
    "published": "2026-12-20T21:22:00+00:00",
    "id": "1933b1872822",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Top Iranian missile scientist killed by car bomb: Tehran state media",
+   "source": "New York Post",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHlzenFHdFRtYXZTRGJVWXlVY3ZKX0JVYmhkZUNaVkxib1Z6VjJzcS1oeUdzSWd5RzhjRWJ4cEJ4VElSTWdEWUV1MURCRjlUemZvalc1aktwZXVERkpjWXFQcHZqODlEazA4QWE3OU1fOUdkYk9NLWNuckN2ZWdLREVVNEhhcGg3VVVuZ1QyZnQ4RHZxSlY4SkIyTlA0djRfYlZfV2UtTDNNZEdXeUE?oc=5",
+   "published": "2026-12-20T21:22:00+00:00",
+   "id": "ec2ee96dbecf",
+   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -5834,30 +5858,6 @@
    "cat": "géopolitique",
    "raison": "Analyse spéculative sur le Moyen-Orient offrant un léger biais refuge sans choc immédiat.",
    "method": "IA"
-  },
-  {
-   "title": "Major economies balk at new US tariffs over 'unfair' trade",
-   "source": "AFP.com",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRZXhwd3NtNGNjWTY2aDkwWWFEdms2ZjNGUDlTcDdsWTR4OXktNS1QR3IydURuUzFHT00zc1pLaW9xYXlsdmM5aExoQQ?oc=5",
-   "published": "2026-12-19T10:27:11+00:00",
-   "id": "431c94b7ab88",
-   "impact": 3,
-   "cat": "commerce",
-   "raison": "Menaces de représailles commerciales renforçant l'incertitude globale et l'attrait de l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Surprise! Exporters Are Still Not Eating Trump’s Tariffs - TalkMarkets",
-   "source": "Howl.link",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE03UzB6X3RYZHZRS0FCZVh6Vks5aXVHT0ZXLUMyX182N2FGd3ZacVFpN09LZkhvVk5FcWxB?oc=5",
-   "published": "2026-12-19T10:07:00+00:00",
-   "id": "036036c50969",
-   "impact": 1,
-   "cat": "inflation",
-   "raison": "Confirmation du transfert des coûts tarifaires vers l'inflation, soutenant le rôle de couverture.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7220,7 +7220,8 @@
   "news|388790687535": 1797801369.7451916,
   "news|1933b1872822": 1797803164.8932772,
   "news|2b76c99c6fb4": 1797806770.731751,
-  "news|fe5961edf1e6": 1797806774.5272057
+  "news|fe5961edf1e6": 1797806774.5272057,
+  "news|3bcf7d4a0eeb": 1797808568.6455953
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7708,6 +7709,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-20T23:16:08.645691+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Will U.S. 10-Year Treasury Yield Become Entrenched at 5%? AI-Driven Inflation Strengthens Case for Further Tightening</b>\n📰 아시아경제 · Dim 20/12 23:46\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MZTlaM1dPLXdES2lGajRZSXBlNnlVMERMdHYtc0RCM3E3c1I2T1BpdG1SVmg5RTZCVDJWNWQydmI1YWlDTzJCeWVsSXhfeGNjckRUQmJvdmRCTi1HNVB6eUk2VF8?oc=5"
+  },
+  {
    "ts": "2026-12-20T22:46:14.527314+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Katz claims Eisenkot blocked planned joint US-Israeli strike on Iran</b>\n📰 Israel National News · Dim 20/12 21:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE40VG9QUWZSVXpmaXJ6bUlOYl8zMTdLYWo3OWxnYnd1aGJCY3JjTnhDOXRDREJjQlJhZThqV3N4Y1JTY3VaMXB4a1BGZ05CRTM0VG1ZQWYwUUlSUQ?oc=5"
@@ -8001,11 +8007,6 @@
    "ts": "2026-12-19T04:16:09.577611+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>\"Justice cannot have a double standard\": Iran links Epstein transparency push to demand probe into Minab strike</b>\n📰 ANI News · Ven 18/12 20:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdkVNQXlXdFBjMkFjOUx0Q0JEdm9oSXhsX0RXbUJ1X2NGUndocEZxeFBGckdJVnVMS2YxaGt2VUR2QmF1WUVwOUMtRWMzbXVxNWJzOHpSZFNLTzhCUkk1TjM0VU54dXEwQjQ0X3pHd1ZNMm12U3drQTgxRzYwY2cxd2ttazYyT3ZGUzRlU3lEY2Q4Zmt4V3V0d1ltakVJcmg0TTZxV19JczZJanU5LTR0eUhoSFBkOWJlckl6eExtbTlmUWpfMDhQZXNOX093X2VUOUYtbDlrN3VyNlYxQ0V3TE51a29ERkZ0WVhHYmRySVhxRnNoTHlQTEstRUM0dw?oc=5"
-  },
-  {
-   "ts": "2026-12-19T04:01:36.963271+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran, US-Israel War Highlights | We will keep 'security zone' in Lebanon as long as necessary: Israel's Netanyahu</b>\n📰 Deccan Herald · Ven 18/12 18:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi8wNBVV95cUxQM1RQMHJsbFY5b0daZkRJV1V2NFFkTURNREVNbHh4cS1XRjNkWlFIZXUzaTZ0V2h4ZmI5VEJ0MkNhMFpKRWdBRXh2alpJZi1IcnVEWExKM093UzJ6aFZBSC1Dak5MMnlTRS16dDl4TU5sVVhpRDVOOXFmQjJZcEF5V1hJbHYyMkRmVDJjMkxMTHJOaGt4NW1zNzAyMlk4MVNwUVpScndaZnJYazFGMEtrVnZOR2xqMEo5cUdxYVh5WDBiT3pxcW1helJhc2xlZHJjLTEtcGllRk96c2hGVHFmeEQ4U3JTWFRsaTdGN2k1NHh0a2hmQXJsY1plRWNrUHhjS1Z2c1NtYVlqUW90dVI5SmYza0FKMnJMYXNGMk5MM09VVm1YeXlVSjJESzdEOHpWVFVMWFp0TzVUR0p6dnRpa1U5SEY3LW9WeDFyY1haNlhZUjJRek5wU3psWklxWlBwUTUxQ2N4cUd0YjJRM1JZUG5QNENabGJEWnlld204QkVJTk9EcGhtWUNoMXZUdzR6ejNIRTF0b2ZUU2xQLVhRUV95eHJQWUNyZW5kVzVuNm1DVUpwejlNcnE5Y2d0QmZ2X2ROOEMyUmlINFhVMnotYXAzV29nbmFqcUd3SWJBVndOOWVWcURvSmM3WWdYaFNoOXBj?oc=5"
   }
  ],
  "daily_forecast": {
