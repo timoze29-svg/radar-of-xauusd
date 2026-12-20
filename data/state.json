@@ -457,10 +457,6 @@
   }
  },
  "seen_news": [
-  "a194d4b7a07f",
-  "53976aca347a",
-  "36de46087b07",
-  "97861f3155cf",
   "6506c3a948f5",
   "ebb288ec98c8",
   "3176a0c78ef6",
@@ -3456,7 +3452,11 @@
   "de55ca587653",
   "a78f4ba4fed5",
   "3923a660c33a",
-  "0679287139a8"
+  "0679287139a8",
+  "e7c96b8489b4",
+  "388790687535",
+  "3336455cbe31",
+  "bf22a4504cbd"
  ],
  "news": [
   {
@@ -3710,6 +3710,18 @@
    "cat": "taux",
    "raison": "Chute des rendements obligataires et inquiétudes sur la dette américaine très haussières.",
    "method": "IA"
+  },
+  {
+   "title": "Mike Waltz accuses Dems of 'unconstitutional' push to limit Iran war",
+   "source": "Fox News",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MT1E0NzBmRkZXMnpyZEM1NHlNc24wT1E2SmpncURqcFkzNld4LXdxUTRScEl4MWhSdjFnUEZ5Z2lTNmpicG8yZ2dINVdGd0Z1YmsyODhn?oc=5",
+   "published": "2026-12-20T17:04:29+00:00",
+   "id": "388790687535",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "DW News. . The Ukrainian attack on a Russian war ship at a Libyan port poses the question, what the vessel was doing there in the first place. So, what is Russia's strategy in Libya? #dwgeopolitics",
@@ -5846,23 +5858,9 @@
    "cat": "géopolitique",
    "raison": "Recul rhétorique sur le changement de régime en Iran, réduisant légèrement la prime géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "Trump's decoy flight sparked by fears of Iranian cell with shoulder-fired missile: Official - ABC News",
-   "source": "Breaking News, Latest News and Videos",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOVJrZjN1UTRKcF9ENHlZclJYUlRUN3NaaG1ucnd1ektfWGpUUW05blJZdWh2NFpqSm1vYi1qY041UEtwcGZCU0ZGQUFtNjJuOW5HeTZpck81Z1FZQVZHOUhlQkVONFhQSXU5N2RlanFxSTV2S29wN0RuQmtRdWhyaWhWX0VSY2JGam1sZ0o0Vms3Q20yZnlWNlpnVmlmOUFPUE5YbFoxOGpmV19VUGxXN2RB0gG3AUFVX3lxTFBfTW5PbGhJcDg0NUJTMkdXYTV1ZTBORkhPYTNSaTNfc080ek5xcloySXdzdlVSaW0xbEpPWGs0bHc3Vk13QVRCNm1LUHFhbk9zRFptTGJtZDctMEdZWFNWRkRBRzB5SGZ0X0FQMmo0cTNqcGlSYW8zcVBLTVljUFZZdU5HT2pNekE4SzVUQktQbWtoejRPOXM1TTNyNlM2VEI5eFVMNl9oMmZrX0RrY2I5TXRTOTZnVQ?oc=5",
-   "published": "2026-12-19T08:37:29+00:00",
-   "id": "e6ceeefed988",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Risque accru d'escalade sécuritaire avec l'Iran stimulant modestement la demande de couverture.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|9fe3f280d0af": 1795986099.125479,
-  "news|08651cbb51c1": 1795986103.020829,
   "news|bf0683ca7440": 1795990581.1809826,
   "news|21cad22294a6": 1795990584.6583512,
   "news|e1b064502a10": 1795992371.032045,
@@ -7221,7 +7219,8 @@
   "news|d5ffa2119e7e": 1797797777.9102428,
   "news|aa0680df2ab2": 1797797778.7193942,
   "news|c1ac1537b9f8": 1797798689.1244967,
-  "news|a78f4ba4fed5": 1797799573.9525087
+  "news|a78f4ba4fed5": 1797799573.9525087,
+  "news|388790687535": 1797801369.7451916
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7709,6 +7708,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-20T21:16:09.745301+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Mike Waltz accuses Dems of 'unconstitutional' push to limit Iran war</b>\n📰 Fox News · Dim 20/12 18:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MT1E0NzBmRkZXMnpyZEM1NHlNc24wT1E2SmpncURqcFkzNld4LXdxUTRScEl4MWhSdjFnUEZ5Z2lTNmpicG8yZ2dINVdGd0Z1YmsyODhn?oc=5"
+  },
+  {
    "ts": "2026-12-20T20:46:13.952575+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Katz: US cancelled Iran attack when Eisenkot took over</b>\n📰 Breakingthenews.net · Dim 20/12 21:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlE3Rm9aaXNKcWI3dl9LMk13eXhua28zc0hINlVvWmN3V2RBQlJhSXV6Zzk0QUR2dWRQa3Z3RWhhY2hNTmx4WXE0QlJLUEhCMmx0SzZvRUZ3c3VhRHdNWEw1eDd4UHRFZUVLdU9UanFDTGtSeHNMbmtZSUdsaXd6c2k5WjhCTkduTF9Qel93RmtneFBpWTNyNkxZbnVaOXVx?oc=5"
@@ -8002,11 +8006,6 @@
    "ts": "2026-12-19T02:31:40.381120+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Indonesia, Japan, Philippines paying price for hawkish Fed turn</b>\n📰 Asia Times · Ven 18/12 16:20\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxPal95UFVJU1lIanJWWHFrYnJRUnZSczk5cmRSYmcwajB3S1RoSHpqaHNTcks4enRWWE9pWUZaWldrS2NYWlg1TnBNZVZ4ajhaQURBWDJ2UjZqNnAyOHBaUEJBc0VkNmF3QXcwQUZvOF9Wc0ZQUExqMkRvbVpnNWlPNnBTWC1DZG5wZV9HQVFUQnNjWVRWOW1ISElsUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-19T02:31:36.421164+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Jeffries sets Democrats' first 100 hours: Medicaid, tariffs, and Iran war in focus</b>\n📰 WXLV · Sam 19/12 03:15\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3dLa09IMTE5Rlcwa0ctcjJ0SzdDaUpISjNtcWdLbkNxWjJqQkpOcUVsZV8xNm1MSUVHcHJsV1pfTlctcHdVYml2LXNzeFEwMF9NTTBUSDVoRThVbG9JNnJqMXBJNzJDTGZWWGFkNHYxanZrbnRiZ0xEOTdkWWFnREFObWtLVHJkTU5Nb1FfckdGVjRrQWk2dE5wUXFOUmIwUm1RZGMzSW00a0g0YUsteGd6WjM?oc=5"
   }
  ],
  "daily_forecast": {
