@@ -200,7 +200,7 @@
    }
   },
   "calendar": {
-   "ts": 1797805872.1807575,
+   "ts": 1797810354.7389927,
    "data": [
     {
      "title": "CB Consumer Confidence",
@@ -457,12 +457,6 @@
   }
  },
  "seen_news": [
-  "de08f41250c8",
-  "8d605c1c9acd",
-  "04a30ea6ff08",
-  "f2998808b2ca",
-  "07bf3b541705",
-  "88e163da3595",
   "dd857ee248b5",
   "5de2b90e7985",
   "f2f58fbd20a7",
@@ -3456,9 +3450,27 @@
   "605eaeb81dac",
   "78d17ef53cf9",
   "5c7c13591344",
-  "1de0a2c06946"
+  "1de0a2c06946",
+  "8472f1e5a56e",
+  "57b3ae8a256a",
+  "bc144f814d07",
+  "8b3f0ae9300d",
+  "a0d2d186495b",
+  "7418a3933087"
  ],
  "news": [
+  {
+   "title": "UBS says buy the gold dip before Fed tightening peaks in early 2027",
+   "source": "investingLive",
+   "theme": "Banques centr.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa0VGQlZrY3dRcnJCQVVLYjlBdnB1MWZrNFpoY2lGV3JZZEU2a0U1WFFKdFVuVG9iUTVUWEdUZXV0YTRaaGExSFFtNVFGZXRfdm5mQW1Hd0pWOUlMWGJDUmk0OEhHdk9HUjNQc290UG1DdkxHaVZhX1BLTEJXOUVPblBxUFZtbzl4Z2J1VWdqQ2VxbE8wODBYRll2aHAxM2ZuY2pCcm5IbUZSdw?oc=5",
+   "published": "2026-12-20T23:02:24+00:00",
+   "id": "8b3f0ae9300d",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Judge rules that Sony doesn’t owe customers tariff refunds, siding with PlayStation",
    "source": "Game File | Stephen Totilo",
@@ -5846,18 +5858,6 @@
    "cat": "géopolitique",
    "raison": "Rhétorique nucléaire iranienne belliqueuse réactivant le risque d'escalade militaire au Moyen-Orient.",
    "method": "IA"
-  },
-  {
-   "title": "Israel kills several members of Gaza family in strike: hospital",
-   "source": "Middle East Eye",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjRxTWc3MFlvLXktLVRiNTF1Qm52d0MtV3BKNGc5a0MwZjBPRmNFRGwzN2hqRzdHRTdOdFJpT1pqazVyTXZ1R1VYQVBrOW1sOVpCSF9nUVJsU0FoNV84S19fam12ZXdWWnVFMlFfMWVOcGF0X08zOGx0S2RncTlXdTV3cktTNURaSjBYNC1MZXoxXzRDXzZtN3I3UHpoWHBQQXZPa3VJOXUwV2JyU3dsTklXRQ?oc=5",
-   "published": "2026-12-19T10:52:00+00:00",
-   "id": "d13e1d2c746f",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Tragédie locale mais sans escalade régionale majeure, impact haussier marginal déjà pricé.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7221,7 +7221,8 @@
   "news|2b76c99c6fb4": 1797806770.731751,
   "news|fe5961edf1e6": 1797806774.5272057,
   "news|3bcf7d4a0eeb": 1797808568.6455953,
-  "news|605eaeb81dac": 1797809499.106932
+  "news|605eaeb81dac": 1797809499.106932,
+  "news|8b3f0ae9300d": 1797810372.30303
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7709,6 +7710,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-20T23:46:12.303113+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>UBS says buy the gold dip before Fed tightening peaks in early 2027</b>\n📰 investingLive · Lun 21/12 00:02\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa0VGQlZrY3dRcnJCQVVLYjlBdnB1MWZrNFpoY2lGV3JZZEU2a0U1WFFKdFVuVG9iUTVUWEdUZXV0YTRaaGExSFFtNVFGZXRfdm5mQW1Hd0pWOUlMWGJDUmk0OEhHdk9HUjNQc290UG1DdkxHaVZhX1BLTEJXOUVPblBxUFZtbzl4Z2J1VWdqQ2VxbE8wODBYRll2aHAxM2ZuY2pCcm5IbUZSdw?oc=5"
+  },
+  {
    "ts": "2026-12-20T23:31:39.107020+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ex-Trump aide John McEntee blasts Iran war as ‘mistake’</b>\n📰 NewsNation · Dim 20/12 23:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUllMG5LcFd4cXl1SVN3X2lSVXNPeHlRbjFmZE51eFZ5SkdEekdNbnRqZ0tabjBCOXVPU3J4VHZ1WXB4WnkxeHJiUnZTSnNrMXp3R2ptUDcyZXBwbWVxTkgzeHZ3QmpQMGFsTXZYSkdvSFJseTVWOWsyYXc0NDhEMVVvZ2ZQWGctTVNYY1h30gGTAUFVX3lxTE5rR0o0VElHM0lVOHg1RVlaSlR3ME9tUVBBcWR2UTFyRkU4aFB6dkFXUU16RXVKS1JCWmNWcGdUOXFHLXlnZlJOSEtfcm1QWlc1RDNNRHJUU3hNRUtobGt2ck5pUVZWQktLMjhpVWp2dmJzUHNnUzQtTG41SmJ3dlFIV0g2M05ZMXFaeVVaOHk3N0x5QQ?oc=5"
@@ -8002,11 +8008,6 @@
    "ts": "2026-12-19T04:46:15.502070+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments</b>\n📰 TradingView · Ven 18/12 21:33\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGVCbHpOSmZOci01QlhIZ0VuM3ZhTHhxN19XMHpzU3dPaXQ5WGpFbHJ4VDVnc0x0NG9YNWstUno2aS10LTJTZ2dxSTRKUWtCZ0dRN25KcUZSZnpFdnRjcDhaYWx1alVkNW5MQlY1MUhNZHFoR01iZlRwcml1Z0dPTVZ3ZWV2WlV4dlU1NDRTVUZRQWdXU0lXQ2toRTE1RGVSLUhKVTVENDNlajVfd2lra0xQWGFyLTE0LWlIVTJB?oc=5"
-  },
-  {
-   "ts": "2026-12-19T04:46:12.069527+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Killing Trump's tariffs, ending Iran war top Democrats' early 2027 agenda</b>\n📰 CBC · Sam 19/12 04:36\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rbjlRajFRMmlBRU5RMmRhWGdVVGFQUlg0Y3dGT2RaNllEM1M2cVNBazBtTklmMnllVTc3N1BocExyaHJwRnlGQmtkTGhtR3dueWJDdGhCUGJpdw?oc=5"
   }
  ],
  "daily_forecast": {
