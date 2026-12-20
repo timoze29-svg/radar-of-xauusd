@@ -200,271 +200,62 @@
    }
   },
   "calendar": {
-   "ts": 1797744665.6190639,
+   "ts": 1797748266.5570307,
    "data": [
     {
-     "title": "CPI m/m",
-     "country": "CAD",
-     "impact": "High",
-     "date": "2026-12-14T08:30:00-05:00",
-     "forecast": "-0.4%",
-     "previous": "0.2%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "Median CPI y/y",
-     "country": "CAD",
-     "impact": "High",
-     "date": "2026-12-14T08:30:00-05:00",
-     "forecast": "2.1%",
-     "previous": "2.0%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "Trimmed CPI y/y",
-     "country": "CAD",
-     "impact": "High",
-     "date": "2026-12-14T08:30:00-05:00",
-     "forecast": "1.9%",
-     "previous": "1.8%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "Core CPI m/m",
-     "country": "CAD",
-     "impact": "Low",
-     "date": "2026-12-14T08:30:00-05:00",
-     "forecast": "",
-     "previous": "0.4%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "FOMC Member Musalem Speaks",
-     "country": "USD",
-     "impact": "Low",
-     "date": "2026-12-14T08:30:00-05:00",
-     "forecast": "",
-     "previous": "",
-     "actual": "",
-     "gold_label": "Fed — décision / discours",
-     "gold_weight": 10
-    },
-    {
-     "title": "FOMC Member Bowman Speaks",
-     "country": "USD",
-     "impact": "Low",
-     "date": "2026-12-15T07:00:00-05:00",
-     "forecast": "",
-     "previous": "",
-     "actual": "",
-     "gold_label": "Fed — décision / discours",
-     "gold_weight": 10
-    },
-    {
-     "title": "Core PPI m/m",
-     "country": "USD",
-     "impact": "High",
-     "date": "2026-12-15T08:30:00-05:00",
-     "forecast": "0.2%",
-     "previous": "0.3%",
-     "actual": "",
-     "gold_label": "Inflation producteurs",
-     "gold_weight": 6
-    },
-    {
-     "title": "PPI m/m",
-     "country": "USD",
-     "impact": "High",
-     "date": "2026-12-15T08:30:00-05:00",
-     "forecast": "-0.1%",
-     "previous": "0.3%",
-     "actual": "",
-     "gold_label": "Inflation producteurs",
-     "gold_weight": 6
-    },
-    {
-     "title": "FOMC Member Bowman Speaks",
-     "country": "USD",
-     "impact": "Low",
-     "date": "2026-12-15T10:00:00-05:00",
-     "forecast": "",
-     "previous": "",
-     "actual": "",
-     "gold_label": "Fed — décision / discours",
-     "gold_weight": 10
-    },
-    {
-     "title": "FOMC Member Williams Speaks",
-     "country": "USD",
-     "impact": "Low",
-     "date": "2026-12-15T13:15:00-05:00",
-     "forecast": "",
-     "previous": "",
-     "actual": "",
-     "gold_label": "Fed — décision / discours",
-     "gold_weight": 10
-    },
-    {
-     "title": "CPI y/y",
-     "country": "GBP",
-     "impact": "High",
-     "date": "2026-12-16T02:00:00-05:00",
-     "forecast": "3.7%",
-     "previous": "3.6%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "Core CPI y/y",
-     "country": "GBP",
-     "impact": "Low",
-     "date": "2026-12-16T02:00:00-05:00",
-     "forecast": "2.9%",
-     "previous": "2.8%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "Core Retail Sales m/m",
-     "country": "USD",
-     "impact": "High",
-     "date": "2026-12-16T08:30:00-05:00",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
-     "actual": "",
-     "gold_label": "Consommation",
-     "gold_weight": 6
-    },
-    {
-     "title": "Retail Sales m/m",
-     "country": "USD",
-     "impact": "High",
-     "date": "2026-12-16T08:30:00-05:00",
-     "forecast": "0.0%",
-     "previous": "0.2%",
-     "actual": "",
-     "gold_label": "Consommation",
-     "gold_weight": 6
-    },
-    {
-     "title": "FOMC Member Bowman Speaks",
-     "country": "USD",
-     "impact": "Low",
-     "date": "2026-12-16T09:00:00-05:00",
-     "forecast": "",
-     "previous": "",
-     "actual": "",
-     "gold_label": "Fed — décision / discours",
-     "gold_weight": 10
-    },
-    {
-     "title": "Final Core CPI y/y",
-     "country": "EUR",
-     "impact": "Low",
-     "date": "2026-12-17T05:00:00-05:00",
-     "forecast": "2.4%",
-     "previous": "2.4%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "Final CPI y/y",
-     "country": "EUR",
-     "impact": "Low",
-     "date": "2026-12-17T05:00:00-05:00",
-     "forecast": "3.7%",
-     "previous": "3.7%",
-     "actual": "",
-     "gold_label": "Inflation (CPI) — gros impact via la Fed",
-     "gold_weight": 9
-    },
-    {
-     "title": "Main Refinancing Rate",
-     "country": "EUR",
-     "impact": "High",
-     "date": "2026-12-17T08:15:00-05:00",
-     "forecast": "2.90%",
-     "previous": "2.65%",
-     "actual": "",
-     "gold_label": "",
-     "gold_weight": 7
-    },
-    {
-     "title": "Monetary Policy Statement",
-     "country": "EUR",
-     "impact": "High",
-     "date": "2026-12-17T08:15:00-05:00",
-     "forecast": "",
-     "previous": "",
-     "actual": "",
-     "gold_label": "",
-     "gold_weight": 7
-    },
-    {
-     "title": "Philly Fed Manufacturing Index",
+     "title": "CB Consumer Confidence",
      "country": "USD",
      "impact": "Medium",
-     "date": "2026-12-17T08:30:00-05:00",
-     "forecast": "12.3",
-     "previous": "6.3",
+     "date": "2026-12-22T10:00:00-05:00",
+     "forecast": "101.6",
+     "previous": "103.3",
      "actual": "",
      "gold_label": "",
      "gold_weight": 4
     },
     {
-     "title": "ECB Press Conference",
-     "country": "EUR",
+     "title": "Core PCE Price Index m/m",
+     "country": "USD",
      "impact": "High",
-     "date": "2026-12-17T08:45:00-05:00",
-     "forecast": "",
-     "previous": "",
+     "date": "2026-12-23T08:30:00-05:00",
+     "forecast": "0.2%",
+     "previous": "0.3%",
      "actual": "",
-     "gold_label": "",
-     "gold_weight": 7
+     "gold_label": "Inflation préférée de la Fed",
+     "gold_weight": 8
     },
     {
-     "title": "National Core CPI y/y",
+     "title": "Final GDP q/q",
+     "country": "USD",
+     "impact": "High",
+     "date": "2026-12-23T08:30:00-05:00",
+     "forecast": "4.3%",
+     "previous": "4.3%",
+     "actual": "",
+     "gold_label": "Croissance",
+     "gold_weight": 6
+    },
+    {
+     "title": "Final GDP Price Index q/q",
+     "country": "USD",
+     "impact": "Medium",
+     "date": "2026-12-23T08:30:00-05:00",
+     "forecast": "1.9%",
+     "previous": "1.9%",
+     "actual": "",
+     "gold_label": "Croissance",
+     "gold_weight": 6
+    },
+    {
+     "title": "Tokyo Core CPI y/y",
      "country": "JPY",
-     "impact": "Low",
-     "date": "2026-12-17T18:30:00-05:00",
-     "forecast": "2.6%",
-     "previous": "2.2%",
+     "impact": "Medium",
+     "date": "2026-12-24T18:30:00-05:00",
+     "forecast": "3.2%",
+     "previous": "2.9%",
      "actual": "",
      "gold_label": "Inflation (CPI) — gros impact via la Fed",
      "gold_weight": 9
-    },
-    {
-     "title": "Revised UoM Consumer Sentiment",
-     "country": "USD",
-     "impact": "Medium",
-     "date": "2026-12-18T10:00:00-05:00",
-     "forecast": "55.8",
-     "previous": "55.7",
-     "actual": "",
-     "gold_label": "Anticipations d'inflation (Michigan)",
-     "gold_weight": 6
-    },
-    {
-     "title": "Revised UoM Inflation Expectations",
-     "country": "USD",
-     "impact": "Medium",
-     "date": "2026-12-18T10:00:00-05:00",
-     "forecast": "",
-     "previous": "3.5%",
-     "actual": "",
-     "gold_label": "Anticipations d'inflation (Michigan)",
-     "gold_weight": 6
     }
    ]
   },
@@ -666,9 +457,6 @@
   }
  },
  "seen_news": [
-  "e6fb4ecfa293",
-  "9f313d0336aa",
-  "fed0f44f46c2",
   "9250ba960443",
   "6ec599adf295",
   "d7f2ff14bc78",
@@ -3665,9 +3453,24 @@
   "6bcc55774cf4",
   "aa09e170f1c8",
   "0f7d0a74727c",
-  "57cf25539e5e"
+  "57cf25539e5e",
+  "0f9650c00af9",
+  "6fff78d4afd7",
+  "9b6b006d3615"
  ],
  "news": [
+  {
+   "title": "Oil Prices Rise 6.2pc Weekly After Tanker Attacks Disrupt Supply",
+   "source": "WE News English",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSG96Q1ZDaHZHU0ZHWnJTRjFBejM0Rl9FV3NWcjF5VXd6OWJUMmQxZmVmUFZCYzYyZ1Y5UEpldFhKaHhwMzJkc25BUmdVWmpfZ2VtZUtBY3J1c1hJU2laUms5OG53Tl83azlMNVpLMGk2R2hLT2xNTmlsVFlyY1ZhYw?oc=5",
+   "published": "2026-12-20T06:24:16+00:00",
+   "id": "9b6b006d3615",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Ukraine War, Day 1,760: Russia Behind Blast at Serbia Defense Plant — US Intelligence",
    "source": "EA WorldView",
@@ -3688,6 +3491,18 @@
    "published": "2026-12-20T05:30:10+00:00",
    "id": "07a18728a802",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Live: Houthis threaten to strike Saudi ports as coalition downs cruise missile",
+   "source": "Middle East Eye",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2dqR0tHT2ZrV1FKNmI1RXVhS0lqYjVZdjFxeUVrcjJVOHNPLXBTNzcyVmg3WjdDUWtQZk5pX3dESWxKRWFfMmRfNk55THhpNm52TVZ6SjVQdkx6cFhCN2swaWprVU94ZTBSWThiY0VSbXJfYTJKUFNpSzBWUUxMMXNiUS1wenJsOU80YWt4VjBTSVAtcHc?oc=5",
+   "published": "2026-12-20T05:19:06+00:00",
+   "id": "0f9650c00af9",
+   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6042,30 +5857,6 @@
    "impact": -3,
    "cat": "fed",
    "raison": "Propos hawkish soutenant les rendements et le dollar, pesant sur l'or sans rendement.",
-   "method": "IA"
-  },
-  {
-   "title": "Will Trump Slap Santa with Tariffs?: News Article",
-   "source": "Independent Institute",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42Ym9hU1hFd1RGdXVfVC1wX2tpeWZxX1hiOHNXaHJ6NFR5VXZLM0VfSVpsUk8xeklaNjZrX1NPVmcySTc1NHlFZ2wzRUgtb2dQY1hraTV4WVhXdko4cnNrVERidDAxVTRvendSTUpYTTZkWVp0Q0E?oc=5",
-   "published": "2026-12-18T12:01:57+00:00",
-   "id": "8d0743678767",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Craintes tarifaires pro-inflation et incertitude commerciale, légèrement favorables à l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "US Lawmakers Warn Against 'Bad Peace Deal' As Russia Seeks Leverage Through Winter Assault",
-   "source": "Radio Free Europe/Radio Liberty",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUXNMSUxrWC1ibllvUWVZaWRBbHVPZDNzYmUxQkV6b2R4NGNzdmcyQ283aDlvYmpUR3pRZEdtVzc2M1pFZ3hJLTJ0WHd1UWt0ZjZ5X1V0WEh5U1pXRDJGYnVSV2s5MEkxTzVfU2x0dTVfd3JtOEZNbXVnMTJ5dk1nWkRR0gGEAUFVX3lxTE9wZnlFVGF0TEVjRmlaNTllZlh3bFJHSjhPSDBKRC1Xa0hkOENwZHB3RTJwbVROcTdyMGtzelhYaWRVUXV3MnRjQWhTRFVYZ0N1akZuWWtqODdpcXUzS0hGeHo5NktSdWdOOHNsRGd1OE82UWdNMXRaVlphRnlvVXRHd0ZSMg?oc=5",
-   "published": "2026-12-18T12:01:30+00:00",
-   "id": "c1d8d336606a",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Persistance du risque géopolitique en Ukraine, soutenant légèrement la demande de valeur refuge.",
    "method": "IA"
   }
  ],
