@@ -457,11 +457,6 @@
   }
  },
  "seen_news": [
-  "43e3a8ee0cce",
-  "414773291eed",
-  "eb54f5028a3c",
-  "19b03d4c8775",
-  "0ca8a9456a70",
   "daa663a81250",
   "0d892b0d3113",
   "4ce403d695c7",
@@ -3456,7 +3451,12 @@
   "42ff3b4a0780",
   "e9bd7aefa846",
   "c902fa16c28b",
-  "d10ed913145f"
+  "d10ed913145f",
+  "79d67cc893f5",
+  "2b76c99c6fb4",
+  "fe5961edf1e6",
+  "a82265e6f748",
+  "1a594d87d17d"
  ],
  "news": [
   {
@@ -3469,6 +3469,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump claims 3-point interest rate cut could generate $20T over a decade",
+   "source": "TradingView",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON3g3RzhsWmczUF9iaXdMMXE1TXptSXhJdFg0UkFlSjhCaGhWb2Jkd0FOU3NLdUxKTmIwYVNnckg3dXBUM0ROZFNMVFJpcmJPSUhneEV2LTV5NjdvUWhUV0VPVGRDU05fbTRtMTk1MzhmV3J4TjM4RkExaTdHUkF4MjVLS2I2TGh0dW5vd250U0JsRmxiUmVYY3pRc240ZnliREU1d0J5LS1Ua2ljZzl2NDB5XzZBMW1LbnJKWDhUNkpEZlIxdXBxUFZ0N0lsSlU?oc=5",
+   "published": "2026-12-20T22:15:51+00:00",
+   "id": "2b76c99c6fb4",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -3514,6 +3526,18 @@
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzZVVkNWUklHU1NwZ1RFVVQ3anZhNGh2eHF3dC1CMUo1MFlTc0tqa3JQZzFxaDNKNnR5bFJMdTYwbDJiY0tDTTJhQ3owTU9tZDk4am1VQ1V5VXhJaDd5QXBTMWk0V01pemtGSm5PaUNpSWZWRkhWUmJpTU5yNi16b2s4bXN1bm9HT3NfQjdDdEJPb3A4ekI2TmhLOTZucGRkUkd2VkRfa25ZNFpMZXJsZ1NtZ3N5bGRBTV9aVVhSN010M1dRVGdwOVlheDVYX3Y1SzJiMkltVHZYNTQ?oc=5",
    "published": "2026-12-20T21:22:00+00:00",
    "id": "1933b1872822",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Katz claims Eisenkot blocked planned joint US-Israeli strike on Iran",
+   "source": "Israel National News",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40VG9QUWZSVXpmaXJ6bUlOYl8zMTdLYWo3OWxnYnd1aGJCY3JjTnhDOXRDREJjQlJhZThqV3N4Y1JTY3VaMXB4a1BGZ05CRTM0VG1ZQWYwUUlSUQ?oc=5",
+   "published": "2026-12-20T20:48:30+00:00",
+   "id": "fe5961edf1e6",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -5834,36 +5858,9 @@
    "cat": "or",
    "raison": "Donnée structurelle sur la demande physique, impact quasi neutre sur les cours au comptant.",
    "method": "IA"
-  },
-  {
-   "title": "‘On purpose’: drones turn Ukraine city into kill zone for last few citizens",
-   "source": "South China Morning Post",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONzROVFQ5QjJyY0RPQUlhWTJBbE1KclRkME0zekRqQmdVNHhsNmpzbk00bzJCeGFRcC1GQ2NaUE02T2JfdmVmbkVGMEJUTm1Ib21ZU1RmMVpOYkc0TGVncVJqR1BSVm04VHBxT3JPcnA1RE5DSWZQQ0toOXp6ZTVLUVNaajZmeVF1bFN5akJnR2tKbVFqYXY1NnM5STI4MGNyYWo2M0JyYjJVTHpHbWZIRTVFQ0tkc3pkYmVpWEhsaFhpR3ZUMTNSdHVn0gHKAUFVX3lxTE5kTE5iMGlvREI4UkhYM2ZwOF90VGNIdVdua0h6OTNWblVadXZLMXgyZGVEdC1jdnpLZUlRVEFJeXdyTExCdjBzWlNEUGpLTnpPZFNyN3V1TUNjb1QwRU1ySml1UHo2QTVUdUhzWDZFZUk1Tk1aOFRJSXdsWXNWNmE4S1h2RUkwWWpNS2hrMU5jRndRT2RTQTJNenZmOVQ4Szl3SDVlbTlGV3FJZWNGT2hVcVN1eEFzSDIxR3paMXFYTzZ5ekg1UVhOcnc?oc=5",
-   "published": "2026-12-19T10:03:36+00:00",
-   "id": "470ce1da0420",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Poursuite de la guerre d'usure en Ukraine, soutien de fond sans choc systémique.",
-   "method": "IA"
-  },
-  {
-   "title": "'It's not supportive': Ukraine's Zelenskyy laments lack of US assistance in war with Russia - ABC News",
-   "source": "Breaking News, Latest News and Videos",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlNKZ1lVSHR3Zmg5ajlVWEdHUjlYVXpnYkszWFRqQkpvSThsdGdRejh5VWM4MWppVlZ4c0tReVV0d3UyTmFQTDNsblotOXUwV09VbTdEcV8wWGYxX05wMGNmTjk5R2tockJoRW03cHBoczJIb1NibnhvVVI1RlYzcENUc2dyaU9aQzBFZlpaVHrSAZYBQVVfeXFMTzBWdW5CeVVEUGpLWTBmaUhpczhtTE52OEdlamh6elpVMEZaeVAtQXRJeUZ6R3hNdkRHYzI5RVNoTjVuY2JuNWY3VVZNRWFxaDY1amVCamFQNnFVOEFFaEJoV3VrQWh4THlkYXBVX0tVbjNnQTh4anFNYzBYWVVjU1lqSndBLW41aE8ySHJSMUdIbHlTVVlR?oc=5",
-   "published": "2026-12-19T10:03:23+00:00",
-   "id": "620904ab4486",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Incertitudes sur l'aide à l'Ukraine maintenant une prime de risque modérée sans choc immédiat.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|bf0683ca7440": 1795990581.1809826,
-  "news|21cad22294a6": 1795990584.6583512,
-  "news|e1b064502a10": 1795992371.032045,
   "brk|GOLD|pdh|up|2026-11-29": 1795995094.3010867,
   "news|1e06cbca364b": 1795996147.007659,
   "brk|DXY|pdh|up|2026-11-29": 1795996148.1110585,
@@ -7221,7 +7218,9 @@
   "news|c1ac1537b9f8": 1797798689.1244967,
   "news|a78f4ba4fed5": 1797799573.9525087,
   "news|388790687535": 1797801369.7451916,
-  "news|1933b1872822": 1797803164.8932772
+  "news|1933b1872822": 1797803164.8932772,
+  "news|2b76c99c6fb4": 1797806770.731751,
+  "news|fe5961edf1e6": 1797806774.5272057
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7709,6 +7708,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-20T22:46:14.527314+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Katz claims Eisenkot blocked planned joint US-Israeli strike on Iran</b>\n📰 Israel National News · Dim 20/12 21:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE40VG9QUWZSVXpmaXJ6bUlOYl8zMTdLYWo3OWxnYnd1aGJCY3JjTnhDOXRDREJjQlJhZThqV3N4Y1JTY3VaMXB4a1BGZ05CRTM0VG1ZQWYwUUlSUQ?oc=5"
+  },
+  {
+   "ts": "2026-12-20T22:46:10.731837+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump claims 3-point interest rate cut could generate $20T over a decade</b>\n📰 TradingView · Dim 20/12 23:15\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxON3g3RzhsWmczUF9iaXdMMXE1TXptSXhJdFg0UkFlSjhCaGhWb2Jkd0FOU3NLdUxKTmIwYVNnckg3dXBUM0ROZFNMVFJpcmJPSUhneEV2LTV5NjdvUWhUV0VPVGRDU05fbTRtMTk1MzhmV3J4TjM4RkExaTdHUkF4MjVLS2I2TGh0dW5vd250U0JsRmxiUmVYY3pRc240ZnliREU1d0J5LS1Ua2ljZzl2NDB5XzZBMW1LbnJKWDhUNkpEZlIxdXBxUFZ0N0lsSlU?oc=5"
+  },
+  {
    "ts": "2026-12-20T21:46:04.893354+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ex-Trump Aide Vaults Into Bettors’ Top 4 of 2028 GOP Contenders After Bashing Iran War in Wild TPUSA Speech</b>\n📰 Mediaite · Dim 20/12 22:22\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzZVVkNWUklHU1NwZ1RFVVQ3anZhNGh2eHF3dC1CMUo1MFlTc0tqa3JQZzFxaDNKNnR5bFJMdTYwbDJiY0tDTTJhQ3owTU9tZDk4am1VQ1V5VXhJaDd5QXBTMWk0V01pemtGSm5PaUNpSWZWRkhWUmJpTU5yNi16b2s4bXN1bm9HT3NfQjdDdEJPb3A4ekI2TmhLOTZucGRkUkd2VkRfa25ZNFpMZXJsZ1NtZ3N5bGRBTV9aVVhSN010M1dRVGdwOVlheDVYX3Y1SzJiMkltVHZYNTQ?oc=5"
@@ -7997,16 +8006,6 @@
    "ts": "2026-12-19T04:01:36.963271+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran, US-Israel War Highlights | We will keep 'security zone' in Lebanon as long as necessary: Israel's Netanyahu</b>\n📰 Deccan Herald · Ven 18/12 18:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi8wNBVV95cUxQM1RQMHJsbFY5b0daZkRJV1V2NFFkTURNREVNbHh4cS1XRjNkWlFIZXUzaTZ0V2h4ZmI5VEJ0MkNhMFpKRWdBRXh2alpJZi1IcnVEWExKM093UzJ6aFZBSC1Dak5MMnlTRS16dDl4TU5sVVhpRDVOOXFmQjJZcEF5V1hJbHYyMkRmVDJjMkxMTHJOaGt4NW1zNzAyMlk4MVNwUVpScndaZnJYazFGMEtrVnZOR2xqMEo5cUdxYVh5WDBiT3pxcW1helJhc2xlZHJjLTEtcGllRk96c2hGVHFmeEQ4U3JTWFRsaTdGN2k1NHh0a2hmQXJsY1plRWNrUHhjS1Z2c1NtYVlqUW90dVI5SmYza0FKMnJMYXNGMk5MM09VVm1YeXlVSjJESzdEOHpWVFVMWFp0TzVUR0p6dnRpa1U5SEY3LW9WeDFyY1haNlhZUjJRek5wU3psWklxWlBwUTUxQ2N4cUd0YjJRM1JZUG5QNENabGJEWnlld204QkVJTk9EcGhtWUNoMXZUdzR6ejNIRTF0b2ZUU2xQLVhRUV95eHJQWUNyZW5kVzVuNm1DVUpwejlNcnE5Y2d0QmZ2X2ROOEMyUmlINFhVMnotYXAzV29nbmFqcUd3SWJBVndOOWVWcURvSmM3WWdYaFNoOXBj?oc=5"
-  },
-  {
-   "ts": "2026-12-19T03:31:21.551593+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Another newborn freezes to death in Gaza; Congress overrides Trump veto of Epstein bill; U.S. strike on Caribbean boat kills three</b>\n📰 Drop Site News · Ven 18/12 16:35\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxOTE5LN3JURFlzb2huRUcyR2tVbnM4YTVXWmJmRnllanFvWkkwb2xDRGNUOFpIOUNZVkk5aFk4enVoVUZWaEhxQzdLaDBsbDdQaVEyRjV2NmxLb0E5ZUN0ZHc5NlZxM0YwX3MtdU56X1Zpd0NKbjhKcjZRUFhvMjBoSjJ6SG9tRVR3aU9aY1ZscVVWaS1TRXc?oc=5"
-  },
-  {
-   "ts": "2026-12-19T03:01:38.864639+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Former Trump Aide Makes Conservative Crowd Go Wild by Calling Iran War a ‘Big, Fat Mistake’: ‘USA! USA!’</b>\n📰 Mediaite · Sam 19/12 03:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWZKOFc3cm9kRUxMMHdXTWxWdWFqNFhvOWYtZ2VZSnoyZkVYa29pQ2FzWER4WGJ3cTNfWXdmcGM3eUJmNnVqUmlNbmNxRm9LZ1g5a2pHbmxGSk55em5OazVWbm5oODJRblZ3aExIYlh4YV8wNTVpX0xEQjRYdFpnR29vSVMzLXBHblJGak45OVM0MFdaTWRQOVk1eEt3Slltak1wVHcwMUsxeFpMV3M5aFRtc1BxT2ZYY20zdDhRRlRHdkp1VGEyQXA4VQ?oc=5"
   }
  ],
  "daily_forecast": {
