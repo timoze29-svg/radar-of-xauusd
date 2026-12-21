@@ -457,9 +457,6 @@
   }
  },
  "seen_news": [
-  "1185500b309d",
-  "d22fa1f8d3f1",
-  "62e597cce74b",
   "70c8e107ad71",
   "3df04f76d559",
   "a73b335bb875",
@@ -3456,7 +3453,10 @@
   "c5794dd5376c",
   "044aadc46b66",
   "908cc8093bd5",
-  "6f28f8721f85"
+  "6f28f8721f85",
+  "30939ebdf48a",
+  "8547942ef363",
+  "8bd797dd2d4e"
  ],
  "news": [
   {
@@ -3469,6 +3469,18 @@
    "impact": -5,
    "cat": "géopolitique",
    "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump Claims Rate Cuts Could Generate 20 Trillion Dollars",
+   "source": "Peradaban.id",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rS2JUWW84RnBjTzFhdHA1aWQ4TUhnZXZneUFpRzhZTy1NSF9oUVdMdDV6RDliNTV4OGQ1OGxsV2xyX0NsZUU3dG05RXJPbU1ETVlfbkM4d3ZfMDNVclNleW9pQVpWQQ?oc=5",
+   "published": "2026-12-21T02:18:45+00:00",
+   "id": "8547942ef363",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -5846,18 +5858,6 @@
    "cat": "géopolitique",
    "raison": "Frappe ciblée routinière maintenant une prime de risque modérée sans réelle escalade régionale.",
    "method": "IA"
-  },
-  {
-   "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
-   "source": "Bloomberg",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
-   "published": "2026-12-19T13:17:31+00:00",
-   "id": "9b1b41ad5990",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Tensions technologiques persistantes entre grandes puissances maintenant un léger soutien géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7223,7 +7223,8 @@
   "news|b9509e97e124": 1797815778.701651,
   "news|6344887039a0": 1797819426.1154025,
   "news|c9626dada0c0": 1797819426.9276342,
-  "news|6f28f8721f85": 1797820286.6533113
+  "news|6f28f8721f85": 1797820286.6533113,
+  "news|8547942ef363": 1797821173.9700406
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7711,6 +7712,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T02:46:13.970131+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Claims Rate Cuts Could Generate 20 Trillion Dollars</b>\n📰 Peradaban.id · Lun 21/12 03:18\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rS2JUWW84RnBjTzFhdHA1aWQ4TUhnZXZneUFpRzhZTy1NSF9oUVdMdDV6RDliNTV4OGQ1OGxsV2xyX0NsZUU3dG05RXJPbU1ETVlfbkM4d3ZfMDNVclNleW9pQVpWQQ?oc=5"
+  },
+  {
    "ts": "2026-12-21T02:31:26.653392+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Wants The Fed To Cut Rates By 3 Percentage Points – And Says It Could Save America $20T</b>\n📰 TradingView · Lun 21/12 03:00\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbGJvS1Q3Z005SDN3VUFrY3lPaEZWMmVTb1J2R05YbVJ0dDJfdnVRdEVWeGVQVDlEWElMTFpna3YwNUZlRU5UMVhCbHlzcXZMRktjc0xWV1d4d3g1Mjg4Vlo5QnN1TGt1eWxDRDdDeUR4anM1YzBGbDFzMzJSYS1zV2JFTTBIMFFyRnBJNTF3d2dsclN2NGhGR3o4V3JGejJwYzVISVlwa1VSU0llS0cwRzZmaGtXQXk4dzdieTY3QlhRQlF0T01LcTVvbGFJQ3FoZTV0VjlVZUliRmFmRHhFNFBXdjNBUQ?oc=5"
@@ -8004,11 +8010,6 @@
    "ts": "2026-12-19T14:46:11.611868+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US Senate to Investigate Trump’s Decision to Take America to War with Iran</b>\n📰 Modern Diplomacy · Sam 19/12 15:13\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxOVWQ1ejdJM050TXB0aEQyQnNkQ2tGMC1TNTBneUFReWpnZl9adXlndFBWQ21ELUhSdTFaQUFoTUJHcU1Wb0RfOXNacHN6M194OHFKNHZkZ0dodGMxaDBLSGdydkZYckEtWHFRSThpUDY1RlMtbkNQTkNCM1k4YkoxZ1MzZFZGTnhQQ3E3aF9LUkNYUGRFbjdDNi1ZOFI2N2JKQmpRUWdLbm1lLWY3M0lUNnZ3?oc=5"
-  },
-  {
-   "ts": "2026-12-19T13:50:09.564707+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran, United States continue trading strikes</b>\n📰 New Age BD · Sam 19/12 06:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMibkFVX3lxTFBlRVdtdmtOa21OM2Znc0I5cEVsTGhFcDlXWTRYUnJmV0JwNElNcjg5aEktNnloZEo4UGRteTFHM0gwb0FRRWdXRkVVRWVLQV9JRUM4QnNRdFozbEljU3ZINkc3ejUtVUI3UEV1ODZn?oc=5"
   }
  ],
  "daily_forecast": {
