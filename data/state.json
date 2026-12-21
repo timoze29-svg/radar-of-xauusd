@@ -457,8 +457,6 @@
   }
  },
  "seen_news": [
-  "eef4ad30db99",
-  "6ebdfb213235",
   "215196823ffd",
   "988c66438b8b",
   "5e4b209c9594",
@@ -3456,9 +3454,23 @@
   "e6e093822bad",
   "7cccf05bf3ce",
   "44ef9f4ca690",
-  "f35ac10e9956"
+  "f35ac10e9956",
+  "dab2de4de99e",
+  "e03de785d309"
  ],
  "news": [
+  {
+   "title": "JGB Yields Kept Their Cool After The BOJ Rate Hike",
+   "source": "Finimize",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYl95MkhZX3FidFNWdzViRkZQQVczLUxNVmw5OG9sc3NLbG1naE1YRXRoWEc4cXR5TXpIZC1SODJUQzR1dGhLUThJNjgyNDl1Z016Zk9ESGFaNkxPNnlYaVZQbkZUdEdZSFQyNmNJREx6Q0NINTJwZ2JCNWE5cnpVN19sTXhfZw?oc=5",
+   "published": "2026-12-21T02:03:58+00:00",
+   "id": "e03de785d309",
+   "impact": -6,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump’s 50% tariff threat hangs over Canada auto sector as deadline nears",
    "source": "The Edge Malaysia",
@@ -5846,18 +5858,6 @@
    "cat": "géopolitique",
    "raison": "Tension continue au Moyen-Orient soutenant marginalement l'or sans constituer un choc d'escalade majeur.",
    "method": "IA"
-  },
-  {
-   "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
-   "source": "CNBC",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mVTNRVTJoYUk0R1dyaDhkazRnOFJIWEtDOGthbm12MEFKZ0dLRmkxUEMwakpteXNveW5xQzkwMlVDNTRNVVU1YUMxYmlRZ1JOOGxBYTVsX1gxMEkwOGE5MGNab2NGaWg3QmFqX0V5X0pJUzloN3FzMnBGdW7SAYIBQVVfeXFMTW5zZW5pSGs1bzJ6Qmw3TnNVOVh6eW96ZTl2c051SnQxN09QYU9ybHdBTlV1MzlIWUg0VkprSlZkWURRZFZOUmdXVW5mX3lTcjZCaUJxajFaam1uQ3dsbTFCY0hSbHhmNVAyNnlTSXdRX2tKLUdUd3Q1RlFwUHNKQ0RLQQ?oc=5",
-   "published": "2026-12-19T12:20:21+00:00",
-   "id": "20d61e0f3d7a",
-   "impact": 2,
-   "cat": "politique US",
-   "raison": "Instabilité politique interne aux États-Unis et confirmation de tensions militaires au Moyen-Orient.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7223,7 +7223,7 @@
   "news|b9509e97e124": 1797815778.701651,
   "news|c9626dada0c0": 1797817572.8688245
  },
- "last_bias_label": "Neutre",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-11-09": {
@@ -7709,6 +7709,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T02:16:20.071426+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -16)\nMoteurs principaux : Momentum or (vs MM50) (-19), Sentiment news 24h (+17), Taux US 10 ans (5j) (-9)"
+  },
+  {
    "ts": "2026-12-21T01:46:13.962054+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-18), Sentiment news 24h (+18), Taux US 10 ans (5j) (-9)"
@@ -8002,11 +8007,6 @@
    "ts": "2026-12-19T13:50:09.564707+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran, United States continue trading strikes</b>\n📰 New Age BD · Sam 19/12 06:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMibkFVX3lxTFBlRVdtdmtOa21OM2Znc0I5cEVsTGhFcDlXWTRYUnJmV0JwNElNcjg5aEktNnloZEo4UGRteTFHM0gwb0FRRWdXRkVVRWVLQV9JRUM4QnNRdFozbEljU3ZINkc3ejUtVUI3UEV1ODZn?oc=5"
-  },
-  {
-   "ts": "2026-12-19T13:50:06.169758+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump to reportedly sound out Eisenkot on Iran strikes in first meeting</b>\n📰 Türkiye Today · Sam 19/12 14:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlNYeV83QkpHcFBjUnk4Q0hVb3NFZG5jMmZSM0ppUHRxWm1pRDVnLXFoTVp4djFqTjdaTy1kREpMMURUS3NDbEhWQ3VYejhZTXRTNnNXU3hhWWVUYlFpTUVBSk9hNXB2X1lJOF9ucU5uaWk3U1NLRHl2bnU4SmdVNWRNTVIxUjZyakhCdUxwVHdNSWdoUDNyOEswUVNHY1Y5TjJIcVp0aXVOOER6Qm5WMzZjREJTZw?oc=5"
   }
  ],
  "daily_forecast": {
