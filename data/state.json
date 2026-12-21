@@ -598,12 +598,6 @@
   }
  },
  "seen_news": [
-  "a160e447dea0",
-  "c485ed8d8ace",
-  "68f0ced18903",
-  "e70db9dd9b05",
-  "c3b5a855fa26",
-  "b4181470caea",
   "51b4c5bd5383",
   "f4a133ff652e",
   "4b15ab770854",
@@ -3597,7 +3591,13 @@
   "fa6c75ef9420",
   "93d13b6730d5",
   "a55f02c239ac",
-  "f27c493344b7"
+  "f27c493344b7",
+  "e1d892d5873b",
+  "2606b7b20594",
+  "8d0f0ebc8fa0",
+  "b86276a0f0c8",
+  "346b4296fcfd",
+  "27ca8aea3ee2"
  ],
  "news": [
   {
@@ -3610,6 +3610,18 @@
    "impact": -5,
    "cat": "taux",
    "raison": "baissier or (taux)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Netanyahu says Israel's new government halted preparations for an immediate strike on Iran",
+   "source": "International Business Times",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWnpnTzFhSnh1UzRIcHZWaTN0NXVnekEzX2Z2M2UzVHpld3dRbXFZdXVjTlpKcVhUMy1DaUZOMGlFVnh4dk8wZDFER0QxR2s1UW9VZE5nbFRVSGJFemtwRTBackxmdEFsRUpjWlZlU1RLMkFxaTVJNHhpY1QzLVV3OUFCWVAyc0RRcU1CTVJOTm12bnUtTElCSm40dw?oc=5",
+   "published": "2026-12-21T14:33:17+00:00",
+   "id": "8d0f0ebc8fa0",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -3766,6 +3778,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Gold falls on hawkish Fed rate outlook ahead of US inflation data",
+   "source": "Reuters",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+   "published": "2026-12-21T13:18:25+00:00",
+   "id": "e1d892d5873b",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -5975,30 +5999,6 @@
    "cat": "géopolitique",
    "raison": "Frappe en Crimée récurrente, léger soutien réflexe de valeur refuge sans panique systémique.",
    "method": "IA"
-  },
-  {
-   "title": "Bitcoin: Gold steals the spotlight from BTC, China goes on buying",
-   "source": "Cointribune",
-   "theme": "Banques centr.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0xCbTlIX1lpcGVFLWlid3dxSWNyU1BMeEg4cXliSHc4dy1fWGotVUNpT0w2MXgwQmFBdmh3cWw5aHZZLWVkd05TM2RENWJmN1diU3pqS0NBa1Eta0VMblQyY1RYLVRDamFreG56c05sT0xHeGV2NGxUTXBnMFpucFlfMXNWQQ?oc=5",
-   "published": "2026-12-20T10:05:00+00:00",
-   "id": "1e9578a0756a",
-   "impact": 2,
-   "cat": "banques centrales",
-   "raison": "Poursuite des achats chinois soutenant structurellement la demande d'or physique.",
-   "method": "IA"
-  },
-  {
-   "title": "Senate to probe how Trump took US to war in Iran",
-   "source": "West Hawaii Today",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGpicWtUVVZKekw5cTU3eklHMVpzZ1hRYmNDNl9rc04wWUUzb3JlLWU3Mm1Na0FCVmMySUdOTkFIUVc0bUJPRHo5N0YwNTU4TlliM0k3enpyTUU1MUFMdzlGU29fN1M3ODRtNy1hYVk5dGlMQUQtRGFtRUpuZXZtYjJnSlRqblhiaTV0UnM5UUt1am9BSGFMVXhxVk1PRHJ2Vk9UaDA4eVVsVnMtcWJr?oc=5",
-   "published": "2026-12-20T10:05:00+00:00",
-   "id": "fdfbe702406a",
-   "impact": 1,
-   "cat": "politique US",
-   "raison": "Incertitudes politiques internes américaines sans choc macroéconomique immédiat.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7336,7 +7336,9 @@
   "news|57c5a2021598": 1797863493.9341104,
   "brk|GOLD|pdh|dn|2026-12-21": 1797863495.012641,
   "brk|SPX|pwh|up|2026-12-21/2026-12-27": 1797863495.9328632,
-  "news|be7d5cd9c6b1": 1797864390.9320998
+  "news|be7d5cd9c6b1": 1797864390.9320998,
+  "news|8d0f0ebc8fa0": 1797864687.4851167,
+  "news|e1d892d5873b": 1797864688.3997507
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -7824,6 +7826,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T14:51:28.399850+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold falls on hawkish Fed rate outlook ahead of US inflation data</b>\n📰 Reuters · Lun 21/12 14:18\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5"
+  },
+  {
+   "ts": "2026-12-21T14:51:27.485189+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu says Israel's new government halted preparations for an immediate strike on Iran</b>\n📰 International Business Times · Lun 21/12 15:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxOWnpnTzFhSnh1UzRIcHZWaTN0NXVnekEzX2Z2M2UzVHpld3dRbXFZdXVjTlpKcVhUMy1DaUZOMGlFVnh4dk8wZDFER0QxR2s1UW9VZE5nbFRVSGJFemtwRTBackxmdEFsRUpjWlZlU1RLMkFxaTVJNHhpY1QzLVV3OUFCWVAyc0RRcU1CTVJOTm12bnUtTElCSm40dw?oc=5"
+  },
+  {
    "ts": "2026-12-21T14:46:30.932176+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Hundreds Of Billions Later: The Costs And Goals Of The Iran War</b>\n📰 Forbes · Lun 21/12 15:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxPNG80d2hfYnVwZi03bEhFMXJqSS1XSGF1T05OR19CWVk4SGlhRGoxOUxrSXlUTVZvQTMzT0ZFSlRDN1NMUmo4X3gwRnQ2VXdZcGwtTFdxN09WVFFTRDNWYmJXQWNrNXBvNzJPNmZCbE1zNzJkRFV0TVlUcXFrOXZlanBMaXpQSHhUUUdfUzRtZ1NOSVdZbHZPMDdDVzhmRUhSLUpGMVQzbWNCaEJpTnVQQWdzb0g?oc=5"
@@ -8112,16 +8124,6 @@
    "ts": "2026-12-20T22:46:14.527314+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Katz claims Eisenkot blocked planned joint US-Israeli strike on Iran</b>\n📰 Israel National News · Dim 20/12 21:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE40VG9QUWZSVXpmaXJ6bUlOYl8zMTdLYWo3OWxnYnd1aGJCY3JjTnhDOXRDREJjQlJhZThqV3N4Y1JTY3VaMXB4a1BGZ05CRTM0VG1ZQWYwUUlSUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-20T22:46:10.731837+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump claims 3-point interest rate cut could generate $20T over a decade</b>\n📰 TradingView · Dim 20/12 23:15\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxON3g3RzhsWmczUF9iaXdMMXE1TXptSXhJdFg0UkFlSjhCaGhWb2Jkd0FOU3NLdUxKTmIwYVNnckg3dXBUM0ROZFNMVFJpcmJPSUhneEV2LTV5NjdvUWhUV0VPVGRDU05fbTRtMTk1MzhmV3J4TjM4RkExaTdHUkF4MjVLS2I2TGh0dW5vd250U0JsRmxiUmVYY3pRc240ZnliREU1d0J5LS1Ua2ljZzl2NDB5XzZBMW1LbnJKWDhUNkpEZlIxdXBxUFZ0N0lsSlU?oc=5"
-  },
-  {
-   "ts": "2026-12-20T21:46:04.893354+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ex-Trump Aide Vaults Into Bettors’ Top 4 of 2028 GOP Contenders After Bashing Iran War in Wild TPUSA Speech</b>\n📰 Mediaite · Dim 20/12 22:22\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzZVVkNWUklHU1NwZ1RFVVQ3anZhNGh2eHF3dC1CMUo1MFlTc0tqa3JQZzFxaDNKNnR5bFJMdTYwbDJiY0tDTTJhQ3owTU9tZDk4am1VQ1V5VXhJaDd5QXBTMWk0V01pemtGSm5PaUNpSWZWRkhWUmJpTU5yNi16b2s4bXN1bm9HT3NfQjdDdEJPb3A4ekI2TmhLOTZucGRkUkd2VkRfa25ZNFpMZXJsZ1NtZ3N5bGRBTV9aVVhSN010M1dRVGdwOVlheDVYX3Y1SzJiMkltVHZYNTQ?oc=5"
   }
  ],
  "daily_forecast": {
