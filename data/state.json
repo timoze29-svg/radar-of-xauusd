@@ -598,9 +598,6 @@
   }
  },
  "seen_news": [
-  "5d4a1de6d3bf",
-  "16bf7fff0845",
-  "a379dace3e2e",
   "966e10f9abfb",
   "0afabf2c357b",
   "a0765ce1add0",
@@ -3597,7 +3594,10 @@
   "cdabac49b453",
   "0c026db2534a",
   "1bf72ee0f1c6",
-  "ded7ff2a9c9f"
+  "ded7ff2a9c9f",
+  "48e076d7594d",
+  "a95ce9993851",
+  "96512d1e766f"
  ],
  "news": [
   {
@@ -6002,13 +6002,6 @@
   }
  ],
  "fired": {
-  "news|96af1cb66425": 1796041897.611237,
-  "news|1ca6dfbf11c9": 1796041898.6084697,
-  "news|e179e1fcb504": 1796042769.9913907,
-  "news|f0c09dc1ab60": 1796042773.5517874,
-  "news|6c89448e7785": 1796042774.5775301,
-  "news|92f921d3e22e": 1796043706.6563344,
-  "news|b40d23269eac": 1796043707.4770517,
   "rep|update|2026-11-30": 1796043715.1543968,
   "news|3b6b4206c142": 1796046371.8067484,
   "news|448d167dab1d": 1796046375.7483106,
@@ -7334,7 +7327,8 @@
   "news|1ac31eed8125": 1797849110.301951,
   "news|c4952c4daa59": 1797851789.120908,
   "news|86359ca36c90": 1797851792.6271448,
-  "news|19f612980caf": 1797855374.5547388
+  "news|19f612980caf": 1797855374.5547388,
+  "rep|update|2026-12-21": 1797858107.8110213
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -7822,6 +7816,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T13:01:44.498988+00:00",
+   "kind": "ny_update",
+   "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3653.80</b>  (-23.0$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-16) → maintenant -9 (Neutre)\n✅ Le scénario baissier TIENT\n📏 Range fait : 56$ sur ~102$ attendus (55%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz\n🟢 (+10) '26 MOSSAD TERRORISTS Arrested': Iran Foils Israel's Secret Attack Plot In Counter-Spy Operation\n🔴 (-8) Gold slips on hawkish Fed rate outlook ahead of US inflation data\n🟢 (+8) Israel Katz Claims Eisenkot Told Trump ‘No’ on Joint Strike on Iran"
+  },
+  {
    "ts": "2026-12-21T12:16:14.554830+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ukraine says strikes on Putin's Crimean Bridge halted rail traffic</b>\n📰 BBC · Lun 21/12 10:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5"
@@ -8115,11 +8114,6 @@
    "ts": "2026-12-20T14:34:38.653469+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Egypt urges Israel to stop 'escalation' in Gaza</b>\n📰 Yeni Safak English · Dim 20/12 01:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTBBR0JPRmtwZU5HUXBVTkpiXzczblNHVEFvV3Rrd1pCUm5KSXJDV2ZpN2xKZUFFSlgtdHg0SFZqRnpGc3p0aVQ4b2NMak1abUROSndWbms4Z0haVk9MektiZ3loUWg0c1FpQ2JVQWNCdHo3T3U2Y2YtSGlXZElHdXNHaTVYdE81WktvUg?oc=5"
-  },
-  {
-   "ts": "2026-12-20T14:34:37.656855+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Dollar Index climbs towards 21-month high as hawkish Fed keeps tightening bets elevated</b>\n📰 VT Markets · Dim 20/12 14:25\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxNRDk0OEhaWnhZTHp4Q0FPQVdTbGVrM084QWpWRUE4S24taHJTejFuSm9qZW5hdTV5SUpEMGotbGp4M3MwYmF1OVdLNTNkeW5fZ2RlaF9BZkw0LUs3aEJkRk1ud2JOOG5JYXVYWC1MQngySGNKVk1UVm14MV9FUGFtdmU2WHFqbC1fOFhSMHBsZ19mNEdCM05fRzh6WjZUTmxxQ2xodTc4c0VzQk9lSU9sNHgtby13ZjRyNHNzQjZYUDRubnp2RzZmNFV1SWxzZw?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8133,8 +8127,8 @@
   "ai": false
  },
  "ny_update": {
-  "date": "2026-12-18T13:02:29.066685+00:00",
-  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:02</b>\nPrix : <b>3675.90</b>  (-15.0$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-10) → maintenant -21 (Baissier)\n⚠️ Range CASSÉ → suivre la cassure\n📏 Range fait : 71$ sur ~109$ attendus (65%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+7) Iran attacked eight oil tankers in the Middle East over the past 24 hours, according to Reuters\n🟢 (+7) Iran attacked eight oil tankers in 24 hours. The biggest escalation since the war broke out\n🟢 (+6) More than 400,000 displaced as hostilities escalate in western Yemen\n🟢 (+5) Trump’s 50% tariffs ‘high probability’ on Canadian cars, parts and steel — even as Gordie Howe bridge tops 1M crossings",
+  "date": "2026-12-21T13:01:47.810986+00:00",
+  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3653.80</b>  (-23.0$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-16) → maintenant -9 (Neutre)\n✅ Le scénario baissier TIENT\n📏 Range fait : 56$ sur ~102$ attendus (55%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz\n🟢 (+10) '26 MOSSAD TERRORISTS Arrested': Iran Foils Israel's Secret Attack Plot In Counter-Spy Operation\n🔴 (-8) Gold slips on hawkish Fed rate outlook ahead of US inflation data\n🟢 (+8) Israel Katz Claims Eisenkot Told Trump ‘No’ on Joint Strike on Iran",
   "ai": false
  },
  "track": [
