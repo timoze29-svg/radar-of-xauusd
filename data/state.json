@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "3d81dd9d3d9f",
-  "501b05e6c946",
-  "7e30451abbd4",
   "1caf3a973669",
   "253dd56ba4e5",
   "2dacfe0dfdcb",
@@ -3857,7 +3854,10 @@
   "3f1e054aa4a8",
   "5eacb9241ae3",
   "b9b22281626e",
-  "810ca7c8e737"
+  "810ca7c8e737",
+  "4087fa4c8795",
+  "81351cc20ebe",
+  "9af3efecf396"
  ],
  "news": [
   {
@@ -4059,6 +4059,18 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9meGdxeGJ0aHA2djk1eEpFU01meUJucEhfRU9RWUhxOFJWcktRSTBDZkwyNjJvWDFPRF9WWGpQeHRZYWFaVlBkb0hBOWw3UHBJblUtMTE1em8yQQ?oc=5",
    "published": "2026-12-21T18:57:00+00:00",
    "id": "4ca813f16eee",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Liberman admits to canceling 'illegal' Iran attack order",
+   "source": "Israel National News",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9meGdxeGJ0aHA2djk1eEpFU01meUJucEhfRU9RWUhxOFJWcktRSTBDZkwyNjJvWDFPRF9WWGpQeHRZYWFaVlBkb0hBOWw3UHBJblUtMTE1em8yQQ?oc=5",
+   "published": "2026-12-21T18:57:00+00:00",
+   "id": "81351cc20ebe",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6247,18 +6259,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "US military strike kills 4 alleged drug traffickers in Caribbean",
-   "source": "aa.com.tr",
-   "theme": "Géopolitique",
-   "link": "https://aa.com.tr/en/americas/us-military-strike-kills-4-alleged-drug-traffickers-in-caribbean/4165293",
-   "published": "2026-12-20T17:45:00+00:00",
-   "id": "e713d70cd763",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7599,7 +7599,8 @@
   "rep|recap|2026-12-21": 1797886908.4332352,
   "news|5e9c44684c0f": 1797887773.3858566,
   "news|1189e85356d5": 1797888699.6017506,
-  "news|7d809725f867": 1797891369.0516644
+  "news|7d809725f867": 1797891369.0516644,
+  "news|81351cc20ebe": 1797892138.174331
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8087,6 +8088,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T22:28:58.174400+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Liberman admits to canceling 'illegal' Iran attack order</b>\n📰 Israel National News · Lun 21/12 19:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE9meGdxeGJ0aHA2djk1eEpFU01meUJucEhfRU9RWUhxOFJWcktRSTBDZkwyNjJvWDFPRF9WWGpQeHRZYWFaVlBkb0hBOWw3UHBJblUtMTE1em8yQQ?oc=5"
+  },
+  {
    "ts": "2026-12-21T22:16:09.051728+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Gold will reach $4,500/oz, silver $54/oz by Q4 2027 as markets price in Fed easing – ING</b>\n📰 Kitco · Lun 21/12 22:51\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWgzQnpNY2RTNmR5bjVQek9yX3ZjMTV1SmFUQjRSZ0pDQWowbGt2QXpaRGRqMmd4M1lkd0JSQVNMSGZFSkQwVW9HWkItTGd4SjFxYXI1LTNBYUhLNVprbFBRa2NnalpKekF3TnplQnJjS0t0TnlMblloaXl0cThBejBtSHRQalR3ZUg1NWpxY091dE5tNWlKT3NyMzlGX3Zzd3o5ZGlFM2RrbnhKZHZjcWVNczV3bXk2?oc=5"
@@ -8380,11 +8386,6 @@
    "ts": "2026-12-21T09:01:47.225965+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</b>\n📰 BBC · Lun 21/12 07:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5"
-  },
-  {
-   "ts": "2026-12-21T09:01:46.448355+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Releases First Footage of Emirati Fighter Jet Interception during US-Israeli War</b>\n📰 Tasnim · Lun 21/12 08:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3FoT01mSXZvaHk1d3lfYlo3SEJpWE9RREZKdlZVSU00bXhJSzdkUWROVmJsVVNyM2Njay1NQ1ZENE4tVVgtYXhseUdHcWZ4eDFPYVBXTUh5LWJ4c2hyaFJPN3BqaUtfS1lnN09qVlhEejMxcTZCQzVlNkxSMExUSTFDdHhLNUV0aWFiVG1QenY3WWkwZW5fbXpiTkJwUTBQS0hKbG4yTlF5ODZUdzdxWnBiLWZDN0pHeFlCbk9nWTFpal93UElhM3pKWm9mOGZyMXhzQw?oc=5"
   }
  ],
  "daily_forecast": {
