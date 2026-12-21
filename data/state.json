@@ -728,7 +728,6 @@
   }
  },
  "seen_news": [
-  "17813c6a74f8",
   "c4999c9cae15",
   "e9595d05f717",
   "c4cb67fd9cfa",
@@ -3727,7 +3726,8 @@
   "05e5e09d9392",
   "7b5004ce269c",
   "f8249b084ce7",
-  "e54194c9d671"
+  "e54194c9d671",
+  "91e08f51a7ae"
  ],
  "news": [
   {
@@ -3848,6 +3848,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Yashar denies claim that Eisenkot called off Iran strikes",
+   "source": "JNS",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMm9Ha05DZW9Oei1UVUFUaGFXLXVMY3JBanUwaS04Rms4WFNuNlNwTVB0YzN1OFF5MGZLX3JuSU1DZjVDWlhELVNTbFYxN2pwQ29HaERJbndCS0N5dWo5X3ROOFdsQ1V0dDY4cnhiY3h5TXF6YnhtZnhiMGRfbF9xZXd0VVc5SHlZbm1FdFAwVW9yQXNFUWpBcFh3?oc=5",
+   "published": "2026-12-21T18:12:09+00:00",
+   "id": "91e08f51a7ae",
+   "impact": -4,
+   "cat": "géopolitique",
+   "raison": "désescalade (attaque écartée / reportée) → baissier or",
    "method": "mots-clés"
   },
   {
@@ -6117,24 +6129,9 @@
    "cat": "géopolitique",
    "raison": "Risques accrus sur le fret maritime et matières premières stimulant la couverture.",
    "method": "IA"
-  },
-  {
-   "title": "Two tankers targeted in fresh attacks off Iraq",
-   "source": "TradeWinds News",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlRuczI0U2lFWXZGSlN3QWFJR2VpdHdXT3p5VmpYRTJZbTRVRG51MHEzckw3OTNTSlA0Y2ZaQ2JPVUwwT1lKWkJjVU1lS1RMWG0wcXpIbDJpaFA3VWZ3YVhTa09na0Ewa182d25sdU9lVFYzNUZldm1Oa0wzUE9aZ1RGQnYzNmxPV25yR0tGSzEtemU2cXVaYzRSMVIzQQ?oc=5",
-   "published": "2026-12-20T16:35:28+00:00",
-   "id": "e8f0714477c8",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Menaces directes sur les voies maritimes pétrolières relançant les achats refuges.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|2cef15194e5d": 1796071567.8674366,
-  "news|e9ea0e682c7a": 1796072495.8140037,
-  "rep|recap|2026-11-30": 1796072501.1747248,
   "news|211a77060319": 1796072914.5025294,
   "news|e8406d255f8f": 1796074293.2140806,
   "news|8a98e1c69f99": 1796074294.1780553,
@@ -7472,7 +7469,8 @@
   "news|4ca813f16eee": 1797881513.7325723,
   "news|54f3924a9b5d": 1797884176.6581254,
   "news|7d2841a76d84": 1797884180.2402718,
-  "news|f8249b084ce7": 1797885087.152891
+  "news|f8249b084ce7": 1797885087.152891,
+  "rep|recap|2026-12-21": 1797886908.4332352
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7960,6 +7958,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T21:01:44.790772+00:00",
+   "kind": "recap",
+   "text": "🌙 <b>BILAN DU JOUR — LUNDI 21/12</b>\nOr : <b>-48.8$</b> depuis minuit · plus haut 3708.0 (02h00) / plus bas 3628.8 (21h10) · range 79$\n\n<b>✅ PRÉVISION JUSTE</b>\nPrévu ce matin : 📉 BAISSIER (-16) à 3676.8 → maintenant 3634.0 (-42.8$)\nRange : 79$ réalisé vs ~102$ attendu (77%)\nNiveaux touchés : P, S1, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 58% de bonnes directions (28 ✅ / 20 ❌ / 3 ➖ sur 51 jours)\n20 derniers jours : 42%  ·  ➖❌❌❌❌✅✅❌✅✅\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.20% · Taux 10 ans +3.1 pb · Pétrole +1.24% · EUR/USD +0.27% · S&P 500 +0.63% · Argent -2.23%\n\n📰 <b>Ce qui a fait bouger</b>\n🔴 (-10) Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook\n🟢 (+10) U.S.-Canada auto tariff fight could escalate in January\n🟢 (+10) Oil prices approach Sh11,732 as fresh tanker attacks in Strait of Hormuz escalate supply fears\n🟢 (+10) Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz\n\n📅 <b>Demain (mardi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux."
+  },
+  {
    "ts": "2026-12-21T20:31:27.152970+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>FORECAST: Goldman Sees 2026 Brent at $80-$90 Until US-Iran Deal or Major Escalation</b>\n📰 EnergyNow · Lun 21/12 18:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTNiTWk5TDEyTUs5cFI3TFRCZ1RDVDREV0lmdEN4ZzZVbFgxd1JteXpMYlppcThZemg2dUM0SXJfWlBvdVBFbzFyeVJtUjlrUjVNRzBwRUQ2QVNCbmFvTGxvVDg2Z2g5Rnd1ZE1RbHZPSnFjNFlVNHZaUFRUMnZvbUJCbncxSkpOWGxYeEJETVVXTVlfZVUwbG51TDRCZEJ6eERIaGlsMG8xV1hWaDFF?oc=5"
@@ -8253,11 +8256,6 @@
    "ts": "2026-12-21T08:34:12.504281+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's War on Iran, Trade Policies Deepen US Inflation Fears</b>\n📰 Tasnim · Lun 21/12 08:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2RhMDJnTHVkNC1CV3AyQW55dUxqbElrT0FHWkdJSnNrSmlFV01wVUNteWtHdUxrY3hfNDBpSGc0U2RSUUg2ZDFBcTJ0eVFuX19GV3FvOUhWazFEakdXc2VHS2dNeWpZWUlIR0w4ZDZVTFU1SUxNM3pHWTRXaU95Y2RIVUl3NnpabnN4RVFjNTRXLUN2emtEUi03SlQ4MHd6SkdkSzI4UnZnQUFKYnN6QjNNSdIBuAFBVV95cUxPbkFBRk5EVER5OHN1TXFtWF91ZHY4eTFQaFVPMXdmWC1aUmdNUU9SQ3ByTmlZenFYNzk0Z1VZYlBnTWlvaHgwcGxMWEt0WXhQWXhya2RKSlNBT1NfTXV2VXhmR1Y1MlhYWHFhbkdGaFBfbjNmVUF5bmx3ZEdSbHZFSkU0VjFwVWhfNVlWdjZ5RHZwTFhESkwxX3plOERGT1NVUHl1cTJ2cWRya0NpRk9qRVpoT281dFVz?oc=5"
-  },
-  {
-   "ts": "2026-12-21T08:22:56.966021+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>United States Dollar Index eases despite safe-haven demand, Fed hawkish signal</b>\n📰 FXStreet · Lun 21/12 09:02\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxOdktCZVRKTllsclIwTC14NlB1cUNWdnQxX1J1SkZOMEhhRVc2d05oa25ieW1YclR1RllrV0k0OVZUMW1ZTERwMTIybXlYN3RuNjh5djZabnFXUFV1SGFnUllWNkdHdVduNzN2bVNhcVNHRXlILXdiYTA4eDFzQmNJZzZZQm1RamNfNldLWnlPalA4Y3I0UXJfVjRBYm5KSWJPWHUwSmVvM09aM0lndU1mU1ZEMDRzc1BpTkpsLQ?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8675,11 +8673,19 @@
    "mv": -21.5,
    "range": 87.6,
    "exp": 109.2
+  },
+  {
+   "date": "2026-12-21",
+   "dir": "down",
+   "res": "hit",
+   "mv": -42.8,
+   "range": 79.2,
+   "exp": 102.2
   }
  ],
  "evening_recap": {
-  "date": "2026-12-18T21:01:50.344303+00:00",
-  "text": "🌙 <b>BILAN DU JOUR — VENDREDI 18/12</b>\nOr : <b>-48.1$</b> depuis minuit · plus haut 3731.8 (02h45) / plus bas 3644.2 (16h00) · range 88$\n\n<b>✅ PRÉVISION JUSTE</b>\nPrévu ce matin : ↔️ RANGE / NEUTRE (-10) à 3690.9 → maintenant 3669.4 (-21.5$)\nRange : 88$ réalisé vs ~109$ attendu (80%)\nNiveaux touchés : P, S1, S2, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 57% de bonnes directions (27 ✅ / 20 ❌ / 3 ➖ sur 50 jours)\n20 derniers jours : 42%  ·  ❌➖❌❌❌❌✅✅❌✅\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +0.33% · Taux 10 ans +0.8 pb · Pétrole +0.46% · EUR/USD -0.61% · S&P 500 +1.46% · Argent -1.45%\n\n📰 <b>Ce qui a fait bouger</b>\n🔴 (-10) Gold Slumps Amid Intensifying Fed Rate Hike Expectations, Profit-Booking\n🟢 (+8) Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Tests New Highs As Iran Attacks Tankers\n🔴 (-8) Fed Officials Signal More 2027 Rate Hikes to Fight Inflation\n🟢 (+8) Gunman kills 4 in attack at mosque in Iran\n\n📅 <b>Semaine prochaine</b> : calendrier complet dans la prévision de lundi 7h. Bon week-end 🍻",
+  "date": "2026-12-21T21:01:48.433197+00:00",
+  "text": "🌙 <b>BILAN DU JOUR — LUNDI 21/12</b>\nOr : <b>-48.8$</b> depuis minuit · plus haut 3708.0 (02h00) / plus bas 3628.8 (21h10) · range 79$\n\n<b>✅ PRÉVISION JUSTE</b>\nPrévu ce matin : 📉 BAISSIER (-16) à 3676.8 → maintenant 3634.0 (-42.8$)\nRange : 79$ réalisé vs ~102$ attendu (77%)\nNiveaux touchés : P, S1, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 58% de bonnes directions (28 ✅ / 20 ❌ / 3 ➖ sur 51 jours)\n20 derniers jours : 42%  ·  ➖❌❌❌❌✅✅❌✅✅\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.20% · Taux 10 ans +3.1 pb · Pétrole +1.24% · EUR/USD +0.27% · S&P 500 +0.63% · Argent -2.23%\n\n📰 <b>Ce qui a fait bouger</b>\n🔴 (-10) Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook\n🟢 (+10) U.S.-Canada auto tariff fight could escalate in January\n🟢 (+10) Oil prices approach Sh11,732 as fresh tanker attacks in Strait of Hormuz escalate supply fears\n🟢 (+10) Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz\n\n📅 <b>Demain (mardi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.",
   "ai": false
  },
  "dp_last": {
