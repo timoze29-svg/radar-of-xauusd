@@ -728,14 +728,6 @@
   }
  },
  "seen_news": [
-  "93a924c9aedb",
-  "7addfc5c4a37",
-  "8fd1fd37db6a",
-  "dd3dfde56896",
-  "86707e617bca",
-  "7edc2c9c90a3",
-  "c2dfaa0dbdde",
-  "f3759ca585b9",
   "9b5d9a6e8489",
   "11a948eb3708",
   "0396ae36932d",
@@ -3727,7 +3719,15 @@
   "398c7033b9dd",
   "0abb9ef39fa3",
   "0aef2ee426fe",
-  "04b3330474ba"
+  "04b3330474ba",
+  "cb39ec373672",
+  "9c7dc13730ed",
+  "7fa51ecb09c5",
+  "b1bd776fcfb6",
+  "81cbe2bcb5fd",
+  "b1a6cfada7ad",
+  "c7ca8b1d581d",
+  "5f82bab5d1fe"
  ],
  "news": [
   {
@@ -3894,6 +3894,18 @@
    "published": "2026-12-21T14:57:00+00:00",
    "id": "fa01e2301b99",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Europe's Three-Year Sanctions Lock-In Turns Reserve Custody Into a Geopolitical Test",
+   "source": "IndraStra Global",
+   "theme": "Banques centr.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRVlaY3Yxb1hMdjlWODRENjRSV0laRkJJR0wtT1R3QjZGa3RqZjVHRGFjcGJyZFZoc2lTYVlWVlhHNlhlb1F5M19yc3J3d3R2bzJyTU9wRlZEWVpIelp2WEU0dG44eFBWR19HU19nMlFLSm90TGpCMzkzLWVGeWpmcA?oc=5",
+   "published": "2026-12-21T14:51:00+00:00",
+   "id": "c7ca8b1d581d",
+   "impact": 4,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -4172,6 +4184,18 @@
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Netanyahu accuses Eisenkot and Liberman of halting preparations for a strike on Iran",
+   "source": "Israel National News",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yT0FidWNGckZPVUQxczZmVG5mSVJFd2JnektqRGFOSWF3ZUNyWTZkazdWR1RGZEUxcW5RVDVDSkFRcEdrLWJzWGd2UDdIaUZDTmt5LWFfcmN1QQ?oc=5",
+   "published": "2026-12-21T13:16:00+00:00",
+   "id": "81cbe2bcb5fd",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6105,30 +6129,6 @@
    "cat": "politique US",
    "raison": "Blocage législatif à Washington créant une légère incertitude budgétaire favorable à l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Dubai gold prices fall for second straight week , boosting jewellery and bullion sales",
-   "source": "emirates247.com",
-   "theme": "Géopolitique",
-   "link": "https://www.emirates247.com/business/dubai-gold-prices-fall-for-second-straight-week-boosting-jewellery-and-bullion-sales/8999",
-   "published": "2026-12-20T12:15:00+00:00",
-   "id": "c75a7ef52889",
-   "impact": 1,
-   "cat": "or",
-   "raison": "La baisse des prix stimule la demande physique de soutien au Moyen-Orient.",
-   "method": "IA"
-  },
-  {
-   "title": "Violence flares as thousands stage mass protest against new Israeli government",
-   "source": "dorsetecho.co.uk",
-   "theme": "Géopolitique",
-   "link": "https://www.dorsetecho.co.uk/news/national/26832928.violence-flares-thousands-stage-mass-protest-new-israeli-government/",
-   "published": "2026-12-20T12:15:00+00:00",
-   "id": "cb9bb4dcecc3",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Tensions politiques internes en Israël, impact limité sur le risque régional global.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7462,7 +7462,8 @@
   "news|aa3534924840": 1797869785.1668103,
   "news|865583e7abae": 1797871593.7715604,
   "news|6cc7baed9384": 1797871597.4723775,
-  "news|cae6d3624a77": 1797873378.2136896
+  "news|cae6d3624a77": 1797873378.2136896,
+  "news|81cbe2bcb5fd": 1797874288.731829
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7950,6 +7951,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T17:31:28.731918+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu accuses Eisenkot and Liberman of halting preparations for a strike on Iran</b>\n📰 Israel National News · Lun 21/12 14:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yT0FidWNGckZPVUQxczZmVG5mSVJFd2JnektqRGFOSWF3ZUNyWTZkazdWR1RGZEUxcW5RVDVDSkFRcEdrLWJzWGd2UDdIaUZDTmt5LWFfcmN1QQ?oc=5"
+  },
+  {
    "ts": "2026-12-21T17:16:18.213771+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>U.S.-Canada auto tariff fight could escalate in January</b>\n📰 Transport Topics · Lun 21/12 17:46\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMia0FVX3lxTE9jNHZWWDAtZWtWZmNxcVBsTFNBd1FmM19qcGNKeFFCQWFUUFI0WmxLWnJIcUpzZVp4TEg5MkJoY0xpMWVLNW5wQm5tbGlkWHEwMXVNWndGVkhWY2JZZzJlMmZ5a3RJREJOUEVR?oc=5"
@@ -8243,11 +8249,6 @@
    "ts": "2026-12-21T02:17:06.927681+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Katz claims Eisenkot cancelled joint US-‘Israeli’ strike on Iran</b>\n📰 Roya News English · Lun 21/12 02:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQcVF1U0N1Um4wVW1PUVBya296anplMnVKWktZb2dLaXNxQ25ZdmxVXzFYVlhtVEtIOU52dVV5OWtyYlpFejV6Qg?oc=5"
-  },
-  {
-   "ts": "2026-12-21T02:17:06.115466+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>‘One last chance to fix’: Ex-Israeli defence minister claims Eisenkot blocked planned US-Israel strike on Iran over political fears | World News</b>\n📰 Hindustan Times · Lun 21/12 03:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwJBVV95cUxPRXZfRzFPRWpJdjgwakNjZ0RiOTVpblBMV1BGM3AwZ05ydkZaMGtOZXRSSXFpamEzVk1SN0F1dXNvZW1aVTNLV3Bya0N6bHZVaUxuWkFKb05kTmhpUzhHakozS2hMcDAtd1dHY1UwbzI2T2ZYMG9teHhJenFpNlMzelMzbk9ZTzBOdVl5dGpHVVh1c0VFUkdsSWRQcXQ5Y2UyX0dmMmZVOUtUSzY4ZFF5TjBqb3NONFRHRWZ0TFk4SDdkSFgyY2RsZUhPRkFiYlRQWFBqWThENUZ6bmtuOUg3YjdvYjlNczl2LXh3aEdVbTVVU1NYZWduNDAzT1FaQlJUQXdKU3R3d2d6TXRNYXRDWGJ3Tms4bjVPV2tJ0gGgAkFVX3lxTE5JdnNLUjNDQXJTNmZGTGFWOGZPRGxRQ0ZMbUJYNkExNTlLdXBnbUtZS2RpZk9DSHk3Vjc0c3duZWY5aFhZczVlSWgzTkdkWmZJcHRhLWFtNGt2LWpVelVtQVl0QnloYk5yMFZvZEpzeUxUekpQajd3cXJmYWlWMWx0UmxvVnpmejZxQjB6VW9pdmdGWWNjc2tnSWdVeTAwYllGTVZzNzhlbHFQcWpDOFFpenJsWlVkVHJ0TVAxb2NIY01fUkczdFJfLWhLOXdrM2pDMHZtT1lWWlNodmlDRXQ1N18xVzg5ODd4WWhaTXJxM1dNRlNGMy1BWW43Q1lOczdia1o3VHhOSW9NZUpsSmd5Sm9sRXUySGZ2M1BoT0xYdg?oc=5"
   }
  ],
  "daily_forecast": {
