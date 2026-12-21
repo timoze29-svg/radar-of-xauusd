@@ -457,9 +457,6 @@
   }
  },
  "seen_news": [
-  "950f2f5c5d21",
-  "bd76ded8c2c5",
-  "69b4eba866e3",
   "83170cec7b4c",
   "6a34431c5e91",
   "15cb5b04c005",
@@ -3456,7 +3453,10 @@
   "b46c0d546a01",
   "a33b5f591915",
   "8d160c8f028b",
-  "a879168a122f"
+  "a879168a122f",
+  "c20417defe36",
+  "46cd607c4458",
+  "a669806b31bb"
  ],
  "news": [
   {
@@ -3469,6 +3469,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "'26 MOSSAD TERRORISTS Arrested': Iran Foils Israel's Secret Attack Plot In Counter-Spy Operation",
+   "source": "The Times of India",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZkFjZENWSXl6VU9sRkdGRHRJaDV3c2VlS3ZaZDZDdWpCVDRyUFF5Z25jUVpRRUd6UmFKOFNnQlpnZVpGdl9BVHVobVZyQzNNZUVIVUJJQnFUOEpINEgzTDFfMG1QZ3V5YmZVV1JSbDQwalNXWXMtbFNZY3RJakFmWmtUOEVROTNBYzNGSkpUZVVDSkxSbjVDX2lkNW41MUh6aFdDTEhsWHc4OGVYbXcxVjdNdkFTSDVFSm9hcEF1U0YySUNWWVlaa2g4all5SktkSkdEczFUTEdkdFRhNm1mVThiVDhlXzl2M3JKMjJlTndETFhoNnp3YWpkbzhHenZFT1Jr0gGIAkFVX3lxTFAwb0E4YzItRTVlTFR2dHM3QldVZmw1eFotQXJpSFpHRlBTOEZQb3VGSUhVa0liYXJtb2NEMGJ3Tk1fbXlFMzJhRklLd1UxRVBJUVR2UnJkMmtRbUhZWkNUQW9CRXB6ZDhHU1I0dXZEYnNfNEhVY3Fvd2h2ZHRqVTFpOE15WmtOZWpYc1BoVlJscWFibmgwNTY4NWZvVElpVGJReFZfaElRRzlTZDFEUW01cEg0bGYwZUxOcmhIU3dZZGRYR3BhclBmZjh3dmRuZ09WaktQanp6MXJjektvT1JwS0ZHNHFfOEJobGFfMUNJTXBJcm56MzBlVHlqRWVJUkpyOGpzbFNZTw?oc=5",
+   "published": "2026-12-21T07:33:02+00:00",
+   "id": "46cd607c4458",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -5846,24 +5858,9 @@
    "cat": "géopolitique",
    "raison": "Allégations de menaces chimiques ou sales accélérant la fuite vers les actifs refuges.",
    "method": "IA"
-  },
-  {
-   "title": "Araghchi and Dar Discuss Berlin Meeting Outcomes and Regional De-escalation Efforts",
-   "source": "Daily Beirut",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkNNN1pqUEpDVHNjNUVhVzNGalJKeWVRYzhqZG1qT1FhZV9xdmVMVE1HS3hFVXVBUWFxSjdKNGNzQjdFMkJNS2U0Z1dLN0Y1UlZwT2xwYlpOM1NoSUZmMkNmeXhDVS1YU2pWcmY5WjVSUVdhVnlaZFA2OTgzVTFmdEFEamNIQl90UHBqNUV0SlgxRklDN0EwaVB4czg5cmxWTkdDclRadWpHZy1VNmc?oc=5",
-   "published": "2026-12-19T19:26:58+00:00",
-   "id": "75f9c2c31eed",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Efforts de désescalade diplomatique réduisant temporairement la prime de guerre sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|50edf835a38c": 1796023888.6065688,
-  "news|05067a29d7c3": 1796023891.9113476,
-  "news|248f4c4fa768": 1796024769.368774,
   "news|4018d7174dc4": 1796026581.7647893,
   "news|1e528225346a": 1796026585.4210658,
   "news|1ef4485f0d4b": 1796026586.264276,
@@ -7207,7 +7204,8 @@
   "brk|COPPER|pwh|up|2026-12-21/2026-12-27": 1797830174.6321204,
   "rep|weekly|2026-12-21": 1797832906.8850384,
   "rep|daily|2026-12-21": 1797833014.0005689,
-  "news|bc7ef94e240a": 1797837383.5588233
+  "news|bc7ef94e240a": 1797837383.5588233,
+  "news|46cd607c4458": 1797840645.495136
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7695,6 +7693,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T08:10:45.495237+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>'26 MOSSAD TERRORISTS Arrested': Iran Foils Israel's Secret Attack Plot In Counter-Spy Operation</b>\n📰 The Times of India · Lun 21/12 08:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxOZkFjZENWSXl6VU9sRkdGRHRJaDV3c2VlS3ZaZDZDdWpCVDRyUFF5Z25jUVpRRUd6UmFKOFNnQlpnZVpGdl9BVHVobVZyQzNNZUVIVUJJQnFUOEpINEgzTDFfMG1QZ3V5YmZVV1JSbDQwalNXWXMtbFNZY3RJakFmWmtUOEVROTNBYzNGSkpUZVVDSkxSbjVDX2lkNW41MUh6aFdDTEhsWHc4OGVYbXcxVjdNdkFTSDVFSm9hcEF1U0YySUNWWVlaa2g4all5SktkSkdEczFUTEdkdFRhNm1mVThiVDhlXzl2M3JKMjJlTndETFhoNnp3YWpkbzhHenZFT1Jr0gGIAkFVX3lxTFAwb0E4YzItRTVlTFR2dHM3QldVZmw1eFotQXJpSFpHRlBTOEZQb3VGSUhVa0liYXJtb2NEMGJ3Tk1fbXlFMzJhRklLd1UxRVBJUVR2UnJkMmtRbUhZWkNUQW9CRXB6ZDhHU1I0dXZEYnNfNEhVY3Fvd2h2ZHRqVTFpOE15WmtOZWpYc1BoVlJscWFibmgwNTY4NWZvVElpVGJReFZfaElRRzlTZDFEUW01cEg0bGYwZUxOcmhIU3dZZGRYR3BhclBmZjh3dmRuZ09WaktQanp6MXJjektvT1JwS0ZHNHFfOEJobGFfMUNJTXBJcm56MzBlVHlqRWVJUkpyOGpzbFNZTw?oc=5"
+  },
+  {
    "ts": "2026-12-21T07:16:23.558896+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: ‘Serious Money’</b>\n📰 Benzinga · Lun 21/12 04:51\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVVR5bDc3Ty1jX2JYcW5Sc0NmTGFvYW5zU2lFbjBYYkw0QkcwWUFEdzVpM0RnOWtLTVhqV2I0UDVlYzRxelV1VEFLMkoyX2swdXpDOHo0WVc0UmYyNnFNWkVZYm1NcjA0MG5GcjRxVVk0VHp0NEZ6ZjJKcHc2Mk9DNHdPUEg4STN1djVsTnRxS0hhR2JqN3FGUEFVT2R4dlpDLWZTZUlDeklpUVk4OTFtR3laSjhsZ2NETkd0TWlxelo3dzVvVXAwYnFQWC1HTkJ1VkdEWEtmazNiMFRrNWtMTGJ3?oc=5"
@@ -7988,11 +7991,6 @@
    "ts": "2026-12-19T21:01:52.030339+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off</b>\n📰 Israel Hayom · Sam 19/12 21:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPM21vMTFuaWljY2xaM3FkZHpJZkpNb1VxdDl6MGdkYTV5dHRlZTFVaFdOaVhQbXpHbGI0cGN4N0h6QUVBZkRGRGdpOGE5Yi1GbFI0ZEdJc2FnLVhLdUxCTUtzcXBpdlk0UEJVZ2N3Qms5c1NNSzBrOEpUVkUycnc3UGN5MmNmWC1XWWdaaWhWX1lDVjZtWlpqeEZKcnEzYnBpOWN4XzY3QUhFMXlVdkFGajJB?oc=5"
-  },
-  {
-   "ts": "2026-12-19T20:16:08.946882+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Embattled Iran expands range of strikes in Gulf</b>\n📰 JNS · Sam 19/12 19:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxQWDVzaGVLSV9VNmdtS0lTSmNYc3Vvb001S0RpM2FBTFhwR3pyZmpZYXdiOG9yS3BZMkNURnhuYzRRc2o4ZHFCVVUtUms1dzBHbC1jWmd3VmI2ektRcFpzbjBoOVFQUk1Ka0k4b1N5ZkZMeDFDRlZsV19zcW5UbkRtUl95TGs?oc=5"
   }
  ],
  "daily_forecast": {
