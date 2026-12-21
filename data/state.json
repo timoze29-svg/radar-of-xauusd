@@ -330,8 +330,19 @@
    }
   },
   "calendar": {
-   "ts": 1797845521.8809206,
+   "ts": 1797849951.742349,
    "data": [
+    {
+     "title": "BOJ Core CPI y/y",
+     "country": "JPY",
+     "impact": "Low",
+     "date": "2026-12-22T00:00:00-05:00",
+     "forecast": "",
+     "previous": "2.3%",
+     "actual": "",
+     "gold_label": "Inflation (CPI) — gros impact via la Fed",
+     "gold_weight": 9
+    },
     {
      "title": "CB Consumer Confidence",
      "country": "USD",
@@ -587,14 +598,6 @@
   }
  },
  "seen_news": [
-  "e6a42e64353a",
-  "2d0be04b7bd1",
-  "28a62ef5cb52",
-  "fd23d3f36a5f",
-  "39989e490c5f",
-  "93090edf9b68",
-  "7122b86a2fbd",
-  "386af8e663c0",
   "305790d944e9",
   "99397c28593c",
   "1bb2a2c32ebe",
@@ -3586,9 +3589,41 @@
   "1ac31eed8125",
   "e1936d51ceaa",
   "182e5c3c23b5",
-  "e995fc74bf8a"
+  "e995fc74bf8a",
+  "7626a7a92728",
+  "338a2fa6726b",
+  "fa86b0113b12",
+  "e02c75fd30f6",
+  "16c5f4de3458",
+  "f0df1a7aaaba",
+  "d5cdec882d10",
+  "59c90c428da8"
  ],
  "news": [
+  {
+   "title": "Sony doesn’t have to pay back PlayStation customers for tariff refunds from the US government, judge rules",
+   "source": "Video Games Chronicle",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdVR0dVBDN2EyNDRkUm5Rb29nYzkzMzUyQ3hRZDZTSlFYcG5XMG1RVGJnZmt0cUV2UnJnemFzQng4d2ltYmMyajdHWi1CTU0zMzRsUEM5b2JOd2t3VFZfS3BoT083TnJrQ0QtRURPczJndXhpSkhEc3ZBQmM4MVdSRnY3al9XZjJqSU4xZFRaQ0dCSkg5U3RVZTFEcW5Kc3E1TjhrQjZ0UGJBbEVaZHZia0FYM2Nxc1V0RktMdktBNEhKNm5vUXdtV1A2YW1Idnhia1hTMEZLM0tEUzJFdnJz?oc=5",
+   "published": "2026-12-21T10:34:52+00:00",
+   "id": "fa86b0113b12",
+   "impact": 4,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Some Hoosiers are souring on Trump's tariff promise",
+   "source": "IndyStar",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU0ZETTNoMVMwT0hHdjdWZDJYODBRQ3RzZlNMT0hmdmYtU1h0QUt0U011Wlk0UlhlWmtyOVRHekJ1c29ScjNhUEVlZl9fUHVNbGM5Ti1nMnlNTWtqN1JuaGZhVDlTd0tya3B3cTRWZlkwYWxEdndXaUUxZ1ZNQW5MVWYwdnZVa1I0dzN4NDVabXpIRXd2Z3hpZnk3MVZvYUhTWmpNRjBpZURJMXNNaXF6NUxjcTFYZWN5Y3JF?oc=5",
+   "published": "2026-12-21T10:31:00+00:00",
+   "id": "338a2fa6726b",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
   {
    "title": "Eisenkot And Sisi Discuss Gaza In Phone Call As Egypt Warns Against Military Escalation",
    "source": "i24NEWS",
@@ -3779,6 +3814,18 @@
    "impact": -2,
    "cat": "commerce",
    "raison": "baissier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "UK Stock Market Today: FTSE 100 Futures Climb On Renewed US Rate Hike Bets",
+   "source": "Yahoo Finance",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSDZIQUFBaFlpZW5wbFlVaGh4cW1vSU00U20wal9QZjVtSEhzYV82cG0wS0pHVHZlWGROODB4bVExNnVlSnFMOXZnN1hpdFdFaHk0MUhCUTdmeUY4aXdKTElmTElyN2p6WkxiRGVzVU1MZ080SnlUM3h6d0dqRmVSRzhsZ2p4ZEI3RDZwQjk1NE1PdGNFeFE?oc=5",
+   "published": "2026-12-21T07:08:00+00:00",
+   "id": "f0df1a7aaaba",
+   "impact": -6,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -5951,42 +5998,6 @@
    "impact": -1,
    "cat": "politique US",
    "raison": "Contrôle parlementaire américain risquant de limiter l'escalade militaire contre l'Iran.",
-   "method": "IA"
-  },
-  {
-   "title": "US Treasury Yields Rise Across the Board; Japan's Long-Term Rate Briefly Touches 2.935%",
-   "source": "BigGo Finance",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16Sm94bzlBNmVXdjBUVUFCUWpnSXg0S21ydE9oUHh1ZlBJNk9tdmowa2VmUWc3UTdxSDRTNEx4VHB2ZlBJQmZSRGxiSDgwdzFIWHVQaHBkTGI4V0lCWHplZ2J4di15T0VsWlNyLVR0X1FLZ0o4NWc?oc=5",
-   "published": "2026-12-20T03:39:12+00:00",
-   "id": "d10ed913145f",
-   "impact": -5,
-   "cat": "taux",
-   "raison": "baissier or (taux)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Israeli intel fed US assessment of Iranian dirty bomb, chemical threat to Washington - report",
-   "source": "The Jerusalem Post",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxUmJCTU8yaWdVbXktdnpiVEZCd205RDBqNk9DNldBa2hnLTdWZVd3di03WFk2aFdsaDRTVGt6bm1Yb05vWGNGa29YVmdYZzZMcWVFVlJjT3NXd1ZnLTNv?oc=5",
-   "published": "2026-12-20T02:55:10+00:00",
-   "id": "f241af85572d",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Risque d'escalade majeure USA-Iran ravivant la demande d'or comme actif refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
-   "source": "The Guardian",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
-   "published": "2026-12-20T02:38:00+00:00",
-   "id": "a495a641bf9b",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Incidents répétés en mer Noire soutenant légèrement le statut défensif du métal jaune.",
    "method": "IA"
   }
  ],
