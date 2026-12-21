@@ -457,9 +457,6 @@
   }
  },
  "seen_news": [
-  "7301ea42b549",
-  "fe6ac1f1a562",
-  "49cb9212fcd5",
   "e65e74c91015",
   "7c2a67909395",
   "848cbe098fff",
@@ -3456,7 +3453,10 @@
   "77f755741002",
   "0477eef3da91",
   "cb4a3e86c2ac",
-  "64e14c642e43"
+  "64e14c642e43",
+  "6555f120c05f",
+  "8949c8d7fc3a",
+  "b3c13d0205f4"
  ],
  "news": [
   {
@@ -3481,6 +3481,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast",
+   "source": "Bloomberg.com",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
+   "published": "2026-12-20T23:37:59+00:00",
+   "id": "6555f120c05f",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -5846,18 +5858,6 @@
    "cat": "fed",
    "raison": "Risque de récession accru incitant la Fed à assouplir sa politique monétaire.",
    "method": "IA"
-  },
-  {
-   "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-   "source": "Reuters",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-   "published": "2026-12-19T11:03:51+00:00",
-   "id": "37a01c45194e",
-   "impact": 2,
-   "cat": "politique US",
-   "raison": "Incertitude politique US accrue et tensions persistantes au Moyen-Orient soutenant la valeur refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7220,7 +7220,8 @@
   "cyc_rev|2026-12-21/2026-12-27": 1797811300.1349862,
   "news|10adfe0ab562": 1797814692.7643235,
   "news|cb4a3e86c2ac": 1797814693.6616814,
-  "news|42cb6f71fe57": 1797814694.5436764
+  "news|42cb6f71fe57": 1797814694.5436764,
+  "news|6555f120c05f": 1797814898.4754527
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7708,6 +7709,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T01:01:38.475537+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast</b>\n📰 Bloomberg.com · Lun 21/12 00:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5"
+  },
+  {
    "ts": "2026-12-21T00:58:14.543775+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Sen. Bernie Sanders says voters said they \"don't want to give Trump more money\" for Iran war</b>\n📰 CBS News · Dim 20/12 16:53\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdnFuZVgyUko5QnBiZGVhZm1Ea1UydkliazhEa19XeWE0OFl4Skl1NXp3aldlTzd4aXdmeXNld2JlZ3pyR0xYNTFrQkFXcjFocFluT0hrMGVRVzN2aWNYUEQxall1NTI0TC0yOUY4RzNKdy1WSjc3Z2RVa2VzWG1nNk95SVFTVWdyRmhmZzFNQWxXUXU0dmlOd3c1YUU2YlN6YXZ1YTVYQU1DOEQwMWpobDVmM2lFTjNiSFhr?oc=5"
@@ -8001,11 +8007,6 @@
    "ts": "2026-12-19T08:32:39.898282+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-19), Dollar (DXY 5j) (-17), Taux US 10 ans (5j) (-9)"
-  },
-  {
-   "ts": "2026-12-19T08:18:47.612573+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -40)\nMoteurs principaux : Momentum or (vs MM50) (-19), Dollar (DXY 5j) (-17), Taux US 10 ans (5j) (-9)"
   }
  ],
  "daily_forecast": {
