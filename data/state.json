@@ -457,10 +457,6 @@
   }
  },
  "seen_news": [
-  "dd21d6b50c0a",
-  "cec711837b79",
-  "32393e2cd663",
-  "810401191024",
   "d34b209211fb",
   "c94277fbdac8",
   "9019cc2c6fca",
@@ -3456,7 +3452,11 @@
   "688e4f322e13",
   "9d21c5f47ea8",
   "7f3bf014c600",
-  "78f9f2ab6c52"
+  "78f9f2ab6c52",
+  "5aedb169e058",
+  "22cd9aecf522",
+  "ebb6ec457da1",
+  "e532e63afb5c"
  ],
  "news": [
   {
@@ -7209,7 +7209,7 @@
   "news|8cb8b8ecd6c4": 1797843706.448221,
   "news|7f3bf014c600": 1797843707.2258503
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-10": {
@@ -7695,6 +7695,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T09:17:27.133938+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-19), Sentiment news 24h (+19), Taux US 10 ans (5j) (-9)"
+  },
+  {
    "ts": "2026-12-21T09:01:47.225965+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</b>\n📰 BBC · Lun 21/12 07:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5"
@@ -7988,11 +7993,6 @@
    "ts": "2026-12-20T02:01:45.467174+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>U.S. Senate will probe how Trump took Washington to war in Iran</b>\n📰 The Japan Times · Dim 20/12 00:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxPazhoRHNjQ0dselZKRjNod2ZySHFuUEp3Z0FJMGUtLVZyQmM4TjdYVXF0OUJfOVZjekZxQ1dFMDBxTkFNN2ZnQXdxdDJDZFVHOUVXY05DRWhsaDhuUzlCSzdHbUk4UmVhQ3Q4aUZNanM4UmFVcm9UWWZxMExfTVhjYnEzRzlod1Q2RzNEYTgxSVJ1enpvSkE?oc=5"
-  },
-  {
-   "ts": "2026-12-20T01:46:11.238000+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli intel fed US assessment of Iranian dirty bomb, chemical threat to Washington - report</b>\n📰 The Jerusalem Post · Sam 19/12 21:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxUmJCTU8yaWdVbXktdnpiVEZCd205RDBqNk9DNldBa2hnLTdWZVd3di03WFk2aFdsaDRTVGt6bm1Yb05vWGNGa29YVmdYZzZMcWVFVlJjT3NXd1ZnLTNv?oc=5"
   }
  ],
  "daily_forecast": {
