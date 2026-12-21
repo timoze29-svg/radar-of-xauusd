@@ -457,9 +457,6 @@
   }
  },
  "seen_news": [
-  "24e5e473a371",
-  "691e6c88b027",
-  "2f9d848d33e6",
   "b60a9007e8ea",
   "917fcf5355dc",
   "1294c8cf6927",
@@ -3456,7 +3453,10 @@
   "e4b30f3c6825",
   "a75e5517c4d9",
   "6f111ab9052a",
-  "2b3d70d15833"
+  "2b3d70d15833",
+  "95b6328c58b2",
+  "e224ef7a7b43",
+  "5a28d85d3cfb"
  ],
  "news": [
   {
@@ -3469,6 +3469,18 @@
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump's War on Iran, Trade Policies Deepen US Inflation Fears",
+   "source": "Tasnim",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2RhMDJnTHVkNC1CV3AyQW55dUxqbElrT0FHWkdJSnNrSmlFV01wVUNteWtHdUxrY3hfNDBpSGc0U2RSUUg2ZDFBcTJ0eVFuX19GV3FvOUhWazFEakdXc2VHS2dNeWpZWUlIR0w4ZDZVTFU1SUxNM3pHWTRXaU95Y2RIVUl3NnpabnN4RVFjNTRXLUN2emtEUi03SlQ4MHd6SkdkSzI4UnZnQUFKYnN6QjNNSdIBuAFBVV95cUxPbkFBRk5EVER5OHN1TXFtWF91ZHY4eTFQaFVPMXdmWC1aUmdNUU9SQ3ByTmlZenFYNzk0Z1VZYlBnTWlvaHgwcGxMWEt0WXhQWXhya2RKSlNBT1NfTXV2VXhmR1Y1MlhYWHFhbkdGaFBfbjNmVUF5bmx3ZEdSbHZFSkU0VjFwVWhfNVlWdjZ5RHZwTFhESkwxX3plOERGT1NVUHl1cTJ2cWRya0NpRk9qRVpoT281dFVz?oc=5",
+   "published": "2026-12-21T07:54:52+00:00",
+   "id": "e224ef7a7b43",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -5846,18 +5858,6 @@
    "cat": "géopolitique",
    "raison": "Rhétorique hostile Cuba-USA isolée, impact quasi inexistant sur les actifs refuges globaux.",
    "method": "IA"
-  },
-  {
-   "title": "Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off",
-   "source": "Israel Hayom",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM21vMTFuaWljY2xaM3FkZHpJZkpNb1VxdDl6MGdkYTV5dHRlZTFVaFdOaVhQbXpHbGI0cGN4N0h6QUVBZkRGRGdpOGE5Yi1GbFI0ZEdJc2FnLVhLdUxCTUtzcXBpdlk0UEJVZ2N3Qms5c1NNSzBrOEpUVkUycnc3UGN5MmNmWC1XWWdaaWhWX1lDVjZtWlpqeEZKcnEzYnBpOWN4XzY3QUhFMXlVdkFGajJB?oc=5",
-   "published": "2026-12-19T20:42:23+00:00",
-   "id": "83d79ffc3382",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Risque de fermeture d'Ormuz, choc pétrolier et forte demande de valeur refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7203,7 +7203,8 @@
   "rep|daily|2026-12-21": 1797833014.0005689,
   "news|bc7ef94e240a": 1797837383.5588233,
   "news|46cd607c4458": 1797840645.495136,
-  "news|69d1182f1e4a": 1797841376.9659195
+  "news|69d1182f1e4a": 1797841376.9659195,
+  "news|e224ef7a7b43": 1797842052.504173
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7691,6 +7692,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T08:34:12.504281+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's War on Iran, Trade Policies Deepen US Inflation Fears</b>\n📰 Tasnim · Lun 21/12 08:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2RhMDJnTHVkNC1CV3AyQW55dUxqbElrT0FHWkdJSnNrSmlFV01wVUNteWtHdUxrY3hfNDBpSGc0U2RSUUg2ZDFBcTJ0eVFuX19GV3FvOUhWazFEakdXc2VHS2dNeWpZWUlIR0w4ZDZVTFU1SUxNM3pHWTRXaU95Y2RIVUl3NnpabnN4RVFjNTRXLUN2emtEUi03SlQ4MHd6SkdkSzI4UnZnQUFKYnN6QjNNSdIBuAFBVV95cUxPbkFBRk5EVER5OHN1TXFtWF91ZHY4eTFQaFVPMXdmWC1aUmdNUU9SQ3ByTmlZenFYNzk0Z1VZYlBnTWlvaHgwcGxMWEt0WXhQWXhya2RKSlNBT1NfTXV2VXhmR1Y1MlhYWHFhbkdGaFBfbjNmVUF5bmx3ZEdSbHZFSkU0VjFwVWhfNVlWdjZ5RHZwTFhESkwxX3plOERGT1NVUHl1cTJ2cWRya0NpRk9qRVpoT281dFVz?oc=5"
+  },
+  {
    "ts": "2026-12-21T08:22:56.966021+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>United States Dollar Index eases despite safe-haven demand, Fed hawkish signal</b>\n📰 FXStreet · Lun 21/12 09:02\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxOdktCZVRKTllsclIwTC14NlB1cUNWdnQxX1J1SkZOMEhhRVc2d05oa25ieW1YclR1RllrV0k0OVZUMW1ZTERwMTIybXlYN3RuNjh5djZabnFXUFV1SGFnUllWNkdHdVduNzN2bVNhcVNHRXlILXdiYTA4eDFzQmNJZzZZQm1RamNfNldLWnlPalA4Y3I0UXJfVjRBYm5KSWJPWHUwSmVvM09aM0lndU1mU1ZEMDRzc1BpTkpsLQ?oc=5"
@@ -7984,11 +7990,6 @@
    "ts": "2026-12-19T22:31:23.958169+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran’s Escalation Threatens to Send Oil Prices Even Higher - OIR 181226</b>\n📰 Proshare · Sam 19/12 02:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc3pzcmg4YUk2SHM2Q3ZPcjJxMHRRd3k4YTVMaDFGWjNEYkg1eVZwNEN1Z05lbll2bDZYR1R3c0Z4Z1FEektRYVZ4UVYxcFlWanFpeGtsblFUNXNMZF9aSm84RE1oT09LTXFtbUVOUzhBYjQwV2pWTTlUWlF2eDM2Z0Fha2RJajZYNS1MUGp1UkhFUzdmMmRZbTFKcWkyYXFuT3U5TmZDa01NR1c1V1pYcHgxb2lFZF9GWGEwTjBQcmNGOUN0U1JGMXJIcFp5cmc3M29WNTJhUkxfZkRNUE1qamYzb3pXVHFKWVdn?oc=5"
-  },
-  {
-   "ts": "2026-12-19T21:01:55.707640+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’</b>\n📰 The Hill · Sam 19/12 21:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIBlwFBVV95cUxPSjVVcElZbzYzTHo3alFVcFdnS0RDcHJxdnYzMkxCaEVhX0UyMUVlWjVYcjFINDdoN3NjcUEweDdkYThfeXlNVm4wcGhTSVdDVDM1cjVOTlF4dEpZd0JMeE5ZN1RaTHJvQXVHT2Rfd2dkMUxDYjdGSC1LMWIyT2hidklTa1J2bmNnY2liMmE4bEEtQVFSdjg4?oc=5"
   }
  ],
  "daily_forecast": {
