@@ -457,7 +457,6 @@
   }
  },
  "seen_news": [
-  "68cf47ba593d",
   "62562992736d",
   "02e271c34e34",
   "dc7a335d0f80",
@@ -3456,7 +3455,8 @@
   "5e559908d8cc",
   "5dc68efded91",
   "0bb8eca7c54c",
-  "26324a19511d"
+  "26324a19511d",
+  "4859fbe21a77"
  ],
  "news": [
   {
@@ -7229,7 +7229,7 @@
   "news|ac8a33e77dd6": 1797822124.7899017,
   "news|97a516627bd8": 1797823008.0673022
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-09": {
@@ -7715,6 +7715,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T03:46:13.145119+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-19), Sentiment news 24h (+19), Taux US 10 ans (5j) (-9)"
+  },
+  {
    "ts": "2026-12-21T03:16:48.067382+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Says Three-Point Rate Cut Could Generate $20 Trillion Over Decade</b>\n📰 gadget.qoo10.co.id · Lun 21/12 04:01\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVNJNzJvUDg0UV9mZVhYOUNoM19kTWs1eVl2OEVPcWZ5Qkd0dDBqN21HZlU0VjVLTlZONGxTM3llSlRXd0JfVHpBODFMSjBGMGVwbERnQlgtMVdLQmpWdFliOGp0NXRSSWNmMVR1VndwYmV0enlfTVdKbUpaeU91YjN6eVRNdk1L?oc=5"
@@ -8008,11 +8013,6 @@
    "ts": "2026-12-19T15:47:17.493877+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Indonesia Not Alone In Paying The Price For The Hawkish Fed Turn</b>\n📰 Mena FN · Ven 18/12 17:31\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWwwWXJsSFN4c09PT0J0QzZkVTNPelFYejJJd3VLOVZiRzNybFBMS1VEYTNNZ1JQdzJ2WnBzaDNqaGYtVDlQLVk4VE5ZTVFfM29vRndyUGx5bFNqX3JsNmVTMHk2bmF5Ri1LcWVQd3JUejNuM0I0RGxJY2ZRWF9EWVc5dXRrZTVmblBsdUFjMEtnT2NMTjJNYjBB?oc=5"
-  },
-  {
-   "ts": "2026-12-19T15:31:44.546365+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>US Dollar Index (DXY) Surges Amid Fed’s Hawkish Stance</b>\n📰 FXDailyReport.Com · Ven 18/12 23:15\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUxjWDBZMkFzS21XYjVPY3QtLVJSVzA0NnNnQUFTZ1pmbWZST3N1ZmJDLWFzdG5YeWRxVUEtTG5VWEFLc1owcGNYNWpSZzhweWlKNmhHSTJMSUhNSHNabVlSTDEyak9IQ2xialh4V1FwNGpXUmNVMF9nZnJNVzd1ZlkyOHg?oc=5"
   }
  ],
  "daily_forecast": {
