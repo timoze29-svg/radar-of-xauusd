@@ -457,11 +457,6 @@
   }
  },
  "seen_news": [
-  "62562992736d",
-  "02e271c34e34",
-  "dc7a335d0f80",
-  "66c8b764c713",
-  "559f07825f2f",
   "a07dd3e2738a",
   "340319d29226",
   "cc88b49841f5",
@@ -3456,9 +3451,26 @@
   "5dc68efded91",
   "0bb8eca7c54c",
   "26324a19511d",
-  "4859fbe21a77"
+  "4859fbe21a77",
+  "25be08567a1d",
+  "7e45be106eb5",
+  "6fc145180f6d",
+  "089e65540c64",
+  "b783612114a7"
  ],
  "news": [
+  {
+   "title": "U.S.-Israeli strikes on Iran picked as Kyodo News' top international story of 2026",
+   "source": "Japan Wire by Kyodo News",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZeXZYQzVsQjBldVhvSWZwMjl6enFTYmdpZ2dFSlpFU0Rsc0RPQlhTMVBfZjA4eVJ4am1fallWZ1NMS2NEWkFBLUNuNWw0bDVMRVdyVzNoLWtTdw?oc=5",
+   "published": "2026-12-21T03:10:00+00:00",
+   "id": "6fc145180f6d",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump Says Three-Point Rate Cut Could Generate $20 Trillion Over Decade",
    "source": "gadget.qoo10.co.id",
@@ -5846,24 +5858,9 @@
    "cat": "géopolitique",
    "raison": "Frappes contre les raffineries russes créant des tensions sur l'offre d'énergie.",
    "method": "IA"
-  },
-  {
-   "title": "U.S. blockade on Iran is straining the Navy, sources say",
-   "source": "NBC News",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k?oc=5",
-   "published": "2026-12-19T14:00:00+00:00",
-   "id": "ea65770ad127",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Tensions persistantes avec l'Iran renforçant la demande d'or comme valeur refuge géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|2da61859e6ed": 1796009490.227259,
-  "news|cfd98b5c0d69": 1796009494.0142324,
-  "news|86b2c4e4045f": 1796009494.996261,
   "news|6ad280c05168": 1796012175.266399,
   "news|5049d47736b3": 1796012179.908219,
   "news|6abfe81ddd4f": 1796012180.8547614,
@@ -7227,9 +7224,10 @@
   "news|8547942ef363": 1797821173.9700406,
   "news|af4e285d3deb": 1797822121.3529546,
   "news|ac8a33e77dd6": 1797822124.7899017,
-  "news|97a516627bd8": 1797823008.0673022
+  "news|97a516627bd8": 1797823008.0673022,
+  "news|6fc145180f6d": 1797825704.5111012
  },
- "last_bias_label": "Neutre",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-11-09": {
@@ -7715,6 +7713,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T04:01:45.509818+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Sentiment news 24h (+19), Momentum or (vs MM50) (-19), Taux US 10 ans (5j) (-9)"
+  },
+  {
+   "ts": "2026-12-21T04:01:44.511177+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>U.S.-Israeli strikes on Iran picked as Kyodo News' top international story of 2026</b>\n📰 Japan Wire by Kyodo News · Lun 21/12 04:10\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZeXZYQzVsQjBldVhvSWZwMjl6enFTYmdpZ2dFSlpFU0Rsc0RPQlhTMVBfZjA4eVJ4am1fallWZ1NMS2NEWkFBLUNuNWw0bDVMRVdyVzNoLWtTdw?oc=5"
+  },
+  {
    "ts": "2026-12-21T03:46:13.145119+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Momentum or (vs MM50) (-19), Sentiment news 24h (+19), Taux US 10 ans (5j) (-9)"
@@ -8003,16 +8011,6 @@
    "ts": "2026-12-19T17:31:37.107330+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Chris Coons to lead Senate probe into Donald Trump's Iran war decision</b>\n📰 The Business Standard · Sam 19/12 18:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEpvNjRJcGRJdFhIVG9QM1BuRjlaUHdRY3JWVVNPU0dsbXFuWloyQ0ZiR0pJTXF1QkI3czVHbmphUE5kc2VIRVZXMHJELTVRODBoSlMwazUtbU9IWVNpaWtpTmE0UFd1UHA3Y0FPMUN2ZmExbmNRQ3VjWUQ2UnNuUDhNdVM1eWZJV2NnV0dUYWJ6VmVIQmdaU3dHWEo4b1UxcEEybjllNVNYd21NdFZYWkdn?oc=5"
-  },
-  {
-   "ts": "2026-12-19T16:16:13.630271+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Avigdor Liberman pushes missile corps to hit Iran in minutes as critics cite Air Force</b>\n📰 The Jerusalem Post · Sam 19/12 17:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zTVAyTVZhcnhOQl81RzBUVjl5QzAyUS1LVkwtdUlyeHAyNTlfZkNfLXVXV3FsSTNrek9jZHVzN3lCQldVMVZTcV9RZldwVFJ5ZDNyeXV5cUU0akIy?oc=5"
-  },
-  {
-   "ts": "2026-12-19T15:47:17.493877+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Indonesia Not Alone In Paying The Price For The Hawkish Fed Turn</b>\n📰 Mena FN · Ven 18/12 17:31\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWwwWXJsSFN4c09PT0J0QzZkVTNPelFYejJJd3VLOVZiRzNybFBMS1VEYTNNZ1JQdzJ2WnBzaDNqaGYtVDlQLVk4VE5ZTVFfM29vRndyUGx5bFNqX3JsNmVTMHk2bmF5Ri1LcWVQd3JUejNuM0I0RGxJY2ZRWF9EWVc5dXRrZTVmblBsdUFjMEtnT2NMTjJNYjBB?oc=5"
   }
  ],
  "daily_forecast": {
