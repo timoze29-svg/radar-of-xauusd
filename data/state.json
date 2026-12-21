@@ -728,12 +728,6 @@
   }
  },
  "seen_news": [
-  "6a4fbdb7b12f",
-  "098dc31fd4bb",
-  "a443b6d7aa9a",
-  "9e7164bcb692",
-  "11c24ddfcad1",
-  "76094daaf42e",
   "62cec4b3740f",
   "a9f18973887a",
   "8ab35c5f270b",
@@ -3727,7 +3721,13 @@
   "031c90d7661c",
   "8062223df9d7",
   "71eed2924c40",
-  "063ce01f235c"
+  "063ce01f235c",
+  "eb08cba0b9d2",
+  "bfc85faf45b9",
+  "b3f27b8a571f",
+  "9c9139ef0bc4",
+  "66fbc5b2f166",
+  "dd5ae65018c2"
  ],
  "news": [
   {
@@ -3750,6 +3750,18 @@
    "published": "2026-12-21T18:03:00+00:00",
    "id": "bb75737fc55f",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'",
+   "source": "Time Magazine",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2prRWlsaW1JR0Y3NkNjdjktV1FCV0VwYlZrVERYQlI5SVNtOTF0VHY3TmJIYUI5dDBCaGl1d1ppcGRXMFVWMUd1X1FGdXVXNThoU2pmQm9mY29KMEN5aHIzRlJ2ZnpQWmd6Wno5R1NFN2ZxOGczengyczVWVXRnYjBzUHNUSlB3bUE?oc=5",
+   "published": "2026-12-21T17:56:08+00:00",
+   "id": "66fbc5b2f166",
+   "impact": 3,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -4580,6 +4592,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, ANT, SPCX in Focus (UPDATED)",
+   "source": "NewsBreak: Local News & Alerts",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQOXk2bHFQVzJxcEo0UE9ndk9zOVFTcV9WWUl5ampRd2NwRmZ0eHVxdGdIRkl5UWo3RDcwc1NhVUJ6a05rQmYzbXU0T3lxYlNVRk9FTC1lN0pFXy1LcGRDQmhXR09mU0JDUVRCMG5GTkFhSUZ5dGxWdHlIaE9lZGdoalFRSFlKSTZlQ0pBR2JZanpJREZTTjlXQ1FQT1lLYmhfWDEzRmswTkJ1Mks4eHJiekpGMnlSNXNkY2VzTkxqYU1aTGFCWVM3NUZ2TGhCUERGLWxKYjE5X2M2SVRiUzFFZ09pWGtKTlB1QjJtcXQzMXJNNU5KUGRsemhaeVloOC1iRUkzTHI3Ymdsa28?oc=5",
+   "published": "2026-12-21T10:21:49+00:00",
+   "id": "dd5ae65018c2",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6105,30 +6129,6 @@
    "cat": "emploi",
    "raison": "haussier or (emploi)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-   "source": "The Guardian",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFVUbkNVcFdlRl9zMTd4SGpUa3ZIb3YzSnZFRHVKZjlaODFNeTBFOHFWTGhQdlBzNkN2NmxXUmJjaGM1RFRsU0VoSmQ4Nmk0cmUxZUROSjlXSG9ScFR4RGZOUzVvVWNQbS1ON3VkTTdBZWd6el9SekpzcEZSM1hkUHZBdzF5NzIxMUtXRFkyRzh5VTQxenRsZ0lBRFZUSlFyT1RRbQ?oc=5",
-   "published": "2026-12-20T13:38:00+00:00",
-   "id": "6a87ac716b70",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Tensions accrues en Europe de l'Est stimulant modérément la demande de valeur refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Dollar Index climbs towards 21-month high as hawkish Fed keeps tightening bets elevated",
-   "source": "VT Markets",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRDk0OEhaWnhZTHp4Q0FPQVdTbGVrM084QWpWRUE4S24taHJTejFuSm9qZW5hdTV5SUpEMGotbGp4M3MwYmF1OVdLNTNkeW5fZ2RlaF9BZkw0LUs3aEJkRk1ud2JOOG5JYXVYWC1MQngySGNKVk1UVm14MV9FUGFtdmU2WHFqbC1fOFhSMHBsZ19mNEdCM05fRzh6WjZUTmxxQ2xodTc4c0VzQk9lSU9sNHgtby13ZjRyNHNzQjZYUDRubnp2RzZmNFV1SWxzZw?oc=5",
-   "published": "2026-12-20T13:25:59+00:00",
-   "id": "eaf3632725fd",
-   "impact": -5,
-   "cat": "dollar",
-   "raison": "Dollar au plus haut et Fed agressive augmentent le coût d'opportunité de l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7470,7 +7470,8 @@
   "news|bb75737fc55f": 1797876980.1575155,
   "news|7545c431cc5e": 1797876980.9518976,
   "news|0cbf77b61dcb": 1797876981.7437944,
-  "brk|GOLD|pwh|dn|2026-12-21/2026-12-27": 1797877887.288596
+  "brk|GOLD|pwh|dn|2026-12-21/2026-12-27": 1797877887.288596,
+  "news|dd5ae65018c2": 1797878784.1020777
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7958,6 +7959,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T18:46:24.102150+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, ANT, SPCX in Focus (UPDATED)</b>\n📰 NewsBreak: Local News &amp; Alerts · Lun 21/12 11:21\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiwJBVV95cUxQOXk2bHFQVzJxcEo0UE9ndk9zOVFTcV9WWUl5ampRd2NwRmZ0eHVxdGdIRkl5UWo3RDcwc1NhVUJ6a05rQmYzbXU0T3lxYlNVRk9FTC1lN0pFXy1LcGRDQmhXR09mU0JDUVRCMG5GTkFhSUZ5dGxWdHlIaE9lZGdoalFRSFlKSTZlQ0pBR2JZanpJREZTTjlXQ1FQT1lLYmhfWDEzRmswTkJ1Mks4eHJiekpGMnlSNXNkY2VzTkxqYU1aTGFCWVM3NUZ2TGhCUERGLWxKYjE5X2M2SVRiUzFFZ09pWGtKTlB1QjJtcXQzMXJNNU5KUGRsemhaeVloOC1iRUkzTHI3Ymdsa28?oc=5"
+  },
+  {
    "ts": "2026-12-21T18:31:27.288637+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>Or (XAUUSD)</b> casse le plus bas de la SEMAINE PASSÉE\nNiveau : 3 632.70 → prix : <b>3 631.60</b>\nATR jour : 107.6$ | Pivot hebdo : 3693.7"
@@ -8251,11 +8257,6 @@
    "ts": "2026-12-21T04:01:45.509818+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Sentiment news 24h (+19), Momentum or (vs MM50) (-19), Taux US 10 ans (5j) (-9)"
-  },
-  {
-   "ts": "2026-12-21T04:01:44.511177+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>U.S.-Israeli strikes on Iran picked as Kyodo News' top international story of 2026</b>\n📰 Japan Wire by Kyodo News · Lun 21/12 04:10\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZeXZYQzVsQjBldVhvSWZwMjl6enFTYmdpZ2dFSlpFU0Rsc0RPQlhTMVBfZjA4eVJ4am1fallWZ1NMS2NEWkFBLUNuNWw0bDVMRVdyVzNoLWtTdw?oc=5"
   }
  ],
  "daily_forecast": {
