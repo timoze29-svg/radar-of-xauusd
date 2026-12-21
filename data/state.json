@@ -587,10 +587,6 @@
   }
  },
  "seen_news": [
-  "da2f5c3714bd",
-  "87d7ed16070f",
-  "a0e4a435e2c0",
-  "4063cc8463d1",
   "8ce66a2d0982",
   "5fb0420a8175",
   "1db51b7d3e2a",
@@ -3586,7 +3582,11 @@
   "87c09ca51a90",
   "be03f50962de",
   "b418176c4f32",
-  "0f101be7a2f8"
+  "0f101be7a2f8",
+  "41edfa696c99",
+  "5099dfe19ae0",
+  "4b57629a5458",
+  "a3f617b601c4"
  ],
  "news": [
   {
@@ -3611,6 +3611,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Gold prices stall amid expectations of further Fed rate hikes",
+   "source": "سانا",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TUlFHMHpCZGNUTGgzMmEzWUoyRGZiS0ZMdWRsRlhCdFdOMkwyRjhqN3ZXaERCc2dpWDBuWkdmcHVyTl8zaG9sWE1lRy0?oc=5",
+   "published": "2026-12-21T08:08:04+00:00",
+   "id": "41edfa696c99",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -5976,18 +5988,6 @@
    "cat": "géopolitique",
    "raison": "Tensions géopolitiques favorables à la valeur refuge, mais horizon temporel 2027 très spéculatif.",
    "method": "IA"
-  },
-  {
-   "title": "Egypt urges Israel to stop 'escalation' in Gaza",
-   "source": "Yeni Safak English",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTBBR0JPRmtwZU5HUXBVTkpiXzczblNHVEFvV3Rrd1pCUm5KSXJDV2ZpN2xKZUFFSlgtdHg0SFZqRnpGc3p0aVQ4b2NMak1abUROSndWbms4Z0haVk9MektiZ3loUWg0c1FpQ2JVQWNCdHo3T3U2Y2YtSGlXZElHdXNHaTVYdE81WktvUg?oc=5",
-   "published": "2026-12-20T00:02:02+00:00",
-   "id": "3a714e6af59d",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Déclaration diplomatique de routine avec effet refuge marginal sur le métal précieux.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7338,7 +7338,8 @@
   "news|37d500ada9d6": 1797843705.6596367,
   "news|8cb8b8ecd6c4": 1797843706.448221,
   "news|7f3bf014c600": 1797843707.2258503,
-  "news|94071bd9aabc": 1797845539.863858
+  "news|94071bd9aabc": 1797845539.863858,
+  "news|41edfa696c99": 1797847514.4125311
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -7826,6 +7827,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T10:05:14.412626+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold prices stall amid expectations of further Fed rate hikes</b>\n📰 سانا · Lun 21/12 09:08\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TUlFHMHpCZGNUTGgzMmEzWUoyRGZiS0ZMdWRsRlhCdFdOMkwyRjhqN3ZXaERCc2dpWDBuWkdmcHVyTl8zaG9sWE1lRy0?oc=5"
+  },
+  {
    "ts": "2026-12-21T09:32:19.863940+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz</b>\n📰 APAC Media · Lun 21/12 10:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigAFBVV95cUxPSmpIcUllMGU1MmZvbVV5TUdaMVlkUEJOT3NQNG1WSDVTUzRuTDc0TDE3Rk1NMnZscDEyeXl1MXNVLVZJUXRkTVh6TTYwb3NQaTFyQWNZSmRvWERnZUVTNF84LTVWOGRPMnNBYWRXY3lHTEU1cFhNV2FrbElZV0s4OQ?oc=5"
@@ -8119,11 +8125,6 @@
    "ts": "2026-12-20T03:46:17.134881+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Tucker Carlson Says Trump, Stephen Miller 'Betrayed Their Voters' Over Iran War: 'Only Cared About...'</b>\n📰 Benzinga · Dim 20/12 03:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxQYWZIRzBKZ3RfbzZBOXF6RFhrbktYSnNGOUw1X21sTmp5MXNQMUlhZ3FEM0kxRmJucUJteGdLSFA4TmxCSUlhVnNhaHBUbkY1LXdvVmJoZUI0TkZGcDRoTHlRd1VxRnByY1haYXBsbktFYVpTTU0wNVNKNmcyTVZlakFTNmdPcmlYd3ZaQm9EcS05NjJUSDV6Z2hIcEdCUzFjX1VGYjdIM1YtRDJyQlpyYUVFeFgweGFfOHY3Q3hFTTdTWUoyWGc?oc=5"
-  },
-  {
-   "ts": "2026-12-20T03:46:13.685709+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US Senate plans inquiry into Trump's Iran war; Israel faces greater scrutiny</b>\n📰 Ynetnews · Dim 20/12 04:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xSF95ZDgwc2JPMkk2dDdTU0J3cUQxdHAyR05QSHdxZGMxM0tnekxwYUhBTF9OaEZRLWhPMGJ6dnZKNHBseC1lUjdUS0tSN3I0dXpQOF93?oc=5"
   }
  ],
  "daily_forecast": {
