@@ -728,14 +728,6 @@
   }
  },
  "seen_news": [
-  "f6018c9b02da",
-  "7992008779dc",
-  "a1bbe3476064",
-  "3bf763ceec2c",
-  "ec1ba72a0f2c",
-  "87c3e5e26395",
-  "a883ebbea670",
-  "6272ef7bb32a",
   "38dcd28325c4",
   "ccbcbab27867",
   "16c2983974eb",
@@ -3727,7 +3719,15 @@
   "29f9f24f8dff",
   "35cace851700",
   "d32862ca8739",
-  "0ab99301c329"
+  "0ab99301c329",
+  "aff3ccc5701b",
+  "6647dae3dbb4",
+  "87603a74672b",
+  "4c2a2236d272",
+  "179154c17a11",
+  "1d69d74667bb",
+  "d49e6f3d389f",
+  "34116352b2bc"
  ],
  "news": [
   {
@@ -3740,6 +3740,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Oil prices approach Sh11,732 as fresh tanker attacks in Strait of Hormuz escalate supply fears",
+   "source": "The Eastleigh Voice",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVnJUeXBFeDRwQWl0b21TMGVRaUJUSTlVZWNLcVFYZlYwVVhUNG1HbmRoR3V0eHU0elVHdGdqeU1rX2hjUTlVN1RlX1hVYVFTRk5nNlRfaVJEaUV0cnZLWXVfTjRwWTFHdTk0RDladFd1c2NFUmRMQ0RrOU9QaHBMT2RJUm9hZnZqTFIwdzVwOVpEOFVzNjExdTNLazlVelhEdWdoRzg1YnEyV0Ywa2lkdVhTVHFvbWpSdXRQY3ZJSHNHSWFtQWZfQTlIWXJqNnhVanQ3Tw?oc=5",
+   "published": "2026-12-21T15:28:21+00:00",
+   "id": "179154c17a11",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6117,25 +6129,9 @@
    "cat": "taux",
    "raison": "Inquiétudes budgétaires américaines et craintes de marché renforçant modérément l'attrait de valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Peter Schiff's Debt Warning, Robert Kiyosaki's Crash Call and Trump's Tariffs Reshaping Alliances: This Week in Economy",
-   "source": "TradingView",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxON1hGNXpITm5weVdVTHFrTVU3aDBQN1d1bkpROGYwdGhNcVhHdGJLbE9UcW9mXzBsWV94WTdnTXFYTzBzbC1NRk1iRzh5NUFETXQwX01xUHRYTzE0TFMwWC1CYUNFcksxcTVaTEtjWnNxX1UtZ2xKc01tQUF4VHpXTktXc1h3VTY3VlJra1VaTmE3MXFLazVsUW15bnRSM05Id0Q5TmYwSlNpX19yZDBOemlEX0EzY0xSeEJuVWExaEZtU1RUU1BreDJkQVduTW1mbUg2dmhYejdEUEZtYTAwMjBKZURJRERENXhiU0otOUhZVXJoZzhpNkd1NFo5dGVwUFBzUEg4MA?oc=5",
-   "published": "2026-12-20T11:00:05+00:00",
-   "id": "99860d54ab2a",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Bruit médiatique habituel, mais le risque protectionniste soutient structurellement le narratif haussier.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "brk|US05Y|pwh|up|2026-11-30/2026-12-06": 1796051792.454654,
-  "news|5a178d5819af": 1796052687.5833812,
-  "news|9e9fd23f757e": 1796054493.504583,
-  "news|5ce3147e2879": 1796054496.7145317,
   "news|c8a2bc5295f3": 1796055373.3819408,
   "news|d3149e5f5624": 1796057168.5922828,
   "brk|DXY|pwh|up|2026-11-30/2026-12-06": 1796057172.7153203,
@@ -7468,7 +7464,8 @@
   "news|fa01e2301b99": 1797865316.7040684,
   "news|805d1436ccf5": 1797865320.4619155,
   "news|90cf3b5bb113": 1797865321.4445415,
-  "news|33ec6db7ef9d": 1797866175.9272707
+  "news|33ec6db7ef9d": 1797866175.9272707,
+  "news|179154c17a11": 1797868898.1322548
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -7956,6 +7953,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-21T16:01:38.132326+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Oil prices approach Sh11,732 as fresh tanker attacks in Strait of Hormuz escalate supply fears</b>\n📰 The Eastleigh Voice · Lun 21/12 16:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVnJUeXBFeDRwQWl0b21TMGVRaUJUSTlVZWNLcVFYZlYwVVhUNG1HbmRoR3V0eHU0elVHdGdqeU1rX2hjUTlVN1RlX1hVYVFTRk5nNlRfaVJEaUV0cnZLWXVfTjRwWTFHdTk0RDladFd1c2NFUmRMQ0RrOU9QaHBMT2RJUm9hZnZqTFIwdzVwOVpEOFVzNjExdTNLazlVelhEdWdoRzg1YnEyV0Ywa2lkdVhTVHFvbWpSdXRQY3ZJSHNHSWFtQWZfQTlIWXJqNnhVanQ3Tw?oc=5"
+  },
+  {
    "ts": "2026-12-21T15:46:53.033213+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -18)\nMoteurs principaux : Momentum or (vs MM50) (-14), Sentiment news 24h (+14), Taux US 10 ans (5j) (-10)"
@@ -8249,11 +8251,6 @@
    "ts": "2026-12-21T00:58:13.661782+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump claims 3-point interest rate cut could generate $20T over a decade (US10Y)</b>\n📰 Seeking Alpha · Dim 20/12 23:15\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPZnFFa2JzVXpXLXBMQlRacHNJN0lEM0FLT2tWLWVlOV81WWNfc0JGVVlDenNjY1RxRWlCeGpqcU40MHctM0tnZ21ZdGg4dG1PZzlacmZRSURKZkUyaEhsUlkwaDIxSE9LNl9wcFBlQURPaGJDZUZqNzQ4WE5oUmN3WnBqSHVITnI1c0pTNUpkZmVZMjlpR2dyOHR4UmJQVm9oLTlYT2M0YTRlX2VKRHc?oc=5"
-  },
-  {
-   "ts": "2026-12-21T00:58:12.764397+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>“Iran Could Attack U.S. Interests Outside West Asia” ... Iranian Military Spokesman</b>\n📰 파이낸셜뉴스 · Lun 21/12 01:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XVjVpdnZzdHJvSXZwUXBHZUlPaUVHVVJET3pPRFQtWEkyLXBNVjQyVUNXeUh0MUlyTy1PS2lnTERoZ3doSmJlZmxSbUxCRy1WY3JOSjJkT00?oc=5"
   }
  ],
  "daily_forecast": {
