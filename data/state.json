@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "2add2b622410",
-  "e532e00662d8",
-  "142fcacd486e",
-  "6f85a00c886e",
   "9bd9466b3069",
   "ee773e6a4241",
   "28c0c9f59a17",
@@ -3857,9 +3853,25 @@
   "4ae88aa7d0c0",
   "9ad7a9f538c8",
   "24896c30480e",
-  "814c59da2bb2"
+  "814c59da2bb2",
+  "245e67e175ca",
+  "1790debb9ef7",
+  "766a5f69019b",
+  "530e6c7ee4b2"
  ],
  "news": [
+  {
+   "title": "Ukraine claims first successful FP-7 ballistic missile strike",
+   "source": "Reuters",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+   "published": "2026-12-22T16:25:44+00:00",
+   "id": "766a5f69019b",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
    "source": "South China Morning Post",
@@ -4059,6 +4071,18 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94RVJDWGtyMTZ4U3RXNDllZTV3N2V5OWZZTmhYT0dPbFVqXzRnQVM1Zy1hVkU4aUFuWk9HcEJjX2w0bDN3VTVqeGczVWdXTzBzODhZakVMdW8zUQ?oc=5",
    "published": "2026-12-22T14:02:52+00:00",
    "id": "5d89bf04c49b",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Iran blames US for a rare drone strike in Iraq killing 3 Iranians and an Iraqi",
+   "source": "KCRA",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCNjh6Nzc5dzNGaXFScWs3ZlZUNHdvSWp2VTYySEJwLUxZbmtfQ2FpQ1l3NUhiOTRwMDdPSnc3TTA0bnhMYlE2T0VLQjdtQmNvTWYtcHdaV1gzaDVJOUdYQjNtdm5fdzkxM1FZT19tMEg3bnFvd3lpYzV3?oc=5",
+   "published": "2026-12-22T14:00:00+00:00",
+   "id": "245e67e175ca",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6235,34 +6259,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "YEAR - ENDER - 2026 brings renewed war and deeper humanitarian pain to Yemen",
-   "source": "aa.com.tr",
-   "theme": "Géopolitique",
-   "link": "https://aa.com.tr/en/middle-east/year-ender-2026-brings-renewed-war-and-deeper-humanitarian-pain-to-yemen/4165886",
-   "published": "2026-12-21T13:15:00+00:00",
-   "id": "672bac76107f",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Netanyahu claims Eisenkot canceled Iran strike; PM's party: 'He lies as naturally as he breathes'",
-   "source": "Ynetnews",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BdC1QTmxrU1l1R3dVZ3dXVHJoOFpMTGJ0cnNCMjE2b3pNRnBCU3l4dl9JVWdQWTZVTVB4cjhGSGtTMF90X0xvd0tMYmM2VWtPX3hvV3Nn?oc=5",
-   "published": "2026-12-21T13:15:00+00:00",
-   "id": "90cf3b5bb113",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "big|US10Y|2026-12-01": 1796141788.0832632,
   "news|bc7bf79254be": 1796143578.1034698,
   "brk|OIL|pwh|up|2026-11-30/2026-12-06": 1796143580.7953916,
   "news|64add071ba82": 1796145374.2161143,
@@ -7589,7 +7588,8 @@
   "news|5d89bf04c49b": 1797952583.4325666,
   "news|cbbca03bfd9f": 1797954368.1886578,
   "news|6c9d71298f7e": 1797955299.0854704,
-  "news|e632e2e869e7": 1797956185.187868
+  "news|e632e2e869e7": 1797956185.187868,
+  "news|245e67e175ca": 1797957976.1485002
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8077,6 +8077,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-22T16:46:16.148574+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran blames US for a rare drone strike in Iraq killing 3 Iranians and an Iraqi</b>\n📰 KCRA · Mar 22/12 15:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTFBCNjh6Nzc5dzNGaXFScWs3ZlZUNHdvSWp2VTYySEJwLUxZbmtfQ2FpQ1l3NUhiOTRwMDdPSnc3TTA0bnhMYlE2T0VLQjdtQmNvTWYtcHdaV1gzaDVJOUdYQjNtdm5fdzkxM1FZT19tMEg3bnFvd3lpYzV3?oc=5"
+  },
+  {
    "ts": "2026-12-22T16:16:25.187956+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate</b>\n📰 The Jerusalem Post · Mar 22/12 15:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbXlJUTJrZW9Da0NpZWNRcTI4SmlfTmU0WmlBX01KRDdCY1JJbFZUVUx0ZkVNaEVLSFVzLUFTWmRYUzdvdXdsRjVQMjQtdlg0MzlTUVlsYXpWYzdp?oc=5"
@@ -8370,11 +8375,6 @@
    "ts": "2026-12-21T18:16:21.743902+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says Fed should deliver big interest rate cut</b>\n📰 Yeni Safak English · Dim 20/12 19:47\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGlweGpCVDc0TGp1b0xsXzF3bktZWHB4cUZvekZJQnowU0VrSUlFalQ1Wk10MGttTHNSS3c0aGR6Y2x1WXNuSXNXWkdyaFk3R2NOemRtZm9SbWR1RENSNW1Mc1Q0WmdPdlpxODkxUzhVQ3c3UTVhSlV2ZFVnZU84WVVMa0tkNEdSTFJRUWloYnhiZnpMOUVn?oc=5"
-  },
-  {
-   "ts": "2026-12-21T18:16:20.951999+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Two more ships attacked in Hormuz as Iran remains defiant</b>\n📰 Al Jazeera · Lun 21/12 09:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5"
   }
  ],
  "daily_forecast": {
