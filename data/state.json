@@ -858,11 +858,6 @@
   }
  },
  "seen_news": [
-  "48586d89fbbf",
-  "45bcb1fafd1a",
-  "6f6e49f4d588",
-  "2d21c34be52c",
-  "56cc40c53f82",
   "c95ec55b8d81",
   "db609024c8e5",
   "0d2d95a5a743",
@@ -3857,7 +3852,12 @@
   "314086bd9848",
   "fdd7378f01d9",
   "9ada8621fe60",
-  "2f73ad9d2d4f"
+  "2f73ad9d2d4f",
+  "31a5ab21cbd5",
+  "d75a2c84bbb4",
+  "bc3d8d62a47d",
+  "22a8cdc8bd55",
+  "14ac5d62618e"
  ],
  "news": [
   {
@@ -3975,6 +3975,18 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3cnB4MHBnMXVQX184X0Z3V1UwZ1J0Rkp6UVMyZlh2dGI5WWZtWTFSS1llTXBIcy1zbW9PYUFGZlZQcGRMT2ZTdXZ2NWEyOEE4V3J6eDBfV3FvanU3?oc=5",
    "published": "2026-12-22T19:10:13+00:00",
    "id": "64cfb8784f09",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Report: Netanyahu ordered IDF to prepare to attack Iran without US, Zamir scuttled plan after CENTCOM opposition",
+   "source": "The Times of Israel",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNHVLdE0wclVMSlkzUVg1Tkxnd3psRWdrWkc1YnZnencxUnAzVUd1WDJWdkc0TjZPakQ3QWNuVHpIa1dWV1JHaDExLU5qNmtQdjc3aWVIMXlOaFBtZjdoVzNSWlhtRUZaaFlZaHdUZ0ZFazFWb2dLWkhIbVJObFRLeDhBMUNyN2p5VmVkMk1aUG1kdFFXSE55c29IcGFsMWVxVHpYM0NieFlhNDg2ZHpHRVFZcVphc3U0VER1SXYzMTJKdXhmVTZRYkRRNkc2bWdOU2o0VEgwRmkyaTNBc0xyaDlveVF5MFZHLVZ2OQ?oc=5",
+   "published": "2026-12-22T19:09:00+00:00",
+   "id": "d75a2c84bbb4",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6247,18 +6259,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump Now Says US Is ‘About to Win’ Iran War — After Having Repeatedly Declared ‘We’ve Already Won’",
-   "source": "Mediaite",
-   "theme": "Trump",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON09NcFVGQm1YYkJQTk1yUjVHeF9La2ZqOVp2eDM4d2VjMTk2ZGlieWVMN3gyeHBzRlJpaWoxZldneDlWUF9wV3FoQmRnQlBfbzdWamtWbks4WFN0eHM5OVA0ejJZamZqWlZuRnpxSVJ4UkF2a0E3QTBjUEEta1o3b0dFb1hzUmwzTzFud2VXazItLWZJMTc4U0VrTzdEa0M3VVdPNWtwaXoyd2lDQll0X0Zma1ZUU0VRdTlNQTNXaUg0TnM2TmxOMQ?oc=5",
-   "published": "2026-12-21T18:03:00+00:00",
-   "id": "bb75737fc55f",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7598,7 +7598,8 @@
   "news|04a448425e12": 1797977772.1914124,
   "brk|BTC|pwh|up|2026-12-21/2026-12-27": 1797977776.2941766,
   "big|BTC|2026-12-22": 1797977777.0757842,
-  "news|2f73ad9d2d4f": 1797980497.6019526
+  "news|2f73ad9d2d4f": 1797980497.6019526,
+  "news|d75a2c84bbb4": 1797981374.897795
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8086,6 +8087,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-22T23:16:14.897876+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Report: Netanyahu ordered IDF to prepare to attack Iran without US, Zamir scuttled plan after CENTCOM opposition</b>\n📰 The Times of Israel · Mar 22/12 20:09\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNHVLdE0wclVMSlkzUVg1Tkxnd3psRWdrWkc1YnZnencxUnAzVUd1WDJWdkc0TjZPakQ3QWNuVHpIa1dWV1JHaDExLU5qNmtQdjc3aWVIMXlOaFBtZjdoVzNSWlhtRUZaaFlZaHdUZ0ZFazFWb2dLWkhIbVJObFRLeDhBMUNyN2p5VmVkMk1aUG1kdFFXSE55c29IcGFsMWVxVHpYM0NieFlhNDg2ZHpHRVFZcVphc3U0VER1SXYzMTJKdXhmVTZRYkRRNkc2bWdOU2o0VEgwRmkyaTNBc0xyaDlveVF5MFZHLVZ2OQ?oc=5"
+  },
+  {
    "ts": "2026-12-22T23:01:37.602038+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>‘Disappointed So Far’: Trump Sours on Fed Chair Kevin Warsh, His Own Pick, After Second Rate Hike</b>\n📰 Benzinga · Mar 22/12 18:15\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLVp6TG96amJOWXhOY3Z3aXVEblBWUXZrRVlpVndtNDZFUkdhUXlTNFdQdHlOTnJKSHVzb09KeVZfOWtQaF8wb1RSbXU2NzR0aTVoUFI1c1N1SEtZbDY0TGE2MUR5czdIWUJWRkRMVUZoNUpuVmtNSHZNbDhIX1B0NzVranhpTHh1MHRfcnVON1hJQW9FNXVrVVd0ZFVxZTl2VHI1dHRDY1pITkNlUlkyWmo5bW1MTWJHZVI1VWxzZXFraC1Bd1AyYmxQTkJ5aDFTNXdUWGt0Y2xXNDVCYldB?oc=5"
@@ -8379,11 +8385,6 @@
    "ts": "2026-12-22T04:01:47.457352+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>After Netanyahu claims his Iran attack plan was nixed, Liberman says ex-PM gave IDF ‘illegal order’</b>\n📰 The Times of Israel · Mar 22/12 02:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEdNYnJTVjF3eDVUZXVWRzhJNEZGMll0cXotMGlfV2pEdEFGZ3BsaEF1clItV3dYZDZOTnhkRzRGM2hjWHhvTDl3SmJfdFU1UHljbE02bURGcEw3N284Z2s4WDhzaTlSbGpRNzBNcDRRZTZIT3hEQ1I5TFB5c2N0ZHk0UGpiQ1ZYUlB5THpEeDhDNzlUN3JtSngwZFd6M3pnVXo4d0Yzb1dMTWVnZm4wV282YlZFamw5OXVLb3Fyd1lGTnlsclHSAcsBQVVfeXFMT3IyYVlPRkthVjU5YUFrWEM1UGtwMjZtZkdSeC1qdmRGa0lrYmdjMC0xVzBYZnIxTUNfamF3WkloTzBRVEZNbEk4bXk3Q0oyaHF1SW5DQXJ4bFl2cGJVWS1TVjNrMVlNekpTZ2Jod3ZELTJMVjhsUkpSVC1ySHV5T2JMNkFKZktFUDJFREp6Tlg3QV9WSGZTcWNDU1ByTVJ0VjBudFZHWjdVR1hFX3J6S0I4RzBSSnZVbXB6dmtIRzFHZHNBT2psR2FxLWc?oc=5"
-  },
-  {
-   "ts": "2026-12-22T02:31:33.620729+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran claims missile and drone attack on US base in Kuwait as sirens sound</b>\n📰 foxnews.com · Mar 22/12 02:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait"
   }
  ],
  "daily_forecast": {
