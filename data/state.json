@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1797956155.6587718,
+   "ts": 1797978679.1090448,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.84,
-     "date": "2026-12-18",
-     "chg5": 0.05,
-     "chg20": -0.04,
+     "last": 2.87,
+     "date": "2026-12-21",
+     "chg5": 0.09,
+     "chg20": 0.1,
      "hist": [
-      2.16,
       2.2,
       2.25,
       2.26,
@@ -129,18 +128,18 @@
       2.77,
       2.81,
       2.86,
-      2.84
+      2.84,
+      2.87
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.15,
-     "date": "2026-12-21",
-     "chg5": 0.07,
-     "chg20": 0.0,
+     "last": 2.16,
+     "date": "2026-12-22",
+     "chg5": 0.09,
+     "chg20": 0.03,
      "hist": [
-      2.24,
       2.23,
       2.23,
       2.24,
@@ -259,18 +258,18 @@
       2.09,
       2.13,
       2.14,
-      2.15
+      2.15,
+      2.16
      ],
      "gold_rel": 1
     },
     "US2Y": {
      "name": "Taux US 2 ans",
-     "last": 4.81,
-     "date": "2026-12-18",
-     "chg5": 0.07,
-     "chg20": 0.05,
+     "last": 4.86,
+     "date": "2026-12-21",
+     "chg5": 0.14,
+     "chg20": 0.23,
      "hist": [
-      4.1,
       4.14,
       4.17,
       4.14,
@@ -389,16 +388,17 @@
       4.67,
       4.71,
       4.81,
-      4.81
+      4.81,
+      4.86
      ],
      "gold_rel": -1
     },
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 4.14,
-     "date": "2026-12-18",
+     "date": "2026-12-21",
      "chg5": 0.0,
-     "chg20": 0.26,
+     "chg20": 0.25,
      "hist": [
       3.63,
       3.63,
@@ -424,9 +424,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
-      3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -511,6 +508,9 @@
       3.89,
       3.89,
       3.89,
+      4.14,
+      4.14,
+      4.14,
       4.14,
       4.14,
       4.14,
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797974156.7532372,
+   "ts": 1797978679.1418564,
    "data": [
     {
      "title": "BOJ Core CPI y/y",
@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "68de862cddb1",
-  "7a10a2d167a0",
-  "f65c7e5e4972",
   "7c2627318fdc",
   "e899c220d594",
   "db4c92e09ebf",
@@ -3857,9 +3854,24 @@
   "0f3bd8cc7a85",
   "54e4edcf9773",
   "04a448425e12",
-  "24efb242a449"
+  "24efb242a449",
+  "9cec7f325d0f",
+  "69b6a9278496",
+  "ac81cce9c8dd"
  ],
  "news": [
+  {
+   "title": "Cost of living: Congress and Trump eye bipartisan deals on energy, food tariffs and taxes",
+   "source": "FOX 13 Tampa Bay",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU0RYdzNQcTVGR1dtTUdMZWFLczd4dUVmaEt2LWMtQ3hHZkVlVGwycnNqS2JtV0EzbVoyMG1ZSG1HaU80MkNOOHJNdzB1b2xwOTlKWlNBQzZiZmtKTHFjUlZ2RFlXYjVITVhJbEdoYU9zekl2aTdTbHdPU2haZEpuUUZXZkxDZVN4bm1sdDdnQkF1eG1jTDQ1VjFGUmxPaVlmLTVXTlRiY9IBrAFBVV95cUxOMlNhZE1ZMDNQcGFnQ2dySzlNbzkyOWwzWUxkMVBXeTB3ZVVlM0tYRDBHMjV1a2Q5dDFhZFhxWGNlQ0IzNUY5RldyMTRBVk94cmZ3eEpEQl93V2ZvTHJ4dkVBbmJkR1poT3VfMG8wU1EtemZmRDBDQmRybTgwX0xqVmt2MUdzc1hVeGp2cXo3TmxUTDlmTUNrblZoNVB3M3Jhckw0RUJxa0lLVDZ5?oc=5",
+   "published": "2026-12-22T21:46:59+00:00",
+   "id": "9cec7f325d0f",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
   {
    "title": "Key Takeaways from Russia’s War in Ukraine in 2026",
    "source": "Institute for the Study of War",
@@ -3904,6 +3916,18 @@
    "published": "2026-12-22T20:37:56+00:00",
    "id": "f510004c6957",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "What we know about Ukraine's new ballistic missile",
+   "source": "BBC",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Rb0YtanhOSk41RnEzalZTUFNGYUJhR2ZPRkFKTnplckVSRnFiaHE3cjByV1E3QWQzRVRHOTZMbGVfM2pPbW5ic3A2QVlyS0s3MjJ0NTZxemw?oc=5",
+   "published": "2026-12-22T20:04:03+00:00",
+   "id": "ac81cce9c8dd",
+   "impact": 2,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6232,30 +6256,6 @@
    "published": "2026-12-21T17:56:08+00:00",
    "id": "66fbc5b2f166",
    "impact": 3,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Costco cutting prices on steaks, baby wipes and more with tariff refund",
-   "source": "NewsNation",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSTdITE1yTnpxSHJDQkJEdWVwc3dSZ1VWM1k2emNfTkdrVVViT0NpU3JEbEhlTGVaa3RQYkhhcElURVB4TDhvVk84YWlsZ0lIcUpGVlVaYjVISEMyXzRHRlQ0NTBhSjF0bTMxR3NwR2s2TXRmeTJGUW5RZUlrVHJ1UDUwNlFUTXktVjViamFmbU01Z9IBlwFBVV95cUxNelA2aVplaWVXRDk4T1ZfZVBqOGFjaXFtYm1YN01fWlpsU2F6OXFDT1lVcGwtMlZhZk5ib19SZFN5dTNPa081ZUFVTFFVMVBYOGdLVjVPSUVNai0wMjhxOS1maTBFWUJRS3VYMHlDMG03cUFkMEZxVER6QVFLVGNiNzJaRDY4UVFNNXppUElEanFHUUxPTnY0?oc=5",
-   "published": "2026-12-21T17:45:58+00:00",
-   "id": "9a6e2629b6af",
-   "impact": 4,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
-   "source": "Axios",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmd3Z1l4eU5NRGZ1cmk4TmJ4eWhpM1BiVklVakttQjJxb3diN0RCX255bGlIYkl3SkJibS1Sekk3V0pvekFqcExBT0Q4U3NjYk1ZZGI1M0gzYU05bDN3YkU4T0VKQnliTE9tOWdTZ1RCalV5Q1NUazM3dEJZRElta0xvajY?oc=5",
-   "published": "2026-12-21T17:36:31+00:00",
-   "id": "fe4fcc81f36f",
-   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
