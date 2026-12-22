@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "02d8a228121e",
-  "62280f83077e",
-  "31a2109693bc",
-  "a7dd2076fa30",
   "5d172c622636",
   "c8496ca685af",
   "2d6ddffb0f5b",
@@ -3857,7 +3853,11 @@
   "62b328b16730",
   "efc61be4d99d",
   "aaab03125be1",
-  "5f0281fb0d9f"
+  "5f0281fb0d9f",
+  "698d7849634e",
+  "d3cfefe0f824",
+  "99b750a7c776",
+  "20ee89536808"
  ],
  "news": [
   {
@@ -4302,6 +4302,18 @@
    "impact": -1,
    "cat": "commerce",
    "raison": "baissier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Escalation of Tanker Attacks in the Middle East Supports Crude Oil Prices",
+   "source": "Barchart.com",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXBjWmZpMnBvR3lwelBQS2RwcVE1WHYzQkJCeEZEZkRkbnFXUmwyMERnNWgwSlN2SHhnVXplUjA5ZDczNFV4OVpPeXdrLUc5NWV2bFotUjFOQmc1YjBQM2MtUGFFSUI0ZW5zMmJDY2ZDd0RDOEl0dE03OW16Sm5pY2FhRFZXTGpfSDRsZnRYclF6Wkg5VFFlcWU1OGZPaWk1SjV6WU1BTlp2alljTnc4U3J2Qm5yYjhrbFE?oc=5",
+   "published": "2026-12-22T16:32:27+00:00",
+   "id": "99b750a7c776",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6247,22 +6259,9 @@
    "cat": "taux",
    "raison": "baissier or (taux)",
    "method": "mots-clés"
-  },
-  {
-   "title": "U.S.-Canada auto tariff fight could escalate in January",
-   "source": "Transport Topics",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jNHZWWDAtZWtWZmNxcVBsTFNBd1FmM19qcGNKeFFCQWFUUFI0WmxLWnJIcUpzZVp4TEg5MkJoY0xpMWVLNW5wQm5tbGlkWHEwMXVNWndGVkhWY2JZZzJlMmZ5a3RJREJOUEVR?oc=5",
-   "published": "2026-12-21T16:46:04+00:00",
-   "id": "cae6d3624a77",
-   "impact": 10,
-   "cat": "commerce",
-   "raison": "haussier or (commerce, géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "rep|recap|2026-12-01": 1796158917.4874756,
   "news|90f342d97149": 1796159775.044014,
   "news|1563e4d364d0": 1796164302.752644,
   "news|94c4fd58e76f": 1796165180.1360412,
@@ -7596,7 +7595,9 @@
   "news|801560d6a7e3": 1797969701.1837997,
   "news|1445c53315b6": 1797970571.6648011,
   "news|64cfb8784f09": 1797972390.5667784,
-  "news|aaab03125be1": 1797972394.3070004
+  "news|aaab03125be1": 1797972394.3070004,
+  "news|99b750a7c776": 1797973319.4163077,
+  "rep|recap|2026-12-22": 1797973322.5694742
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8084,6 +8085,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-22T21:02:01.587809+00:00",
+   "kind": "recap",
+   "text": "🌙 <b>BILAN DU JOUR — MARDI 22/12</b>\nOr : <b>-20.1$</b> depuis minuit · plus haut 3646.4 (00h25) / plus bas 3583.9 (14h00) · range 62$\n\n<b>➖ JOURNÉE SANS DIRECTION</b>\nPrévu ce matin : 📉 BAISSIER (-21) à 3618.9 → maintenant 3615.5 (-3.4$)\nRange : 62$ réalisé vs ~96$ attendu (65%)\nNiveaux touchés : S1, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 58% de bonnes directions (28 ✅ / 20 ❌ / 4 ➖ sur 52 jours)\n20 derniers jours : 39%  ·  ❌❌❌❌✅✅❌✅✅➖\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.02% · Taux 10 ans +0.1 pb · Pétrole +3.39% · EUR/USD -0.01% · S&P 500 -0.44% · Argent -1.60%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Escalation of Tanker Attacks in the Persian Gulf Supports Crude Oil Prices\n🟢 (+10) Taking stock of the trade war: Here’s where things stand as Trump’s 50% auto tariffs loom\n🟢 (+10) EU, Middle East powers warn escalation of war threatens global food, energy supplies\n🟢 (+10) Escalation of Tanker Attacks in the Middle East Supports Crude Oil Prices\n\n📅 <b>Demain (mercredi)</b>\n🔥 <b>14:30</b> 🇺🇸 Core PCE Price Index m/m (prév. 0.2%)\n🔥 <b>14:30</b> 🇺🇸 Final GDP q/q (prév. 4.3%)"
+  },
+  {
+   "ts": "2026-12-22T21:01:59.416386+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Escalation of Tanker Attacks in the Middle East Supports Crude Oil Prices</b>\n📰 Barchart.com · Mar 22/12 17:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXBjWmZpMnBvR3lwelBQS2RwcVE1WHYzQkJCeEZEZkRkbnFXUmwyMERnNWgwSlN2SHhnVXplUjA5ZDczNFV4OVpPeXdrLUc5NWV2bFotUjFOQmc1YjBQM2MtUGFFSUI0ZW5zMmJDY2ZDd0RDOEl0dE03OW16Sm5pY2FhRFZXTGpfSDRsZnRYclF6Wkg5VFFlcWU1OGZPaWk1SjV6WU1BTlp2alljTnc4U3J2Qm5yYjhrbFE?oc=5"
+  },
+  {
    "ts": "2026-12-22T20:46:34.307106+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense</b>\n📰 The Kyiv Independent · Mar 22/12 20:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVkFjd2RrN2RHcS1IRTRvX2tPa3lmZm5sNVZ6dWVHMUt6UGRCWGNBTXJ4ZmpudHdDc1FBRTB6b1dLM1g3bkJwUjBlajJLMUFQWGg1S3hnNkFwUU05em8zYS1fMzd5WlNzeDdqZ2lHclh6a05rWlVnMWE4Qy13ck1ORV9VTkhGV2lRQTFxdmJpdkxjMC0wNXp5NGhsRW02QUlCdnd4b0xWSWtiSFBVNkpMa09hZC1Ec2JzSGNuUllfd0c?oc=5"
@@ -8372,16 +8383,6 @@
    "ts": "2026-12-22T00:16:20.140186+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Calls for 3-Point Rate Cut, Claims \"$20 Trillion Gain Over 10 Years\" as White House and Fed Policies Collide</b>\n📰 BigGo Finance · Mar 22/12 01:05\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE1HSi1veEJGTmloUW1idFNRUEItWWJZbTY3ZkxpSGZ5eXJfMzF4d1k2R1ZIcVF3X2FzMUkzWkpwMUdqaG4wUmg0X2NPazBPTjE2SEYzN2hDRkVzdXB2SnhLM3c0V0FNWDE5OUZseWdxaGRVTTZoUFE?oc=5"
-  },
-  {
-   "ts": "2026-12-22T00:01:48.198474+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu claims Eisenkot canceled plans for new Israeli strikes on Iran</b>\n📰 New York Post · Lun 21/12 23:13\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXRXWm9QSUd0TkhkNHhIOHJWY05YM211SllTbFVKSHRWMllGYi1BeWI3NkdsOGQ1VXNaQnJMMW5rT0dYX2JubS1CQjBMLU8yaU84aGQybEdVUXdGaVVqOWVzNnNMYmxzb0JNOERWaG1xVlNzTWhXUjZvNjFNV0o5QTdRMDRKeUpCdzRtRlNSR2lXM2hEZWdWdXpYelA0d0Y2LWUtM1dpOHZEdw?oc=5"
-  },
-  {
-   "ts": "2026-12-22T00:01:47.417400+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu accuses Eisenkot and Liberman of nixing Iran strike</b>\n📰 Jewish Telegraphic Agency · Mar 22/12 00:21\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnB0dEdmcFVPM3ZZOUVwZXBZZ1IyN1hRVE9GN1Rid21yWVVWQnd1VTU0a1BiVVMwUExwR2JiNGg3SDhlaVpEd2tGRTdQNm9OYU0zTzZySl9WYmZzcC04dG1EQVFOTUg1NlVpNGtoNldKX093djNLTG1iOVhoakZaZVFqendQckhzZmNIWERocE1oOUNVZVlOMHRXaVh1RDdK?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8807,11 +8808,19 @@
    "mv": -42.8,
    "range": 79.2,
    "exp": 102.2
+  },
+  {
+   "date": "2026-12-22",
+   "dir": "down",
+   "res": "flat",
+   "mv": -3.4,
+   "range": 62.5,
+   "exp": 96.1
   }
  ],
  "evening_recap": {
-  "date": "2026-12-21T21:01:48.433197+00:00",
-  "text": "🌙 <b>BILAN DU JOUR — LUNDI 21/12</b>\nOr : <b>-48.8$</b> depuis minuit · plus haut 3708.0 (02h00) / plus bas 3628.8 (21h10) · range 79$\n\n<b>✅ PRÉVISION JUSTE</b>\nPrévu ce matin : 📉 BAISSIER (-16) à 3676.8 → maintenant 3634.0 (-42.8$)\nRange : 79$ réalisé vs ~102$ attendu (77%)\nNiveaux touchés : P, S1, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 58% de bonnes directions (28 ✅ / 20 ❌ / 3 ➖ sur 51 jours)\n20 derniers jours : 42%  ·  ➖❌❌❌❌✅✅❌✅✅\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.20% · Taux 10 ans +3.1 pb · Pétrole +1.24% · EUR/USD +0.27% · S&P 500 +0.63% · Argent -2.23%\n\n📰 <b>Ce qui a fait bouger</b>\n🔴 (-10) Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook\n🟢 (+10) U.S.-Canada auto tariff fight could escalate in January\n🟢 (+10) Oil prices approach Sh11,732 as fresh tanker attacks in Strait of Hormuz escalate supply fears\n🟢 (+10) Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz\n\n📅 <b>Demain (mardi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.",
+  "date": "2026-12-22T21:02:02.569434+00:00",
+  "text": "🌙 <b>BILAN DU JOUR — MARDI 22/12</b>\nOr : <b>-20.1$</b> depuis minuit · plus haut 3646.4 (00h25) / plus bas 3583.9 (14h00) · range 62$\n\n<b>➖ JOURNÉE SANS DIRECTION</b>\nPrévu ce matin : 📉 BAISSIER (-21) à 3618.9 → maintenant 3615.5 (-3.4$)\nRange : 62$ réalisé vs ~96$ attendu (65%)\nNiveaux touchés : S1, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 58% de bonnes directions (28 ✅ / 20 ❌ / 4 ➖ sur 52 jours)\n20 derniers jours : 39%  ·  ❌❌❌❌✅✅❌✅✅➖\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.02% · Taux 10 ans +0.1 pb · Pétrole +3.39% · EUR/USD -0.01% · S&P 500 -0.44% · Argent -1.60%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Escalation of Tanker Attacks in the Persian Gulf Supports Crude Oil Prices\n🟢 (+10) Taking stock of the trade war: Here’s where things stand as Trump’s 50% auto tariffs loom\n🟢 (+10) EU, Middle East powers warn escalation of war threatens global food, energy supplies\n🟢 (+10) Escalation of Tanker Attacks in the Middle East Supports Crude Oil Prices\n\n📅 <b>Demain (mercredi)</b>\n🔥 <b>14:30</b> 🇺🇸 Core PCE Price Index m/m (prév. 0.2%)\n🔥 <b>14:30</b> 🇺🇸 Final GDP q/q (prév. 4.3%)",
   "ai": false
  },
  "dp_last": {
