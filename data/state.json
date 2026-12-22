@@ -858,11 +858,6 @@
   }
  },
  "seen_news": [
-  "263f507e9444",
-  "48d4c261179e",
-  "6079bb25ce1e",
-  "7351aef32cca",
-  "ec71ba238e18",
   "48586d89fbbf",
   "45bcb1fafd1a",
   "6f6e49f4d588",
@@ -3857,7 +3852,12 @@
   "ed9841d247b2",
   "87127002b2e1",
   "ed100675c4ec",
-  "653a21c7d711"
+  "653a21c7d711",
+  "dccbc18d3894",
+  "314086bd9848",
+  "fdd7378f01d9",
+  "9ada8621fe60",
+  "2f73ad9d2d4f"
  ],
  "news": [
   {
@@ -4338,6 +4338,18 @@
    "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "‘Disappointed So Far’: Trump Sours on Fed Chair Kevin Warsh, His Own Pick, After Second Rate Hike",
+   "source": "Benzinga",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLVp6TG96amJOWXhOY3Z3aXVEblBWUXZrRVlpVndtNDZFUkdhUXlTNFdQdHlOTnJKSHVzb09KeVZfOWtQaF8wb1RSbXU2NzR0aTVoUFI1c1N1SEtZbDY0TGE2MUR5czdIWUJWRkRMVUZoNUpuVmtNSHZNbDhIX1B0NzVranhpTHh1MHRfcnVON1hJQW9FNXVrVVd0ZFVxZTl2VHI1dHRDY1pITkNlUlkyWmo5bW1MTWJHZVI1VWxzZXFraC1Bd1AyYmxQTkJ5aDFTNXdUWGt0Y2xXNDVCYldB?oc=5",
+   "published": "2026-12-22T17:15:09+00:00",
+   "id": "2f73ad9d2d4f",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6247,23 +6259,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "What to Know About John McEntee, a Trump Official Turned Influencer Who Calls the Iran War a 'Big, Fat Mistake'",
-   "source": "Time Magazine",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2prRWlsaW1JR0Y3NkNjdjktV1FCV0VwYlZrVERYQlI5SVNtOTF0VHY3TmJIYUI5dDBCaGl1d1ppcGRXMFVWMUd1X1FGdXVXNThoU2pmQm9mY29KMEN5aHIzRlJ2ZnpQWmd6Wno5R1NFN2ZxOGczengyczVWVXRnYjBzUHNUSlB3bUE?oc=5",
-   "published": "2026-12-21T17:56:08+00:00",
-   "id": "66fbc5b2f166",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|1563e4d364d0": 1796164302.752644,
-  "news|94c4fd58e76f": 1796165180.1360412,
   "news|5cbf1c7d9d89": 1796167886.9349875,
   "news|fe0ccedcda06": 1796167890.6059942,
   "big|USDJPY|2026-12-02": 1796169705.416409,
@@ -7599,7 +7597,8 @@
   "rep|recap|2026-12-22": 1797973322.5694742,
   "news|04a448425e12": 1797977772.1914124,
   "brk|BTC|pwh|up|2026-12-21/2026-12-27": 1797977776.2941766,
-  "big|BTC|2026-12-22": 1797977777.0757842
+  "big|BTC|2026-12-22": 1797977777.0757842,
+  "news|2f73ad9d2d4f": 1797980497.6019526
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8087,6 +8086,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-22T23:01:37.602038+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>‘Disappointed So Far’: Trump Sours on Fed Chair Kevin Warsh, His Own Pick, After Second Rate Hike</b>\n📰 Benzinga · Mar 22/12 18:15\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLVp6TG96amJOWXhOY3Z3aXVEblBWUXZrRVlpVndtNDZFUkdhUXlTNFdQdHlOTnJKSHVzb09KeVZfOWtQaF8wb1RSbXU2NzR0aTVoUFI1c1N1SEtZbDY0TGE2MUR5czdIWUJWRkRMVUZoNUpuVmtNSHZNbDhIX1B0NzVranhpTHh1MHRfcnVON1hJQW9FNXVrVVd0ZFVxZTl2VHI1dHRDY1pITkNlUlkyWmo5bW1MTWJHZVI1VWxzZXFraC1Bd1AyYmxQTkJ5aDFTNXdUWGt0Y2xXNDVCYldB?oc=5"
+  },
+  {
    "ts": "2026-12-22T22:16:17.075859+00:00",
    "kind": "big_move",
    "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Bitcoin\n+3 555 aujourd'hui = 1.5× l'ATR\n🥇 ⚪ neutre pour l'or"
@@ -8380,11 +8384,6 @@
    "ts": "2026-12-22T02:31:33.620729+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran claims missile and drone attack on US base in Kuwait as sirens sound</b>\n📰 foxnews.com · Mar 22/12 02:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait"
-  },
-  {
-   "ts": "2026-12-22T00:46:36.165269+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>White House official said to reject Netanyahu claim of planned mid-December Iran strike</b>\n📰 The Times of Israel · Lun 21/12 19:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxPSnB2RHhBazBsTjhOQ3l3LWg5VUZIMjJqZC0xTVRBN0toSU9CWl80VG5KQktmWkpYd1VsTnFWRi02MkNHVHhuOWh3ZTJVLXc5M3Mtc2JILXNPNHE3UlN0RGpCNGoyTjBGeEgtbTd1dC13Nk1icmhsc0FSOVViNkhFQ1lVd3VKWkFmbkNSa0VHZkZWSlpxOWw2RnJaVlZSRGhTdnMtTGpqUFR1ZnFRR2hjNk9wSERWSUFBTC1hMkNWTGxIRzBuY1ZNVUh4cE81UQ?oc=5"
   }
  ],
  "daily_forecast": {
