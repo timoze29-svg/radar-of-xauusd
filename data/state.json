@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "afecc8b945f2",
-  "92c6be1008ea",
-  "40920a98da6f",
   "68de862cddb1",
   "7a10a2d167a0",
   "f65c7e5e4972",
@@ -3857,7 +3854,10 @@
   "9c394b66594e",
   "2ca894cd5a6a",
   "0808e8951417",
-  "0f3bd8cc7a85"
+  "0f3bd8cc7a85",
+  "54e4edcf9773",
+  "04a448425e12",
+  "24efb242a449"
  ],
  "news": [
   {
@@ -4372,6 +4372,18 @@
    "published": "2026-12-22T16:25:44+00:00",
    "id": "766a5f69019b",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Eisenkot tells Knesset panel to probe Netanyahu’s claims about ordering Iran attack",
+   "source": "The Times of Israel",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOTFxLWdua2VfSmVhS2pMTnF0WGN4X19RdmtWOTVzUzhRbU5Pc0M1d3dPcFZwQk5URG82OHhqZFFKZHNKT0tvb0hzaGNvcmU5NElGNEg0a3pLOXBsUDIyWUpiT1phbFpHYUZURDh4MXRCUGs1TnRhZWFCeTMtUDZtbXBadmJKbHM3emJQaXo4MGJOSlFydDQtZjhRSi1nVkZWUUhTSExydTlmMWthUkHSAbMBQVVfeXFMUDFpanQzQkhlNVItSVcyUFp6TmhRQlozYk1Lc2RiaGpIOF9SOS1jZHdGdlJ5emJnczJsanJ6MHpnZVhNU0V6Z0ZwN18zdGs2b0h0S192bl8weWZlSFdnOGxWVVhDMnRQWHdQQ2FKTFZGRGtXbjN2ZExGSmpySlc1MDVCaFpGcl9TS0QtY0Nic1N2bGFWSzRLLUVuMjBad0pzZ2dlMXhqdUh4dlQtUGpFaDFKc28?oc=5",
+   "published": "2026-12-22T16:20:12+00:00",
+   "id": "04a448425e12",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6247,22 +6259,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
-   "source": "Fox News",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1p2Y3NYeUs4a2ZEQ05IeDIwRnRWRmM5TjdLNW9ZTTRsTXNIUEdRX2hMZEtjMXpETm9FdmhSd19penFZdG1mRDBDa1lBbXJyc3lwY2lNRjZtRFJURFR1QURuMmFqcmw3dWk3dkNXTTFsZjB5V3hMVFdONHR3cEp1TDlKT3ZCd25aOWhqM2NkUEhWVXhyMThiN2xKT1NMV3RPQWlULXB5NXBNRWt4QUNJeFR2NzY?oc=5",
-   "published": "2026-12-21T17:27:21+00:00",
-   "id": "bf13528a34e4",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|90f342d97149": 1796159775.044014,
   "news|1563e4d364d0": 1796164302.752644,
   "news|94c4fd58e76f": 1796165180.1360412,
   "news|5cbf1c7d9d89": 1796167886.9349875,
@@ -7597,7 +7596,10 @@
   "news|64cfb8784f09": 1797972390.5667784,
   "news|aaab03125be1": 1797972394.3070004,
   "news|99b750a7c776": 1797973319.4163077,
-  "rep|recap|2026-12-22": 1797973322.5694742
+  "rep|recap|2026-12-22": 1797973322.5694742,
+  "news|04a448425e12": 1797977772.1914124,
+  "brk|BTC|pwh|up|2026-12-21/2026-12-27": 1797977776.2941766,
+  "big|BTC|2026-12-22": 1797977777.0757842
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8085,6 +8087,21 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-22T22:16:17.075859+00:00",
+   "kind": "big_move",
+   "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Bitcoin\n+3 555 aujourd'hui = 1.5× l'ATR\n🥇 ⚪ neutre pour l'or"
+  },
+  {
+   "ts": "2026-12-22T22:16:16.294235+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Bitcoin</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 47 986 → prix : <b>48 539</b>\n\n🥇 Lecture or : <b>⚪ neutre pour l'or</b>\nCorrélation avec l'or : 20j -0.11 | 60j 0.15"
+  },
+  {
+   "ts": "2026-12-22T22:16:12.191532+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eisenkot tells Knesset panel to probe Netanyahu’s claims about ordering Iran attack</b>\n📰 The Times of Israel · Mar 22/12 17:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPOTFxLWdua2VfSmVhS2pMTnF0WGN4X19RdmtWOTVzUzhRbU5Pc0M1d3dPcFZwQk5URG82OHhqZFFKZHNKT0tvb0hzaGNvcmU5NElGNEg0a3pLOXBsUDIyWUpiT1phbFpHYUZURDh4MXRCUGs1TnRhZWFCeTMtUDZtbXBadmJKbHM3emJQaXo4MGJOSlFydDQtZjhRSi1nVkZWUUhTSExydTlmMWthUkHSAbMBQVVfeXFMUDFpanQzQkhlNVItSVcyUFp6TmhRQlozYk1Lc2RiaGpIOF9SOS1jZHdGdlJ5emJnczJsanJ6MHpnZVhNU0V6Z0ZwN18zdGs2b0h0S192bl8weWZlSFdnOGxWVVhDMnRQWHdQQ2FKTFZGRGtXbjN2ZExGSmpySlc1MDVCaFpGcl9TS0QtY0Nic1N2bGFWSzRLLUVuMjBad0pzZ2dlMXhqdUh4dlQtUGpFaDFKc28?oc=5"
+  },
+  {
    "ts": "2026-12-22T21:02:01.587809+00:00",
    "kind": "recap",
    "text": "🌙 <b>BILAN DU JOUR — MARDI 22/12</b>\nOr : <b>-20.1$</b> depuis minuit · plus haut 3646.4 (00h25) / plus bas 3583.9 (14h00) · range 62$\n\n<b>➖ JOURNÉE SANS DIRECTION</b>\nPrévu ce matin : 📉 BAISSIER (-21) à 3618.9 → maintenant 3615.5 (-3.4$)\nRange : 62$ réalisé vs ~96$ attendu (65%)\nNiveaux touchés : S1, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 58% de bonnes directions (28 ✅ / 20 ❌ / 4 ➖ sur 52 jours)\n20 derniers jours : 39%  ·  ❌❌❌❌✅✅❌✅✅➖\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.02% · Taux 10 ans +0.1 pb · Pétrole +3.39% · EUR/USD -0.01% · S&P 500 -0.44% · Argent -1.60%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Escalation of Tanker Attacks in the Persian Gulf Supports Crude Oil Prices\n🟢 (+10) Taking stock of the trade war: Here’s where things stand as Trump’s 50% auto tariffs loom\n🟢 (+10) EU, Middle East powers warn escalation of war threatens global food, energy supplies\n🟢 (+10) Escalation of Tanker Attacks in the Middle East Supports Crude Oil Prices\n\n📅 <b>Demain (mercredi)</b>\n🔥 <b>14:30</b> 🇺🇸 Core PCE Price Index m/m (prév. 0.2%)\n🔥 <b>14:30</b> 🇺🇸 Final GDP q/q (prév. 4.3%)"
@@ -8368,21 +8385,6 @@
    "ts": "2026-12-22T00:46:36.165269+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>White House official said to reject Netanyahu claim of planned mid-December Iran strike</b>\n📰 The Times of Israel · Lun 21/12 19:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxPSnB2RHhBazBsTjhOQ3l3LWg5VUZIMjJqZC0xTVRBN0toSU9CWl80VG5KQktmWkpYd1VsTnFWRi02MkNHVHhuOWh3ZTJVLXc5M3Mtc2JILXNPNHE3UlN0RGpCNGoyTjBGeEgtbTd1dC13Nk1icmhsc0FSOVViNkhFQ1lVd3VKWkFmbkNSa0VHZkZWSlpxOWw2RnJaVlZSRGhTdnMtTGpqUFR1ZnFRR2hjNk9wSERWSUFBTC1hMkNWTGxIRzBuY1ZNVUh4cE81UQ?oc=5"
-  },
-  {
-   "ts": "2026-12-22T00:46:31.643728+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu says he ordered preparations for major strike on Iran before leaving office</b>\n📰 Howl.link · Lun 21/12 20:53\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jbU55UHpBMGc4Q1dnal9pUm1aaVd2QWhYeDVUSlVKMmR5MjZodEd4NnFVUUdIR0E4NTVJ?oc=5"
-  },
-  {
-   "ts": "2026-12-22T00:16:20.935490+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>New Israeli prime minister to meet with President Trump amid major protests and Iran war</b>\n📰 NBC News · Mar 22/12 00:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxNMERTMllhTFJMTVpSX1JlUThqVGZsZmRaMlFyelByTWZ4ZXJVU0oxWno4ZkFXYXdkX1h5NnNsNVBueXdSaG5na1BjWTcyQ05JZFVyNUpTbWg5dENSNTBtZEctaURMQ0pDZVUtOWFETU9tZGhFYTIxcjgtUHhRS3dqYkdCS3YtenVYWGdfR0tSOHF0bUpzWFJPT1Zrdm5za0Z6WGpEOVFXQ1ZGZUZVcTRaUFlJcHBKUTVxVzBVWW9pQ2psR1E2VEtxVVJpUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-22T00:16:20.140186+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Calls for 3-Point Rate Cut, Claims \"$20 Trillion Gain Over 10 Years\" as White House and Fed Policies Collide</b>\n📰 BigGo Finance · Mar 22/12 01:05\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE1HSi1veEJGTmloUW1idFNRUEItWWJZbTY3ZkxpSGZ5eXJfMzF4d1k2R1ZIcVF3X2FzMUkzWkpwMUdqaG4wUmg0X2NPazBPTjE2SEYzN2hDRkVzdXB2SnhLM3c0V0FNWDE5OUZseWdxaGRVTTZoUFE?oc=5"
   }
  ],
  "daily_forecast": {
