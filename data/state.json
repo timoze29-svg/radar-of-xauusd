@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797913863.08531,
+   "ts": 1797917466.291436,
    "data": [
     {
      "title": "BOJ Core CPI y/y",
@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "04535872fcc8",
-  "f7c14bf91fb1",
-  "bb6756c2a7a7",
   "821855d2dd3c",
   "9a225ece2075",
   "bfff505bbd1c",
@@ -3857,7 +3854,10 @@
   "5094ba483111",
   "106b9047c31c",
   "0b3534f71fc2",
-  "38aa7b0791bb"
+  "38aa7b0791bb",
+  "7c92d9429199",
+  "6e2c4cb8435b",
+  "5ae4c226ba9b"
  ],
  "news": [
   {
@@ -3942,6 +3942,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Eisenkot: Netanyahu Didn't Tell Me of Last-Minute Order to Ready Iran Strike",
+   "source": "Haaretz",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOcEZoaUFReDNpLW1FaXFMVjR5V05xdFhqVlZ1dm5ST2VvcVdWUkxfaC02ZjJHV1BtUjd5RW41TlE1QmFxTEd4aXlUOFltQ0ljNERJNjdkWXNGazR3WDhGbUgtYWNTZ25uNjJVM0U0VEdlamFVOGpQbDhCSjhka2t3THQ1YTk1SnMxMmtkSnlxYzhWRkZSdmdyMW5Hd29ENVdXMnlsUFhDdEQ3c0d5YWpQT0JxaUdvQkQzVHJiLWs0LUtCWVZ3bzllX1FfSl95RFd1elJhTUI3RWZLcFRZbWROczBiczM3SWNCQ0VhcXB4Q2ZaZWloTHR6ejhTR2gyeEI5LWhnSThJbnJ1MWJkM3ZqZjh0dnVDbHBVLW81aHlyTTFLdw?oc=5",
+   "published": "2026-12-22T01:38:00+00:00",
+   "id": "7c92d9429199",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6247,18 +6259,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
-   "source": "Raleigh News & Observer",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWhzTU8zSzhTODNta2dUMUxiSEZLdVJDbTc3ZTdBaHRuQmxDdndsQzlkWkFHUGxmNHdmcXpWM2V6M2k0Mi1BZERYaFhJeURnWHBzRGp6RGppYlNEOXN2bUdzZE1sWndtSWYwSEE4cmlQOGU0cnhqNGZHM0NJd1o3dFc2RQ?oc=5",
-   "published": "2026-12-21T01:31:00+00:00",
-   "id": "22b4da99537f",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7606,7 +7606,8 @@
   "news|b20e052269c9": 1797914773.6140015,
   "news|ff99a857fc67": 1797914776.9724522,
   "news|6c2fc37a76cd": 1797916576.607573,
-  "brk|GOLD|pdh|dn|2026-12-22": 1797916577.8873687
+  "brk|GOLD|pdh|dn|2026-12-22": 1797916577.8873687,
+  "news|7c92d9429199": 1797917490.577985
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8094,6 +8095,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-22T05:31:30.578052+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eisenkot: Netanyahu Didn't Tell Me of Last-Minute Order to Ready Iran Strike</b>\n📰 Haaretz · Mar 22/12 02:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogJBVV95cUxOcEZoaUFReDNpLW1FaXFMVjR5V05xdFhqVlZ1dm5ST2VvcVdWUkxfaC02ZjJHV1BtUjd5RW41TlE1QmFxTEd4aXlUOFltQ0ljNERJNjdkWXNGazR3WDhGbUgtYWNTZ25uNjJVM0U0VEdlamFVOGpQbDhCSjhka2t3THQ1YTk1SnMxMmtkSnlxYzhWRkZSdmdyMW5Hd29ENVdXMnlsUFhDdEQ3c0d5YWpQT0JxaUdvQkQzVHJiLWs0LUtCWVZ3bzllX1FfSl95RFd1elJhTUI3RWZLcFRZbWROczBiczM3SWNCQ0VhcXB4Q2ZaZWloTHR6ejhTR2gyeEI5LWhnSThJbnJ1MWJkM3ZqZjh0dnVDbHBVLW81aHlyTTFLdw?oc=5"
+  },
+  {
    "ts": "2026-12-22T05:16:17.887436+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Or (XAUUSD)</b> casse le plus bas de la VEILLE\nNiveau : 3 628.80 → prix : <b>3 611.90</b>\nATR jour : 106.8$ | Pivot hebdo : 3693.7\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE en dessous dans <b>46%</b> des cas (extension médiane 12$, 688 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
@@ -8387,11 +8393,6 @@
    "ts": "2026-12-21T13:46:17.575187+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu Claims Eisenkot Nixed Iran Strike He Ordered Day Before Ouster</b>\n📰 Haaretz · Lun 21/12 14:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWE1OFVCOExRVUVQV2dhZUtzUFdJU1dySnhUTUlFM3pCeG1WYk91OE43ZjBoYU83dDFvOHBLalRMWW9GdnhyMVgxR2E0QTh4QUQ3VjdBZG0wRTBaSkZ4MHdDYUVDT29UdC13WkJHaDJfR041bklmbzZXTU1nSFVnd2FNcDcydHJoMXNRbXc1emsyNVl5Q0Jwa2dBRkJoVDhHQ1cwODVlUDJMR09mMUo4bG9Pb1RJdXRoYk1ZR3NqZHhVYnFvT2pFRlpmYVQ1SjZkTDZvR3dtYjVVZ2xFWU1mQUlhTVFHejM2OEtKTFlIejcxdEtWbDJGQk1rNVc3Z29wdG1iTDZRNEhMZFVFbXFoLVA3RlgwMk42OXFpSzFpN3I?oc=5"
-  },
-  {
-   "ts": "2026-12-21T13:46:16.724618+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran accuses UAE of 'interference' after ex-commander's strike claims</b>\n📰 Euronews.com · Lun 21/12 14:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQTDRKVlFoZWRUemFiOE1kX0JKbm1oV1FDeDNRaXM2c0phbGxpNEtVd016UkdHNnoyUXZqa3NTekVPT2xlRnJsSWYzMzBnQ3QwNHh4RU5pczdJVW1yeEE0TGE5eHB1UHEwcGFfN1R0ZzFfYko1dkczMFVqRnRjUFFSQkR4R0tQS0JSdkdwSjFscWhDQXRBYk1lWUxWdDVhZDNYSGRTdw?oc=5"
   }
  ],
  "daily_forecast": {
