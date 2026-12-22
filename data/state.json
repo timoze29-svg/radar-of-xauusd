@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "170dbf9aa7cd",
-  "e7df807e405c",
-  "00ff726970de",
-  "5a2ee97361e4",
   "736805cf8aa1",
   "8e84dc3e6f28",
   "9a45c5a6a3de",
@@ -3857,9 +3853,25 @@
   "f13808368288",
   "be6fc5ac936f",
   "1b029f14507c",
-  "1fe1004270df"
+  "1fe1004270df",
+  "07178bb6f28f",
+  "bc2b992b2d38",
+  "2dc09c3411a7",
+  "17500218a647"
  ],
  "news": [
+  {
+   "title": "Trump's Truth Social Video Attacking JD Vance's 'Socialist Agenda' Quietly Replaced With Praise for Trump",
+   "source": "International Business Times UK",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0NPbnphaW9WVWpiQlFmeFRmY1BnOXJDNzJENVZ0X25UX1BlMWZmYlZCNGk0ckNaQ1E3UVJHRW1GMDl0RFhIcU1OYmlFb3NiQXFsTjdCYU9UckVPOHN5U3hlcXA3QTBzMmRubGxMclNhRktfMlpab0JJOWotMnVIM0k1QlItX250TVFF?oc=5",
+   "published": "2026-12-22T12:14:02+00:00",
+   "id": "bc2b992b2d38",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Eisenkot Calls for Urgent Knesset Probe Into Netanyahu's Iran Strike Order",
    "source": "Haaretz",
@@ -6247,18 +6259,6 @@
    "cat": "fed",
    "raison": "baissier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump's War on Iran, Trade Policies Deepen US Inflation Fears",
-   "source": "Tasnim",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2RhMDJnTHVkNC1CV3AyQW55dUxqbElrT0FHWkdJSnNrSmlFV01wVUNteWtHdUxrY3hfNDBpSGc0U2RSUUg2ZDFBcTJ0eVFuX19GV3FvOUhWazFEakdXc2VHS2dNeWpZWUlIR0w4ZDZVTFU1SUxNM3pHWTRXaU95Y2RIVUl3NnpabnN4RVFjNTRXLUN2emtEUi03SlQ4MHd6SkdkSzI4UnZnQUFKYnN6QjNNSdIBuAFBVV95cUxPbkFBRk5EVER5OHN1TXFtWF91ZHY4eTFQaFVPMXdmWC1aUmdNUU9SQ3ByTmlZenFYNzk0Z1VZYlBnTWlvaHgwcGxMWEt0WXhQWXhya2RKSlNBT1NfTXV2VXhmR1Y1MlhYWHFhbkdGaFBfbjNmVUF5bmx3ZEdSbHZFSkU0VjFwVWhfNVlWdjZ5RHZwTFhESkwxX3plOERGT1NVUHl1cTJ2cWRya0NpRk9qRVpoT281dFVz?oc=5",
-   "published": "2026-12-21T07:54:52+00:00",
-   "id": "e224ef7a7b43",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7605,7 +7605,8 @@
   "news|8a5cc72a6a84": 1797936392.2868044,
   "news|7d69c4fd7740": 1797936396.104144,
   "news|6a4e49e70638": 1797939978.9876244,
-  "news|be6fc5ac936f": 1797941780.7844868
+  "news|be6fc5ac936f": 1797941780.7844868,
+  "news|bc2b992b2d38": 1797942694.0627925
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8093,6 +8094,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-22T12:31:34.062873+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's Truth Social Video Attacking JD Vance's 'Socialist Agenda' Quietly Replaced With Praise for Trump</b>\n📰 International Business Times UK · Mar 22/12 13:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0NPbnphaW9WVWpiQlFmeFRmY1BnOXJDNzJENVZ0X25UX1BlMWZmYlZCNGk0ckNaQ1E3UVJHRW1GMDl0RFhIcU1OYmlFb3NiQXFsTjdCYU9UckVPOHN5U3hlcXA3QTBzMmRubGxMclNhRktfMlpab0JJOWotMnVIM0k1QlItX250TVFF?oc=5"
+  },
+  {
    "ts": "2026-12-22T12:16:20.784559+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eisenkot Calls for Urgent Knesset Probe Into Netanyahu's Iran Strike Order</b>\n📰 Haaretz · Mar 22/12 12:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMingJBVV95cUxPcWk1TnBQWDdFaTNnNm9UY090eGQ4ZjJDMFdhandPNHp5ZFZ4c3ZWY2I1aDVwZzBqUzRHY2ozUDYxNzF0YzdkLU1vNDdUNW5PQ3ZpeHNOdFFWZ1c0a2dqUHdDLTVNS3FRVUJWVjR3TTlUNjZjRS1JNWl4S2t3aUpIOEItd2lNUjdUWl83UTdCQlEwOHVIdjMyZTM4dWZITGV3V3M5M2Z1dkhUMXBoRVloaXB4SU9jckVrbWNfaUk2TlpaNUdyNkxCeFFzeVBnanZGV3BtNk1IbnpVbHhrZU9MNUdyVElIdEdqN1JEM1Y0T0hQaHZaWmNRc0pWRTZ2RXE0bW1hYm5FQkp3c2tHV01tMHBaSko5M0JtZDFjZ2Zn?oc=5"
@@ -8386,11 +8392,6 @@
    "ts": "2026-12-21T15:46:53.033213+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -18)\nMoteurs principaux : Momentum or (vs MM50) (-14), Sentiment news 24h (+14), Taux US 10 ans (5j) (-10)"
-  },
-  {
-   "ts": "2026-12-21T15:16:15.927361+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu accuses Eisenkot of blocking Iran strike ordered before he left office</b>\n📰 Haaretz · Lun 21/12 14:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWE1OFVCOExRVUVQV2dhZUtzUFdJU1dySnhUTUlFM3pCeG1WYk91OE43ZjBoYU83dDFvOHBLalRMWW9GdnhyMVgxR2E0QTh4QUQ3VjdBZG0wRTBaSkZ4MHdDYUVDT29UdC13WkJHaDJfR041bklmbzZXTU1nSFVnd2FNcDcydHJoMXNRbXc1emsyNVl5Q0Jwa2dBRkJoVDhHQ1cwODVlUDJMR09mMUo4bG9Pb1RJdXRoYk1ZR3NqZHhVYnFvT2pFRlpmYVQ1SjZkTDZvR3dtYjVVZ2xFWU1mQUlhTVFHejM2OEtKTFlIejcxdEtWbDJGQk1rNVc3Z29wdG1iTDZRNEhMZFVFbXFoLVA3RlgwMk42OXFpSzFpN3I?oc=5"
   }
  ],
  "daily_forecast": {
