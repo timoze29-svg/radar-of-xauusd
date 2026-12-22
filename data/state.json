@@ -858,8 +858,6 @@
   }
  },
  "seen_news": [
-  "df205d878a20",
-  "4ec024137bf6",
   "54bf01575c28",
   "842abc969bcd",
   "b79561e5b23a",
@@ -3857,7 +3855,9 @@
   "0bdcebb9bf7f",
   "6fb0e585aac5",
   "5504aae30a13",
-  "3ed9298442e4"
+  "3ed9298442e4",
+  "4fb1a94d9974",
+  "e6ac7f1fa6f9"
  ],
  "news": [
   {
@@ -3885,16 +3885,28 @@
    "method": "IA"
   },
   {
+   "title": "UK borrows less than expected in November as debt interest rates fall",
+   "source": "The Guardian",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeDNDYjQ2eURaWlJKWkctcmk2bFdEb1luVXNhQVBfYWE2X3p5Njc4eHB6Z21ROXdtNVdxQkhUaks5TmdwR3lGSWZ6aERvWDBWUW9rckdIRkJDcFFhVnlZbVZrZ2pLZmlIMHhndktMTG5UY24xbUFzUzZLUXZrRDVuS2VkbDRZREY5MzJLcjZxcEU4RUNMZmFxWmpuN0VqbG5EUWluekZGUVk?oc=5",
+   "published": "2026-12-22T07:24:00+00:00",
+   "id": "e6ac7f1fa6f9",
+   "impact": 0,
+   "cat": "autre",
+   "raison": "aucun déclencheur",
+   "method": "mots-clés"
+  },
+  {
    "title": "Yemen’s children paying highest price of military escalation: UNICEF",
    "source": "Anadolu Ajansı",
    "theme": "Moyen-Orient",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORHF5Mk04NWl4dXRwc0IwYmR4NnlqOE5uS1V0UjZubVhYQS1hR1cxc2hka0p5ZHZNWW9ybmtVNHdoUm5KMmlibWRzcV9MdnAwQ2JGSGhmZXFYYVByakpCNVUwejBwbHBMZEtyYXc3aElXWmVzRHAwTHREaXFDc3VlcWhGOHRLS0QtYjRXNFZsY1dvNTNodDR4ekxWdFdvZHVrdTY4WGFmZ3BadmtJc3c1a2dR?oc=5",
    "published": "2026-12-22T06:40:44+00:00",
    "id": "52692215ad2f",
-   "impact": 6,
+   "impact": 0,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Impact humanitaire tragique mais sans effet direct sur les marchés financiers.",
+   "method": "IA"
   },
   {
    "title": "Iran vows to break US naval blockade in Strait of Hormuz",
@@ -3903,10 +3915,10 @@
    "link": "http://www.iranherald.com/news/279517807/iran-vows-to-break-us-naval-blockade-in-strait-of-hormuz",
    "published": "2026-12-22T06:30:00+00:00",
    "id": "80e82ee118bf",
-   "impact": 8,
+   "impact": 5,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Escalade militaire directe dans Ormuz stimulant fortement la demande de valeur refuge.",
+   "method": "IA"
   },
   {
    "title": "War and Civil Liberties",
@@ -3915,10 +3927,10 @@
    "link": "http://www.cambodiantimes.com/news/279517864/war-and-civil-liberties",
    "published": "2026-12-22T06:30:00+00:00",
    "id": "72b571733f83",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "impact": 0,
+   "cat": "autre",
+   "raison": "Article théorique ou sociologique sans incidence sur les marchés financiers.",
+   "method": "IA"
   },
   {
    "title": "Netanyahu accuses Eisenkot of cancelling Iran strike as US rejects claim: What happened?",
@@ -3927,10 +3939,10 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb2dWMVNhZEt1WnYtcmRyS0VPZ1g4enRZRUVrMThCTTl1cm5CWUhDZXo3ZUwyS2s0dnBHdDhLdG5PcDRnWTJSSVM3ZzlLYTF4MXZfaV94YXA0YjQ2aGFpR1N3Q3IwSlNCZmtFcTMzeXdMd2tJRTVJX090RkpXVTVhX3BmaTVDblgwby1zNFdCemRvNnlqRG1xVXJNaXdtMFhHakM1Z0wxQjVQWl9sSVRmbzZVbXA5a2VGalRseg?oc=5",
    "published": "2026-12-22T06:24:37+00:00",
    "id": "94268f75eb18",
-   "impact": 3,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Révélations sur une frappe avortée, escalade immédiate évitée à court terme.",
+   "method": "IA"
   },
   {
    "title": "US/Israel-Iran peace deal possible? What UAE residents need to know today (Dec. 22)",
@@ -3939,10 +3951,10 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUDJBa0JYdzlMRkV3bXQxX0NCa1M0b05UOTBhNW40S1hobXotc3BseG52Vi1CSWpuQlVxVHNyZ2NaM213YWRCYjRTT1lHd01mNFVPcWdZSjFneEtXdGs3T28xQTV1WGtMNVlVUnpJel9pTDNmN2d6UXZpMjl6VGJrSVRaMUFVYzZVc3dYNTg2YV9Hc1V1SVR3bEF1TVAxVXNfQlFtbzBraFNaaFd2QUJGa2Z6dXhyTnllSHRyY1k5YmnSAdMBQVVfeXFMTng4emVqRGpIMngxZlpNUnU3V1dxd1Q3ZnlFaTBZMnhfZVN3NWo5VUJsb3BJbkVUV3Y3blBuREh6bTBBTTZYMkxvT2loWWt2Q2ZNcmFPaHQwZDByQ1JHMklGQy1HX0YxajNLQ1pyUkJyT3lVRlhnQVZrcUF3ZTdzSVRmWjNfcGYtLVJPa2l3SE5waTlHQXJEVmFjaWh3NzJ4YURhVTFJYWkxS09BdTdEaGxWVGxWWnVfZElPVGJBY0NOTDdEd1F0ZmpxUWRlWTFzLVRETQ?oc=5",
    "published": "2026-12-22T06:12:57+00:00",
    "id": "621d7bb2b66a",
-   "impact": -6,
+   "impact": -2,
    "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Espoirs d'apaisement diplomatique réduisant la prime de risque géopolitique sur l'or.",
+   "method": "IA"
   },
   {
    "title": "Trump slaps 100% tariff on anthracite coal imports on national security grounds",
@@ -3951,10 +3963,10 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQlBxTF8yVHZXZC1CdENMelR4dVk4ZTJyUW8yVHdoc2tuRVJuWV8tYWkzU3FqdkE5RUhINjhiZ2tGOU05VlZLT083c2xDQUtCYVo2dTM0TjYwTjZfRG9QRkFOS1FPZmlZd05ZQlVGMUx0TmF5WC1kMFdjSEMwb3ZWWjJNZU5kX0hadkh6Z0dubGo3SmZ6V0lEQzlkODQzQWM5XzVGMU5jdHlpWHZYRHVfbDFSR21UeHM?oc=5",
    "published": "2026-12-22T05:38:08+00:00",
    "id": "3f2a94a2bc97",
-   "impact": 5,
+   "impact": 1,
    "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
+   "raison": "Tarif protectionniste ciblé, légèrement inflationniste mais à portée économique très limitée.",
+   "method": "IA"
   },
   {
    "title": "Gadi Eisenkot rules out halting Gaza strikes ahead of Donald Trump meeting",
@@ -3963,10 +3975,10 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRUWhRMlFBNHBLb3NGZXN5a1ljNkJqMWhGT2dEOXVYUmdjdFdWSUMzMnNJNXREUEZ1TGcyYVg3elY3WS1UQjk4YnltdVJqODZRVVplendYQndNSHlFX2ZjLUlzZmoyTnNtMGpPV0ZseGhZOVdTTFc2a3FyYw?oc=5",
    "published": "2026-12-22T05:14:07+00:00",
    "id": "19b79af78f18",
-   "impact": -4,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "désescalade (attaque écartée / reportée) → baissier or",
-   "method": "mots-clés"
+   "raison": "Maintien des opérations à Gaza soutenant marginalement la prime de risque géopolitique.",
+   "method": "IA"
   },
   {
    "title": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
@@ -3975,10 +3987,10 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv?oc=5",
    "published": "2026-12-22T05:01:21+00:00",
    "id": "16b29289c37d",
-   "impact": 3,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Perspective d'un conflit prolongé en Ukraine maintenant un niveau de risque résiduel.",
+   "method": "IA"
   },
   {
    "title": "Russia's Conventional Long-Range Strike Forces at the end of 2026",
@@ -3987,10 +3999,10 @@
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUlsNzVsVC04SERMYkVUckNCR2gxeF9NQ1hMdTU1WUJTTlBaZGZLZjRiQTN4Y2h1aWRWbFFkSnNvV1ZNQlBBc3prOWMtOEU1LWlNQ3MtYXJWdGRfd2VoNWt0UThpb3pOblQ1Yy1hZWNXZ3RlZjcwdVpVWUw3RE9tRjV3?oc=5",
    "published": "2026-12-22T05:00:45+00:00",
    "id": "38aa7b0791bb",
-   "impact": 6,
+   "impact": 0,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Analyse stratégique prospective sans incidence immédiate sur les flux de marché.",
+   "method": "IA"
   },
   {
    "title": "Gold hits near three-week low as US rate hike bets weigh",
@@ -4001,8 +4013,8 @@
    "id": "4e22daf94746",
    "impact": -6,
    "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
+   "raison": "Anticipations de durcissement monétaire de la Fed et dollar fort pénalisant l'or.",
+   "method": "IA"
   },
   {
    "title": "Ahead of Trump meeting, Eisenkot challenges Netanyahu’s account of canceled Iran strike",
@@ -4011,10 +4023,10 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qRk83MmFJYVJrcVUyRkg4N3ZYbWFBZk9VRk1QVVBYNlRvd21MNHVIbFFuTDluSGpiRW41MmtCYUVSeVFTSzFHeGZwUFhQSnlmb2N5bTh3?oc=5",
    "published": "2026-12-22T04:04:20+00:00",
    "id": "b20e052269c9",
-   "impact": 8,
+   "impact": 0,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Polémique politique interne en Israël sans catalyseur direct pour les marchés financiers.",
+   "method": "IA"
   },
   {
    "title": "Kim Jong Un calls for more nuclear forces in 2027",
@@ -4023,34 +4035,10 @@
    "link": "https://www.mynbc5.com/article/kim-jong-un-nuclear-forces-2027-north-korea/74765213",
    "published": "2026-12-22T04:00:00+00:00",
    "id": "88e36cd59430",
-   "impact": 6,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Gadi Eisenkot questions Netanyahu last - minute order to attack Iran",
-   "source": "jpost.com",
-   "theme": "Géopolitique",
-   "link": "https://www.jpost.com/israel-news/article-918939",
-   "published": "2026-12-22T04:00:00+00:00",
-   "id": "a72556776b60",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Report : $455 million in public funds went to groups that backed terror or praised violence * WorldNetDaily * by Morgan Sweeney , The Center Square",
-   "source": "wnd.com",
-   "theme": "Géopolitique",
-   "link": "https://www.wnd.com/2026/12/report-455-million-public-funds-went-groups-that/",
-   "published": "2026-12-22T04:00:00+00:00",
-   "id": "82bf31ed2b7e",
-   "impact": 5,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Rhétorique nucléaire nord-coréenne habituelle à horizon lointain, effet de marché négligeable.",
+   "method": "IA"
   },
   {
    "title": "Iran claims strike on US air defence system at Kuwait Ali Al Salem air base",
@@ -4059,10 +4047,34 @@
    "link": "https://www.moneycontrol.com/world/iran-claims-strike-on-us-air-defence-system-at-kuwait-s-ali-al-salem-air-base-watch-article-14108815.html",
    "published": "2026-12-22T04:00:00+00:00",
    "id": "552ac72b8877",
-   "impact": 8,
+   "impact": 6,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Attaque iranienne directe contre une base américaine, forte prime de risque refuge.",
+   "method": "IA"
+  },
+  {
+   "title": "Gadi Eisenkot questions Netanyahu last - minute order to attack Iran",
+   "source": "jpost.com",
+   "theme": "Géopolitique",
+   "link": "https://www.jpost.com/israel-news/article-918939",
+   "published": "2026-12-22T04:00:00+00:00",
+   "id": "a72556776b60",
+   "impact": 0,
+   "cat": "géopolitique",
+   "raison": "Frictions politiques sur des événements passés, impact direct nul sur les marchés.",
+   "method": "IA"
+  },
+  {
+   "title": "Report : $455 million in public funds went to groups that backed terror or praised violence * WorldNetDaily * by Morgan Sweeney , The Center Square",
+   "source": "wnd.com",
+   "theme": "Géopolitique",
+   "link": "https://www.wnd.com/2026/12/report-455-million-public-funds-went-groups-that/",
+   "published": "2026-12-22T04:00:00+00:00",
+   "id": "82bf31ed2b7e",
+   "impact": 0,
+   "cat": "politique US",
+   "raison": "Polémique politique américaine sans répercussion macroéconomique ou sur les taux.",
+   "method": "IA"
   },
   {
    "title": "US approves possible sale to Saudi of ballistic missile warning , satellite communications system",
@@ -4071,10 +4083,10 @@
    "link": "https://whbl.com/2026/12/21/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system/",
    "published": "2026-12-22T04:00:00+00:00",
    "id": "61b88166dd4c",
-   "impact": 6,
+   "impact": 0,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Vente d'armement de routine, effet négligeable à court terme sur les cours.",
+   "method": "IA"
   },
   {
    "title": "Trump to meet Israel's Eisenkot as Iran war and Gaza rebuild hang in balance",
@@ -4095,10 +4107,10 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeXVjR2NuS29tR1BHdzlVQkN0aVU3YnB5Z2ZaY2d4U3pVNTJpVW9WaHU5ZXpMNVdLSjFrWnVTNDl6dTdNQV95TXBlVjRxMVFQRzZhTWZDOW5QVTAxeHZ2ZkpUMm9YTjNkc1N2c0txS29EamNVemNJQkUwMEZYOUJPc1B4TGpJWTE4Zzg1TXNFaVpkQy14NnV5RDVIX0pGSi1naVBnT0dXYTBNOER2S3BvNkMxVk1xX3laM2hrS0sydk5ZbDFpYjBUWDV2UdIBywFBVV95cUxPcm50Y1N3NVlGby1PbmhmZW5IU0ZjSXplOTFYWG9LRm8zdFc5ajRRcmV3enVzLXNHV0Rqd1lEN0dObjV0WUhFSC1jb0xHS01JckFESjZUZDlaVjBnRndXWGtLNG02akl0eU5teVBOQ1VYd3hEb2daTlhuM05jY05aaUtPX1NURXAtVlRCMkVwSDZUbkJKT1Vhb1Fxdy1fcmstUHlMYzYyWjF6M2ZyZVBxT080VG05Q1Z3eEw2N3dlQzRsS1hKbFNMQmtwVQ?oc=5",
    "published": "2026-12-22T03:13:26+00:00",
    "id": "4208ebc78328",
-   "impact": 8,
+   "impact": 6,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Frappes contre des défenses américaines au Koweït, risque aigu d'escalade régionale.",
+   "method": "IA"
   },
   {
    "title": "U.S. forces launch strike in Iraq against Iranian-backed militia, official says",
@@ -4107,10 +4119,10 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakNRU2wzTnlsSFhFcmtXU1pMaTNsUy1GZmJsVmwxY0pHVUNzLWpPVUZoWFNpWEFveFMybzlRU3VyNUtxR1JxYUZvNWRrYTVKVkhNWDU2dlU0U2NGUmQ4NkJWSUdNQVpuRlRxRVY0Qm5nYlJFbE9SVkJ0LWRuX2UwRVlHZWZLQms0M2I2eE05ejBOOUpQbnYwNlFyYU5aajI5X1NubE1pdmU4aGEyVzVXWlZ0VTV3anZQQzJV?oc=5",
    "published": "2026-12-22T03:09:08+00:00",
    "id": "2580f5a92679",
-   "impact": 6,
+   "impact": 2,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Frappes américaines de riposte ciblées entretenant des tensions régionales sans conflagration.",
+   "method": "IA"
   },
   {
    "title": "US yields rise as Fed path, risk appetite gauged",
@@ -4119,10 +4131,10 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEs0NGdDOEV2RmN4ZjNNd0VZd3FmUWw2ZXl5RFhEVVlSeWVSUGMxNWJZQTZXUXBKdUllVFQ1RXJ3NXFjYm5KMmxxc0hrWWRrZXk3c2dpVWpudFVmYVA1cVc1WXp4SFY2MnVKTzJmb2tuOG5tSG1rMTRMaTVzQWVYSmVyNmcyQnZhQzdmOTd0TnJpZDBiUjh5T0c5Ylc?oc=5",
    "published": "2026-12-22T03:00:00+00:00",
    "id": "68c657ba35e2",
-   "impact": -5,
+   "impact": -3,
    "cat": "taux",
-   "raison": "baissier or (taux)",
-   "method": "mots-clés"
+   "raison": "Hausse des rendements obligataires américains augmentant le coût d'opportunité de l'or.",
+   "method": "IA"
   },
   {
    "title": "U.S. Treasury Yields Surge Past 5%, Fed Rate-Hike Bets Mount as Gold Falls to Near Three-Week Low and Heads for Worst Year Since 2013",
@@ -4131,9 +4143,21 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQTG5aQXZnbVNMRUtkX1JfR2U4cEpvTkJyZTRNR0xPT3ZmUm50dTYyajdrbjhtSUpNZmRxdk9iZkZvZUJrMnZBRWdydkFaQ1FMX3hWMG14cWdOM0I5Ujg0M1RfZTBBbC1xTWdLTjdDUGVhYmVLWFE?oc=5",
    "published": "2026-12-22T02:55:00+00:00",
    "id": "106648847ab8",
-   "impact": -5,
+   "impact": -8,
    "cat": "taux",
-   "raison": "baissier or (taux)",
+   "raison": "Rendements obligataires à 5% et Fed hawkish très destructeurs pour l'or.",
+   "method": "IA"
+  },
+  {
+   "title": "Assassinated scientist led Iran's chemical weapons effort, sources say",
+   "source": "Axios",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFZBeUdKNkNWUUJXcld3bE9ITkdNVHVtUjdxNTdNTHdFblJud19qOFNwdFpyWkZhdTFRRVB6bVZ0TTg3eUswRW5jUTdJNzdoS0RVS3VDOVJpODZIS1JwOXQxYnFiaF9hVHJfdGlXTXZIWVVMWWtacFBpaGdJNk9BZGNnTQ?oc=5",
+   "published": "2026-12-22T02:16:17+00:00",
+   "id": "4fb1a94d9974",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -4143,10 +4167,10 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEdNYnJTVjF3eDVUZXVWRzhJNEZGMll0cXotMGlfV2pEdEFGZ3BsaEF1clItV3dYZDZOTnhkRzRGM2hjWHhvTDl3SmJfdFU1UHljbE02bURGcEw3N284Z2s4WDhzaTlSbGpRNzBNcDRRZTZIT3hEQ1I5TFB5c2N0ZHk0UGpiQ1ZYUlB5THpEeDhDNzlUN3JtSngwZFd6M3pnVXo4d0Yzb1dMTWVnZm4wV282YlZFamw5OXVLb3Fyd1lGTnlsclHSAcsBQVVfeXFMT3IyYVlPRkthVjU5YUFrWEM1UGtwMjZtZkdSeC1qdmRGa0lrYmdjMC0xVzBYZnIxTUNfamF3WkloTzBRVEZNbEk4bXk3Q0oyaHF1SW5DQXJ4bFl2cGJVWS1TVjNrMVlNekpTZ2Jod3ZELTJMVjhsUkpSVC1ySHV5T2JMNkFKZktFUDJFREp6Tlg3QV9WSGZTcWNDU1ByTVJ0VjBudFZHWjdVR1hFX3J6S0I4RzBSSnZVbXB6dmtIRzFHZHNBT2psR2FxLWc?oc=5",
    "published": "2026-12-22T01:46:53+00:00",
    "id": "97f0eeae1a52",
-   "impact": 8,
+   "impact": 0,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Querelle politique interne israélienne sans implications directes pour le marché mondial.",
+   "method": "IA"
   },
   {
    "title": "Trump imposes 100% tariff on anthracite coal imports, citing national security",
@@ -4155,10 +4179,10 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR3pFX3RoZEdaQnVFckV4d0pWaEdSbGFJREJmT2lDc2VCaEtRN2ZXb0k1NzloQUY3aFJObEVhRUhGRW4xSlpwLW1taEFpZlFUTlhDY3NFTVF5eWY2NldCYWRtcDhJYlVaOWRTNzYzQzVyUW5uZlJKMUd6bXBiWlBBZE1FRkt1b2NFSmdEekxhVkphcEh4cnRTeUUzQ09EeVExYzc2dlo0ak5MazNFZjVmd2pwX2JObW5Q?oc=5",
    "published": "2026-12-22T01:39:04+00:00",
    "id": "c88f5a31753c",
-   "impact": 5,
+   "impact": 1,
    "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
+   "raison": "Mesure protectionniste très sectorielle, effet inflationniste et macroéconomique marginal.",
+   "method": "IA"
   },
   {
    "title": "Eisenkot: Netanyahu Didn't Tell Me of Last-Minute Order to Ready Iran Strike",
@@ -4167,10 +4191,10 @@
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOcEZoaUFReDNpLW1FaXFMVjR5V05xdFhqVlZ1dm5ST2VvcVdWUkxfaC02ZjJHV1BtUjd5RW41TlE1QmFxTEd4aXlUOFltQ0ljNERJNjdkWXNGazR3WDhGbUgtYWNTZ25uNjJVM0U0VEdlamFVOGpQbDhCSjhka2t3THQ1YTk1SnMxMmtkSnlxYzhWRkZSdmdyMW5Hd29ENVdXMnlsUFhDdEQ3c0d5YWpQT0JxaUdvQkQzVHJiLWs0LUtCWVZ3bzllX1FfSl95RFd1elJhTUI3RWZLcFRZbWROczBiczM3SWNCQ0VhcXB4Q2ZaZWloTHR6ejhTR2gyeEI5LWhnSThJbnJ1MWJkM3ZqZjh0dnVDbHBVLW81aHlyTTFLdw?oc=5",
    "published": "2026-12-22T01:38:00+00:00",
    "id": "7c92d9429199",
-   "impact": 8,
+   "impact": 0,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Débat rétrospectif au sein du commandement israélien sans incidence immédiate.",
+   "method": "IA"
   },
   {
    "title": "Iran claims missile and drone attack on US base in Kuwait as sirens sound",
@@ -4179,10 +4203,10 @@
    "link": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
    "published": "2026-12-22T01:15:00+00:00",
    "id": "8836c75a0c86",
-   "impact": 8,
+   "impact": 6,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Attaque revendiquée contre une base américaine activant un puissant réflexe refuge.",
+   "method": "IA"
   },
   {
    "title": "Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue",
@@ -4191,34 +4215,10 @@
    "link": "https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue",
    "published": "2026-12-22T01:15:00+00:00",
    "id": "f4ba205b2565",
-   "impact": -4,
-   "cat": "géopolitique",
-   "raison": "désescalade (attaque écartée / reportée) → baissier or",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Sony to receive $500 million in tariff refunds but judge says it wont have to give any to customers",
-   "source": "fortune.com",
-   "theme": "Géopolitique",
-   "link": "https://fortune.com/2026/12/21/sony-500-million-tariff-refunds-lawsuit-none-to-playstation-ps5-customers/",
-   "published": "2026-12-22T01:15:00+00:00",
-   "id": "d02bb78ac825",
    "impact": 4,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Goldman , JPMorgan , UBS deepen UAE wealth push despite war",
-   "source": "businesstimes.com.sg",
-   "theme": "Géopolitique",
-   "link": "https://www.businesstimes.com.sg/companies-markets/banking-finance/goldman-jpmorgan-ubs-deepen-uae-wealth-push-even-war-drags",
-   "published": "2026-12-22T01:15:00+00:00",
-   "id": "dcafb0330407",
-   "impact": 6,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Persistance du conflit avec l'Iran et perturbations maritimes soutenant la prime géopolitique.",
+   "method": "IA"
   },
   {
    "title": "Dmitry Trenin : Russia is moving closer to peace in Ukraine than to war with NATO",
@@ -4227,10 +4227,10 @@
    "link": "http://www.heraldglobe.com/news/279517528/dmitry-trenin-russia-is-moving-closer-to-peace-in-ukraine-than-to-war-with-nato",
    "published": "2026-12-22T01:15:00+00:00",
    "id": "b57901686e81",
-   "impact": 6,
+   "impact": -2,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Perspective d'apaisement en Ukraine réduisant la prime de risque géopolitique globale.",
+   "method": "IA"
   },
   {
    "title": "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas",
