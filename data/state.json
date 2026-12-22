@@ -858,14 +858,6 @@
   }
  },
  "seen_news": [
-  "605ccb83cda2",
-  "2e68e4e8e8bc",
-  "ad99da70859f",
-  "a47a5ea449fc",
-  "866155ab082f",
-  "d8bfb9d6ed4f",
-  "b5dd7ae4e0d8",
-  "c3945291de7b",
   "fb2dd9a88bcd",
   "070a86516af3",
   "4ec0adb90e61",
@@ -3857,7 +3849,15 @@
   "19adfa03d82d",
   "8e02fc1ef1a2",
   "6f5c3ddd555c",
-  "c8a1bc83117a"
+  "c8a1bc83117a",
+  "55936ad6e536",
+  "c2008f72d85c",
+  "e56b7f3c0764",
+  "658dc4e4ce47",
+  "63c20f2b94c7",
+  "38dfa63fa7de",
+  "f4de19964989",
+  "c90519984593"
  ],
  "news": [
   {
@@ -4026,6 +4026,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Aftermath of strike in Sanaa amid Houthi-Saudi escalation | Photos | GMA News Online",
+   "source": "GMA Network",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZEp2Z045Q01uaG5BbzhDQVJTT0hpQldzVExJcC1KN0hxTnVQZ0xuMk5Zb1ZNMDRZTFcxWlJIUVdoaVFiNmNEOTF4a3BYTXlDbG9vWkJpV0xiU0Z5YUR4cWNuaWc4Nzk0Z0hvS1VRRVdIMGJ4MHNUb1ZVUGEwMWdUUEl6WVpBcTQ0UjVPU0pjVjlNSmtNUlJCVGNrUjdSLVdWbTJtVlY1ZmJLQ1lhRTFLSTJucmk?oc=5",
+   "published": "2026-12-22T14:46:52+00:00",
+   "id": "38dfa63fa7de",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6247,23 +6259,9 @@
    "cat": "fed",
    "raison": "baissier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Netanyahu accuses Eisenkot and Liberman of halting preparations for a strike on Iran",
-   "source": "Israel National News",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yT0FidWNGckZPVUQxczZmVG5mSVJFd2JnektqRGFOSWF3ZUNyWTZkazdWR1RGZEUxcW5RVDVDSkFRcEdrLWJzWGd2UDdIaUZDTmt5LWFfcmN1QQ?oc=5",
-   "published": "2026-12-21T13:16:00+00:00",
-   "id": "81cbe2bcb5fd",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|3b2a3cdf33ab": 1796147174.3442018,
-  "news|56a982c650cf": 1796147175.393895,
   "news|d716310ca8f7": 1796151700.7824047,
   "big|USDJPY|2026-12-01": 1796151704.9008782,
   "news|9fe2bf31faee": 1796152566.8069208,
@@ -7587,7 +7585,8 @@
   "news|e632e2e869e7": 1797956185.187868,
   "news|245e67e175ca": 1797957976.1485002,
   "news|1d3db5e5db38": 1797959773.133043,
-  "news|19adfa03d82d": 1797960690.1602142
+  "news|19adfa03d82d": 1797960690.1602142,
+  "news|38dfa63fa7de": 1797961575.8681698
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8075,6 +8074,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-22T17:46:15.868242+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Aftermath of strike in Sanaa amid Houthi-Saudi escalation | Photos | GMA News Online</b>\n📰 GMA Network · Mar 22/12 15:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQZEp2Z045Q01uaG5BbzhDQVJTT0hpQldzVExJcC1KN0hxTnVQZ0xuMk5Zb1ZNMDRZTFcxWlJIUVdoaVFiNmNEOTF4a3BYTXlDbG9vWkJpV0xiU0Z5YUR4cWNuaWc4Nzk0Z0hvS1VRRVdIMGJ4MHNUb1ZVUGEwMWdUUEl6WVpBcTQ0UjVPU0pjVjlNSmtNUlJCVGNrUjdSLVdWbTJtVlY1ZmJLQ1lhRTFLSTJucmk?oc=5"
+  },
+  {
    "ts": "2026-12-22T17:31:30.160288+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>EU, Middle East powers warn escalation of war threatens global food, energy supplies</b>\n📰 The Nation Newspaper · Mar 22/12 18:26\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDAwVS0yYVpSYWxVWEthOTBJTGhFRzB4blRxT2syT01MWmwxWmx2R3lqRlZEbGRXUDEzZVBWZXY4Y1ZEY0VuVGtfeVhzd1lhWWtiQ2FpQjR2V3lvUzFxdEdfaU45QjJHa3FIOUkyVjVmdnBiZ0hQYk1feFR3eG5Gb2Y1Slp0ZWVnbUV0d3AtcXJsYmRDbDd6SDgtQnZ3MHMzOXpFV2M2ejZYWmhpVk5PMVV3c9IBuAFBVV95cUxNWURqTmtWekI5bWs0eTBJSjN0WEVhLUJQX3BoQkJHY3VUUFVQX3c0cjdfWk1DV0w2NHRGdkp5U2I0NDloZDJDei10TEFDZjFLSFpzU2gweUFrQS1ERkoyTG10eTZEU2pnaDNhQjI3RXBKQ0JCWUQzTXMyckRWUmpZQTJRdmxWVGdOekNvejRQa0ZIVW02enlJMHhlcjFmNlQ0OXNKeVQ0bXFrY3pKa2oyamNqUHI5dkNi?oc=5"
@@ -8368,11 +8372,6 @@
    "ts": "2026-12-21T19:01:49.907735+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-10/10)\n\n<b>Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook</b>\n📰 Nasdaq · Lun 21/12 19:40\n🧠 baissier or (fed, or) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxPay1jYk51TUZZOVBxZUJNQURMa1J0OHhWTk00ZDdyd1dVWE9rMmY3MV9rV1VRdUwxNnFWQjBWT1JJblNLTG91cGVyQmMzREJxNk12X0ktS0VkSEg5ZWNGNDRGZm1GSGpDcDJoZUpuanBESHdZTlBnbGM1S2Q0RHZFQU9WTk5tc1FWeDR3S2YxWGk2aUdyU3AxUmQ4cEs?oc=5"
-  },
-  {
-   "ts": "2026-12-21T18:46:24.102150+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, ANT, SPCX in Focus (UPDATED)</b>\n📰 NewsBreak: Local News &amp; Alerts · Lun 21/12 11:21\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiwJBVV95cUxQOXk2bHFQVzJxcEo0UE9ndk9zOVFTcV9WWUl5ampRd2NwRmZ0eHVxdGdIRkl5UWo3RDcwc1NhVUJ6a05rQmYzbXU0T3lxYlNVRk9FTC1lN0pFXy1LcGRDQmhXR09mU0JDUVRCMG5GTkFhSUZ5dGxWdHlIaE9lZGdoalFRSFlKSTZlQ0pBR2JZanpJREZTTjlXQ1FQT1lLYmhfWDEzRmswTkJ1Mks4eHJiekpGMnlSNXNkY2VzTkxqYU1aTGFCWVM3NUZ2TGhCUERGLWxKYjE5X2M2SVRiUzFFZ09pWGtKTlB1QjJtcXQzMXJNNU5KUGRsemhaeVloOC1iRUkzTHI3Ymdsa28?oc=5"
   }
  ],
  "daily_forecast": {
