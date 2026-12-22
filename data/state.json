@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "51dbd01fca16",
-  "8abfac46007e",
-  "87df8e206a32",
-  "f6344406c41b",
   "b35622635f92",
   "a90b28028ace",
   "722ecaa74f7f",
@@ -3857,7 +3853,11 @@
   "3fdc2a60523c",
   "27228da24442",
   "646a04cb0cc7",
-  "7ebae5d02a03"
+  "7ebae5d02a03",
+  "c603116b1e79",
+  "380a71790fe0",
+  "5d2c46521615",
+  "027d86b0c7c0"
  ],
  "news": [
   {
@@ -4071,6 +4071,18 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWVoaTZNTXgyRFdtX1Q2ZjY1clE0Wkl2SmthMWpZdkIxTGV2RU1QRFJSOXV4OE5aYzZnbjhvT3JLZmJ1X2U3bmhlRWUwbFp0NU1FQVNHX09tcml6bUhYZUhSMlFRYXZtQzhrSlNYTTlnMHhQTFJ0eDBxSC1QaUtVNmctUWNWZmR3TDJKbnVDQ1JDTVZOT3pVaDdYTm9fZmZuSkNxZEJ0RThhVnlzUWYxOG1maWHSAboBQVVfeXFMUHdWblpiR21hajMtQzlCU2xNeWM5UTRwMnFYUGUyMmlIVGMyNTAyS3dhRXFXZUQzQ0MzZVM0U2xYS0x6bmxlMUNkZkg4bDdYcnREM1ByMDFhZmc1Mm1LdTBrYWY4YnlHT21GMFpYT2RMNi10ZDk2V2RXS1owOGs3YzR4SVdDV2pjTmsxc0Q4X0M5Y2xkNEdfR1NVTUhrOVNJcWRkQTJudVlzVlZ6T0FldmFIaTYyd2dzVjRR?oc=5",
    "published": "2026-12-22T10:18:45+00:00",
    "id": "6a4e49e70638",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Israeli PM Eisenkot says he was not aware of Netanyahu's Iran attack plan",
+   "source": "Politico",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORko3ZFE0QllsOEJlNVRoNnBVNlczdGQ5UWxYMS00blJrS2thWWROcFcyaW84bG5jMkFmREJVVU40TWRmUkctaUNDVF9INFZtXzF4Sjk4WHA0TlpNM0ppTjVld2RnSUdQU2NYN0x4cDk4MHpVeFlocWlwOUxxUE9PZlk0WHEtOFluZEx5Ti1yQlNLVFRHVUF0Y0R6N2d0WVlwTC1INktkS0pTUQ?oc=5",
+   "published": "2026-12-22T10:12:00+00:00",
+   "id": "380a71790fe0",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6247,18 +6259,6 @@
    "cat": "fed",
    "raison": "haussier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
-   "source": "The New York Times",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeVJ0UEpZSXh2QUxEd0F0N1RFVW1FemJ2UlFxbGw0OFJ4V2FHcnIwQ2NLSEx2LUkxNU5sNDlWaFpEVk5kbmhXeFc2eDQ3U0NwNENJRHhyQmN1SkVMYlFxcVlMckQ0bjhEV0E3R0xIR293amQxS0RwVkdCWmdPTld4Ym5xYUUtZ05FMGNuVW1wN3A?oc=5",
-   "published": "2026-12-21T10:14:00+00:00",
-   "id": "1b468ea347f7",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Léger regain de prime refuge face aux frappes, sans menace d'escalade globale immédiate.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7599,7 +7599,8 @@
   "rep|update|2026-12-22": 1797944508.3949237,
   "news|e071c5932977": 1797948106.4570727,
   "news|3fdc2a60523c": 1797948109.7647805,
-  "news|27228da24442": 1797948110.547019
+  "news|27228da24442": 1797948110.547019,
+  "news|380a71790fe0": 1797949112.432583
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8087,6 +8088,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-22T14:18:32.432648+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli PM Eisenkot says he was not aware of Netanyahu's Iran attack plan</b>\n📰 Politico · Mar 22/12 11:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxORko3ZFE0QllsOEJlNVRoNnBVNlczdGQ5UWxYMS00blJrS2thWWROcFcyaW84bG5jMkFmREJVVU40TWRmUkctaUNDVF9INFZtXzF4Sjk4WHA0TlpNM0ppTjVld2RnSUdQU2NYN0x4cDk4MHpVeFlocWlwOUxxUE9PZlk0WHEtOFluZEx5Ti1yQlNLVFRHVUF0Y0R6N2d0WVlwTC1INktkS0pTUQ?oc=5"
+  },
+  {
    "ts": "2026-12-22T14:01:50.547129+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>En route to US, Eisenkot says Netanyahu didn’t tell him during handover about Iran attack plan</b>\n📰 The Times of Israel · Mar 22/12 10:56\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxPd181alFoVXRFeEk1SjJVZjJtbDVlZmFtNzlleU55Yk9iMnJfbDNtY2lLM2tuQ2lfMmMzU05TNkhsSEF1eWZzNUZ0NG9kRzlIZndIMllnZkQzbjRBdEFrUDFXZ09qVW1XUk1kXzdkdFRJaVk1VFNadmk0bUlaUHdxRTZoWC15bGItLWxldmNfbHplNC13Y2NLeGctUlRuWm1IOEZ1NDBWdUM1VkV4cWpaU0RoZUJFc0RfZnZRdtIBwgFBVV95cUxQYTRQUmpIVlFDX1ZEUjAwS3RDU0lHd1kyU1ZENXNkOG9vSDFJTF9iYkRRSy1MZU55c0N0RUdrQm5OdExYakV4My0wVlBSTHhqb3plMll0MVZScWR0bzhUOEcyTFhUeDVTWjdVSFhIUEJORlJWaGljN3loVkZUTjh1VWl3amc1Sk0yMHphRldGNU5hZHQ5MjlTakhJcXJiTEs4OWdydVF6NF9nNlBLOGgteDJMUVJKME1NNEREODFKY296QQ?oc=5"
@@ -8380,11 +8386,6 @@
    "ts": "2026-12-21T17:31:28.731918+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu accuses Eisenkot and Liberman of halting preparations for a strike on Iran</b>\n📰 Israel National News · Lun 21/12 14:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yT0FidWNGckZPVUQxczZmVG5mSVJFd2JnektqRGFOSWF3ZUNyWTZkazdWR1RGZEUxcW5RVDVDSkFRcEdrLWJzWGd2UDdIaUZDTmt5LWFfcmN1QQ?oc=5"
-  },
-  {
-   "ts": "2026-12-21T17:16:18.213771+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>U.S.-Canada auto tariff fight could escalate in January</b>\n📰 Transport Topics · Lun 21/12 17:46\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMia0FVX3lxTE9jNHZWWDAtZWtWZmNxcVBsTFNBd1FmM19qcGNKeFFCQWFUUFI0WmxLWnJIcUpzZVp4TEg5MkJoY0xpMWVLNW5wQm5tbGlkWHEwMXVNWndGVkhWY2JZZzJlMmZ5a3RJREJOUEVR?oc=5"
   }
  ],
  "daily_forecast": {
