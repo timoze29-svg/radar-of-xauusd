@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1797950754.1773458,
+   "ts": 1797955278.7952194,
    "data": [
     {
      "title": "BOJ Core CPI y/y",
@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "65188a094093",
-  "d2e904060682",
-  "ea335fce9653",
-  "753ac4b27d50",
   "11aeb3a25e1a",
   "53e7bf6562d8",
   "ab318b6e2abc",
@@ -3857,7 +3853,11 @@
   "69233f96e51f",
   "6d61b62358e2",
   "a6bb074db0d9",
-  "9e9b12f71b19"
+  "9e9b12f71b19",
+  "bc05b32d0367",
+  "f37b0d6ce1c3",
+  "f7c4171d818e",
+  "6c9d71298f7e"
  ],
  "news": [
   {
@@ -4647,6 +4647,18 @@
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVHl4anBsY0l4ay1rSU5BQzNOdG91TVgxRDFyaUREdDY4SnlWd2dtNHF5VU9FSjRHODU3dU9nMVVhWVpYS3VJckt0b3JJOTlYVE54ZkdZa1AtYUpxSnczNWxxYW1vaFd2ZXItdzV1MjlGNl83NC1kdFZRRVFCMkxYdXJXTHBwOWV3NVJZZnBqVjZkVTE2NXdqbks2dGlKcVNqNUstT3NWSlZUSzdqMEp3QXJTS3hTWUhuSzRaN0Zvdl9YNDVnZ2FPSy1RUjZEbUprYUpQdnJR?oc=5",
    "published": "2026-12-22T05:00:02+00:00",
    "id": "7e9af62770e3",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Was an Iran strike really canceled? The answer lies behind closed doors",
+   "source": "Israel Hayom",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZqVjZYLXNUajRlb3QxaVFWY1ppLUZJZHBIYjZBNlBJdlVPYlBCZGpmY0hVY3RIeTFQSEVEMVl0el92WHJIT2tvQUk0Wnd2UUt6NE1EU0hJcmN0RDRjajhZc0lsRklzeGJHNWplTE5SMkFLUm1VSGFxaVdMYXVuWFB2bTNSOGo1c3hfM1RjRTh6NmVzdURsYW51MDRic09QaUI4dS1HcFZvOXJOMGc?oc=5",
+   "published": "2026-12-22T04:55:42+00:00",
+   "id": "6c9d71298f7e",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6247,28 +6259,9 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "What the Next Congress Can Do About Trump’s Tariffs",
-   "source": "Council on Foreign Relations",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDNoUF9YQ3pNRVp6T1drWUsyNjNzWU1pM2MzNjhSTVpKQXpvbkNIcW5XQ2hsQ1pxWl9CQjJISmExcUlVSDN6QUtLRGp6MEFMVC05a1NfWVRfM29mN2x5SXNkdnhpckszeWlPUEZfOFJPNVZyRDQxakZOU3ZuaFJUTmx5WllXQQ?oc=5",
-   "published": "2026-12-21T12:00:00+00:00",
-   "id": "43a228debeef",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|e138c2799d25": 1796139972.3624494,
-  "news|b6fa4c7079e8": 1796139973.1804445,
-  "news|808deea4e816": 1796139973.9783278,
-  "news|c106e0f345e9": 1796139974.7521596,
-  "news|fea3209b4ac2": 1796139977.977467,
-  "brk|USDJPY|h20|up|2026-11-30/2026-12-06": 1796139979.088674,
-  "brk|GOLD|pdh|dn|2026-12-01": 1796140898.6660182,
   "news|4bf896a8057c": 1796141784.0964308,
   "big|US10Y|2026-12-01": 1796141788.0832632,
   "news|bc7bf79254be": 1796143578.1034698,
@@ -7595,7 +7588,8 @@
   "news|380a71790fe0": 1797949112.432583,
   "news|bcf5717f9bea": 1797949891.9846413,
   "news|5d89bf04c49b": 1797952583.4325666,
-  "news|cbbca03bfd9f": 1797954368.1886578
+  "news|cbbca03bfd9f": 1797954368.1886578,
+  "news|6c9d71298f7e": 1797955299.0854704
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8083,6 +8077,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-22T16:01:39.085538+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Was an Iran strike really canceled? The answer lies behind closed doors</b>\n📰 Israel Hayom · Mar 22/12 05:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZqVjZYLXNUajRlb3QxaVFWY1ppLUZJZHBIYjZBNlBJdlVPYlBCZGpmY0hVY3RIeTFQSEVEMVl0el92WHJIT2tvQUk0Wnd2UUt6NE1EU0hJcmN0RDRjajhZc0lsRklzeGJHNWplTE5SMkFLUm1VSGFxaVdMYXVuWFB2bTNSOGo1c3hfM1RjRTh6NmVzdURsYW51MDRic09QaUI4dS1HcFZvOXJOMGc?oc=5"
+  },
+  {
    "ts": "2026-12-22T15:46:08.188721+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli leader to pivot away from Iran regime change strategy in first meeting with Trump, official says</b>\n📰 CBS News · Mar 22/12 16:30\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2MyRUt3bWljZDZYWExJWGt2UVRkQWJfYVl2ZlZmV042ZjZEejNYUTMwcVZOTDNXVUJiNE9yOFUtZS1pb3NuRzIxVWNmeHlSTTFKbGtqTHhSU2F0cm5RQXAtR0JWa2pPRzlJYmRvMUhhWVJqTlhZNERfMm81UnFJZHlTZXhDUGdlTThwY2drLTRYOGVsRXFrbmVXSkFfVWpvZVE?oc=5"
@@ -8376,11 +8375,6 @@
    "ts": "2026-12-21T18:16:20.157622+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Now Says US Is ‘About to Win’ Iran War — After Having Repeatedly Declared ‘We’ve Already Won’</b>\n📰 Mediaite · Lun 21/12 19:03\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxON09NcFVGQm1YYkJQTk1yUjVHeF9La2ZqOVp2eDM4d2VjMTk2ZGlieWVMN3gyeHBzRlJpaWoxZldneDlWUF9wV3FoQmRnQlBfbzdWamtWbks4WFN0eHM5OVA0ejJZamZqWlZuRnpxSVJ4UkF2a0E3QTBjUEEta1o3b0dFb1hzUmwzTzFud2VXazItLWZJMTc4U0VrTzdEa0M3VVdPNWtwaXoyd2lDQll0X0Zma1ZUU0VRdTlNQTNXaUg0TnM2TmxOMQ?oc=5"
-  },
-  {
-   "ts": "2026-12-21T18:16:19.338019+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel</b>\n📰 Sky News · Lun 21/12 19:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNZmR2S3JTVWl1bWFUTGN4RTlONy1BdUljdTI4aDJhV1gxb3JjRVhqWGZITmJsNlZNRHROQWtMS21nZGg5WjBUVGNSUjM3Q1FCNy0tSjhOTWVTTWp6azRqSi1sdE43YzhnVnYwa2h3YktkZjlHWlljTldGSDFWcnJVS0lRcWdhOU53bm4tU0poZWtCUzMwMjRDWGszZnZfQmxmT2hvTDdkYmRRRU1mSTZhZ3dVcjBwQQ?oc=5"
   }
  ],
  "daily_forecast": {
