@@ -858,11 +858,6 @@
   }
  },
  "seen_news": [
-  "6c7662307bf5",
-  "fd9b8f834312",
-  "9f3bd1d8d37b",
-  "f0aee4404454",
-  "67dbf97b11aa",
   "aeb722eaec46",
   "2fabe06ec93d",
   "a66fb1140810",
@@ -3857,7 +3852,12 @@
   "4b39d89aede2",
   "3bd9a15d4e7f",
   "972a084ccbca",
-  "14ad882a92d3"
+  "14ad882a92d3",
+  "ddc14bc616a6",
+  "b06def164db3",
+  "5864beaacf39",
+  "c587024b01f6",
+  "fe3dac420ce7"
  ],
  "news": [
   {
@@ -4023,6 +4023,18 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kMkExbUU3MTZyZnhjWW1MNE9td0F6NGpyazEzMHEtVHhXeUc2MEVIOGRqOWdTeG1wVjM4bXNMYTV6NWRyMXYyNjhuaFczVXB5SThuLXA4UXU3cVRLT2pmRHVEUnVJWlBSV3psd0dlcGVrZTVLQUNJblM4VQ?oc=5",
    "published": "2026-12-23T14:00:15+00:00",
    "id": "6921cc28d326",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Liberman seeks to prosecute Netanyahu over 'last-minute' Iran strike order - exclusive",
+   "source": "The Jerusalem Post",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kMkExbUU3MTZyZnhjWW1MNE9td0F6NGpyazEzMHEtVHhXeUc2MEVIOGRqOWdTeG1wVjM4bXNMYTV6NWRyMXYyNjhuaFczVXB5SThuLXA4UXU3cVRLT2pmRHVEUnVJWlBSV3psd0dlcGVrZTVLQUNJblM4VQ?oc=5",
+   "published": "2026-12-23T14:00:15+00:00",
+   "id": "ddc14bc616a6",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6247,18 +6259,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Russian Pilots Who Boast About Bombing Ukraine Online Have Been Unmasked",
-   "source": "UNITED24 Media",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTFpicWRxM1JwV0pnUzBKb1E3MnZRZzFyYVNUcElKQThTYXhULTdGS1FycHdKNlFyUURWVWhwUzFnOEFvdmpZQUJPVFhvNExudXJXRW5oSXJ1SDRXYS1UWURvVTNnT0o4NDFuTm1lZ0Z6dC1CUkxhOHA5Qm1qdlo5bmtkcUNKRkxDUDdiNVlvUWpwbkNxd3RGR1J5V3BfMjBiOHRCLUVwV3F3dkoxcE42RkZpUEp1ZEZSRTFN?oc=5",
-   "published": "2026-12-22T10:29:40+00:00",
-   "id": "522add98ba75",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7613,7 +7613,8 @@
   "brk|VIX|h20|dn|2026-12-21/2026-12-27": 1798038973.7933338,
   "news|308240af9ff4": 1798040074.6791267,
   "news|d412b2c46e48": 1798040078.27723,
-  "news|6921cc28d326": 1798040774.2853055
+  "news|6921cc28d326": 1798040774.2853055,
+  "news|ddc14bc616a6": 1798041709.5620918
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8101,6 +8102,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-23T16:01:49.562157+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Liberman seeks to prosecute Netanyahu over 'last-minute' Iran strike order - exclusive</b>\n📰 The Jerusalem Post · Mer 23/12 15:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE1kMkExbUU3MTZyZnhjWW1MNE9td0F6NGpyazEzMHEtVHhXeUc2MEVIOGRqOWdTeG1wVjM4bXNMYTV6NWRyMXYyNjhuaFczVXB5SThuLXA4UXU3cVRLT2pmRHVEUnVJWlBSV3psd0dlcGVrZTVLQUNJblM4VQ?oc=5"
+  },
+  {
    "ts": "2026-12-23T15:46:14.285392+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel's defense minister seeks to prosecute Benjamin Netanyahu over Iran strike plan</b>\n📰 The Jerusalem Post · Mer 23/12 15:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE1kMkExbUU3MTZyZnhjWW1MNE9td0F6NGpyazEzMHEtVHhXeUc2MEVIOGRqOWdTeG1wVjM4bXNMYTV6NWRyMXYyNjhuaFczVXB5SThuLXA4UXU3cVRLT2pmRHVEUnVJWlBSV3psd0dlcGVrZTVLQUNJblM4VQ?oc=5"
@@ -8394,11 +8400,6 @@
    "ts": "2026-12-22T20:46:34.307106+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense</b>\n📰 The Kyiv Independent · Mar 22/12 20:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVkFjd2RrN2RHcS1IRTRvX2tPa3lmZm5sNVZ6dWVHMUt6UGRCWGNBTXJ4ZmpudHdDc1FBRTB6b1dLM1g3bkJwUjBlajJLMUFQWGg1S3hnNkFwUU05em8zYS1fMzd5WlNzeDdqZ2lHclh6a05rWlVnMWE4Qy13ck1ORV9VTkhGV2lRQTFxdmJpdkxjMC0wNXp5NGhsRW02QUlCdnd4b0xWSWtiSFBVNkpMa09hZC1Ec2JzSGNuUllfd0c?oc=5"
-  },
-  {
-   "ts": "2026-12-22T20:46:30.566845+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran missile threat underscores Israel’s reliance on US support</b>\n📰 The Jerusalem Post · Mar 22/12 20:10\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3cnB4MHBnMXVQX184X0Z3V1UwZ1J0Rkp6UVMyZlh2dGI5WWZtWTFSS1llTXBIcy1zbW9PYUFGZlZQcGRMT2ZTdXZ2NWEyOEE4V3J6eDBfV3FvanU3?oc=5"
   }
  ],
  "daily_forecast": {
