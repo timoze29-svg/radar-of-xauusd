@@ -858,11 +858,6 @@
   }
  },
  "seen_news": [
-  "db93f2f959cc",
-  "447653a75436",
-  "14b3ce84566c",
-  "00b797d20dc1",
-  "1fc59661b522",
   "c8d89a567a55",
   "f07ca28de75a",
   "57597b87c178",
@@ -3857,7 +3852,12 @@
   "bb5f387dfb46",
   "3a6194f1853e",
   "b75be5fad66b",
-  "67632688ae18"
+  "67632688ae18",
+  "d7f0322acdfa",
+  "b472147e89d6",
+  "ae5810e71fde",
+  "9fa7eedb2f3a",
+  "21768d788a15"
  ],
  "news": [
   {
@@ -4036,6 +4036,18 @@
    "published": "2026-12-23T00:45:49+00:00",
    "id": "8669ac0d67b2",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+   "source": "France 24",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXdwazNCc0FWTFJlTlZBOHlhTHdhci1FZVZ2VEpJeWYyc05SQ1dTMVhtY1FlZGtWdFFqaks0dHZjaXExbDlvWkFfbVVTajFrM1l5cC1oRWFIQ1YtMW1Ja0hYVEtMNFJ6ZlJXMUVzQ083dzBud3M3VnRvdG1jalIzOWpDTlVMbWZaeGluXzYtSUVJanRqZEo2aGY2OHhXdjZIS1JHUk1KeHZHNUJ1blF4TEJhNUZHYzJqdDVuQU1HUHlhZw?oc=5",
+   "published": "2026-12-23T00:39:40+00:00",
+   "id": "d7f0322acdfa",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6247,22 +6259,9 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Costco Cuts Prices After $490M Trump Tariff Refunds: What's Cheaper?",
-   "source": "Kiplinger",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3U2YUNjcm93S1duSXlDcmhLS1F1V2lDemF1eUF1Ry1LYTZ6ZW5qZXJoTUtqVXM5bVNlc1ltZXJtVzJPMzF6WC1JVGd4U2xOQUlMU2I5UHNlREg2X1lTQjd1clM4Z1N5NU85Vk9jSmlkeEw4VHRhdDNPbVIzcUd1MXhZSkhRXy1pVjF2ckgyQ1o?oc=5",
-   "published": "2026-12-21T22:51:00+00:00",
-   "id": "e1ad2a92e0c7",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|e6d69e088931": 1796184974.8553581,
   "rep|daily|2026-12-02": 1796191297.503126,
   "news|e4366c50af60": 1796197563.9371583,
   "news|460264de0a60": 1796200971.8360486,
@@ -7600,7 +7599,8 @@
   "news|1b2a48c99a5a": 1797996690.2366397,
   "news|4172bf39f151": 1797997588.3954124,
   "news|dc6612be5ec2": 1797997589.3849545,
-  "news|16f48fc2abb0": 1797999369.4684725
+  "news|16f48fc2abb0": 1797999369.4684725,
+  "news|d7f0322acdfa": 1798004840.4863539
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8088,6 +8088,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-23T05:47:20.486466+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot</b>\n📰 France 24 · Mer 23/12 01:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXdwazNCc0FWTFJlTlZBOHlhTHdhci1FZVZ2VEpJeWYyc05SQ1dTMVhtY1FlZGtWdFFqaks0dHZjaXExbDlvWkFfbVVTajFrM1l5cC1oRWFIQ1YtMW1Ja0hYVEtMNFJ6ZlJXMUVzQ083dzBud3M3VnRvdG1jalIzOWpDTlVMbWZaeGluXzYtSUVJanRqZEo2aGY2OHhXdjZIS1JHUk1KeHZHNUJ1blF4TEJhNUZHYzJqdDVuQU1HUHlhZw?oc=5"
+  },
+  {
    "ts": "2026-12-23T04:16:09.468531+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot</b>\n📰 Axios · Mer 23/12 02:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5"
@@ -8381,11 +8386,6 @@
    "ts": "2026-12-22T08:46:38.101146+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>US Dollar Index Price Forecast: Rally stalls but Fed rate hike bets support further upside</b>\n📰 FXStreet · Mar 22/12 09:27\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxOdWVGcDhlN1l6SEpaS2hhX2ZfZWZGTGxSXzZmei0zMnItZENDUWFwdzJBZGVVcjRXVXlscDhWVzZRTkJDUFJtLTRweHhPM2RzeGx6VDRUS1BEczkyRkJUZEhMeXBXZzRXQ1dTS2ZXTThoaXM4UkJlanMzWjdkVDB4Q2dGTV8zRnJEZ2lOcU5ENWZnR0ZKMmtZMnVUeDR4aUdlYmFvdFF6WHEyT0ZNTTh6OEF6bmJfRmZTS0VVZWJxaXRDUEN4R3FVd2ZfY1E?oc=5"
-  },
-  {
-   "ts": "2026-12-22T08:46:37.285011+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>US Dollar Index Price Forecast: Fed rate hike bets sustain further upside potential as rally pauses</b>\n📰 www.tmgm.com · Mar 22/12 09:30\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbmdEY0hSTlhxYjdJTVhjZFpLNEdMTE5NbXkxbVJsdy11RFNUWUpTNkFPQzNlZG14cnZLbWhEc2xTc1VUMTROTXVfQjJzRHhqODBiNnlxYWIzcTJDVnNRSXFNR3BXbGY4aEs3c1ZlZEotLTRTa1Zab3ZzelRXNlROcEJYZkxZcXNGUVB1RGNrRzAtWFVoRUwxdjJXZ0tNY284RDZhVU5ScWZLSlQwbGhKNUNvUHdQdk9haWtmaEJtdnlOclhlNmMtZ3hCSTZIcktrQUNPN2JrZlFMMHl6R1NBdE0zVHlkRzFIQU9xZA?oc=5"
   }
  ],
  "daily_forecast": {
