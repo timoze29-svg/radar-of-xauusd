@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "c468cecc9658",
-  "33e77cadae0b",
-  "c30fa2e1ff5e",
-  "a7ef761ee85f",
   "3486890fa913",
   "6f6e5d7cdb2d",
   "f4a4329f5960",
@@ -3857,7 +3853,11 @@
   "0cfea7cbfdd7",
   "ea8925047d91",
   "ae5e58462c46",
-  "aa9e16efe169"
+  "aa9e16efe169",
+  "9e309352b42f",
+  "470445233a9f",
+  "509a255e9a35",
+  "4027f756e0d1"
  ],
  "news": [
   {
@@ -3904,6 +3904,18 @@
    "published": "2026-12-23T09:18:54+00:00",
    "id": "f242d951b829",
    "impact": 1,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "US War on Iran, Day 299: Israel’s Eisenkot Visits Trump",
+   "source": "EA WorldView",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnRrdkt2bGpwTDNpSEdBOXhhOXh3Q0diY2NyMUY2TmQyYWxHbUxxUEh3dmVSNjQ0TDRDUl9KdVB1V1UtR09rc3JoeDVNOUpjd295Tnl0OVlDcWl0QjJhbEZPZXh3NHNuZHBmUXBvdXBuNEp3Y2U0cFVtaHctOUowZ3p3?oc=5",
+   "published": "2026-12-23T09:16:30+00:00",
+   "id": "9e309352b42f",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6247,22 +6259,9 @@
    "cat": "taux",
    "raison": "Rendements obligataires à 5% et Fed hawkish très destructeurs pour l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Assassinated scientist led Iran's chemical weapons effort, sources say",
-   "source": "Axios",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFZBeUdKNkNWUUJXcld3bE9ITkdNVHVtUjdxNTdNTHdFblJud19qOFNwdFpyWkZhdTFRRVB6bVZ0TTg3eUswRW5jUTdJNzdoS0RVS3VDOVJpODZIS1JwOXQxYnFiaF9hVHJfdGlXTXZIWVVMWWtacFBpaGdJNk9BZGNnTQ?oc=5",
-   "published": "2026-12-22T02:16:17+00:00",
-   "id": "4fb1a94d9974",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "brk|DXY|pdh|up|2026-12-02": 1796207489.5575728,
   "news|d6f0bed20310": 1796208373.7970445,
   "news|bedf8efab7f4": 1796209330.8943844,
   "news|493fc10b0b7f": 1796211118.736737,
@@ -7603,7 +7602,8 @@
   "news|5d5a44309040": 1798008378.1743886,
   "news|d16a80b19a9c": 1798016539.1002483,
   "news|d1efb2886543": 1798018320.5136735,
-  "news|1b42a36dbeb0": 1798020989.8039248
+  "news|1b42a36dbeb0": 1798020989.8039248,
+  "news|9e309352b42f": 1798021948.285489
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8091,6 +8091,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-23T10:32:28.285588+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US War on Iran, Day 299: Israel’s Eisenkot Visits Trump</b>\n📰 EA WorldView · Mer 23/12 10:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnRrdkt2bGpwTDNpSEdBOXhhOXh3Q0diY2NyMUY2TmQyYWxHbUxxUEh3dmVSNjQ0TDRDUl9KdVB1V1UtR09rc3JoeDVNOUpjd295Tnl0OVlDcWl0QjJhbEZPZXh3NHNuZHBmUXBvdXBuNEp3Y2U0cFVtaHctOUowZ3p3?oc=5"
+  },
+  {
    "ts": "2026-12-23T10:16:29.804029+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump backs Israel on Hamas and plays down Iran strike in first meeting with Eisenkot</b>\n📰 The Jewish Chronicle · Mer 23/12 10:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxQSVEwUm9PcVQwVFpTa0ZpT0ViRU1sSUlWcmlKbkpWbVNremY4RTNsVGpTdXpBdXZmalMySExmeG00TFNjTEY4eVNnaXJmb1R2dGpwdkcwNWlzMEVmOGktM0VXQklxckJucG5KQWxFN0hXaE9EYjhIdm9LajZfcm5ESW02eU92Um1hN3RvZGttS1pxU3QzX0pmLXpuVTE1Mmdhc0tRLW9zeHlsMDdRaDNBMWpYOXhDd0hhTnhVVFR6N2ZwOUdDbkE?oc=5"
@@ -8384,11 +8389,6 @@
    "ts": "2026-12-22T12:31:34.062873+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's Truth Social Video Attacking JD Vance's 'Socialist Agenda' Quietly Replaced With Praise for Trump</b>\n📰 International Business Times UK · Mar 22/12 13:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0NPbnphaW9WVWpiQlFmeFRmY1BnOXJDNzJENVZ0X25UX1BlMWZmYlZCNGk0ckNaQ1E3UVJHRW1GMDl0RFhIcU1OYmlFb3NiQXFsTjdCYU9UckVPOHN5U3hlcXA3QTBzMmRubGxMclNhRktfMlpab0JJOWotMnVIM0k1QlItX250TVFF?oc=5"
-  },
-  {
-   "ts": "2026-12-22T12:16:20.784559+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eisenkot Calls for Urgent Knesset Probe Into Netanyahu's Iran Strike Order</b>\n📰 Haaretz · Mar 22/12 12:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMingJBVV95cUxPcWk1TnBQWDdFaTNnNm9UY090eGQ4ZjJDMFdhandPNHp5ZFZ4c3ZWY2I1aDVwZzBqUzRHY2ozUDYxNzF0YzdkLU1vNDdUNW5PQ3ZpeHNOdFFWZ1c0a2dqUHdDLTVNS3FRVUJWVjR3TTlUNjZjRS1JNWl4S2t3aUpIOEItd2lNUjdUWl83UTdCQlEwOHVIdjMyZTM4dWZITGV3V3M5M2Z1dkhUMXBoRVloaXB4SU9jckVrbWNfaUk2TlpaNUdyNkxCeFFzeVBnanZGV3BtNk1IbnpVbHhrZU9MNUdyVElIdEdqN1JEM1Y0T0hQaHZaWmNRc0pWRTZ2RXE0bW1hYm5FQkp3c2tHV01tMHBaSko5M0JtZDFjZ2Zn?oc=5"
   }
  ],
  "daily_forecast": {
