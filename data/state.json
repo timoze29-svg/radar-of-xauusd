@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "0ec49e712477",
-  "61222b354acb",
-  "0f2c3ed631c1",
-  "ad36a5a2c1ec",
   "1c005ff99cc6",
   "ef21f705a294",
   "c19ac9393285",
@@ -3857,7 +3853,11 @@
   "344a9aa7a962",
   "275d5e3d1845",
   "89fbc2b4bf51",
-  "7892103f0e54"
+  "7892103f0e54",
+  "f2ce1ccd3566",
+  "1c3fcbc5740e",
+  "75db88903f8b",
+  "924175e36135"
  ],
  "news": [
   {
@@ -4506,6 +4506,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
+   "source": "The Intercept",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wN1JqaFFGLXpram96SUJOdENMSkxlWnlWa3ZlblU4cXZCUVRRTjU0UkNiTzd0WlZWdWJUekJNUXdfUl9HeHVxbmJ4dHl1S3FZN0ZlLWNULW9wNmNwN0tNaFZoMVo1cU1p?oc=5",
+   "published": "2026-12-23T12:00:00+00:00",
+   "id": "f2ce1ccd3566",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6247,18 +6259,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump imposes 100 percent tariff on coal used in steelmaking",
-   "source": "The Hill",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1FwS084MElOTzhpNW15dGVONEhOalMwWVhZRkdHdnRqMlRUUlczUXF3alozTWxJdS05UnRpZlgtME1tMDFJbW5FMzdxd280RkRMR3pXR3RJdUM3U0ZjT2ZfQ01PM3kwSE5IZ2JMQ2ozdEttd2lFYVlVZXB4OTYwWkN2WDdmQi1aeXJuSUhOOWVDNEJCSEVuM2hB0gGfAUFVX3lxTE02dm4tdWdHaEVHUXA4NktiMDUyRElXNnVlWFJBNnpWWkpWdHZuR3dGMGJwbmtkVXNVLVhEampXQWNZeU8xcXZqeWM0eWdrNjREVDdyT0wzeEJxdGVqUmRqdHpSa2NHQi13eEdOMmI4VzA1LUxVc3VOOFE1Tlg3WThCdkt6NjhpRkQ1WGNLckRmbW12ZjhudW96RnFYR0dEWQ?oc=5",
-   "published": "2026-12-22T14:55:00+00:00",
-   "id": "db22f03ca92f",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7618,7 +7618,8 @@
   "news|1ed74b10f05b": 1798045304.6688755,
   "brk|US10Y|pdh|up|2026-12-23": 1798045308.684574,
   "news|602648cfc8f0": 1798051581.292048,
-  "news|275d5e3d1845": 1798052505.7046762
+  "news|275d5e3d1845": 1798052505.7046762,
+  "news|f2ce1ccd3566": 1798053373.9401472
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8106,6 +8107,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-23T19:16:13.940232+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War</b>\n📰 The Intercept · Mer 23/12 13:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wN1JqaFFGLXpram96SUJOdENMSkxlWnlWa3ZlblU4cXZCUVRRTjU0UkNiTzd0WlZWdWJUekJNUXdfUl9HeHVxbmJ4dHl1S3FZN0ZlLWNULW9wNmNwN0tNaFZoMVo1cU1p?oc=5"
+  },
+  {
    "ts": "2026-12-23T19:01:45.704752+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran</b>\n📰 WSJ · Mer 23/12 18:25\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c?oc=5"
@@ -8399,11 +8405,6 @@
    "ts": "2026-12-23T00:31:33.802506+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump hosts Eisenkot, says 'no immediate plan' to attack Iran</b>\n📰 Al-Monitor · Mer 23/12 01:23\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2d1WU9ITFFNRjN5QVZ6WW5HRlJxOWk3LW9Nb1RPS2ZtaGxyd2RDdnBmNGg2WUJ5LTRDa0ZreVRaWDBFRW1fY0RwX19Dell0Qi1ZcnI2TzdMbkpSWEVVWXUtN2NjR0g3RExYMkZlekdfeW5NUkNObkUxendGLXZCMG1QcmlITnBpcUltV1RhbmlNb2YzdERMLUhyUldXS0J4NFE?oc=5"
-  },
-  {
-   "ts": "2026-12-22T23:16:14.897876+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Report: Netanyahu ordered IDF to prepare to attack Iran without US, Zamir scuttled plan after CENTCOM opposition</b>\n📰 The Times of Israel · Mar 22/12 20:09\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNHVLdE0wclVMSlkzUVg1Tkxnd3psRWdrWkc1YnZnencxUnAzVUd1WDJWdkc0TjZPakQ3QWNuVHpIa1dWV1JHaDExLU5qNmtQdjc3aWVIMXlOaFBtZjdoVzNSWlhtRUZaaFlZaHdUZ0ZFazFWb2dLWkhIbVJObFRLeDhBMUNyN2p5VmVkMk1aUG1kdFFXSE55c29IcGFsMWVxVHpYM0NieFlhNDg2ZHpHRVFZcVphc3U0VER1SXYzMTJKdXhmVTZRYkRRNkc2bWdOU2o0VEgwRmkyaTNBc0xyaDlveVF5MFZHLVZ2OQ?oc=5"
   }
  ],
  "daily_forecast": {
