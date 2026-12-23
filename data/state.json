@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798047977.667619,
+   "ts": 1798052483.0504549,
    "data": [
     {
      "title": "BOJ Core CPI y/y",
@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "48131559bfda",
-  "ca2d4b403b67",
-  "5bc4ed6f6cb7",
-  "bc89b47d0f95",
   "0ec49e712477",
   "61222b354acb",
   "0f2c3ed631c1",
@@ -3857,7 +3853,11 @@
   "38a722c6fad8",
   "4df40f753ef8",
   "602648cfc8f0",
-  "63893a121626"
+  "63893a121626",
+  "344a9aa7a962",
+  "275d5e3d1845",
+  "89fbc2b4bf51",
+  "7892103f0e54"
  ],
  "news": [
   {
@@ -3918,6 +3918,18 @@
    "impact": -4,
    "cat": "géopolitique",
    "raison": "désescalade (attaque écartée / reportée) → baissier or",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran",
+   "source": "WSJ",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c?oc=5",
+   "published": "2026-12-23T17:25:49+00:00",
+   "id": "275d5e3d1845",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6247,18 +6259,6 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Aftermath of strike in Sanaa amid Houthi-Saudi escalation | Photos | GMA News Online",
-   "source": "GMA Network",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZEp2Z045Q01uaG5BbzhDQVJTT0hpQldzVExJcC1KN0hxTnVQZ0xuMk5Zb1ZNMDRZTFcxWlJIUVdoaVFiNmNEOTF4a3BYTXlDbG9vWkJpV0xiU0Z5YUR4cWNuaWc4Nzk0Z0hvS1VRRVdIMGJ4MHNUb1ZVUGEwMWdUUEl6WVpBcTQ0UjVPU0pjVjlNSmtNUlJCVGNrUjdSLVdWbTJtVlY1ZmJLQ1lhRTFLSTJucmk?oc=5",
-   "published": "2026-12-22T14:46:52+00:00",
-   "id": "38dfa63fa7de",
-   "impact": 10,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7617,7 +7617,8 @@
   "news|5c08b8973b8d": 1798044555.811435,
   "news|1ed74b10f05b": 1798045304.6688755,
   "brk|US10Y|pdh|up|2026-12-23": 1798045308.684574,
-  "news|602648cfc8f0": 1798051581.292048
+  "news|602648cfc8f0": 1798051581.292048,
+  "news|275d5e3d1845": 1798052505.7046762
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8105,6 +8106,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-23T19:01:45.704752+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran</b>\n📰 WSJ · Mer 23/12 18:25\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c?oc=5"
+  },
+  {
    "ts": "2026-12-23T18:46:21.292173+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil price falls after Trump says no immediate plans for strikes on Iran</b>\n📰 The Guardian · Mer 23/12 15:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5"
@@ -8398,11 +8404,6 @@
    "ts": "2026-12-22T23:16:14.897876+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Report: Netanyahu ordered IDF to prepare to attack Iran without US, Zamir scuttled plan after CENTCOM opposition</b>\n📰 The Times of Israel · Mar 22/12 20:09\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNHVLdE0wclVMSlkzUVg1Tkxnd3psRWdrWkc1YnZnencxUnAzVUd1WDJWdkc0TjZPakQ3QWNuVHpIa1dWV1JHaDExLU5qNmtQdjc3aWVIMXlOaFBtZjdoVzNSWlhtRUZaaFlZaHdUZ0ZFazFWb2dLWkhIbVJObFRLeDhBMUNyN2p5VmVkMk1aUG1kdFFXSE55c29IcGFsMWVxVHpYM0NieFlhNDg2ZHpHRVFZcVphc3U0VER1SXYzMTJKdXhmVTZRYkRRNkc2bWdOU2o0VEgwRmkyaTNBc0xyaDlveVF5MFZHLVZ2OQ?oc=5"
-  },
-  {
-   "ts": "2026-12-22T23:01:37.602038+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>‘Disappointed So Far’: Trump Sours on Fed Chair Kevin Warsh, His Own Pick, After Second Rate Hike</b>\n📰 Benzinga · Mar 22/12 18:15\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLVp6TG96amJOWXhOY3Z3aXVEblBWUXZrRVlpVndtNDZFUkdhUXlTNFdQdHlOTnJKSHVzb09KeVZfOWtQaF8wb1RSbXU2NzR0aTVoUFI1c1N1SEtZbDY0TGE2MUR5czdIWUJWRkRMVUZoNUpuVmtNSHZNbDhIX1B0NzVranhpTHh1MHRfcnVON1hJQW9FNXVrVVd0ZFVxZTl2VHI1dHRDY1pITkNlUlkyWmo5bW1MTWJHZVI1VWxzZXFraC1Bd1AyYmxQTkJ5aDFTNXdUWGt0Y2xXNDVCYldB?oc=5"
   }
  ],
  "daily_forecast": {
