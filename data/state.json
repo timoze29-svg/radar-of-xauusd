@@ -858,12 +858,6 @@
   }
  },
  "seen_news": [
-  "90fbcb1d4555",
-  "68e6f7cad324",
-  "59c337135c90",
-  "c50f60968eed",
-  "7f473c655007",
-  "bb328180fd96",
   "da708e22217d",
   "e425c42cfafb",
   "3540d756e3be",
@@ -3857,7 +3851,13 @@
   "effce1dafd2a",
   "c1d291d2bddc",
   "ce761595aa96",
-  "861f70856351"
+  "861f70856351",
+  "20f3128fbae2",
+  "f905bd71c137",
+  "6080f1638e40",
+  "db435823e4e0",
+  "4effe909c281",
+  "f1d71761b001"
  ],
  "news": [
   {
@@ -3927,6 +3927,18 @@
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNVZtUjJjY0lkRktWNmRqakRCUEhiMUpudG92a3FoUmhSM1lMUXRyTlItWDREMWNIejR3ZjIybmxMc0d6dFB3amhQSEdjUnRPZ2F6UGw3TUFyUTljOTJNUEs1a3Q3cmdRendpUXFWODhXbG1GUTJZSUxBZXl4a0tOSWNYcU96VlJqelJxOG9sTGZCQi1aN21kMzUyXzFKaTh6MDRjdi10eC1NZmdQbFZpd3RrV1l1VnRaUk9DekNIS0VPbEZxRWdHZ2xDelk0S0VTTkE0TUpMNVgyQlNrQXhRdElWdW4wbWNiSjcxajJDNTdFbGtTV3JfYkgtUEN2eHdN?oc=5",
    "published": "2026-12-22T23:43:00+00:00",
    "id": "6e994cfae82d",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump says 'no immediate plans' for Iran attack, no military aid to Israel",
+   "source": "Haaretz",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNVZtUjJjY0lkRktWNmRqakRCUEhiMUpudG92a3FoUmhSM1lMUXRyTlItWDREMWNIejR3ZjIybmxMc0d6dFB3amhQSEdjUnRPZ2F6UGw3TUFyUTljOTJNUEs1a3Q3cmdRendpUXFWODhXbG1GUTJZSUxBZXl4a0tOSWNYcU96VlJqelJxOG9sTGZCQi1aN21kMzUyXzFKaTh6MDRjdi10eC1NZmdQbFZpd3RrV1l1VnRaUk9DekNIS0VPbEZxRWdHZ2xDelk0S0VTTkE0TUpMNVgyQlNrQXhRdElWdW4wbWNiSjcxajJDNTdFbGtTV3JfYkgtUEN2eHdN?oc=5",
+   "published": "2026-12-22T23:43:00+00:00",
+   "id": "db435823e4e0",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6247,22 +6259,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "U.S. forces launch strike in Iraq against Iran-backed militia, official says",
-   "source": "The Washington Post",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakNRU2wzTnlsSFhFcmtXU1pMaTNsUy1GZmJsVmwxY0pHVUNzLWpPVUZoWFNpWEFveFMybzlRU3VyNUtxR1JxYUZvNWRrYTVKVkhNWDU2dlU0U2NGUmQ4NkJWSUdNQVpuRlRxRVY0Qm5nYlJFbE9SVkJ0LWRuX2UwRVlHZWZLQms0M2I2eE05ejBOOUpQbnYwNlFyYU5aajI5X1NubE1pdmU4aGEyVzVXWlZ0VTV3anZQQzJV?oc=5",
-   "published": "2026-12-21T19:11:54+00:00",
-   "id": "7d2841a76d84",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|1bf2268302df": 1796175095.3970258,
   "news|1cd8f29a049d": 1796175099.4509404,
   "news|f4610aa7db68": 1796178688.4065175,
   "news|04ed05f66875": 1796179567.6781013,
@@ -7598,7 +7597,8 @@
   "news|d75a2c84bbb4": 1797981374.897795,
   "news|9f65c60b0844": 1797985893.8024147,
   "news|6e994cfae82d": 1797985897.8646355,
-  "news|ce761595aa96": 1797988579.6930428
+  "news|ce761595aa96": 1797988579.6930428,
+  "news|db435823e4e0": 1797989496.4917998
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8086,6 +8086,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-23T01:31:36.491880+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says 'no immediate plans' for Iran attack, no military aid to Israel</b>\n📰 Haaretz · Mer 23/12 00:43\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigAJBVV95cUxNNVZtUjJjY0lkRktWNmRqakRCUEhiMUpudG92a3FoUmhSM1lMUXRyTlItWDREMWNIejR3ZjIybmxMc0d6dFB3amhQSEdjUnRPZ2F6UGw3TUFyUTljOTJNUEs1a3Q3cmdRendpUXFWODhXbG1GUTJZSUxBZXl4a0tOSWNYcU96VlJqelJxOG9sTGZCQi1aN21kMzUyXzFKaTh6MDRjdi10eC1NZmdQbFZpd3RrV1l1VnRaUk9DekNIS0VPbEZxRWdHZ2xDelk0S0VTTkE0TUpMNVgyQlNrQXhRdElWdW4wbWNiSjcxajJDNTdFbGtTV3JfYkgtUEN2eHdN?oc=5"
+  },
+  {
    "ts": "2026-12-23T01:16:19.693168+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US bond market today: 30-year, 10-year, 2-year US Treasury yield note muted as Strait of Hormuz deadlock p</b>\n📰 The Economic Times · Mer 23/12 00:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwJBVV95cUxNQmtDQ0RPSWpIdzdhTk81cFlHWmV6cnFQS1loYndUM0NxaGFZeEdVOGptMVdIMGVZVmNPREtWeGttSlVPUmVpX3laOXRuV1BTMjh0elM1RjA1RV9UZFV0N3RuNkRuRDRXNWZhWm0tRGlxX3k2T0NKbUE2V3YxR3c2NmtGWEN1ajFDc0c2R25NZGplRTh4VUhxYU91NHhSSHdEanFsQkhCSk1jSVktTzYyN0dTZnNfeE1uTjFhRnZxc1VoODRYV043Y3loTFFXNjA4ZUYxUGQ2VEpWbDBuX3VOWU83NVdYdlpPdVV1YUN2N3A3UDNfb3NveDJ5UldPZF93NlV6ME4tZ1liX0xpTE85VEhUNzdJNFpYSUg40gGgAkFVX3lxTFBNYTZoM1h4WXJ6bi1yd09JVXJtSTIxbmJCR0JKYTc5N09FeVhraVpuR3pBeHRRcUE3dWEwR2NZMVZicG9kUEYwYU9JSklUU3lneTFLWnZWX3lITDhfc25wRFZ5YnhQbHRUS3VmMmsyM2ZQLWs4TG5uX3pJZG5hX0h0TTViMUdreXdPbFQwc2hvMGtLdGpfV3A5QlFKelU4WlFQcGU2U0w2dnVGUDIxdm5NaHB5aTZoMmk3WFJDUXgxM2p1eWtfQ2tyeV9iZFBJc1hsb2dxNGpOUS02eGd4M0NEdnBsUG9DQ1hXdXo2SmM0ek1QU1FhSHZidjIyU3FkdVE4VXVoVXl1YzR3RDRwSHNaQTd1QUpGVXczek56NmhNTA?oc=5"
@@ -8379,11 +8384,6 @@
    "ts": "2026-12-22T05:16:17.887436+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Or (XAUUSD)</b> casse le plus bas de la VEILLE\nNiveau : 3 628.80 → prix : <b>3 611.90</b>\nATR jour : 106.8$ | Pivot hebdo : 3693.7\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE en dessous dans <b>46%</b> des cas (extension médiane 12$, 688 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
-  },
-  {
-   "ts": "2026-12-22T05:16:16.607651+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Sell the Canadian Dollar Before the Fed Hikes Rates Again</b>\n📰 Barchart.com · Lun 21/12 18:03\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxNcWlYemQxWklBbTloZ2dFQ1NOaUkyb0VXTndGMnV3SmpvbjMyZnB2clhpZEI0R2NEUlZtRkU0X1paSFNnNkJ0SWppd0FPREVIbUU1ZFFNcTJZOHJCWmlPTjB5NHZqa3paNUJmREtmZ1BXM3lWNVVRT1Q0QjlQaTVoLVI2VUd2MWFRczJJdk9KYlA1OWt4YjJNbXlZQXh6UDZhaFFN?oc=5"
   }
  ],
  "daily_forecast": {
