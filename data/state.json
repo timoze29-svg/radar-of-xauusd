@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1798046154.469102,
+   "ts": 1798067759.0806477,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.87,
-     "date": "2026-12-21",
+     "last": 2.86,
+     "date": "2026-12-22",
      "chg5": 0.09,
-     "chg20": 0.1,
+     "chg20": 0.07,
      "hist": [
-      2.2,
       2.25,
       2.26,
       2.24,
@@ -129,18 +128,18 @@
       2.81,
       2.86,
       2.84,
-      2.87
+      2.87,
+      2.86
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.16,
-     "date": "2026-12-22",
-     "chg5": 0.09,
-     "chg20": 0.03,
+     "last": 2.17,
+     "date": "2026-12-23",
+     "chg5": 0.08,
+     "chg20": 0.05,
      "hist": [
-      2.23,
       2.23,
       2.24,
       2.25,
@@ -259,18 +258,18 @@
       2.13,
       2.14,
       2.15,
-      2.16
+      2.16,
+      2.17
      ],
      "gold_rel": 1
     },
     "US2Y": {
      "name": "Taux US 2 ans",
-     "last": 4.86,
-     "date": "2026-12-21",
-     "chg5": 0.14,
-     "chg20": 0.23,
+     "last": 4.85,
+     "date": "2026-12-22",
+     "chg5": 0.18,
+     "chg20": 0.22,
      "hist": [
-      4.14,
       4.17,
       4.14,
       4.13,
@@ -389,14 +388,15 @@
       4.71,
       4.81,
       4.81,
-      4.86
+      4.86,
+      4.85
      ],
      "gold_rel": -1
     },
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 4.14,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "chg5": 0.0,
      "chg20": 0.25,
      "hist": [
@@ -423,7 +423,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -508,6 +507,7 @@
       3.89,
       3.89,
       3.89,
+      4.14,
       4.14,
       4.14,
       4.14,
@@ -858,7 +858,6 @@
   }
  },
  "seen_news": [
-  "5af02470d68c",
   "e704b4fa2654",
   "39917c9ac86b",
   "046e014582ef",
@@ -3857,7 +3856,8 @@
   "e49357ca7760",
   "c891d2a8e864",
   "8ba38aa598c1",
-  "a5c0fca4d49b"
+  "a5c0fca4d49b",
+  "6bf15d37b74b"
  ],
  "news": [
   {
@@ -5023,6 +5023,18 @@
    "cat": "taux",
    "raison": "baissier or (taux)",
    "method": "mots-clés"
+  },
+  {
+   "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+   "source": "CNBC",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5",
+   "published": "2026-12-23T10:06:04+00:00",
+   "id": "6bf15d37b74b",
+   "impact": -5,
+   "cat": "taux",
+   "raison": "La hausse des rendements réels au-dessus de 5% accroît fortement le coût d'opportunité de l'or.",
+   "method": "IA"
   },
   {
    "title": "Opinion: Trump’s tariffs on Canadian and Mexican autos have failed to shift production to the U.S.",
@@ -6246,18 +6258,6 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "After NDAA Vote Fails over Trump’s War Powers, Will New Congress Demand End to Iran War?",
-   "source": "Democracy Now!",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCMWlLRW1zb2VfTTNOYThKWHFSUDU5dklCSmhpbXd1TnROQmxTMFRLWGVoTlhpalNuUW9wajlpZUxvZEtUUGRyaFE3eTRfMlM0d1pFX3Z3UVh0VTZ2bUVMSmhCTXhPSXVVV1ZibzVn?oc=5",
-   "published": "2026-12-22T17:51:19+00:00",
-   "id": "72752ffb7140",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   }
  ],
