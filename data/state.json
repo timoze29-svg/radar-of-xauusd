@@ -858,11 +858,6 @@
   }
  },
  "seen_news": [
-  "503c0b026722",
-  "a6932314c1dc",
-  "94366c715cf7",
-  "fcb6e2d1568f",
-  "56e7fdd9dbdc",
   "0cdba7a83275",
   "5dd47188bbc2",
   "d5d4a763d617",
@@ -3857,7 +3852,12 @@
   "e3216ad0bc23",
   "68dbcfa33059",
   "cdd4fcc8e898",
-  "7c61bc2cbc0b"
+  "7c61bc2cbc0b",
+  "db52fddb2ebd",
+  "128ab16f4dbb",
+  "d8dda2892d80",
+  "da8dabaf9142",
+  "5b2f0d0b3c91"
  ],
  "news": [
   {
@@ -3868,6 +3868,18 @@
    "published": "2026-12-23T14:15:06+00:00",
    "id": "7e8e41816cf0",
    "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Defense minister seeks criminal charges against Benjamin Netanyahu over Iran strike plan",
+   "source": "The Jerusalem Post",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kMkExbUU3MTZyZnhjWW1MNE9td0F6NGpyazEzMHEtVHhXeUc2MEVIOGRqOWdTeG1wVjM4bXNMYTV6NWRyMXYyNjhuaFczVXB5SThuLXA4UXU3cVRLT2pmRHVEUnVJWlBSV3psd0dlcGVrZTVLQUNJblM4VQ?oc=5",
+   "published": "2026-12-23T14:00:15+00:00",
+   "id": "da8dabaf9142",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6247,22 +6259,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
-   "source": "The Guardian",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkF2Uk9Jd0U1LUhzVGVJaHFfRG5YM3ZRQXd4Qk9tQmNWZ2I4TDVuS0tWVHJ2d0lhOVhzeE5wNWNZMVJIb0xyeUFJMGtRdENvc0xuLVg4MWpnVlhVOGNqb19pTmdxd3UxTUxpWUJWSmVRN3pRTzVKVlI4WjdBWmxWc2lfVE4wS3I5azktMWJwMA?oc=5",
-   "published": "2026-12-22T09:00:00+00:00",
-   "id": "b7993f2c247b",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Rencontre clé au Moyen-Orient avec Trump ; légère prime d'incertitude géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|f40486c6a030": 1796222769.7984571,
   "news|bad7edd59f6a": 1796224572.850821,
   "news|620b7b8b5ff5": 1796228176.7081532,
   "news|5f62c4c3b0de": 1796228180.1275423,
@@ -7604,7 +7603,8 @@
   "news|1db767633ead": 1798035374.8388007,
   "news|ed9dea160813": 1798035375.6507688,
   "news|170f03490792": 1798035376.4647033,
-  "news|7e8e41816cf0": 1798036294.6484795
+  "news|7e8e41816cf0": 1798036294.6484795,
+  "news|da8dabaf9142": 1798037172.902826
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8092,6 +8092,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-23T14:46:12.902892+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Defense minister seeks criminal charges against Benjamin Netanyahu over Iran strike plan</b>\n📰 The Jerusalem Post · Mer 23/12 15:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE1kMkExbUU3MTZyZnhjWW1MNE9td0F6NGpyazEzMHEtVHhXeUc2MEVIOGRqOWdTeG1wVjM4bXNMYTV6NWRyMXYyNjhuaFczVXB5SThuLXA4UXU3cVRLT2pmRHVEUnVJWlBSV3psd0dlcGVrZTVLQUNJblM4VQ?oc=5"
+  },
+  {
    "ts": "2026-12-23T14:31:34.648553+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>A new wave of military escalation in the Middle East: airstrikes in Afghanistan and tanker explosions near Iran</b>\n📰 Українські Національні Новини (УНН) · Mer 23/12 15:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxORHhsOGk0RENoMFJBMFFnaVFHVFdncFpaQzdkLUViRURiT1ZueGFqOW1PdlhmS0dJU3hLRnZnZXRBTmtadzV2R0c1aEdPTVRtU2sxQ3lFS2RTT2hLMlhoVnoybnFkY0Jud1JON0FKVHJfUE1TOGpSdFJkT1FVUXRnNk9EZktFN0tPU2pma0pwdmdJYjdmV045bTFkeUJnVmlXek1CSGw4M0xmd0xhb1c2ZFVwcExVUEZZWGJvZEIyajdrN1FVS1JabWtRU0RMd9IBzAFBVV95cUxObFJ6cURkcE9RVU1SS2V3NVYzMWlFRTQ3QmZWX3ZIQXNZOGF4TnFNU0dyUDVoY2lDc3o5V201VlNnUnlvOE1jTmhSd1k0UGhLcldWbWdVSk9FOE9UbFU4d2Z0eE1JMVQ0NDE0YTEwQndtTWVMR0NyNDd0NExXNjFPRFIwZUhCWk5ZNzhCMDUyLXFzcllVRmcyT3V0dUVsc0VnckFSYldkX3ZydFo3eWx6WE1HcjBZa29QdG1yVHhJTjZPcko4VlNVQUhrTkQ?oc=5"
@@ -8385,11 +8390,6 @@
    "ts": "2026-12-22T18:31:35.420337+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel, US may decide on Iran strike plan after scientist killing, officials say</b>\n📰 The Jerusalem Post · Mar 22/12 18:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiakFVX3lxTE9NaWtTbklITk1uZ3FHSDFLYkxQSHVuSlFxelA2MWxmSmV1QmtqeTFKdnMxX0Y0NXcwQWpXbkl4QlI5WU9fd3diUmF1MWRIek9QRDhDOHlyVVlaZFFPQy03Q0RPS010VFBxZXc?oc=5"
-  },
-  {
-   "ts": "2026-12-22T18:31:34.579554+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran strike dispute raises questions about public trust in Israel’s leadership</b>\n📰 The Jerusalem Post · Mar 22/12 19:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tUlBTRmZiU1gyTnZxNTNDOXNQVV9UWEhmVjM1YS1qZzk1WFZQOHZyWHlJaFVUcFhRNHJxTFEyNTAwOVozd05NaHNmeHhBdWhScHljVG9hd0NjaWxh?oc=5"
   }
  ],
  "daily_forecast": {
