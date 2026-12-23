@@ -858,8 +858,6 @@
   }
  },
  "seen_news": [
-  "ae26eda08ceb",
-  "b74ad5bf30f6",
   "dc42122d01dd",
   "d09d93fbda52",
   "e29e2cf39920",
@@ -3857,7 +3855,9 @@
   "c4797bc9e126",
   "cf0550e344dd",
   "873d10e4dd8b",
-  "1b7a6c1b7ea2"
+  "1b7a6c1b7ea2",
+  "e01050cf0724",
+  "c96c076b2f5b"
  ],
  "news": [
   {
@@ -5035,6 +5035,18 @@
    "cat": "inflation",
    "raison": "Inflation persistante repoussant les baisses de taux de la Fed, haussière pour les rendements.",
    "method": "IA"
+  },
+  {
+   "title": "Goldman Says US-Iran Escalation Could Slow Recovery in Gulf Oil Supplies",
+   "source": "EnergyNow.com",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmFVeC1mcDVCUkwxSExCWTh0RkpoSzB6dHYyRlp0ckxNMHhGQnFvdGtxaXFWQmFvaTh3U0V6Y1pyVVN0SDk0REI0U25DLS1zWGM5a1Nkd0x2XzE2S0s0OXNjNFdsOS14bEt5d2ItcmE3WlE2T05FTE9jb2lEcTl1cWhtdlA0QXBCelU1dXQxdnU1NUQwUV9RcGNVYzdBTFVrTnBVQnh3?oc=5",
+   "published": "2026-12-22T18:30:31+00:00",
+   "id": "e01050cf0724",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Column: Democrats are inheriting an absolute mess in Iran",
@@ -6243,18 +6255,6 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeS1TREhQUllSdzV3NmFDc0tvVVVRVGNXRHZtQXpBZHVGUzd4T1hrSlZzLXVYcGNtQU5SamNyU3cwbTM3VVQ5WXMzdE14Z3E0bUtNY0piUmMtZWYzZkRtU3Y1dElPSG5FaHFUdGt2UjFwWUNtaTVHcEtSOFpvd3htSVNnb2lmU3RyOTJiTVgxWDNfY2Q3Ti1VMHhZTDJoREk2eWMzdg?oc=5",
    "published": "2026-12-22T07:43:38+00:00",
    "id": "3173e38999d1",
-   "impact": -6,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Gold Hits Near Three-Week Low On Further US Interest Rate Hike Expectations",
-   "source": "Forbes Middle East",
-   "theme": "Banques centr.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeG00X3JuUjRIWHMwUlppNTZaUkk3VnNuYTRTeDUtR2VDNERaQVg1X0hGMWUtVW9NUmlDMGN6c2IxZ19FZmRkbnJpcFNrZ0RuZkllbU1NOGE3UDZ3ZjBfX3dLd09SU202SEJUTE9UeDZVSEdtUURmYTJlbjhKX2VMQWdYZWE0Y0FhWE9mUTZhbWJWWGdKTndPZ29UWDFzRkZxbkhjOW9najRvUQ?oc=5",
-   "published": "2026-12-22T07:43:38+00:00",
-   "id": "a6bb074db0d9",
    "impact": -6,
    "cat": "fed",
    "raison": "baissier or (fed)",
@@ -7602,7 +7602,8 @@
   "news|c4797bc9e126": 1798031787.3317323,
   "news|aeecdab7fe97": 1798031788.1007178,
   "news|0acbc4c90c21": 1798031788.8729694,
-  "pre15m|2026-12-23T08:30:00-05:00": 1798031789.868574
+  "pre15m|2026-12-23T08:30:00-05:00": 1798031789.868574,
+  "news|e01050cf0724": 1798032694.3931432
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8090,6 +8091,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-23T13:31:34.393229+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Goldman Says US-Iran Escalation Could Slow Recovery in Gulf Oil Supplies</b>\n📰 EnergyNow.com · Mar 22/12 19:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmFVeC1mcDVCUkwxSExCWTh0RkpoSzB6dHYyRlp0ckxNMHhGQnFvdGtxaXFWQmFvaTh3U0V6Y1pyVVN0SDk0REI0U25DLS1zWGM5a1Nkd0x2XzE2S0s0OXNjNFdsOS14bEt5d2ItcmE3WlE2T05FTE9jb2lEcTl1cWhtdlA0QXBCelU1dXQxdnU1NUQwUV9RcGNVYzdBTFVrTnBVQnh3?oc=5"
+  },
+  {
    "ts": "2026-12-23T13:16:29.868619+00:00",
    "kind": "pre_event",
    "text": "⏰ <b>14 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>Core PCE Price Index m/m</b>  prév. 0.2% | préc. 0.3%\n🇺🇸 <b>Final GDP q/q</b>  prév. 4.3% | préc. 4.3%\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
@@ -8383,11 +8389,6 @@
    "ts": "2026-12-22T16:16:25.187956+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate</b>\n📰 The Jerusalem Post · Mar 22/12 15:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbXlJUTJrZW9Da0NpZWNRcTI4SmlfTmU0WmlBX01KRDdCY1JJbFZUVUx0ZkVNaEVLSFVzLUFTWmRYUzdvdXdsRjVQMjQtdlg0MzlTUVlsYXpWYzdp?oc=5"
-  },
-  {
-   "ts": "2026-12-22T16:01:39.085538+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Was an Iran strike really canceled? The answer lies behind closed doors</b>\n📰 Israel Hayom · Mar 22/12 05:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZqVjZYLXNUajRlb3QxaVFWY1ppLUZJZHBIYjZBNlBJdlVPYlBCZGpmY0hVY3RIeTFQSEVEMVl0el92WHJIT2tvQUk0Wnd2UUt6NE1EU0hJcmN0RDRjajhZc0lsRklzeGJHNWplTE5SMkFLUm1VSGFxaVdMYXVuWFB2bTNSOGo1c3hfM1RjRTh6NmVzdURsYW51MDRic09QaUI4dS1HcFZvOXJOMGc?oc=5"
   }
  ],
  "daily_forecast": {
