@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "eebd9bf9a0ce",
-  "85647e9a009b",
-  "5f1d5946cbcf",
   "067ce5b0b4a9",
   "a9d4b08b22e1",
   "7f6c04e34c36",
@@ -3857,7 +3854,10 @@
   "64109ed6aa85",
   "e7a00fae6e20",
   "9d95bf27a51d",
-  "828c1441e930"
+  "828c1441e930",
+  "c883262dded7",
+  "9a6c9ddd0626",
+  "47fd16736b12"
  ],
  "news": [
   {
@@ -7601,7 +7601,8 @@
   "news|c839aeae9457": 1798140685.8133502,
   "news|6c297df6e259": 1798141585.728058,
   "news|e7a00fae6e20": 1798145174.6428647,
-  "news|64109ed6aa85": 1798145177.8654578
+  "news|64109ed6aa85": 1798145177.8654578,
+  "rep|recap|2026-12-24": 1798146100.0605721
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8089,6 +8090,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-24T21:01:39.071674+00:00",
+   "kind": "recap",
+   "text": "🌙 <b>BILAN DU JOUR — JEUDI 24/12</b>\nOr : <b>+3.2$</b> depuis minuit · plus haut 3663.4 (16h15) / plus bas 3621.4 (02h25) · range 42$\n\n<b>➖ JOURNÉE SANS DIRECTION</b>\nPrévu ce matin : 📉 BAISSIER (-30) à 3657.5 → maintenant 3644.8 (-12.7$)\nRange : 42$ réalisé vs ~95$ attendu (44%)\nNiveaux touchés : R1, PDH\n\n📈 <b>Fiabilité des prévisions</b> : 57% de bonnes directions (28 ✅ / 21 ❌ / 5 ➖ sur 54 jours)\n20 derniers jours : 35%  ·  ❌❌✅✅❌✅✅➖❌➖\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.27% · Taux 10 ans +0.4 pb · Pétrole -0.81% · EUR/USD +0.27% · S&P 500 +0.74% · Argent +1.01%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Strait of Hormuz Tensions Escalate as Iran Seizes Ships, US Maintains Pressure Amid Fragile Diplomacy\n🟢 (+10) Benjamin Netanyahu adresses public amid escalating feud over canceled Iran strike\n🟢 (+10) Canada’s economy appears to be withstanding U.S. trade war, but at a cost: expert\n🟢 (+10) FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News\n\n📅 <b>Demain (vendredi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux."
+  },
+  {
    "ts": "2026-12-24T20:46:17.865558+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli defense minister to seek prosecution of Netanyahu over ‘last-minute’ Iran strike order: Report</b>\n📰 Anadolu Ajansı · Jeu 24/12 14:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQlVrbVJ3TTJ3ZXBPbkwwdWVEM2Q2UEM3ZWFKNEdhZWw1ZUJINHlORTNPTW9ncjUxZUpKc3JZQllSMXZkekdfYUlaLVBNMW5lRks1aElCQk5lWURxeXJCLVRuaDNjUDdIUTB6bXZoMjIwUG1CUFQ3UzNDQWNkTk1WZE44ZVJTLVhBbmhEWXdIcjhtVTJsZHVUTXpIZkl4em5MVG1MNUx1YzVhQ2I1QU1SYVFPTUhfeFkzaktrVU1UTFNBNG0xX0ZlTnBDWFBtMTdjOVRJNHlUWQ?oc=5"
@@ -8382,11 +8388,6 @@
    "ts": "2026-12-23T19:16:13.940232+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War</b>\n📰 The Intercept · Mer 23/12 13:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wN1JqaFFGLXpram96SUJOdENMSkxlWnlWa3ZlblU4cXZCUVRRTjU0UkNiTzd0WlZWdWJUekJNUXdfUl9HeHVxbmJ4dHl1S3FZN0ZlLWNULW9wNmNwN0tNaFZoMVo1cU1p?oc=5"
-  },
-  {
-   "ts": "2026-12-23T19:01:45.704752+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran</b>\n📰 WSJ · Mer 23/12 18:25\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8828,11 +8829,19 @@
    "mv": 28.9,
    "range": 55.3,
    "exp": 109.5
+  },
+  {
+   "date": "2026-12-24",
+   "dir": "down",
+   "res": "flat",
+   "mv": -12.7,
+   "range": 42.0,
+   "exp": 94.6
   }
  ],
  "evening_recap": {
-  "date": "2026-12-23T21:01:42.664928+00:00",
-  "text": "🌙 <b>BILAN DU JOUR — MERCREDI 23/12</b>\nOr : <b>+16.5$</b> depuis minuit · plus haut 3636.9 (21h30) / plus bas 3581.6 (16h15) · range 55$\n\n<b>❌ PRÉVISION FAUSSE</b>\nPrévu ce matin : 📉 BAISSIER (-30) à 3606.2 → maintenant 3635.1 (+28.9$)\nRange : 55$ réalisé vs ~110$ attendu (51%)\nNiveaux touchés : P, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 57% de bonnes directions (28 ✅ / 21 ❌ / 4 ➖ sur 53 jours)\n20 derniers jours : 39%  ·  ❌❌❌✅✅❌✅✅➖❌\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +0.19% · Taux 10 ans +1.7 pb · Pétrole -3.60% · EUR/USD -0.22% · S&P 500 +0.85% · Argent +0.81%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) After First Meeting With Eisenkot, Trump Says No Immediate Plans to Strike Iran as Israeli PM Warns of Nuclear Breakout Risk\n🟢 (+10) Trump signals veto on chip export controls as he warns of ‘large-scale trade war’\n🟢 (+10) A new wave of military escalation in the Middle East: airstrikes in Afghanistan and tanker explosions near Iran\n🟢 (+8) Trump says no urgency to launch new strikes on Iran\n\n📅 <b>Demain (jeudi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.",
+  "date": "2026-12-24T21:01:40.060532+00:00",
+  "text": "🌙 <b>BILAN DU JOUR — JEUDI 24/12</b>\nOr : <b>+3.2$</b> depuis minuit · plus haut 3663.4 (16h15) / plus bas 3621.4 (02h25) · range 42$\n\n<b>➖ JOURNÉE SANS DIRECTION</b>\nPrévu ce matin : 📉 BAISSIER (-30) à 3657.5 → maintenant 3644.8 (-12.7$)\nRange : 42$ réalisé vs ~95$ attendu (44%)\nNiveaux touchés : R1, PDH\n\n📈 <b>Fiabilité des prévisions</b> : 57% de bonnes directions (28 ✅ / 21 ❌ / 5 ➖ sur 54 jours)\n20 derniers jours : 35%  ·  ❌❌✅✅❌✅✅➖❌➖\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.27% · Taux 10 ans +0.4 pb · Pétrole -0.81% · EUR/USD +0.27% · S&P 500 +0.74% · Argent +1.01%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Strait of Hormuz Tensions Escalate as Iran Seizes Ships, US Maintains Pressure Amid Fragile Diplomacy\n🟢 (+10) Benjamin Netanyahu adresses public amid escalating feud over canceled Iran strike\n🟢 (+10) Canada’s economy appears to be withstanding U.S. trade war, but at a cost: expert\n🟢 (+10) FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News\n\n📅 <b>Demain (vendredi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.",
   "ai": false
  },
  "dp_last": {
