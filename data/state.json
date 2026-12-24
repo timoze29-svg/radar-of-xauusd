@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "81c22e130d1c",
-  "1321a2750fa6",
-  "d1ede5bdb31a",
-  "1bdac09cad90",
   "fc1d5900460c",
   "3298b95f5321",
   "e4986bccf546",
@@ -3857,7 +3853,11 @@
   "01fbf80948be",
   "41ed89175978",
   "0873976da16d",
-  "f73c5e6366d1"
+  "f73c5e6366d1",
+  "460cba7874f9",
+  "30e024e77046",
+  "2d42b180926f",
+  "4fb210986176"
  ],
  "news": [
   {
@@ -5121,6 +5121,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Israel strikes former Hezbollah missile production site in eastern Lebanon",
+   "source": "Iran International",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfeXdXOXRkMU9SYmxfRS1qdXVNazZnV3RrOWdXaUtrOVhnQ0Vib25VLUMwSkloREVaaF8welNsZlFqd2hoS3pvcHVySjVWZzNqUnc?oc=5",
+   "published": "2026-12-23T10:31:37+00:00",
+   "id": "30e024e77046",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
    "source": "The New York Times",
    "theme": "Moyen-Orient",
@@ -6247,25 +6259,9 @@
    "cat": "géopolitique",
    "raison": "Incertitudes et tensions liées à l'Iran soutenant modérément la demande de valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "JBS Under Investigation: Did Trump Inauguration Donation Buy Tariff Break for Brazilian Beef?",
-   "source": "Drovers Magazine",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFUyUWVlR1ptdFBsdDRaRkhxX3RadC15RkRDelh4alFtQXp3Z0lYRV9wcHpGd2xQZGJLMjVqZGpiNXhNdllQRVc5MXpKSjVyTGZiQ24wTFZ5MEJkWUZ1ODNPc20wX3pySzFwMTZsZzA0c0pidkVqUXFib2poVzItMkpkRUQ0TmpzU1pJUDR5VzJnVHlRQ044U1NySVN2MDJnbm1lejQ4SXljT1lobFBRYVRMX2JSQVhLT245cjRR?oc=5",
-   "published": "2026-12-22T18:27:13+00:00",
-   "id": "7058b37f705c",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|439fb0a49c7c": 1796260571.2542856,
-  "news|91d08943e596": 1796261482.9786456,
-  "news|83fd5294d201": 1796261483.7613628,
-  "news|e4087df2d137": 1796261484.5421379,
   "news|2b4b887c1da9": 1796262549.0341256,
   "news|fc584308e93f": 1796262552.8366518,
   "news|ee6093c3b4bc": 1796263301.1605673,
@@ -7621,7 +7617,8 @@
   "news|68cf47ba593d": 1798064174.378789,
   "news|9924b7378daf": 1798069584.6619675,
   "news|929be05277bd": 1798069588.9851282,
-  "news|7f1169893586": 1798073171.3754315
+  "news|7f1169893586": 1798073171.3754315,
+  "news|30e024e77046": 1798075899.6907659
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8109,6 +8106,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-24T01:31:39.690842+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel strikes former Hezbollah missile production site in eastern Lebanon</b>\n📰 Iran International · Mer 23/12 11:31\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfeXdXOXRkMU9SYmxfRS1qdXVNazZnV3RrOWdXaUtrOVhnQ0Vib25VLUMwSkloREVaaF8welNsZlFqd2hoS3pvcHVySjVWZzNqUnc?oc=5"
+  },
+  {
    "ts": "2026-12-24T00:46:11.375516+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Falls as Trump Eases Iran Strike Fears</b>\n📰 Rigzone · Mer 23/12 22:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGt2b3R5eURNV29Galg4aG9NSDNNbENuZkhfUFNBMExyRmpwajdxQklHVG5rcDBKaHJwdFlJazlBNDNIVmZuN1B0bzJwbnlOODY0ejl2QThXdVhMWDI0cnNFUlUycnN3UUc0c0V1OUlQUXptS0JZNWRheXdIQ3hvU0lTQlRnNHdKVXFSanpGZmY4dFRKSWpaTUJfMDl5QVRsNTlqOXJaVQ?oc=5"
@@ -8402,11 +8404,6 @@
    "ts": "2026-12-23T06:16:16.310767+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran's dwindling oil revenues could trigger renewed escalation: DBS</b>\n📰 CNBC · Mer 23/12 06:58\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1JHSDdHcUZyX0lDV0FUYmJvVWlaMXZaOFR2MG5jR1NLOWpXdzBSOWpaLTRCbFRuREZhTTFZeWVDRTVsdmlndGNNM1R3UmVvQnllM0tFVjF6Y0xzQ1FHYWNPTWtNbVkzVlFxbzFJVlNqTm5zWXptRzhHODRLRXlIMVptUHBHOUJ4Sm5aUFJqRVlKOFFwaHZVRFVscFh0UzZ4WkVnWmpiRlA2Y1Mt?oc=5"
-  },
-  {
-   "ts": "2026-12-23T06:02:07.019273+00:00",
-   "kind": "daily",
-   "text": "☀️ <b>PRÉVISION OR — MERCREDI 23/12</b>\nPrix : <b>3606.20</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-30/100)\n\n<b>Pourquoi :</b>\n🟢 Sentiment news 24h : 162 news notées, moyenne +0.58\n🔴 Momentum or (vs MM50) : prix 3606 vs MM20 3695 / MM50 3859\n🔴 Dollar (DXY 5j) : +0.57% sur 5 jours\n\n🌏 <b>Session Asie</b> (depuis minuit) : -12.4$ · plus haut 3626.8 / plus bas 3596.9 (range 30$)\nDXY +0.19% sur la nuit\n\n📏 <b>Range attendu aujourd'hui : ~109$</b> (ATR 103$ × profil du mercredi)\nDéjà fait en Asie : 30$ (27% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3675.0 | R1 3641.2 | <b>Pivot 3612.5</b> | S1 3578.7 | S2 3550.0\nVeille : PDH 3646.4 / PDL 3583.9  ·  Semaine passée : 3770 / 3633\n\n📅 <b>Annonces du jour</b>\n🔥 <b>14:30</b> 🇺🇸 Core PCE Price Index m/m (prév. 0.2%)\n    🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Final GDP q/q (prév. 4.3%)\n\n📊 <b>Stats réelles</b>\n• Le mercredi, l'or a fini en hausse <b>55%</b> du temps (309 jours, ~6.0 ans)\n• Hier : -0.79% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1043 cas)\n🕐 Le mercredi, plus HAUT du jour souvent vers 2h (11%), 16h (10%) · plus BAS vers 0h (13%), 14h (7%) (heure de Paris)\n🔄 Phase 1 (lun→mer) en cours : -71.7$ depuis l'ouverture de la semaine\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3613 → R1 3641\nObjectifs : PDL 3584 → S1 3579 → S2 3550\n❌ Invalidation : clôture H1 au-dessus de R1 3641\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3646 → R2 3675\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
   }
  ],
  "daily_forecast": {
