@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "514bffba08cb",
-  "6763e031cabf",
-  "417b00178e17",
-  "ab3f6dc1a761",
   "2f3d8423c5e6",
   "2cadc34c9a4a",
   "5cd808ec09f8",
@@ -3857,7 +3853,11 @@
   "374da54374a0",
   "dfc39aed71b7",
   "92db623b15cf",
-  "f915ddc0f45a"
+  "f915ddc0f45a",
+  "4028f5c1398d",
+  "4112eee0e649",
+  "268897f93516",
+  "b9a95e24a537"
  ],
  "news": [
   {
@@ -6262,8 +6262,6 @@
   }
  ],
  "fired": {
-  "news|b1a10857d284": 1796301098.933479,
-  "news|ddfaacd1854a": 1796301976.8311071,
   "rep|update|2026-12-03": 1796302909.5136912,
   "news|3ba02544233f": 1796304687.3896914,
   "brk|US10Y|pdh|dn|2026-12-03": 1796305579.1875288,
@@ -7600,7 +7598,8 @@
   "news|030bd68cb8f1": 1798105777.1902158,
   "news|2390db78a554": 1798110096.1272204,
   "news|83a822631e4a": 1798112198.9614432,
-  "news|0d74304c2352": 1798114837.823401
+  "news|0d74304c2352": 1798114837.823401,
+  "rep|update|2026-12-24": 1798117304.3582377
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8088,6 +8087,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-24T13:01:40.090074+00:00",
+   "kind": "ny_update",
+   "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3657.50</b>  (+0.0$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-30) → maintenant -36 (Baissier)\n❌ Scénario baissier INVALIDÉ (au-dessus de R1)\n📏 Range fait : 37$ sur ~95$ attendus (39%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+8) Sharp escalation in US-Iran Conflict, Oil Markets and Shipping under pressure\n🔴 (-5) Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown\n🔴 (-5) Ukraine’s Zelenskyy calls for truce extension as Russia reports violations\n🔴 (-5) U.S.-brokered holiday truce begins between Ukraine and Russia"
+  },
+  {
    "ts": "2026-12-24T12:20:37.823494+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Sharp escalation in US-Iran Conflict, Oil Markets and Shipping under pressure</b>\n📰 DD News · Jeu 24/12 11:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQU0ttMmVGVi14SEVSVVZHNzZLOHR2TzVFWWNnQms5cWhueVJVWkFPNGFDdmRmb3pSRWRxZUcybFVrTzhzdEluZ3hyYWtZalpkVlZTU3UxajZEclVJOHlPV19KV1NjRUpvOXhHV3hDLXNJa0s2eUNVWllQYV9FMXQwek45TzdId084a3NTeDFkbUdVYXZsbF9ZSS1hVmo3RWpXYW41Wg?oc=5"
@@ -8381,11 +8385,6 @@
    "ts": "2026-12-23T14:01:40.364184+00:00",
    "kind": "post_event",
    "text": "📊 <b>RÉCAP 31 MIN APRÈS L'ANNONCE</b>\n\n🇺🇸 <b>Core PCE Price Index m/m</b> : prév. 0.2% (chiffre réel : voir ton calendrier)\n🇺🇸 <b>Final GDP q/q</b> : prév. 4.3% (chiffre réel : voir ton calendrier)\n\n<b>Réaction :</b>\nDXY +0.38%\nTaux 10 ans -0.2 pb\nOr -18.4$ (extrême -23.4$, range 28.1$)\n\n⚪ Réaction mitigée : pas de lecture claire du marché\n😴 Petite réaction (moins de 25% de l'ATR) : l'annonce n'a pas changé la donne"
-  },
-  {
-   "ts": "2026-12-23T13:46:26.514947+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Signals No Immediate Plan to Strike Iran, Oil Prices Retreat and US Stock Futures Surge</b>\n📰 BigGo Finance · Mer 23/12 12:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE15NFZFcWtUZ050UktQS2ZSYkpNYThTQWNzUElFOUk2ekRwTTBOV0xlejVqWmZNTWYxZUVxRVVVNWFaUUt0ZE9YR2FDMUVHNWRSOVJPaW0tSFhiN1NuR3oxenB0SEhoRk82ancwd0hTd2ljQTVLbkE?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8399,8 +8398,8 @@
   "ai": false
  },
  "ny_update": {
-  "date": "2026-12-23T13:01:47.954667+00:00",
-  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3615.40</b>  (+9.2$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-30) → maintenant -30 (Baissier)\n⏳ En zone de vente (entre pivot et R1) : attendre une confirmation\n📏 Range fait : 32$ sur ~110$ attendus (29%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 Core PCE Price Index m/m (prév. 0.2%)\n    🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Final GDP q/q (prév. 4.3%)\n\n📰 <b>News depuis ce matin</b>\n🟢 (+8) White House ‘not paying attention’ to Netanyahu claims about Iran attack plan – US official to ToI\n🟢 (+8) Trump says no new strikes on Iran are planned after talks with Israel’s new prime minister\n🟢 (+8) US War on Iran, Day 299: Israel’s Eisenkot Visits Trump\n🟢 (+8) Trump backs Israel on Hamas and plays down Iran strike in first meeting with Eisenkot",
+  "date": "2026-12-24T13:01:44.358199+00:00",
+  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3657.50</b>  (+0.0$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-30) → maintenant -36 (Baissier)\n❌ Scénario baissier INVALIDÉ (au-dessus de R1)\n📏 Range fait : 37$ sur ~95$ attendus (39%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+8) Sharp escalation in US-Iran Conflict, Oil Markets and Shipping under pressure\n🔴 (-5) Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown\n🔴 (-5) Ukraine’s Zelenskyy calls for truce extension as Russia reports violations\n🔴 (-5) U.S.-brokered holiday truce begins between Ukraine and Russia",
   "ai": false
  },
  "track": [
