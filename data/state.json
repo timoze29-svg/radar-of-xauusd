@@ -858,8 +858,6 @@
   }
  },
  "seen_news": [
-  "a305bc28e21b",
-  "88c7dd64b4ac",
   "c75e07e2ccaa",
   "c6ef1f6beb90",
   "ec3f4e99ccc2",
@@ -3857,7 +3855,9 @@
   "cf108bad3e81",
   "792927817d2c",
   "deb7f43664dc",
-  "73179657e3d0"
+  "73179657e3d0",
+  "5164a1ecebcb",
+  "fcc51a7687ea"
  ],
  "news": [
   {
@@ -4338,6 +4338,18 @@
    "impact": -5,
    "cat": "géopolitique",
    "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Hegseth denies pushing for new Iran strikes to pay mortgage on Tennessee home",
+   "source": "Middle East Eye",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdWZjT254a0lXakZLbjFiQmUxdUs4aDU5bURZMmgwdnZxcUFCVkxJak1YRlpHQ01wQlU0eVAtVG84cmljM0sxTFlsWGtfWkNnZTRHRDk1bFlEeFNldHVUUDZqVEdLeFBVMVVMbW9qUjRSNWZXMTYwOFVOUms3TjJndEhaSEVoX2c0V25tR2JNVXJfU3B2U01lZlBEX1QyNF9xMEJrM2xYVQ?oc=5",
+   "published": "2026-12-23T20:18:00+00:00",
+   "id": "5164a1ecebcb",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6247,22 +6259,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Could the Christmas truce between Russian and Ukraine lead to a longer ceasefire?",
-   "source": "dw.com",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONlRaTTNfa1cxX1JqNFVxMVhnbWd2S0YtTFF1QUdjSDZyTTJ6U1J2d2xvbTJraUJNcnJrWnV5MHFOVkFDbG9jRm9iVEQyeUF2TXlQaURzbXNWVUZON3RQOTZlRWhXc3VkOWg2TTloeG16UFMxMEpkU2t4Z3ZRdjJFVTl6LUJEeFlOMk9IUHpYSWlOQ3phVnliU1FnSU7SAZwBQVVfeXFMUHJmYzY2TWN4WmY4b2M2d0ZIRWpPQ3lvTHZDTUM2QkQxRW9sNmpZSkxyUDFnczNLOWFwYTBfSW9MVTFtaFQwemV2eWx6Ri1oR1dTTEJCWm1EZXpRTlRHMEpqYlNWbDZDZjRZQU4zaW1CTWhnNUxMRDM4LThHMnVxSm1XQmRjV2hydUY0REJCblZCenNqTkZWTHlhOHN3?oc=5",
-   "published": "2026-12-22T20:39:06+00:00",
-   "id": "efc61be4d99d",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|8a5e5d604383": 1796270494.9237747,
   "news|238e1abcf942": 1796271383.093121,
   "news|bdb126f32805": 1796273168.494105,
   "news|bf11ffcc5b16": 1796274103.2767994,
@@ -7616,7 +7615,8 @@
   "news|30e024e77046": 1798075899.6907659,
   "news|cda6ed7eae24": 1798078576.1292057,
   "brk|GOLD|pdh|up|2026-12-23": 1798081303.3441377,
-  "news|beefc7d80d46": 1798083987.9512873
+  "news|beefc7d80d46": 1798083987.9512873,
+  "news|5164a1ecebcb": 1798085768.2868114
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8104,6 +8104,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-24T04:16:08.286874+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Hegseth denies pushing for new Iran strikes to pay mortgage on Tennessee home</b>\n📰 Middle East Eye · Mer 23/12 21:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxOdWZjT254a0lXakZLbjFiQmUxdUs4aDU5bURZMmgwdnZxcUFCVkxJak1YRlpHQ01wQlU0eVAtVG84cmljM0sxTFlsWGtfWkNnZTRHRDk1bFlEeFNldHVUUDZqVEdLeFBVMVVMbW9qUjRSNWZXMTYwOFVOUms3TjJndEhaSEVoX2c0V25tR2JNVXJfU3B2U01lZlBEX1QyNF9xMEJrM2xYVQ?oc=5"
+  },
+  {
    "ts": "2026-12-24T03:46:27.951366+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran claims US singled out its citizens in deadly Iraq strike</b>\n📰 Israel National News · Jeu 24/12 04:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GRjA5YnBwNVZUTlVwSFcyQ1lMMnI2UEpfSU1ISEtxZjdINGNYYlR1d19DVGRXX2I3TGZ4VElpR2lZaWhSbGVoM2FLYUZGX1dwZk1uZ29CTk9adw?oc=5"
@@ -8397,11 +8402,6 @@
    "ts": "2026-12-23T09:32:00.513752+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Borrowing costs were supposed to come down in 2026. Then came the Iran war</b>\n📰 CNN · Mer 23/12 10:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV?oc=5"
-  },
-  {
-   "ts": "2026-12-23T09:02:19.100322+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Prices Fall as Trump Signals No Immediate Iran Strikes</b>\n📰 grafa.com · Mer 23/12 09:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUNLWTIta0lSSEFHaVFmNVd6SnlyTllBc0RWb3lwWVdxNWlTSTg5RHFtRmhZaUtPUFNZLWY1MGhkazkxRHFWVmRibzlPYURxTjFaeWpQejdoY0taT3RMdTdfZjd0dGpKQWVEYzQ2UDlMOC1jcm9ub2xoUzVEQTNxZHljZmRGT3FNd09kOQ?oc=5"
   }
  ],
  "daily_forecast": {
