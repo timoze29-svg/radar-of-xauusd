@@ -858,11 +858,6 @@
   }
  },
  "seen_news": [
-  "75f5555966c7",
-  "211748666428",
-  "f472cf89fc1a",
-  "2732a0b57a6b",
-  "6dc82ef6dcd8",
   "dead7b152109",
   "aa6a52604861",
   "e839a7ef4082",
@@ -3857,7 +3852,12 @@
   "4f0df2a3ebaf",
   "c5289edabbdf",
   "918b8292155c",
-  "3ff4c97f81d7"
+  "3ff4c97f81d7",
+  "826e4cbdb81c",
+  "ce88785f1e45",
+  "f7e6eda0ff63",
+  "c3e7041eb303",
+  "a09750180f78"
  ],
  "news": [
   {
@@ -4218,6 +4218,18 @@
    "impact": -5,
    "cat": "géopolitique",
    "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Kitchen Cabinet Tariffs Will Double in Days Unless Trump Blinks Again",
+   "source": "Wood Central",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNll5d1ZIeXR3SGVSVDkzWmNCZHh0dTltT2Y2dDhTSlk0V2FwZG5yeEJ4OXMyanYwMXozRi1PVUFVTjNLODBkd2wtQ0MzVXBZOXpXYlI0UHhVRjNLVVN1U3k2OWc?oc=5",
+   "published": "2026-12-23T23:04:42+00:00",
+   "id": "f7e6eda0ff63",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
    "method": "mots-clés"
   },
   {
@@ -6247,24 +6259,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Cost of living: Congress and Trump eye bipartisan deals on energy, food tariffs and taxes",
-   "source": "FOX 13 Tampa Bay",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU0RYdzNQcTVGR1dtTUdMZWFLczd4dUVmaEt2LWMtQ3hHZkVlVGwycnNqS2JtV0EzbVoyMG1ZSG1HaU80MkNOOHJNdzB1b2xwOTlKWlNBQzZiZmtKTHFjUlZ2RFlXYjVITVhJbEdoYU9zekl2aTdTbHdPU2haZEpuUUZXZkxDZVN4bm1sdDdnQkF1eG1jTDQ1VjFGUmxPaVlmLTVXTlRiY9IBrAFBVV95cUxOMlNhZE1ZMDNQcGFnQ2dySzlNbzkyOWwzWUxkMVBXeTB3ZVVlM0tYRDBHMjV1a2Q5dDFhZFhxWGNlQ0IzNUY5RldyMTRBVk94cmZ3eEpEQl93V2ZvTHJ4dkVBbmJkR1poT3VfMG8wU1EtemZmRDBDQmRybTgwX0xqVmt2MUdzc1hVeGp2cXo3TmxUTDlmTUNrblZoNVB3M3Jhckw0RUJxa0lLVDZ5?oc=5",
-   "published": "2026-12-22T21:46:59+00:00",
-   "id": "9cec7f325d0f",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|bf11ffcc5b16": 1796274103.2767994,
-  "news|7799f2c36ff7": 1796274971.4405694,
-  "brk|DXY|pdh|up|2026-12-03": 1796274972.3596778,
   "cyc_end|2026-11-30/2026-12-06": 1796274975.7217731,
   "news|51bad41fb2ff": 1796276773.9680214,
   "brk|BTC|pwh|dn|2026-11-30/2026-12-06": 1796277703.2411706,
@@ -7616,7 +7613,9 @@
   "news|beefc7d80d46": 1798083987.9512873,
   "news|5164a1ecebcb": 1798085768.2868114,
   "news|e9513880a510": 1798087572.8776689,
-  "news|cf2797ff26a9": 1798087576.3813405
+  "news|cf2797ff26a9": 1798087576.3813405,
+  "brk|GOLD|pdh|up|2026-12-24": 1798089371.8700387,
+  "cyc_end|2026-12-21/2026-12-27": 1798089372.7323349
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8104,6 +8103,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-24T05:16:12.732394+00:00",
+   "kind": "cycle",
+   "text": "🔄 <b>CYCLE HEBDO — FIN DE PHASE 1</b>\n\nLun→Mer : <b>-59.3$</b> (mouvement FORT)\nHistorique : inversion jeu→ven dans <b>52.9%</b> des semaines baissières (53.2% quand le mouvement est fort)\nRetracement médian quand ça inverse : 90.6%\n\n🎯 Zones de retour : 38.2% 3641.25 | 50% 3648.25 | 61.8% 3655.25\n📈 Biais jeu→ven : RETOUR À LA HAUSSE — à confirmer avec le biais macro."
+  },
+  {
+   "ts": "2026-12-24T05:16:11.870103+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Or (XAUUSD)</b> casse le plus haut de la VEILLE\nNiveau : 3 642.20 → prix : <b>3 657.50</b>\nATR jour : 97.6$ | Pivot hebdo : 3693.7\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE au-dessus dans <b>50%</b> des cas (extension médiane 12$, 775 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
+  },
+  {
    "ts": "2026-12-24T04:46:16.381443+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump wants a giant rate cut even as core inflation hits its highest since 2023</b>\n📰 FXStreet · Mer 23/12 17:40\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxOOU1Mb2g1VXhnWUVxQU55SzJ1c0dIY2RESWxFNGVwMWtMZVkzNGtvb3p2TGxiei1iaTNGLUxWRjBMWTJRSW9EOExwTVFZeFhDOFhKNC00ajFHSXhoZmNvX0lBZ0dqOEhGVUxMdDF3VTR3UVFlazRQMkZGOHJPeEhOU3FoWnN4WkJhd1RPMlkyV2w3eHlKR3YzUThyaHY4WDh4LU9ZLWVKSy1fLTdGcmxDbGt0V1lHY0V5TGRRWUVSTVhEQjFt?oc=5"
@@ -8392,16 +8401,6 @@
    "ts": "2026-12-23T11:17:00.738886+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Downplays Prospect of New US-Israeli Strike on Iran...</b>\n📰 Jordan News · Mer 23/12 06:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXBKazZub1U3eFRKRkExMHFfZE42Y1FIRXYtbFVXN3YySm9wejFQTy1XcXFCbndNRk5uNUlIREoxbFJCTl9XVHNiNWk0Ump5R2xJNUZha00yZ2k5Y3pmSW9zZElFUHlZZC1xSnVZZndLOFhOUl9fUmFYZXhaOGtJS2Q4anlBRmxWX0k1QU5RU1RBdHl4b3RRUTJFbjJzUnl2RkFLTXV0ZjI?oc=5"
-  },
-  {
-   "ts": "2026-12-23T11:16:56.829339+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says no new strikes on Iran are planned after talks with Israel’s new prime minister</b>\n📰 Азия-Плюс · Mer 23/12 10:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUY4YmRUVklmVTZKMzREN215dkdOdFNWMDNGQzVCbjJIQ0hqQXl0bHRwVllrdE5ycDJZbkJuQ3BJX3RVa1BqU1ZXaXVGWGMyOHAzUE95QnZ5aXJiNENCWERUNjcxQ2JKeC1sN0hET016Znh6RVgyMnRTc3ZaX05icXJreXc0cmlVNnFWTnd1UDFhWUpRSXBpVU45UmpoV01MY3NYRVZxOG9HQWlrbUY1U2x3?oc=5"
-  },
-  {
-   "ts": "2026-12-23T10:32:28.285588+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US War on Iran, Day 299: Israel’s Eisenkot Visits Trump</b>\n📰 EA WorldView · Mer 23/12 10:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnRrdkt2bGpwTDNpSEdBOXhhOXh3Q0diY2NyMUY2TmQyYWxHbUxxUEh3dmVSNjQ0TDRDUl9KdVB1V1UtR09rc3JoeDVNOUpjd295Tnl0OVlDcWl0QjJhbEZPZXh3NHNuZHBmUXBvdXBuNEp3Y2U0cFVtaHctOUowZ3p3?oc=5"
   }
  ],
  "daily_forecast": {
