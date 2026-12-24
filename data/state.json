@@ -858,7 +858,6 @@
   }
  },
  "seen_news": [
-  "f03bb4092160",
   "3756b633e215",
   "3eaf5aaefe20",
   "c7054d599ebf",
@@ -3857,9 +3856,22 @@
   "2b7ed3d9cf16",
   "1cc4a0691838",
   "53fd22c2a21c",
-  "26daf76b8a0e"
+  "26daf76b8a0e",
+  "2390db78a554"
  ],
  "news": [
+  {
+   "title": "Amid US-Iran stalemate, attacks on tankers in Gulf and in Iraqi waters escalate",
+   "source": "The Arab Weekly",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOODNUMmZwc1pRMXkzcFJnTzRzc0ZXNEEtN2NfUGxxN3UzeWN0dHhUb2VqNUc3N3dzbWdWSGE5TlZfMVg3enVCZFllMDlpMF9STUNFVlY5czJ2aTlUN0VXWEYwcVpYajhkTHl2UHdLNG9yV1dDck9lYmVqOXVwdkhBOUk2MEZtUHpGR3V4YWdkV0YyTDh3OVdGSWZnRQ?oc=5",
+   "published": "2026-12-24T10:53:15+00:00",
+   "id": "2390db78a554",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
    "source": "Al Jazeera",
@@ -6247,26 +6259,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump announces 100% tariff on anthracite coal imports, citing national security",
-   "source": "qz.com",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUGVGSUdDLVdvU3J0MWNvdjRtLTVWWWJTV2RDRmhvTDlHYUxSTkFUc3p4dlFNZmdjckNBQVNxeWMzMzQtMGF0SGlPNy1pcWRHWXlhV09FREMwczVJVUxEOHlJRUJGY3dqTEdVVnNpWnhUTmRXQWU0Yk5kcTAtV3BKM1FLZkk0NDVZczQxMi1CLXZCU1k5emlQeldoX3dJS050YW00UTNHUFZSUkZPY3dBaW91dGZsMy1xU2xnV3JoTDA?oc=5",
-   "published": "2026-12-23T04:53:41+00:00",
-   "id": "0cfea7cbfdd7",
-   "impact": 5,
-   "cat": "commerce",
-   "raison": "haussier or (commerce)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|d923c3036584": 1796292092.8663971,
-  "news|89dd9ca28a7d": 1796292093.925536,
-  "news|42d5d530cef8": 1796292094.8835645,
-  "brk|GOLD|pdh|up|2026-12-03": 1796292978.943106,
-  "news|d2d99759403a": 1796294775.2107043,
   "news|b1a10857d284": 1796301098.933479,
   "news|ddfaacd1854a": 1796301976.8311071,
   "rep|update|2026-12-03": 1796302909.5136912,
@@ -7602,7 +7597,8 @@
   "news|e44426f3467a": 1798097506.8802123,
   "news|b149d75c5ceb": 1798098374.5052977,
   "news|193627b24543": 1798103100.6001623,
-  "news|030bd68cb8f1": 1798105777.1902158
+  "news|030bd68cb8f1": 1798105777.1902158,
+  "news|2390db78a554": 1798110096.1272204
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8090,6 +8086,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-24T11:01:36.127303+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Amid US-Iran stalemate, attacks on tankers in Gulf and in Iraqi waters escalate</b>\n📰 The Arab Weekly · Jeu 24/12 11:53\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxOODNUMmZwc1pRMXkzcFJnTzRzc0ZXNEEtN2NfUGxxN3UzeWN0dHhUb2VqNUc3N3dzbWdWSGE5TlZfMVg3enVCZFllMDlpMF9STUNFVlY5czJ2aTlUN0VXWEYwcVpYajhkTHl2UHdLNG9yV1dDck9lYmVqOXVwdkhBOUk2MEZtUHpGR3V4YWdkV0YyTDh3OVdGSWZnRQ?oc=5"
+  },
+  {
    "ts": "2026-12-24T09:49:37.190289+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold rises as dollar eases; Fed rate hike concerns linger</b>\n📰 Reuters · Jeu 24/12 09:59\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5"
@@ -8383,11 +8384,6 @@
    "ts": "2026-12-23T13:16:29.868619+00:00",
    "kind": "pre_event",
    "text": "⏰ <b>14 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>Core PCE Price Index m/m</b>  prév. 0.2% | préc. 0.3%\n🇺🇸 <b>Final GDP q/q</b>  prév. 4.3% | préc. 4.3%\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
-  },
-  {
-   "ts": "2026-12-23T13:16:28.873062+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East</b>\n📰 Yahoo Finance · Mar 22/12 21:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxPMlFsN1lKQWJSb2VyaS1QNk1RZFBnUU9Eam5rd0F2ejc1bUxncFZNUnltRDR1bV9RdUtidDRNNWhFVXIyOVUxQ3k1aG9rNnJHV3dWSFJFdEw3a3JxY3I2UkdxU2xUWXc4TWJFX3N3U04xcmpxdkVRWGxNLW1nc0thU1o5cmFBUE4ya242Q1J3?oc=5"
   }
  ],
  "daily_forecast": {
