@@ -858,8 +858,6 @@
   }
  },
  "seen_news": [
-  "d23e99cdeb32",
-  "9bce904e7660",
   "cb18dbaaf0d3",
   "e0186fbee4ac",
   "b6571c929e27",
@@ -3857,7 +3855,9 @@
   "286dcd1963e7",
   "601135696c70",
   "e185be11bc0f",
-  "4918072b357b"
+  "4918072b357b",
+  "030bd68cb8f1",
+  "ec9e643f46ec"
  ],
  "news": [
   {
@@ -3871,6 +3871,18 @@
    "cat": "commerce",
    "raison": "L'apaisement commercial favorise les actions et réduit la demande de valeur refuge.",
    "method": "IA"
+  },
+  {
+   "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+   "source": "Reuters",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "published": "2026-12-24T08:59:02+00:00",
+   "id": "030bd68cb8f1",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
   },
   {
    "title": "Neither Iran nor Trump should have nuclear weapons",
@@ -6247,25 +6259,9 @@
    "cat": "fed",
    "raison": "baissier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
-   "source": "The Guardian",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZlVWFlUjYtT0pEU29QbnZzNGV2MWVWQnNzN2tNeWdSMUpqNWs0dExlZ20yZ3kza2R0X1MwcERQdHljWVp1d1A3amJ5by1mdVZVMkZ5Wi1IZ2JHSUpnU08yeG50bDZlVGhYVVZZZ2w2VXZ3TGRkUzZHQUFmRHdORXJUWF8xa0txemFiV2JRVm5jbUN1NXFmUzk5QXRBS1JUbGNqOHIySFYyR3ppeE1RX29XcjlMYUdyQ3pVcEwyMG9RMmE5dFdVVDdZc0piTDNCT0JiSG9GTVZSYmI3cFYtZVc2MFJkeFl6cDlz?oc=5",
-   "published": "2026-12-23T02:21:00+00:00",
-   "id": "eff5814c3cb3",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|71971269c4ce": 1796289389.6242523,
-  "brk|BTC|h20|dn|2026-11-30/2026-12-06": 1796291274.5172458,
-  "brk|BTC|h250|dn|2026-11-30/2026-12-06": 1796291278.0875878,
-  "big|BTC|2026-12-03": 1796291279.0821073,
   "news|d923c3036584": 1796292092.8663971,
   "news|89dd9ca28a7d": 1796292093.925536,
   "news|42d5d530cef8": 1796292094.8835645,
@@ -7605,7 +7601,8 @@
   "news|9771cb6306ad": 1798096601.736428,
   "news|e44426f3467a": 1798097506.8802123,
   "news|b149d75c5ceb": 1798098374.5052977,
-  "news|193627b24543": 1798103100.6001623
+  "news|193627b24543": 1798103100.6001623,
+  "news|030bd68cb8f1": 1798105777.1902158
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8093,6 +8090,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-24T09:49:37.190289+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold rises as dollar eases; Fed rate hike concerns linger</b>\n📰 Reuters · Jeu 24/12 09:59\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5"
+  },
+  {
    "ts": "2026-12-24T09:05:00.600272+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Neither Iran nor Trump should have nuclear weapons</b>\n📰 Aspen Daily News · Jeu 24/12 09:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxOQThBUkxENHZEQm16bWQ5Z2FxZUtLTFlmTVZhZmNGQWQtc3ZXSTI3Nm11NXZZZVBtNE1jd2MxTnliUUN2RHBQdzZ0TkRBNVA0TXQ3RVhEd3Fwb1BfaHdkbzZwNFlHbUxYN1JBYl9kT19yY2RqdGFHSkVzbDA1ZEtHRGhJYmRkSlQzNW1oTnh6NDZvOUtWMjJNMEc5bU9wenM?oc=5"
@@ -8386,11 +8388,6 @@
    "ts": "2026-12-23T13:16:28.873062+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East</b>\n📰 Yahoo Finance · Mar 22/12 21:16\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxPMlFsN1lKQWJSb2VyaS1QNk1RZFBnUU9Eam5rd0F2ejc1bUxncFZNUnltRDR1bV9RdUtidDRNNWhFVXIyOVUxQ3k1aG9rNnJHV3dWSFJFdEw3a3JxY3I2UkdxU2xUWXc4TWJFX3N3U04xcmpxdkVRWGxNLW1nc0thU1o5cmFBUE4ya242Q1J3?oc=5"
-  },
-  {
-   "ts": "2026-12-23T13:16:28.100846+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil falls after Trump denies more Iran attack plans</b>\n📰 Semafor · Mer 23/12 12:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxQT203UDhVQmYybUhvdnlVal91UURJMHpPX1Vpb1JmY2JkMC0ybnFYbS12a19kdGhFODhOQjBZY2pJRzhUcXAtbHk4MWxUVkRROHEzQzQwLTB4V0t3SUR6TmF2R1dlalRubHdLNjdmakhEMU5YcUQxbDdWem5SbnBwOTBKNUo2eWZ1OU14LUpDM05tdkJtNmNMandR?oc=5"
   }
  ],
  "daily_forecast": {
