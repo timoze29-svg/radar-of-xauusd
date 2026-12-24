@@ -661,46 +661,46 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1798026372.521062,
+   "ts": 1798098379.495394,
    "data": {
     "gold_hours": {
      "0": {
-      "n": 115,
+      "n": 116,
       "high": [
        [
         0,
-        13.9
+        14.7
        ],
        [
         15,
-        10.4
+        10.3
        ],
        [
         2,
-        8.7
+        8.6
        ]
       ],
       "low": [
        [
         0,
-        20.0
+        19.8
        ],
        [
         2,
-        11.3
+        11.2
        ],
        [
         16,
-        9.6
+        9.5
        ]
       ]
      },
      "1": {
-      "n": 122,
+      "n": 123,
       "high": [
        [
         22,
-        10.7
+        10.6
        ],
        [
         2,
@@ -714,46 +714,46 @@
       "low": [
        [
         0,
-        12.3
+        12.2
        ],
        [
         16,
-        10.7
+        10.6
        ],
        [
-        3,
-        7.4
+        2,
+        8.1
        ]
       ]
      },
      "2": {
-      "n": 120,
+      "n": 122,
       "high": [
        [
         2,
-        10.8
+        10.7
        ],
        [
         16,
-        10.0
+        9.8
        ],
        [
         14,
-        7.5
+        7.4
        ]
       ],
       "low": [
        [
         0,
-        13.3
+        13.1
        ],
        [
         14,
-        7.5
+        7.4
        ],
        [
         21,
-        7.5
+        7.4
        ]
       ]
      },
@@ -796,11 +796,11 @@
         13.7
        ],
        [
-        0,
-        12.0
+        17,
+        11.1
        ],
        [
-        17,
+        0,
         11.1
        ]
       ],
@@ -810,25 +810,25 @@
         12.0
        ],
        [
-        15,
-        7.7
+        16,
+        8.5
        ],
        [
-        16,
-        7.7
+        2,
+        6.8
        ]
       ]
      }
     },
     "dollar": {
-     "n_hours": 5936,
+     "n_hours": 5970,
      "horizon_h": 2,
      "base_gold_up": 52.5,
-     "base_dxy_down": 47.7,
+     "base_dxy_down": 47.6,
      "down": {
       "3": {
-       "n": 244,
-       "p_dxy": 51.2,
+       "n": 246,
+       "p_dxy": 50.8,
        "p_gold": 55.3,
        "gold_avg": 1.5
       },
@@ -841,15 +841,15 @@
      },
      "up": {
       "3": {
-       "n": 272,
-       "p_dxy": 55.1,
-       "p_gold": 48.9,
-       "gold_avg": -1.0
+       "n": 275,
+       "p_dxy": 55.3,
+       "p_gold": 48.7,
+       "gold_avg": -0.9
       },
       "4": {
-       "n": 76,
-       "p_dxy": 57.9,
-       "p_gold": 51.3,
+       "n": 77,
+       "p_dxy": 58.4,
+       "p_gold": 51.9,
        "gold_avg": -0.2
       }
      }
@@ -858,11 +858,6 @@
   }
  },
  "seen_news": [
-  "6a481c025165",
-  "b59de51c71f3",
-  "446793e3e5fd",
-  "85bc1bfcd485",
-  "93e12a735fe5",
   "b984af26c1ae",
   "49484e3fd37d",
   "2da8cca1b9d2",
@@ -3857,7 +3852,12 @@
   "c66bbebd9c28",
   "e44426f3467a",
   "1fe2efb89b02",
-  "6a474c55877d"
+  "6a474c55877d",
+  "381c6c079a1d",
+  "b149d75c5ceb",
+  "55ad96fda257",
+  "f951a3ebd2d9",
+  "51382b5747b8"
  ],
  "news": [
   {
@@ -4062,6 +4062,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Russia 'concerned' over escalation between Israel and Palestine",
+   "source": "Yeni Safak English",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTkRMR0xQdGhZbW1jNXhXUldCa0dQU2JpVzhCNTRmejhuY09YZUl3Q2lQLTQzRi1pWDhxNWNXWklSUEhWa2xEWU9ieDFHSmlhdTBCbFRYTklaeVRiY1p3WFQyLWpVNXExYV8zNkYzMkFHMEJnSzFGVFBEM0FJSXZGUnQtWHZ6LVZKWXBIVko1Wmt0eXhGb3FnWFhPTEpSeVpXVmc?oc=5",
+   "published": "2026-12-24T02:12:15+00:00",
+   "id": "b149d75c5ceb",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6247,18 +6259,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump hosts Eisenkot, says 'no immediate plan' to attack Iran",
-   "source": "Al-Monitor",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2d1WU9ITFFNRjN5QVZ6WW5HRlJxOWk3LW9Nb1RPS2ZtaGxyd2RDdnBmNGg2WUJ5LTRDa0ZreVRaWDBFRW1fY0RwX19Dell0Qi1ZcnI2TzdMbkpSWEVVWXUtN2NjR0g3RExYMkZlekdfeW5NUkNObkUxendGLXZCMG1QcmlITnBpcUltV1RhbmlNb2YzdERMLUhyUldXS0J4NFE?oc=5",
-   "published": "2026-12-23T00:23:39+00:00",
-   "id": "9f65c60b0844",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7609,7 +7609,8 @@
   "news|9f6c506de2eb": 1798091178.7180352,
   "rep|daily|2026-12-24": 1798092092.0430033,
   "news|9771cb6306ad": 1798096601.736428,
-  "news|e44426f3467a": 1798097506.8802123
+  "news|e44426f3467a": 1798097506.8802123,
+  "news|b149d75c5ceb": 1798098374.5052977
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8097,6 +8098,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-24T07:46:14.505371+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Russia 'concerned' over escalation between Israel and Palestine</b>\n📰 Yeni Safak English · Jeu 24/12 03:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxQTkRMR0xQdGhZbW1jNXhXUldCa0dQU2JpVzhCNTRmejhuY09YZUl3Q2lQLTQzRi1pWDhxNWNXWklSUEhWa2xEWU9ieDFHSmlhdTBCbFRYTklaeVRiY1p3WFQyLWpVNXExYV8zNkYzMkFHMEJnSzFGVFBEM0FJSXZGUnQtWHZ6LVZKWXBIVko1Wmt0eXhGb3FnWFhPTEpSeVpXVmc?oc=5"
+  },
+  {
    "ts": "2026-12-24T07:31:46.880285+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Iran war escalation raises concern over civilian death toll</b>\n📰 DD News · Mer 23/12 20:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxQeFRjeUJtcDhnRHlxVkNTRTRoUEsxNFF2NzFzWFU2TlNoNk9pc0FSY0RSSzdkLU82TFFiR3RPelF1SmI2T0syNnlDeHlPUFdxN29Lc3EyMkllaGJxRUVDdWN3c3lSRHZ3R0VoSFFzVFIzb2FKcWJhRHFNRHkwbzZXWjE0ZndCYWVtRmRSU1pJMWhldkg1SlE?oc=5"
@@ -8390,11 +8396,6 @@
    "ts": "2026-12-23T13:16:27.331819+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Tucker Carlson Takes on Hegseth, Accuses Him Of Pushing For 'Radical Escalation' In Iran. He Denies It.</b>\n📰 International Business Times · Mer 23/12 13:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2Vodi1CWmdOdHNFczJqWHl6bWFtc2xJUVdRVk5zdWVwREEyV2RxU3I0cFFhME8wVmhGZVBBN3M3dlVmajhKMXZpNjkzc2c2UThBT0VWZDF0NjhrSnpTbk85LUdiVmRPSDZEM0s5X2UyYW1FS01VQlU1a0lsalpTOHpB?oc=5"
-  },
-  {
-   "ts": "2026-12-23T13:01:47.170377+00:00",
-   "kind": "ny_update",
-   "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3615.40</b>  (+9.2$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-30) → maintenant -30 (Baissier)\n⏳ En zone de vente (entre pivot et R1) : attendre une confirmation\n📏 Range fait : 32$ sur ~110$ attendus (29%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>14:30</b> 🇺🇸 Core PCE Price Index m/m (prév. 0.2%)\n    🔺 Au-dessus de 0.2% (inflation plus forte que prévu) → Fed plus dure → dollar ↑ taux ↑ → <b>or ↓</b>\n    🔻 En dessous de 0.2% → effet inverse → <b>or ↑</b>\n🔥 <b>14:30</b> 🇺🇸 Final GDP q/q (prév. 4.3%)\n\n📰 <b>News depuis ce matin</b>\n🟢 (+8) White House ‘not paying attention’ to Netanyahu claims about Iran attack plan – US official to ToI\n🟢 (+8) Trump says no new strikes on Iran are planned after talks with Israel’s new prime minister\n🟢 (+8) US War on Iran, Day 299: Israel’s Eisenkot Visits Trump\n🟢 (+8) Trump backs Israel on Hamas and plays down Iran strike in first meeting with Eisenkot"
   }
  ],
  "daily_forecast": {
