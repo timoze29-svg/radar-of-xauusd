@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "74317f0e6875",
-  "388a2c8cfe47",
-  "74c3f241765a",
   "fb6ace8a3a8c",
   "8ccf4bab9683",
   "7deb9e3b48f1",
@@ -3857,7 +3854,10 @@
   "d317b03f0a8c",
   "4f2bbc612d7e",
   "215b361b1755",
-  "7c7bb1b967e5"
+  "7c7bb1b967e5",
+  "89b950fb0fa8",
+  "067ec2bad67b",
+  "c839aeae9457"
  ],
  "news": [
   {
@@ -4963,6 +4963,18 @@
    "cat": "fed",
    "raison": "Ralentissement économique américain augmentant la probabilité de baisses de taux par la Fed.",
    "method": "IA"
+  },
+  {
+   "title": "Trump considering initial limited strike against Iran, source says - ABC News",
+   "source": "Breaking News, Latest News and Videos",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMy1tU1J2VzN6VURid3B3bnRCZm95bFNZYVJ0QlFKYktrQWdVYWpQMDJIRTNNR29iZkZ6YVRaWmwwTkdQRUV0UGdtbU56eUVkajBLeVFjNEJDQ28wRFFaNTQ1UG4wU1JZZGlwOHp1ZkJXRmVwMGRxa3kwLUphWkUya0tHX3ItYVBhdjJCOTk0cUR0QdIBlwFBVV95cUxQZzZ1WFFweFh3Ql9GVnlGRTE5YVFvYmt2OC1IY2VZVlN0eUJmdDhBNHhlaE5rRW5HOEhlUllqNHoxLUdmb1pQY1llalFjTXhnUVJjZ3lHUEQ5NjJMa0k5TTJaZ1RWeWlFemRmMnd2NXl0SGxxRlhVT0FIV1Z2dTh1THEwQkU0cjV3R2hhQlc4WlJWZ1FVTnY4?oc=5",
+   "published": "2026-12-24T04:57:35+00:00",
+   "id": "c839aeae9457",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "First of Ukraine Christmas ceasefires goes into effect shortly after Russian barrage",
@@ -6243,18 +6255,6 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kMkExbUU3MTZyZnhjWW1MNE9td0F6NGpyazEzMHEtVHhXeUc2MEVIOGRqOWdTeG1wVjM4bXNMYTV6NWRyMXYyNjhuaFczVXB5SThuLXA4UXU3cVRLT2pmRHVEUnVJWlBSV3psd0dlcGVrZTVLQUNJblM4VQ?oc=5",
    "published": "2026-12-23T14:00:15+00:00",
    "id": "6921cc28d326",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Liberman seeks to prosecute Netanyahu over 'last-minute' Iran strike order - exclusive",
-   "source": "The Jerusalem Post",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kMkExbUU3MTZyZnhjWW1MNE9td0F6NGpyazEzMHEtVHhXeUc2MEVIOGRqOWdTeG1wVjM4bXNMYTV6NWRyMXYyNjhuaFczVXB5SThuLXA4UXU3cVRLT2pmRHVEUnVJWlBSV3psd0dlcGVrZTVLQUNJblM4VQ?oc=5",
-   "published": "2026-12-23T14:00:15+00:00",
-   "id": "ddc14bc616a6",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -7601,7 +7601,8 @@
   "news|64d4c72ebf4a": 1798135299.1966965,
   "news|c1ccac354d1b": 1798136179.3263938,
   "news|c1ce8b7e0919": 1798137100.1036723,
-  "news|215b361b1755": 1798139777.436101
+  "news|215b361b1755": 1798139777.436101,
+  "news|c839aeae9457": 1798140685.8133502
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8089,6 +8090,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-24T19:31:25.813417+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump considering initial limited strike against Iran, source says - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 24/12 05:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxPMy1tU1J2VzN6VURid3B3bnRCZm95bFNZYVJ0QlFKYktrQWdVYWpQMDJIRTNNR29iZkZ6YVRaWmwwTkdQRUV0UGdtbU56eUVkajBLeVFjNEJDQ28wRFFaNTQ1UG4wU1JZZGlwOHp1ZkJXRmVwMGRxa3kwLUphWkUya0tHX3ItYVBhdjJCOTk0cUR0QdIBlwFBVV95cUxQZzZ1WFFweFh3Ql9GVnlGRTE5YVFvYmt2OC1IY2VZVlN0eUJmdDhBNHhlaE5rRW5HOEhlUllqNHoxLUdmb1pQY1llalFjTXhnUVJjZ3lHUEQ5NjJMa0k5TTJaZ1RWeWlFemRmMnd2NXl0SGxxRlhVT0FIV1Z2dTh1THEwQkU0cjV3R2hhQlc4WlJWZ1FVTnY4?oc=5"
+  },
+  {
    "ts": "2026-12-24T19:16:17.436191+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Trump calls Fed \"biggest problem,\" blasts rate hikes as January odds hit 86%</b>\n📰 CEO Economy · Jeu 24/12 17:01\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjREN19nVGZfRHVkVWo5VUYxeVhROWdMT3ExZklFNlhUWkMzcUJnZnJaNmpmOE8xWFhmbnc2UmVWY0FuaGJjUmcxVGNsc2VlUklqalpaM211RURHNExJaDNEMHR0OXBkMm9xNVVOSXdybGNRUWl5MnZ5azVCUUdkODllQ1ptdHlCT0FfV3VIdjFaTDZic05HeTlOMnJrRHVLLUE?oc=5"
@@ -8382,11 +8388,6 @@
    "ts": "2026-12-23T17:01:44.668943+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Prices Retreat as Iran Escalation Fears Ease</b>\n📰 FXEmpire · Mer 23/12 14:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxOWjFwemg3RXJudFZvNzJlNWU1S0RZakR1aFdJeHRJaG8tOU5IcGcyMTIxaWZKTTRDMFVteDI5LVEyVVNwZ0N3R05EQmV3akU4WFZmdTl4akR4WWVNNjNlOUNoS2V6NmVjVkZIZk1ZT1Q4bXRhS28yLXIzTlp1aloyQlA2cUlQd2FCcDg5OFJEdk1McWpHYVcwcmFpRU1LUzY2?oc=5"
-  },
-  {
-   "ts": "2026-12-23T16:49:15.811530+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Democrats eye Iran war restrictions, $1.15 trillion top-line cuts in NDAA</b>\n📰 The Hill · Mer 23/12 12:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE13MjVFMV9Qb05DbTdEdV90b0FfQzVXZ0VLc0tQQnU0QzByOW1LTVBPZzlJRWpQSWV3X1RlRUp4dkdaNFZsaWVrODI3Mzk2cjQtTlpkeFhoXzI2LTFIYU9UUWdlSzg4V3I3Ul9sSjR4b2pLUlhnVjdNTnZtdw?oc=5"
   }
  ],
  "daily_forecast": {
