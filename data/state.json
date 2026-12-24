@@ -858,12 +858,6 @@
   }
  },
  "seen_news": [
-  "0c635bbe21bf",
-  "ac566d408a2e",
-  "45c7376b6c58",
-  "a47b8f3684aa",
-  "c23f61216d9b",
-  "15f3ecd275c3",
   "f350bfd4a2e2",
   "6a67f411ea7d",
   "1122d64af9cc",
@@ -3857,9 +3851,27 @@
   "2dd925d7296d",
   "383dd512e74b",
   "7bf64d6cc5a0",
-  "08c214dbf675"
+  "08c214dbf675",
+  "193627b24543",
+  "312baef937e8",
+  "124ad723fcc3",
+  "745db2943d08",
+  "86599d4e4a2f",
+  "8c73791341dc"
  ],
  "news": [
+  {
+   "title": "Neither Iran nor Trump should have nuclear weapons",
+   "source": "Aspen Daily News",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQThBUkxENHZEQm16bWQ5Z2FxZUtLTFlmTVZhZmNGQWQtc3ZXSTI3Nm11NXZZZVBtNE1jd2MxTnliUUN2RHBQdzZ0TkRBNVA0TXQ3RVhEd3Fwb1BfaHdkbzZwNFlHbUxYN1JBYl9kT19yY2RqdGFHSkVzbDA1ZEtHRGhJYmRkSlQzNW1oTnh6NDZvOUtWMjJNMEc5bU9wenM?oc=5",
+   "published": "2026-12-24T08:50:00+00:00",
+   "id": "193627b24543",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Why Israel postponed its strike on Iran",
    "source": "Israel Hayom",
@@ -6247,27 +6259,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
-   "source": "Reuters",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5",
-   "published": "2026-12-23T00:45:49+00:00",
-   "id": "8669ac0d67b2",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|74372003d549": 1796285811.8269377,
-  "news|f252a37bf84f": 1796285815.2612936,
-  "news|0b3b431e6e37": 1796286742.5974686,
-  "news|eac0da0d765c": 1796287608.234096,
-  "news|67c8a3d245ca": 1796287609.221007,
-  "news|f7145ee5c64e": 1796288522.9892027,
   "news|71971269c4ce": 1796289389.6242523,
   "brk|BTC|h20|dn|2026-11-30/2026-12-06": 1796291274.5172458,
   "brk|BTC|h250|dn|2026-11-30/2026-12-06": 1796291278.0875878,
@@ -7610,7 +7604,8 @@
   "rep|daily|2026-12-24": 1798092092.0430033,
   "news|9771cb6306ad": 1798096601.736428,
   "news|e44426f3467a": 1798097506.8802123,
-  "news|b149d75c5ceb": 1798098374.5052977
+  "news|b149d75c5ceb": 1798098374.5052977,
+  "news|193627b24543": 1798103100.6001623
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8098,6 +8093,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-24T09:05:00.600272+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Neither Iran nor Trump should have nuclear weapons</b>\n📰 Aspen Daily News · Jeu 24/12 09:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxOQThBUkxENHZEQm16bWQ5Z2FxZUtLTFlmTVZhZmNGQWQtc3ZXSTI3Nm11NXZZZVBtNE1jd2MxTnliUUN2RHBQdzZ0TkRBNVA0TXQ3RVhEd3Fwb1BfaHdkbzZwNFlHbUxYN1JBYl9kT19yY2RqdGFHSkVzbDA1ZEtHRGhJYmRkSlQzNW1oTnh6NDZvOUtWMjJNMEc5bU9wenM?oc=5"
+  },
+  {
    "ts": "2026-12-24T07:46:14.505371+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Russia 'concerned' over escalation between Israel and Palestine</b>\n📰 Yeni Safak English · Jeu 24/12 03:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxQTkRMR0xQdGhZbW1jNXhXUldCa0dQU2JpVzhCNTRmejhuY09YZUl3Q2lQLTQzRi1pWDhxNWNXWklSUEhWa2xEWU9ieDFHSmlhdTBCbFRYTklaeVRiY1p3WFQyLWpVNXExYV8zNkYzMkFHMEJnSzFGVFBEM0FJSXZGUnQtWHZ6LVZKWXBIVko1Wmt0eXhGb3FnWFhPTEpSeVpXVmc?oc=5"
@@ -8391,11 +8391,6 @@
    "ts": "2026-12-23T13:16:28.100846+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil falls after Trump denies more Iran attack plans</b>\n📰 Semafor · Mer 23/12 12:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxQT203UDhVQmYybUhvdnlVal91UURJMHpPX1Vpb1JmY2JkMC0ybnFYbS12a19kdGhFODhOQjBZY2pJRzhUcXAtbHk4MWxUVkRROHEzQzQwLTB4V0t3SUR6TmF2R1dlalRubHdLNjdmakhEMU5YcUQxbDdWem5SbnBwOTBKNUo2eWZ1OU14LUpDM05tdkJtNmNMandR?oc=5"
-  },
-  {
-   "ts": "2026-12-23T13:16:27.331819+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Tucker Carlson Takes on Hegseth, Accuses Him Of Pushing For 'Radical Escalation' In Iran. He Denies It.</b>\n📰 International Business Times · Mer 23/12 13:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2Vodi1CWmdOdHNFczJqWHl6bWFtc2xJUVdRVk5zdWVwREEyV2RxU3I0cFFhME8wVmhGZVBBN3M3dlVmajhKMXZpNjkzc2c2UThBT0VWZDF0NjhrSnpTbk85LUdiVmRPSDZEM0s5X2UyYW1FS01VQlU1a0lsalpTOHpB?oc=5"
   }
  ],
  "daily_forecast": {
