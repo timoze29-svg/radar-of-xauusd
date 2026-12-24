@@ -858,8 +858,6 @@
   }
  },
  "seen_news": [
-  "75f1f4c78b08",
-  "209ce5a43f2e",
   "74317f0e6875",
   "388a2c8cfe47",
   "74c3f241765a",
@@ -3857,7 +3855,9 @@
   "3f9cb4720d79",
   "a8fba1a34219",
   "d317b03f0a8c",
-  "4f2bbc612d7e"
+  "4f2bbc612d7e",
+  "215b361b1755",
+  "7c7bb1b967e5"
  ],
  "news": [
   {
@@ -3978,6 +3978,18 @@
    "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump calls Fed \"biggest problem,\" blasts rate hikes as January odds hit 86%",
+   "source": "CEO Economy",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjREN19nVGZfRHVkVWo5VUYxeVhROWdMT3ExZklFNlhUWkMzcUJnZnJaNmpmOE8xWFhmbnc2UmVWY0FuaGJjUmcxVGNsc2VlUklqalpaM211RURHNExJaDNEMHR0OXBkMm9xNVVOSXdybGNRUWl5MnZ5azVCUUdkODllQ1ptdHlCT0FfV3VIdjFaTDZic05HeTlOMnJrRHVLLUE?oc=5",
+   "published": "2026-12-24T16:01:51+00:00",
+   "id": "215b361b1755",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6247,23 +6259,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump’s 2026: Iran war, midterm defeat and falling approval",
-   "source": "Spectrum News",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2N3UlJjOVhDUTU4bWhxZzJJYjhneHdkakNUbXo2bVk5VlFYT09pVmlpSjRNbjJpTFNzbUxTT3VoQkZuLUd2bFk4VVNfM0psODlOdXVmS2xSM1BaVDRjNTlYUWxqdFZMUU10SXJXYXl5X2tDbEI2UFNaVTRycUZtMkdiUHdDWE0yZ0wxUGNndUltSy0za0JacDhkMGN6WW8?oc=5",
-   "published": "2026-12-23T14:00:00+00:00",
-   "id": "1db767633ead",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|63e05d0ad8dd": 1796323576.7653565,
-  "news|5b899b580033": 1796325376.296598,
   "news|bbf9a5583f1c": 1796326293.7282903,
   "news|91d832a310bc": 1796328983.6512318,
   "news|fd44bd3a6c8e": 1796328987.141008,
@@ -7602,7 +7600,8 @@
   "news|d923c3036584": 1798135298.3686838,
   "news|64d4c72ebf4a": 1798135299.1966965,
   "news|c1ccac354d1b": 1798136179.3263938,
-  "news|c1ce8b7e0919": 1798137100.1036723
+  "news|c1ce8b7e0919": 1798137100.1036723,
+  "news|215b361b1755": 1798139777.436101
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8090,6 +8089,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-24T19:16:17.436191+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Trump calls Fed \"biggest problem,\" blasts rate hikes as January odds hit 86%</b>\n📰 CEO Economy · Jeu 24/12 17:01\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjREN19nVGZfRHVkVWo5VUYxeVhROWdMT3ExZklFNlhUWkMzcUJnZnJaNmpmOE8xWFhmbnc2UmVWY0FuaGJjUmcxVGNsc2VlUklqalpaM211RURHNExJaDNEMHR0OXBkMm9xNVVOSXdybGNRUWl5MnZ5azVCUUdkODllQ1ptdHlCT0FfV3VIdjFaTDZic05HeTlOMnJrRHVLLUE?oc=5"
+  },
+  {
    "ts": "2026-12-24T18:31:40.103738+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel army chief threatens to accelerate Iran strike</b>\n📰 Yeni Safak English · Jeu 24/12 10:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxQMk1vWTdweGNFXzAtbXlObVU2QkRCay10ZlpGRnEzV0doSjUzQnBwSGYxYlNIVnNSbHp6aktLM2tnaUJ2MUhqY1ZDZmk5MnFNWWdWa09sX3F1VnM4NUpjSmpyd1lXN3BZRXc2UUFxM2gxV2l1VXUwTFlEWGRJYi1VcWFFNTBOT1NET20xU3BudXF4NHJmaDE0?oc=5"
@@ -8383,11 +8387,6 @@
    "ts": "2026-12-23T16:49:15.811530+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Democrats eye Iran war restrictions, $1.15 trillion top-line cuts in NDAA</b>\n📰 The Hill · Mer 23/12 12:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE13MjVFMV9Qb05DbTdEdV90b0FfQzVXZ0VLc0tQQnU0QzByOW1LTVBPZzlJRWpQSWV3X1RlRUp4dkdaNFZsaWVrODI3Mzk2cjQtTlpkeFhoXzI2LTFIYU9UUWdlSzg4V3I3Ul9sSjR4b2pLUlhnVjdNTnZtdw?oc=5"
-  },
-  {
-   "ts": "2026-12-23T16:31:29.115385+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump signals veto on chip export controls as he warns of ‘large-scale trade war’</b>\n📰 Washington Examiner · Mer 23/12 16:28\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxQQTdnR3lhNTZadGpRMXIyM2tJcDk1TWpESHdhd1cxUkh3dUwzZm9US0o4YjM1T3pnT0tlem8zZU42UkZvYmx0akpneTNWQ0MtTnNCUkJTWDNqVEhLVG1aX1NtX1NXMWZ0aEt4aExhaERmWVlJZzZkU3luYXN5ZGYyWDFDcWVpM3VNaUl5ejFHUWNGNFpRVFpNdUc1dnVGQQ?oc=5"
   }
  ],
  "daily_forecast": {
