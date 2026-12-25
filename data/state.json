@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "72da2c05431e",
-  "7fe017afbcfe",
-  "049cd99d3a99",
   "d13e1d2c746f",
   "470ce1da0420",
   "a69c72a3ad3a",
@@ -3857,7 +3854,10 @@
   "61a71f684b03",
   "03e6a4ee2edd",
   "557a0e043f68",
-  "bdf06cc44a28"
+  "bdf06cc44a28",
+  "4086e72fcae8",
+  "b8f77f456084",
+  "754e8f601cc1"
  ],
  "news": [
   {
@@ -3882,6 +3882,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Nasdaq 100 Forecast: NDX rebounds despite hawkish Fed expectations & AI concerns",
+   "source": "Forex.com",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeUtEaExYOVJmTHNSY0puOHBMcWNzZDkwQTFVT1M1b0drS3pEMUhwQWhYV1VuVnBCbUs3RVJHZ3lxMnpYM1dWZExjRHU5RVJkOF9wRUp4eWQ0ZXVEZnpHM2dzWDlsOTBCcGpBUktvUGg4WnBKOERQS0Z5NXdubjdKMWJEU1JDZzY4UGxjTXh1bTliRktDSFJyRkNPa0hSdXRkQlg3NW1zeGo2TTEyVVZsUHdUVG4wSHY0cHZQcGVxTFhlQU5UYXln?oc=5",
+   "published": "2026-12-25T05:12:42+00:00",
+   "id": "b8f77f456084",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6247,23 +6259,9 @@
    "cat": "commerce",
    "raison": "Extension de la trêve commerciale diminuant l'aversion au risque des investisseurs internationaux.",
    "method": "IA"
-  },
-  {
-   "title": "Ukraine and Russia two-day Christmas ceasefire period begins",
-   "source": "BBC",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ld2NtWTdFekRWQV9ZMVhmVk16ZGstQkxBWlJlYlN0dkRZc1FVVUtEWWZrM3NsMWUxYVQ4SnJENkZiNkNjd2QzSnFwOTB5NUFjRkV3WXd4WWZoQ28?oc=5",
-   "published": "2026-12-23T21:02:40+00:00",
-   "id": "8ba38aa598c1",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Entrée en vigueur d'un cessez-le-feu modérant temporairement la prime de guerre.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|f213416bcff8": 1796366773.4312966,
-  "news|8817639a959d": 1796366777.47184,
   "news|ffb2e05d344c": 1796368569.386967,
   "brk|GOLD|pdh|dn|2026-12-04": 1796368570.5734873,
   "news|5eddc90b92b6": 1796370369.49512,
@@ -7591,7 +7589,8 @@
   "news|484d041c477c": 1798175772.546798,
   "rep|daily|2026-12-25": 1798178516.5362108,
   "news|4e8a9192ae3c": 1798179367.007399,
-  "news|557a0e043f68": 1798180292.3051116
+  "news|557a0e043f68": 1798180292.3051116,
+  "news|b8f77f456084": 1798182094.463907
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8079,6 +8078,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-25T07:01:34.463991+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Nasdaq 100 Forecast: NDX rebounds despite hawkish Fed expectations &amp; AI concerns</b>\n📰 Forex.com · Ven 25/12 06:12\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxQeUtEaExYOVJmTHNSY0puOHBMcWNzZDkwQTFVT1M1b0drS3pEMUhwQWhYV1VuVnBCbUs3RVJHZ3lxMnpYM1dWZExjRHU5RVJkOF9wRUp4eWQ0ZXVEZnpHM2dzWDlsOTBCcGpBUktvUGg4WnBKOERQS0Z5NXdubjdKMWJEU1JDZzY4UGxjTXh1bTliRktDSFJyRkNPa0hSdXRkQlg3NW1zeGo2TTEyVVZsUHdUVG4wSHY0cHZQcGVxTFhlQU5UYXln?oc=5"
+  },
+  {
    "ts": "2026-12-25T06:31:32.305186+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>'They Better Behave': Trump Issues Christmas Day Warning To Iran Days After Ruling Out Immediate Strike</b>\n📰 NDTV Profit · Ven 25/12 07:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdTNfU1VORUxZYnIyd216ZUJGSENEM2dicDVnWGszRkRYZVM3bHZwQ0I4cDJ1bmpBTWwzX1VvSTN6Ty0tYTg3SUxBWG1yNUF4LTYyQklxS1JubFQxRVZhU3pZMVlaUlM0UjVXZlpKUjRDS2NiMVNydlRXeFh0aFlTbEcyd0hNZk1PMlVYb2V4OFliR2lDQ0t3SE9KUGRiX0JxYXRodWU5N044bUk2SmcySUtpSXFPeXJBVmplVkFxVlBkN3MtOTRoUi1FOXBpUTVpVjQzb3NTSWVDUQ?oc=5"
@@ -8372,11 +8376,6 @@
    "ts": "2026-12-24T01:31:39.690842+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel strikes former Hezbollah missile production site in eastern Lebanon</b>\n📰 Iran International · Mer 23/12 11:31\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfeXdXOXRkMU9SYmxfRS1qdXVNazZnV3RrOWdXaUtrOVhnQ0Vib25VLUMwSkloREVaaF8welNsZlFqd2hoS3pvcHVySjVWZzNqUnc?oc=5"
-  },
-  {
-   "ts": "2026-12-24T00:46:11.375516+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Falls as Trump Eases Iran Strike Fears</b>\n📰 Rigzone · Mer 23/12 22:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGt2b3R5eURNV29Galg4aG9NSDNNbENuZkhfUFNBMExyRmpwajdxQklHVG5rcDBKaHJwdFlJazlBNDNIVmZuN1B0bzJwbnlOODY0ejl2QThXdVhMWDI0cnNFUlUycnN3UUc0c0V1OUlQUXptS0JZNWRheXdIQ3hvU0lTQlRnNHdKVXFSanpGZmY4dFRKSWpaTUJfMDl5QVRsNTlqOXJaVQ?oc=5"
   }
  ],
  "daily_forecast": {
