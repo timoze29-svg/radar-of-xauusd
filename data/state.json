@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "334bfecc9741",
-  "b57f424556f5",
-  "82134c3acfc7",
   "089b19865208",
   "7590a91983eb",
   "f219d4433822",
@@ -3857,9 +3854,24 @@
   "a29ea6ef94a0",
   "a88b5fe81741",
   "ad8f68af8ac5",
-  "45ea8279703b"
+  "45ea8279703b",
+  "a73c88f05bfd",
+  "54e2751b43f5",
+  "3a5c2c0cb652"
  ],
  "news": [
+  {
+   "title": "Iran-backed group claims attack on US military base in Kuwait",
+   "source": "Українські Національні Новини (УНН)",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDRWZXhiT1JnXzVRUXB2alREUFdsLUphWnJMdmtDa2RqWnY2V0Y0RFBZMzRKODczMGNMTmk5S1VwRFRJU1VoNThrOS04UHdmVnF6Qlp4ZzQ5bURNWUNHX1lRcEFZS0pUVm1XN1NiYWJPd0VfOU9pbVRzR1ZEXzYxcWpCVEFLdnVsN1cySdIBiwFBVV95cUxNZ1RSODV4U1pnMnhJeTRNalZHSTREY25Nc0RkU1g3SkY1cmI2NnJBN2NvTzZJT1F6eDQtaTg5Y2tYREM2R3lpc3drZzhVdFh2YVBFckNJUDZtNGxkYjM5S1VpVkk4S1VlNTdCNjljTUNrTm5XRGpYeWUySjNHNnBybzdWV2t1bFdEM2Nv?oc=5",
+   "published": "2026-12-25T21:55:00+00:00",
+   "id": "54e2751b43f5",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Al Jazeera calls Islamabad's bureau closure \"serious escalation\", urges authorities to lift restrictions",
    "source": "ANI News",
@@ -6247,18 +6259,6 @@
    "cat": "géopolitique",
    "raison": "Trêve temporaire apaisant le risque géopolitique et réduisant la prime de valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "China shows no sign of easing military pressure on Taiwan: Minister",
-   "source": "Focus Taiwan",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83RnRsWnJlMVNXOHlkNjBhdVRSOHdvaU1rX1dOeEM4NlFhSmdHZkFPb3p2TUhlWEhLWDhCcWlOeGhsYXNlMktGX3NuM05GS1k0c1R0ZE45Yw?oc=5",
-   "published": "2026-12-24T10:04:00+00:00",
-   "id": "bfcb4282f545",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Maintien des frictions dans le détroit, offrant un léger soutien de fond.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7571,7 +7571,8 @@
   "news|b75613f261e1": 1798230695.863176,
   "rep|recap|2026-12-25": 1798232499.6544993,
   "news|dacd52c8e1e0": 1798234291.4985878,
-  "news|a88b5fe81741": 1798235176.1239269
+  "news|a88b5fe81741": 1798235176.1239269,
+  "news|54e2751b43f5": 1798236086.688617
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8059,6 +8060,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-25T22:01:26.688677+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran-backed group claims attack on US military base in Kuwait</b>\n📰 Українські Національні Новини (УНН) · Ven 25/12 22:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDRWZXhiT1JnXzVRUXB2alREUFdsLUphWnJMdmtDa2RqWnY2V0Y0RFBZMzRKODczMGNMTmk5S1VwRFRJU1VoNThrOS04UHdmVnF6Qlp4ZzQ5bURNWUNHX1lRcEFZS0pUVm1XN1NiYWJPd0VfOU9pbVRzR1ZEXzYxcWpCVEFLdnVsN1cySdIBiwFBVV95cUxNZ1RSODV4U1pnMnhJeTRNalZHSTREY25Nc0RkU1g3SkY1cmI2NnJBN2NvTzZJT1F6eDQtaTg5Y2tYREM2R3lpc3drZzhVdFh2YVBFckNJUDZtNGxkYjM5S1VpVkk4S1VlNTdCNjljTUNrTm5XRGpYeWUySjNHNnBybzdWV2t1bFdEM2Nv?oc=5"
+  },
+  {
    "ts": "2026-12-25T21:46:16.124007+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran accuses Western powers of seeking ‘escalation’</b>\n📰 New Age BD · Ven 25/12 19:21\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxOc3hWYVF0V3FnQkpLY2t0bmQtZmx3RENUWWl5czVHRDRGdl9GQjJGYVhCZU1QeHBoanJXdjNCeU5FTHBYcjFBalp3ejY1bEZ3WHVJb0M1SHZkN1hFZEZ0Vm5Ha3ZiNG1sRGhSVWVkd1dnUU03eVpOeGFoYzMxQllZYlZucw?oc=5"
@@ -8352,11 +8358,6 @@
    "ts": "2026-12-24T16:46:17.259036+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Benjamin Netanyahu adresses public amid escalating feud over canceled Iran strike</b>\n📰 The Jerusalem Post · Jeu 24/12 17:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE9KdWVhN1BGa2NQUzVqbm1jbGNIVnZ6eFNnTmNDTnR6azE5SVNaWEd6RFZua3VSTmtwY2ZYY1hPSS1BQnh0b2JNN2RnYm9LVV9JZ21KOVNNQnVMQXdPd2tnQkJmN3lhRW5QZmkxWDdCcTMzRnNIc1FyQ0hqVQ?oc=5"
-  },
-  {
-   "ts": "2026-12-24T16:01:51.218996+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Inside Netanyahu's final hours as PM: The last-minute order for a strike on Iran</b>\n📰 The Jerusalem Post · Jeu 24/12 16:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IZU43ek0teXNZMUY1WnhfUkNNdG9lY21zcU81cEZod0ZZcEJwanRmRDRzUmIyNm5fR0dpbklqREpRTVV1YmZTV0lYYS1IdlRBQTMyWUloZmphUHd1?oc=5"
   }
  ],
  "daily_forecast": {
