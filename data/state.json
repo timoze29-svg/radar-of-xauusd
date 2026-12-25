@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1798156878.1539912,
+   "ts": 1798178492.1495998,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "2a6ff1f9ba97",
-  "f14c3a156224",
-  "379456c9b6cf",
   "669c64d273ba",
   "9645b9fee457",
   "fb6320a598da",
@@ -3857,7 +3854,10 @@
   "c9c81344bd2b",
   "714d4f1364cd",
   "7dbc788c0cc1",
-  "99fcb2b15832"
+  "99fcb2b15832",
+  "c52f37384a86",
+  "142183fd3435",
+  "442813da19ba"
  ],
  "news": [
   {
@@ -6262,9 +6262,6 @@
   }
  ],
  "fired": {
-  "news|5665fcdc04d3": 1796362298.3897357,
-  "brk|DXY|pdh|up|2026-12-04": 1796364098.533888,
-  "rep|daily|2026-12-04": 1796364100.4296556,
   "news|f213416bcff8": 1796366773.4312966,
   "news|8817639a959d": 1796366777.47184,
   "news|ffb2e05d344c": 1796368569.386967,
@@ -7591,27 +7588,12 @@
   "news|983cf1f7b09b": 1798164096.163306,
   "news|c5dfec78cd1e": 1798171294.8851695,
   "news|f319b4f82777": 1798173087.5681736,
-  "news|484d041c477c": 1798175772.546798
+  "news|484d041c477c": 1798175772.546798,
+  "rep|daily|2026-12-25": 1798178516.5362108
  },
  "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
-  "2026-11-13": {
-   "dir": "down",
-   "score": -31,
-   "p0": 3898.8999,
-   "exp_range": 97.1,
-   "levels": {
-    "P": 3915.97,
-    "R1": 3975.23,
-    "S1": 3826.03,
-    "R2": 4065.17,
-    "S2": 3766.77,
-    "PDH": 4005.9,
-    "PDL": 3856.7
-   },
-   "ts": "2026-11-13T06:01:49.285903+00:00"
-  },
   "2026-11-16": {
    "dir": "down",
    "score": -49,
@@ -8075,9 +8057,30 @@
     "PDL": 3581.6
    },
    "ts": "2026-12-24T06:01:31.252942+00:00"
+  },
+  "2026-12-25": {
+   "dir": "down",
+   "score": -27,
+   "p0": 3644.80005,
+   "exp_range": 98.5,
+   "levels": {
+    "P": 3614.13,
+    "R1": 3646.67,
+    "S1": 3586.07,
+    "R2": 3674.73,
+    "S2": 3553.53,
+    "PDH": 3642.2,
+    "PDL": 3581.6
+   },
+   "ts": "2026-12-25T06:01:52.176132+00:00"
   }
  },
  "alerts": [
+  {
+   "ts": "2026-12-25T06:01:52.176149+00:00",
+   "kind": "daily",
+   "text": "☀️ <b>PRÉVISION OR — VENDREDI 25/12</b>\nPrix : <b>3644.80</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-27/100)\n\n<b>Pourquoi :</b>\n🔴 Momentum or (vs MM50) : prix 3645 vs MM20 3701 / MM50 3850\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.85% vs Fed 4.14% → hausses anticipées\n🟢 Sentiment news 24h : 137 news notées, moyenne +0.17\n\n📏 <b>Range attendu aujourd'hui : ~99$</b> (ATR 98$ × profil du vendredi)\n\n📐 <b>Niveaux du jour</b>\nR2 3674.7 | R1 3646.7 | <b>Pivot 3614.1</b> | S1 3586.1 | S2 3553.5\nVeille : PDH 3642.2 / PDL 3581.6  ·  Semaine passée : 3770 / 3633\n\n📅 <b>Annonces du jour</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📊 <b>Stats réelles</b>\n• Le vendredi, l'or a fini en hausse <b>56%</b> du temps (302 jours, ~6.0 ans)\n• Hier : +0.31% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1042 cas)\n🕐 Le vendredi, plus HAUT du jour souvent vers 16h (14%), 17h (11%) · plus BAS vers 0h (12%), 16h (9%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -59.3$, depuis mercredi +26.2$ → inversion en cours ✅\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3614 → R1 3647\nObjectifs : S1 3586 → PDL 3582 → S2 3554\n❌ Invalidation : clôture H1 au-dessus de R1 3647\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3642 → R2 3675\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
+  },
   {
    "ts": "2026-12-25T05:16:12.546892+00:00",
    "kind": "news",
@@ -8372,16 +8375,11 @@
    "ts": "2026-12-23T23:46:24.662031+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Hillary Clinton Predicts Trump’s Next War Is Just Weeks Away</b>\n📰 The Daily Beast · Jeu 24/12 00:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjJyazRYQnRmUGhGeWFzZnhSeWozQVozeWRxZVNFWlQ5TDg2V1g2TDFoT2U0ZkdnSmJ3cUxGTnRqX0tINF9fQUY0dndSNzNYNUZUNWlUQnBLeHJ0cGhCWk5lN0dKUnZZT1Vlalg5X2RiY2hKeXpkTGl6ZjhndHllaXVrUm1zeUg1V3ZZaHJmdHg2cjA?oc=5"
-  },
-  {
-   "ts": "2026-12-23T22:16:14.378931+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Prices Rise as US, Iran Trade Strikes, Israel Moves Further Into Lebanon</b>\n📰 EnergyNow.com · Mer 23/12 17:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxPenRKWEpXeWJsMU8xX01hWFBmd1p6YUpZZERjRVZCN0V1NVVGR1h6WEg5b1VsTGpndTQ1elI3ZHp5VEhsV09VMmNBUmVDeTFCcVZob1RBbTI3OEEzZ2hfcHM5U1Z5ZUJqX09DeXJWTHBITTZPT0RTMGlXUVFVTmNRU1F4WjlxTHJkaThBNUdlTllYQlJsZDh6cklJOUloRDN2SHVpdmhlVjA?oc=5"
   }
  ],
  "daily_forecast": {
-  "date": "2026-12-24T06:01:32.042959+00:00",
-  "text": "☀️ <b>PRÉVISION OR — JEUDI 24/12</b>\nPrix : <b>3657.50</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-30/100)\n\n<b>Pourquoi :</b>\n🔴 Momentum or (vs MM50) : prix 3658 vs MM20 3702 / MM50 3850\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.85% vs Fed 4.14% → hausses anticipées\n🔴 Taux US 10 ans (5j) : +13 pb sur 5 jours\n\n🌏 <b>Session Asie</b> (depuis minuit) : +16.2$ · plus haut 3658.1 / plus bas 3621.4 (range 37$)\nDXY -0.08% sur la nuit\n⚠️ Plus haut de la veille (3642) déjà cassé\n\n📏 <b>Range attendu aujourd'hui : ~95$</b> (ATR 98$ × profil du jeudi)\nDéjà fait en Asie : 37$ (39% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3674.7 | R1 3646.7 | <b>Pivot 3614.1</b> | S1 3586.1 | S2 3553.5\nVeille : PDH 3642.2 / PDL 3581.6  ·  Semaine passée : 3770 / 3633\n\n📅 <b>Annonces du jour</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📊 <b>Stats réelles</b>\n• Le jeudi, l'or a fini en hausse <b>51%</b> du temps (303 jours, ~6.0 ans)\n• Hier : +0.31% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1043 cas)\n🕐 Le jeudi, plus HAUT du jour souvent vers 0h (13%), 2h (11%) · plus BAS vers 0h (14%), 16h (11%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -59.3$, depuis mercredi +38.9$ → inversion en cours ✅\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n⚠️ <b>Le prix (3658) est déjà AU-DESSUS de R1 3647</b> : le biais macro baissier est contredit par le marché.\n👉 Pas de vente à contre-courant. Vente seulement après une clôture H1 sous R1, objectifs Pivot 3614 puis S1 3586.\nTant que ça tient au-dessus de R1 : le mouvement haussier reste prioritaire, gère tes trades avec ta technique.\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>",
+  "date": "2026-12-25T06:01:56.536186+00:00",
+  "text": "☀️ <b>PRÉVISION OR — VENDREDI 25/12</b>\nPrix : <b>3644.80</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-27/100)\n\n<b>Pourquoi :</b>\n🔴 Momentum or (vs MM50) : prix 3645 vs MM20 3701 / MM50 3850\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.85% vs Fed 4.14% → hausses anticipées\n🟢 Sentiment news 24h : 137 news notées, moyenne +0.17\n\n📏 <b>Range attendu aujourd'hui : ~99$</b> (ATR 98$ × profil du vendredi)\n\n📐 <b>Niveaux du jour</b>\nR2 3674.7 | R1 3646.7 | <b>Pivot 3614.1</b> | S1 3586.1 | S2 3553.5\nVeille : PDH 3642.2 / PDL 3581.6  ·  Semaine passée : 3770 / 3633\n\n📅 <b>Annonces du jour</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📊 <b>Stats réelles</b>\n• Le vendredi, l'or a fini en hausse <b>56%</b> du temps (302 jours, ~6.0 ans)\n• Hier : +0.31% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1042 cas)\n🕐 Le vendredi, plus HAUT du jour souvent vers 16h (14%), 17h (11%) · plus BAS vers 0h (12%), 16h (9%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -59.3$, depuis mercredi +26.2$ → inversion en cours ✅\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3614 → R1 3647\nObjectifs : S1 3586 → PDL 3582 → S2 3554\n❌ Invalidation : clôture H1 au-dessus de R1 3647\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3642 → R2 3675\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>",
   "ai": false
  },
  "weekly_forecast": {
