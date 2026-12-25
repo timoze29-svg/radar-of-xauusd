@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798166752.056563,
+   "ts": 1798171273.7683988,
    "data": [
     {
      "title": "BOJ Core CPI y/y",
@@ -661,7 +661,7 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1798098379.495394,
+   "ts": 1798171299.7089157,
    "data": {
     "gold_hours": {
      "0": {
@@ -789,54 +789,54 @@
       ]
      },
      "4": {
-      "n": 117,
+      "n": 116,
       "high": [
        [
         16,
-        13.7
+        13.8
        ],
        [
         17,
-        11.1
+        11.2
        ],
        [
         0,
-        11.1
+        11.2
        ]
       ],
       "low": [
        [
         0,
-        12.0
+        12.1
        ],
        [
         16,
-        8.5
+        8.6
        ],
        [
         2,
-        6.8
+        6.9
        ]
       ]
      }
     },
     "dollar": {
-     "n_hours": 5970,
+     "n_hours": 5966,
      "horizon_h": 2,
      "base_gold_up": 52.5,
      "base_dxy_down": 47.6,
      "down": {
       "3": {
-       "n": 246,
+       "n": 244,
        "p_dxy": 50.8,
        "p_gold": 55.3,
-       "gold_avg": 1.5
+       "gold_avg": 1.6
       },
       "4": {
-       "n": 58,
-       "p_dxy": 48.3,
-       "p_gold": 58.6,
-       "gold_avg": 1.3
+       "n": 56,
+       "p_dxy": 48.2,
+       "p_gold": 58.9,
+       "gold_avg": 1.6
       }
      },
      "up": {
@@ -858,17 +858,6 @@
   }
  },
  "seen_news": [
-  "4a81c964d742",
-  "bf89370d8f40",
-  "80da0097ed40",
-  "501f1246c0e8",
-  "57a140cec8e6",
-  "5d620f2b6b00",
-  "8b9090f7f0da",
-  "411c59d88ed0",
-  "e4af91290a46",
-  "6012690bd739",
-  "6d989c9da275",
   "9125072d4a01",
   "f9a976618161",
   "7df83fbf594c",
@@ -3857,9 +3846,32 @@
   "e1d8e06364b8",
   "f59e2217e3c2",
   "c21e83db1ed3",
-  "33e2ce3dad8f"
+  "33e2ce3dad8f",
+  "e9778f6a386e",
+  "f143ad3238fd",
+  "140dc4846195",
+  "c5dfec78cd1e",
+  "4449d7425a85",
+  "4c0facd1fd60",
+  "f17da426f568",
+  "c44f0d329752",
+  "c87576b662e8",
+  "70b8359d2c6e",
+  "52026292dfd0"
  ],
  "news": [
+  {
+   "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+   "source": "Sky News",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1lVeC1NUzRhdmQ0VXFubTJjSjliT3NwTXNGUmtHcFpWc0NNam5GcDhQdGE3SnQ2V3lMVVJoTmp0bERzRV9WQV96NkRzZXlhTWZJbXE3dHZWT0g1STRUVHUwRXRPRTFxakptcjRJUHkyMzBxdlQwZ2JhVDdBLWlfZ2ktSjI3UFo3RTlDUXhIZHktS0piQnc2NHdDUzFNdTFkQmNENGJ4NmJNMlVI?oc=5",
+   "published": "2026-12-25T03:19:15+00:00",
+   "id": "f17da426f568",
+   "impact": -5,
+   "cat": "géopolitique",
+   "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Ukraine war briefing: Christmas ceasefire a ‘breath of fresh air’ say soldiers on the frontline",
    "source": "The Guardian",
@@ -4545,6 +4557,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Long-shot trade eyes $700M if 10-year U.S. Treasury yield falls below 4% (US10Y)",
+   "source": "Seeking Alpha",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWDZWUk1GWENPZU9UZFQydUkzTU5vV2pCUjE1YVhZYW5kWGs2THI1QXhsb0hncHdQVS1iVHM3MWk2SnFTeDhOZk03dVhQOHVaQWxBWU1OWDZaeDdRb05aQTlqNDZNcUtHMl9kcy00YTYxeVViY1g2a3lMTzNwTGs3ZXlEMVl1TERkQUVaZWZla1NsOUptd0VITEtjX3J0U195VzMwUV9ZV3JUcUZVZlhUWTI2Q0pwUQ?oc=5",
+   "published": "2026-12-24T15:01:38+00:00",
+   "id": "52026292dfd0",
+   "impact": 5,
+   "cat": "taux",
+   "raison": "haussier or (taux)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
    "source": "Livemint",
    "theme": "Banques centr.",
@@ -4974,6 +4998,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Fed likely to hold rates steady as Iran war shocks policy debate",
+   "source": "DD News",
+   "theme": "Fed",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdG1LaVhEdDJKSTIzTS12U0pCUGR3SVBfM2NEVTROejlyb2ZOQmFmSzJMQjJKalZLck01SlVsLTliUHQydnB1eE9kc3hBaGwtc0tjbGlDQUt4WjRsM3RRb2dTOUFpVmlEZ3ZFRnNvVy1kclJtcDlNUk5LMnFuTktpbUg5T3lnX3o3WDc4dmZoTG1JbTlE?oc=5",
+   "published": "2026-12-24T10:55:55+00:00",
+   "id": "c5dfec78cd1e",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6223,47 +6259,9 @@
    "cat": "géopolitique",
    "raison": "Échec d'un cessez-le-feu énergétique maintenant le risque géopolitique élevé.",
    "method": "IA"
-  },
-  {
-   "title": "Gold price extends decline as US data bolsters rate hike bets",
-   "source": "Mining.com.au",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KVXNpUDYwRzV1cHdIczN2YnNvUC1BVWRKb3FCSW53a0pNcXR4NWtRbHhnRDF2bTNzY3hwUVZKUWhOODdiOFpvalppRW5zUWtkSlBKUUhNODdnUUVqcnBVXzljdVJvQjB4elBMcXlUdU0?oc=5",
-   "published": "2026-12-23T18:19:37+00:00",
-   "id": "1d1ac345a48b",
-   "impact": -5,
-   "cat": "taux",
-   "raison": "Anticipations accrues de hausses de taux et rendements réels défavorables à l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Hezbollah plans further escalation amid Israeli warnings",
-   "source": "Euronews.com",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVpSbjNNM0JaVE40UXEyUHBxUG1Xa21BN1pVRFk2V2J0ZW5VY0lFYVJXczJ6QU5ST3F5X0swVjM3QzRtR2NYQTJxQmRCOUtFQXhPRTdOYXNyVlAybDNHSGc1UmFXZ3JPaFJxTXpsMVlHeEUtd3NVa2hOWUlUelhJSGxfRVZTbG5QVEJoT3VUTEthWF9iV2xoM2pFS3BCLWd2QUZlSjdjd2pyV3NKWExWRGxZeF8?oc=5",
-   "published": "2026-12-23T18:15:12+00:00",
-   "id": "2075853539f3",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Menaces d'escalade avec le Hezbollah stimulant les achats de couverture refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "US Inflation Stayed Hot, And Rate Hikes Are Looming",
-   "source": "Finimize",
-   "theme": "Inflation US",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcnFqbGpsWVM4VDROMi1YVmlXQW9lQ2xMQUQ2cmVUMW5BQkc4dE9CVGJSZlI5S0lrWHhTMi1xMlZoeTJ3RkxtNHdmYUdSVHhJTERWVEN5dENFMDNqdUxVMXByWFpmZkZ0OTBydWRjU1RjN0sxMGRKdFBGcUdLUUxndTdLLUQ1SWFqQm9KSWtvMDE?oc=5",
-   "published": "2026-12-23T18:09:20+00:00",
-   "id": "f84e686589dc",
-   "impact": -5,
-   "cat": "inflation",
-   "raison": "Inflation tenace poussant vers un resserrement monétaire haussier pour les taux réels.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|4fdaf39ab32a": 1796351491.2226598,
-  "news|bb1691555bbd": 1796353300.8121963,
   "news|2c069db6ef8e": 1796359565.9362369,
   "news|5665fcdc04d3": 1796362298.3897357,
   "brk|DXY|pdh|up|2026-12-04": 1796364098.533888,
@@ -7591,7 +7589,8 @@
   "news|234b8c133303": 1798155087.0537748,
   "news|f11733ff5cd8": 1798157776.259767,
   "news|3fe035ebc80a": 1798164092.705479,
-  "news|983cf1f7b09b": 1798164096.163306
+  "news|983cf1f7b09b": 1798164096.163306,
+  "news|c5dfec78cd1e": 1798171294.8851695
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8079,6 +8078,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-25T04:01:34.885258+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Fed likely to hold rates steady as Iran war shocks policy debate</b>\n📰 DD News · Jeu 24/12 11:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOdG1LaVhEdDJKSTIzTS12U0pCUGR3SVBfM2NEVTROejlyb2ZOQmFmSzJMQjJKalZLck01SlVsLTliUHQydnB1eE9kc3hBaGwtc0tjbGlDQUt4WjRsM3RRb2dTOUFpVmlEZ3ZFRnNvVy1kclJtcDlNUk5LMnFuTktpbUg5T3lnX3o3WDc4dmZoTG1JbTlE?oc=5"
+  },
+  {
    "ts": "2026-12-25T02:01:36.163375+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>US CPI Falls In November As Gas Prices Tumble — Bullard Says Decision On January Fed Rate Hike A ‘Close Call’</b>\n📰 Stocktwits · Ven 25/12 01:02\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQmtHQ1JBTFJPVDVtanBEQ0kwWG5JRUp5OEpDejR0X2lwLWRTOTd1WWxQdzVqdVcwVmQ4UjFaZnEyZ0RJOGRWWDAzX1BQUjJuQUxITGYyY1VBZVQ1MkdwVnd0Q0FRYW12eG9FeGVVd3F4enNyTklHX3d3NXlYbXVzYXdsZEs1dW84dGoybjc3bXF2cWZ3VWVlNHRRVjhOMThUWjhacEFYcDNhZWd4dWtlTU5ZcC1sTG13Ty1xbkJIQTRYU0dyNFdpNUN2LURkX1NDc0MzanVZbGFrSDFYd2dzbjEzNmZsVC10cHpFRER0eFZ3aGlqZTQ1aFVISjNDQQ?oc=5"
@@ -8372,11 +8376,6 @@
    "ts": "2026-12-23T22:01:40.231095+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump warns proposed US chip export curbs to China could trigger large - scale trade war</b>\n📰 batonrougepost.com · Mer 23/12 22:15\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war"
-  },
-  {
-   "ts": "2026-12-23T21:46:13.191243+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says no immediate plan for Iran strikes after Eisenkot meeting</b>\n📰 Fox News · Mer 23/12 17:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFcXB5UTQ5Ry0zMHlMTkowZVk4b1FBaS1INWRHbzVRS3lRazVJMTlpQk12aFNJd1VNVHNjMmVEZXhmUVVaWkZRXzN0dXFfcW9WdE1hRHJ3?oc=5"
   }
  ],
  "daily_forecast": {
