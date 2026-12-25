@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798200080.6089537,
+   "ts": 1798203688.6727073,
    "data": [
     {
      "title": "BOJ Core CPI y/y",
@@ -858,8 +858,6 @@
   }
  },
  "seen_news": [
-  "5f7bac9b248c",
-  "6b539bb09bfd",
   "833333c048cb",
   "fa49df5fdd23",
   "a9aef192b45e",
@@ -3857,7 +3855,9 @@
   "4846dcde2f3a",
   "feacf400bc03",
   "b91bb4531358",
-  "d218faf4073e"
+  "d218faf4073e",
+  "f6ce6b7bf326",
+  "276b5ea9d96d"
  ],
  "news": [
   {
@@ -6262,9 +6262,6 @@
   }
  ],
  "fired": {
-  "news|674993b1956b": 1796388374.2175589,
-  "news|67e0687ed2e9": 1796389300.3366637,
-  "rep|update|2026-12-04": 1796389302.4458332,
   "news|2d6f5220b2cc": 1796390168.4457552,
   "pre15m|2026-12-04T08:30:00-05:00": 1796390169.6038718,
   "brk|DXY|pdh|dn|2026-12-04": 1796392104.913374,
@@ -7587,7 +7584,8 @@
   "news|6ff50ec57b59": 1798200100.9608812,
   "news|fd0070944b64": 1798200104.8240533,
   "news|5ea3cd513577": 1798200983.727658,
-  "news|ac31938c73d4": 1798202768.5043173
+  "news|ac31938c73d4": 1798202768.5043173,
+  "rep|update|2026-12-25": 1798203710.0018182
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8075,6 +8073,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-25T13:01:49.015075+00:00",
+   "kind": "ny_update",
+   "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3644.80</b>  (+0.0$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-27) → maintenant -26 (Baissier)\n⏳ En zone de vente (entre pivot et R1) : attendre une confirmation\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Trump faces latest deadline in Canada trade war\n🟢 (+8) Latest war news. Trump: ‘The cost of the war in Iran? Peanuts compared to the money made from Venezuela’\n🟢 (+6) Iraq reports over $700 million in damage from drone attacks on tankers\n🔴 (-5) Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it"
+  },
+  {
    "ts": "2026-12-25T12:46:08.504381+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Latest war news. Trump: ‘The cost of the war in Iran? Peanuts compared to the money made from Venezuela’</b>\n📰 Il Sole 24 ORE · Ven 25/12 13:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFJlaWdNcWw3bWZoQzM5MV9TOENHSXc4S3dKY1BlSG1VRVVpNDMyS2RZRGlEVm9QU2JMT08tOTEtakliY1dSWkwxZGFKNXVsNzllUVJxbnhDSm9lZXJXczdTZnhMNk43U1Y3c2oyNlZXTHRZVUtFY3VSM2VnTF9NdGFvbkNiYndPd2k3OTFTMXVvNzZneUppNXBlbFdIWjhBVmpDdjZFUDlzdWt6dGN6RmRHUUxZeXNpdFE?oc=5"
@@ -8368,11 +8371,6 @@
    "ts": "2026-12-24T05:46:18.718122+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026</b>\n📰 TradingView · Jeu 24/12 06:13\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeUlkby1TVERXYy0wa0VsN3c4WGVmOUd2SWwtdHlMN2w2ZXo0b01QNThoRmtHME9XN3o3RVFIcEZ3X1I3ZWVTdERkTldUYUo2aHJwT3Y0aFZHZDM4cGxCdGtVQTlGRmcxMDVjTWVSaXdPQUEtSzBjcUQwLU1XaEVVTFR2MnZXeGRqMzFmeFRzYTFXQTZNdlVleXlnLVk3VmRlcUNIeGJiWG1RbWV6UnB2OHd4VG9Lc0dnRmcwaml1OHpLOXd5NzFqb08zbmtFV1FQcHpFNExQTUIwZWtSd01GQ01nYw?oc=5"
-  },
-  {
-   "ts": "2026-12-24T05:31:33.811469+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says no immediate plan to attack Iran</b>\n📰 Howl.link · Jeu 24/12 06:21\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jVFNyVFlld2tPUnRsUEZKb0oxNGdseFFmM0V2WXFBbHQ4TDJDajZDTTFaVG4xcXJoTWMw?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8386,8 +8384,8 @@
   "ai": false
  },
  "ny_update": {
-  "date": "2026-12-24T13:01:44.358199+00:00",
-  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3657.50</b>  (+0.0$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-30) → maintenant -36 (Baissier)\n❌ Scénario baissier INVALIDÉ (au-dessus de R1)\n📏 Range fait : 37$ sur ~95$ attendus (39%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+8) Sharp escalation in US-Iran Conflict, Oil Markets and Shipping under pressure\n🔴 (-5) Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown\n🔴 (-5) Ukraine’s Zelenskyy calls for truce extension as Russia reports violations\n🔴 (-5) U.S.-brokered holiday truce begins between Ukraine and Russia",
+  "date": "2026-12-25T13:01:50.001781+00:00",
+  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3644.80</b>  (+0.0$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-27) → maintenant -26 (Baissier)\n⏳ En zone de vente (entre pivot et R1) : attendre une confirmation\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Trump faces latest deadline in Canada trade war\n🟢 (+8) Latest war news. Trump: ‘The cost of the war in Iran? Peanuts compared to the money made from Venezuela’\n🟢 (+6) Iraq reports over $700 million in damage from drone attacks on tankers\n🔴 (-5) Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
   "ai": false
  },
  "track": [
