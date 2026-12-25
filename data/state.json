@@ -858,12 +858,6 @@
   }
  },
  "seen_news": [
-  "179a34abf7f9",
-  "e2afd6008808",
-  "86b542c2e8e5",
-  "ca410e6d19da",
-  "60e35f03a66b",
-  "37215dc94f00",
   "63f966a45334",
   "ece00a4bb5cb",
   "f67bc729f1f9",
@@ -3857,7 +3851,13 @@
   "a8698bc7950b",
   "26af77176dae",
   "26f7ff1b0b88",
-  "30a9f7e8d6f4"
+  "30a9f7e8d6f4",
+  "f3d55530af4e",
+  "dd32a09786c7",
+  "9045dbda6ebe",
+  "c8171b822556",
+  "af0e6578ff51",
+  "7d03a126ea93"
  ],
  "news": [
   {
@@ -3870,6 +3870,18 @@
    "impact": -5,
    "cat": "géopolitique",
    "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump takes aim at the Fed again, calling its rate hikes \"ridiculous\"",
+   "source": "Cointribune",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FWOEpaTlNtd0VuTDl5eTFHZ2QtUVRZeGNJeU02UlJQaDNSQjNRcGdhX3RPel80eUZhRDM5Z0pINmh3cDZNcmJIOWdUNFB4V3piSmhzUUQtX2dEdnlMdFVEQnIwbHNnRVlZMTdPTnM2Uk5uUUFkNm5xVUpCMjlXNjN1QXlTYjFfZ2hsNldoUnVRMW9MX2N4SkdoWTgtS1k?oc=5",
+   "published": "2026-12-25T13:25:00+00:00",
+   "id": "dd32a09786c7",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -6247,22 +6259,9 @@
    "cat": "commerce",
    "raison": "Prolongation de la trêve commerciale sino-américaine stimulant l'appétit pour le risque.",
    "method": "IA"
-  },
-  {
-   "title": "Trump extends China trade truce , holding down tariffs",
-   "source": "inquisitr.com",
-   "theme": "Géopolitique",
-   "link": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
-   "published": "2026-12-24T01:15:00+00:00",
-   "id": "1d52848b6735",
-   "impact": -2,
-   "cat": "commerce",
-   "raison": "Gel des surtaxes douanières réduisant l'incertitude commerciale et la couverture sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "brk|DXY|pdh|dn|2026-12-04": 1796392104.913374,
   "news|4d7dcf2e4432": 1796392898.0617452,
   "post|2026-12-04T08:30:00-05:00": 1796392899.9667501,
   "news|1fbf464ba8b3": 1796393774.7788475,
@@ -7584,7 +7583,8 @@
   "news|5ea3cd513577": 1798200983.727658,
   "news|ac31938c73d4": 1798202768.5043173,
   "rep|update|2026-12-25": 1798203710.0018182,
-  "news|54f361287ea7": 1798204571.7505317
+  "news|54f361287ea7": 1798204571.7505317,
+  "news|dd32a09786c7": 1798206732.7872245
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8072,6 +8072,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-25T13:52:12.787293+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Trump takes aim at the Fed again, calling its rate hikes \"ridiculous\"</b>\n📰 Cointribune · Ven 25/12 14:25\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FWOEpaTlNtd0VuTDl5eTFHZ2QtUVRZeGNJeU02UlJQaDNSQjNRcGdhX3RPel80eUZhRDM5Z0pINmh3cDZNcmJIOWdUNFB4V3piSmhzUUQtX2dEdnlMdFVEQnIwbHNnRVlZMTdPTnM2Uk5uUUFkNm5xVUpCMjlXNjN1QXlTYjFfZ2hsNldoUnVRMW9MX2N4SkdoWTgtS1k?oc=5"
+  },
+  {
    "ts": "2026-12-25T13:16:11.750596+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump and Tehran Gamble on Time as Iran War Stalemate Deepens</b>\n📰 EnergyNow.com · Jeu 24/12 17:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOR0hmbExuQW5ZSVlvczNYeGRHbnNibXlFMWh4LU82RktaQXk1VHMwYzZyRE4xdGVPMDhqaXlSSnRoVHdpcjQ0WGRrVmZpQWhzV1psUm5RcnZTM3k3dlBoazI4eTdQZktMWU5yUGhRNzdBMm82ek5WekZKWHFfeHZZdW9oRkFMaWlmajZjOGw2Sm1uVDhfTXJF?oc=5"
@@ -8365,11 +8370,6 @@
    "ts": "2026-12-24T07:16:41.736542+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Signals No Iran Strikes for Now, Pursues Regional Diplomacy in Talks with Israel’s New Leader</b>\n📰 globalpost.com · Jeu 24/12 08:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa3Q4bmFRdUp2aXFZYWpBSGxxZGhCZGFIbTVNbV9BcG92aVRkdnNUZkZiRjEwS1dfMEFvNVBJWWhTcjg5UHRMVVZfQWhZZTRzbjR0TGx2c2xKZzB1dmVaRFRla1dDNVlEV2psQ0RLdmJtWFVnYW5lU2FrVWlCRFhKYjh3bm5BYkRhaExZR3BrNGFPV3RlOS1xRDN3VnMzVVZ4eUpFekFNTjBJQVlxSmxwRGVmRS15a3h1eVBfTmcwd2NwVjVBS0dDQg?oc=5"
-  },
-  {
-   "ts": "2026-12-24T06:01:31.252964+00:00",
-   "kind": "daily",
-   "text": "☀️ <b>PRÉVISION OR — JEUDI 24/12</b>\nPrix : <b>3657.50</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-30/100)\n\n<b>Pourquoi :</b>\n🔴 Momentum or (vs MM50) : prix 3658 vs MM20 3702 / MM50 3850\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.85% vs Fed 4.14% → hausses anticipées\n🔴 Taux US 10 ans (5j) : +13 pb sur 5 jours\n\n🌏 <b>Session Asie</b> (depuis minuit) : +16.2$ · plus haut 3658.1 / plus bas 3621.4 (range 37$)\nDXY -0.08% sur la nuit\n⚠️ Plus haut de la veille (3642) déjà cassé\n\n📏 <b>Range attendu aujourd'hui : ~95$</b> (ATR 98$ × profil du jeudi)\nDéjà fait en Asie : 37$ (39% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3674.7 | R1 3646.7 | <b>Pivot 3614.1</b> | S1 3586.1 | S2 3553.5\nVeille : PDH 3642.2 / PDL 3581.6  ·  Semaine passée : 3770 / 3633\n\n📅 <b>Annonces du jour</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📊 <b>Stats réelles</b>\n• Le jeudi, l'or a fini en hausse <b>51%</b> du temps (303 jours, ~6.0 ans)\n• Hier : +0.31% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1043 cas)\n🕐 Le jeudi, plus HAUT du jour souvent vers 0h (13%), 2h (11%) · plus BAS vers 0h (14%), 16h (11%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -59.3$, depuis mercredi +38.9$ → inversion en cours ✅\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n⚠️ <b>Le prix (3658) est déjà AU-DESSUS de R1 3647</b> : le biais macro baissier est contredit par le marché.\n👉 Pas de vente à contre-courant. Vente seulement après une clôture H1 sous R1, objectifs Pivot 3614 puis S1 3586.\nTant que ça tient au-dessus de R1 : le mouvement haussier reste prioritaire, gère tes trades avec ta technique.\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
   }
  ],
  "daily_forecast": {
