@@ -858,11 +858,6 @@
   }
  },
  "seen_news": [
-  "357ef44f4d26",
-  "fc90b40aea32",
-  "a6ca9a788c46",
-  "620904ab4486",
-  "f7197ab81f2f",
   "cb8d0164d23c",
   "6e5e767e1459",
   "39c3d4e9d622",
@@ -3857,9 +3852,26 @@
   "1def5b40e21f",
   "6eb7f63f0f3d",
   "55996fc73cc3",
-  "a2be8ab56d80"
+  "a2be8ab56d80",
+  "ba384bbbc567",
+  "b1f309e72cb9",
+  "9eaec1d36f93",
+  "206af26af65d",
+  "82dde716e8fa"
  ],
  "news": [
+  {
+   "title": "Trump Claims War with Iran Has Cost the US “Nothing”",
+   "source": "WANA News Agency",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5c002c2dad1Y0V2NzWUZmMGZ5Y2xzVkNVb2Y4SXIyNlpKbkJqWFBmemIyYmtfR2ZNZy1SVmpzMFNPSTRicjJCalRQam91b0ZrTWZndE9jODN6a1pqUHBLME0xTUNqRkFPSVlGSVVrQU5oRDlCS3lSMk13?oc=5",
+   "published": "2026-12-25T07:30:00+00:00",
+   "id": "b1f309e72cb9",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
    "source": "Al Jazeera",
@@ -3942,6 +3954,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Inflation eases, as ZiG & US dollar rates moderate",
+   "source": "Herald.co.zw",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3JfSlZEaF9VRl9MU29ITV9PdldfWUluRVZCMGVqN084RUdvMnRtWEhCcWgzYXVKcndOVDctaGVCUnoxWHhFcXBQMWZFQXZqVTNZcjNyWS0waVotODVtdGpaUllub0dvcHNvdy1VbFJYSUJpbTVkTTBDOW03OV95RG9jdHBNUQ?oc=5",
+   "published": "2026-12-25T04:34:21+00:00",
+   "id": "206af26af65d",
+   "impact": 4,
+   "cat": "inflation",
+   "raison": "haussier or (inflation)",
    "method": "mots-clés"
   },
   {
@@ -6235,34 +6259,9 @@
    "cat": "commerce",
    "raison": "haussier or (commerce)",
    "method": "mots-clés"
-  },
-  {
-   "title": "US, Canada Trade Negotiators Meet After Trump Sets New Tariff Deadline",
-   "source": "EnergyNow.com",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFFXR09yZWZFb0g0RTUycGVURG83NHFKR2xGZm96U2lzT000cnRTMmplcnIxd2h5QXU5cEtwdUpreWg1NlZpWXg4TnBDWEs1UjgzT3VIeXNZMnljUTdkR0Z1djZtMTFaODBVOWJIZ1hsZVUxREx5TkVIcmtQLWFOTnJtbGZFVzZUWUQ0SFNCV3prNl9odjlBQ2pJQk14N1BhZ2c?oc=5",
-   "published": "2026-12-23T21:30:30+00:00",
-   "id": "3d343bc897da",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Nouvelle date butoir tarifaire maintenant une incertitude latente favorable à la couverture.",
-   "method": "IA"
-  },
-  {
-   "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-   "source": "Reuters",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-   "published": "2026-12-23T21:18:44+00:00",
-   "id": "d92c039c3043",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Violences persistantes en Ukraine soutenant marginalement l'or comme actif de précaution.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|5eddc90b92b6": 1796370369.49512,
   "news|e73421c5bd22": 1796371485.5157895,
   "news|e7d632609999": 1796374351.195819,
   "news|64f887b02cc0": 1796375051.167701,
@@ -7589,7 +7588,8 @@
   "news|4e8a9192ae3c": 1798179367.007399,
   "news|557a0e043f68": 1798180292.3051116,
   "news|b8f77f456084": 1798182094.463907,
-  "news|6eb7f63f0f3d": 1798183888.6371074
+  "news|6eb7f63f0f3d": 1798183888.6371074,
+  "news|b1f309e72cb9": 1798184775.5259104
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8077,6 +8077,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-25T07:46:15.525988+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Claims War with Iran Has Cost the US “Nothing”</b>\n📰 WANA News Agency · Ven 25/12 08:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTFA5c002c2dad1Y0V2NzWUZmMGZ5Y2xzVkNVb2Y4SXIyNlpKbkJqWFBmemIyYmtfR2ZNZy1SVmpzMFNPSTRicjJCalRQam91b0ZrTWZndE9jODN6a1pqUHBLME0xTUNqRkFPSVlGSVVrQU5oRDlCS3lSMk13?oc=5"
+  },
+  {
    "ts": "2026-12-25T07:31:28.637190+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans</b>\n📰 The Times of Israel · Ven 25/12 08:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGszaDRQemd6YjNVQlRUSXVGM1lKZExhMkx1UnU0Ulczam1xb1RLRTBtNEVONHhiSmZYMmFyME1LQVV2ZnI0X0FUZHB1ZlE3WUtaV283WkdXMVVabXBoanZIRG4yZVZGc0FqejdxQTM1ZFVrUWdIdDZTRGxydWd2TlhDMkZVdGcydjBBaW9RNW1iNFNLVUtWR3h0UllUcjdHTjR2ZVpTbFRucFBHaUJERXVn0gG3AUFVX3lxTE5TUHVIOFNVdFlVMkExNEstZVlPb09iemZRYlBLaHFmSTNlWTlsRDFucnE0ODJORF9XQmtjc0Y2ZnFRU1ZEck5BdllwN2R3RU1QenRNeWswMk5VY2ltV0xoRDFDTEd4NHl1emZmNXVNWGludDBodUVjSC1NV2t0TFNWUkV4RWo5NExWTDVYQlJkR1h0T0Rtc2pmTGVDTkVEQU55ZFlfbWVORGFMcEc1YnlYYjMtRk44WQ?oc=5"
@@ -8370,11 +8375,6 @@
    "ts": "2026-12-24T03:01:43.344199+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Or (XAUUSD)</b> casse le plus haut de la VEILLE\nNiveau : 3 646.40 → prix : <b>3 649.20</b>\nATR jour : 103.3$ | Pivot hebdo : 3693.7\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE au-dessus dans <b>50%</b> des cas (extension médiane 12$, 776 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
-  },
-  {
-   "ts": "2026-12-24T02:16:16.129285+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Today's USD exchange rate (December 24): The US dollar appreciates amid prospects of further interest rate hikes by the Fed.</b>\n📰 Vietnam.vn · Jeu 24/12 01:13\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNRU9qaG13Ri1VeXNZQ0plZkp2QUloQlIyM3R1NHFHZUxZckkzV1JjSkh2di1YX1JLQXg0REVvb3ZFMG1Geno4MG5vVERWejZwVlJfMHhnRUdveF9SVlMzRjE0NUpQUWRvOERkcVBHNVN6TldINFB4c2hvZGp5Ty1pdlo2U294MWR3ZzdGZTVKaUtXOEFzNS0tLXp1WVk0bXgweFpOMGtKbGNVcHNYUnFMaXJR?oc=5"
   }
  ],
  "daily_forecast": {
