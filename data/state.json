@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798217155.5351353,
+   "ts": 1798221675.7278183,
    "data": [
     {
      "title": "BOJ Core CPI y/y",
@@ -858,8 +858,6 @@
   }
  },
  "seen_news": [
-  "134b5e3afd24",
-  "058b674ea15d",
   "f2e897a17762",
   "9ca049d5619a",
   "37705ee85bc6",
@@ -3857,7 +3855,9 @@
   "7f6826611eae",
   "1461e39eda6b",
   "be77b2d75989",
-  "491cbfcf61d2"
+  "491cbfcf61d2",
+  "4312c84ab32d",
+  "f0fbae3b5c84"
  ],
  "news": [
   {
@@ -3918,6 +3918,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Netanyahu Says He Would Have Attacked Iran Alone, Disputing Trump",
+   "source": "ClashReport",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3lfdHBSVjFSTVo4ZEVWOEM0dVhnejhxUURBcC1ETW9CckRVMzFhX3cxVkdGTm5FZDBPMkpBdl9iemRyRmRxOFRiMFg3M0NuTG5TYWI3TDVwejVJcE42cWlUU0xwMlppckJ0LUduNjVPRUhsU3daMGlubkV1MUVON1VHWW5GN2EwYjRCZkQzVDZnaVI5QkxNUmoyQ1pnVWpuRF9jR0pEeDFETzJSaGNfMk9FRkdMZlhk?oc=5",
+   "published": "2026-12-25T16:24:00+00:00",
+   "id": "f0fbae3b5c84",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6247,18 +6259,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "'Bully': Feud erupts between Trump and Ontario's Doug Ford over US-Canada trade war - ABC News",
-   "source": "Breaking News, Latest News and Videos",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORng2eU5QQWk1a21qSHlmMjZGR1ExSDh6NXAyNW1HZkd3ZE9HWl81SFRyT0xEcjJQTVg4bFBoT3ZMekNwN3pHd1cxZXBvSndhRkpseFZOM2hpalJidkd4VUl6bUpuTHN6cFgzUkszSVdzeFdLYlZ4NTJ5TFozNWYxdG5sWVhYaVJSN1hydWk3RzlERE1HNHVGUNIBngFBVV95cUxNWmljYjB6Vms3NUV3Qzg0MWxQcUo5VFI2RzFTTzNmSmhYM0VMODlDTjhfT19uaXhaOVM5azhnNXlJTEV3aFk5M3NWdnFxaEZsRVV6VzdGbGdpeEF6UG84cS1kNFVNT01oN21SODg3ajZ1SzdYZVozd2RuczViT3VGeUtTYjY5TmpqVV9YLWFtZTBJd3JpVENwVGM4c21WUQ?oc=5",
-   "published": "2026-12-24T05:31:35+00:00",
-   "id": "64d4c72ebf4a",
-   "impact": 10,
-   "cat": "commerce",
-   "raison": "haussier or (commerce, géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7569,7 +7569,8 @@
   "news|339a5750c4bb": 1798214533.343948,
   "news|60541c823681": 1798216289.184937,
   "news|a3ca1f7f958d": 1798216290.0049849,
-  "news|7f6826611eae": 1798220775.393019
+  "news|7f6826611eae": 1798220775.393019,
+  "news|f0fbae3b5c84": 1798221698.564475
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8057,6 +8058,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-25T18:01:38.564559+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Netanyahu Says He Would Have Attacked Iran Alone, Disputing Trump</b>\n📰 ClashReport · Ven 25/12 17:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3lfdHBSVjFSTVo4ZEVWOEM0dVhnejhxUURBcC1ETW9CckRVMzFhX3cxVkdGTm5FZDBPMkpBdl9iemRyRmRxOFRiMFg3M0NuTG5TYWI3TDVwejVJcE42cWlUU0xwMlppckJ0LUduNjVPRUhsU3daMGlubkV1MUVON1VHWW5GN2EwYjRCZkQzVDZnaVI5QkxNUmoyQ1pnVWpuRF9jR0pEeDFETzJSaGNfMk9FRkdMZlhk?oc=5"
+  },
+  {
    "ts": "2026-12-25T17:46:15.393099+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Kuwait says Dec 24 drone attack launched from Iraq, condemns 'dangerous escalation'</b>\n📰 Khaleej Times · Ven 25/12 18:37\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkZEM0RseWhxbU1odmg2SG4tSWZXcXVJeC1mNHdLTGhNZUhIaUREbUYzVVFFM1BfTUpCWF9Mc3ZhUW5nMlJZYXg1NF9WUWlZekJJSFNmNEhpZGdBQjlSTkRpSjFYMm9ZVG0xVFJuZjd4VkYxRkZxOGh5SV9BeFVLdHZFOEZiNjh4dWlFenhQS0tBVTTSAZsBQVVfeXFMTzhXWkZEeTMycE1WM1FLRFpLdlNfSHlXZ2VGb0JCUU16cjdxa0lWNzE4YnJpUFVFSnFGR29QaGtJNmNiZlJhYlJpV044bXdtX09XNGtUbzUxaVoyS0tfdkJJdVdRY3daYWdQVmVQVEFCYTRLUkhSSHJ5Y1BnNGZ4MnFJb1lpNmdJSENBT0dFUS1PWWlyem5tUzdNQzA?oc=5"
@@ -8350,11 +8356,6 @@
    "ts": "2026-12-24T12:20:37.823494+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Sharp escalation in US-Iran Conflict, Oil Markets and Shipping under pressure</b>\n📰 DD News · Jeu 24/12 11:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQU0ttMmVGVi14SEVSVVZHNzZLOHR2TzVFWWNnQms5cWhueVJVWkFPNGFDdmRmb3pSRWRxZUcybFVrTzhzdEluZ3hyYWtZalpkVlZTU3UxajZEclVJOHlPV19KV1NjRUpvOXhHV3hDLXNJa0s2eUNVWllQYV9FMXQwek45TzdId084a3NTeDFkbUdVYXZsbF9ZSS1hVmo3RWpXYW41Wg?oc=5"
-  },
-  {
-   "ts": "2026-12-24T11:36:38.961520+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil steadies as Trump eases Iran fears amid tanker attacks</b>\n📰 Reuters · Jeu 24/12 12:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
   }
  ],
  "daily_forecast": {
