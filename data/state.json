@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "da158a3852fc",
-  "de55ca587653",
-  "a78f4ba4fed5",
-  "3923a660c33a",
   "0679287139a8",
   "e7c96b8489b4",
   "388790687535",
@@ -3857,7 +3853,11 @@
   "02a4d16a0795",
   "c2c676caf21a",
   "8a0c5779bf7f",
-  "19517f2221ce"
+  "19517f2221ce",
+  "3ca8220ec380",
+  "d11141360468",
+  "3f9841c5b29b",
+  "b60e17a59aac"
  ],
  "news": [
   {
@@ -4603,6 +4603,18 @@
    "cat": "or",
    "raison": "Consensus institutionnel très haussier et flux d'achats techniques potentiels sur repli.",
    "method": "IA"
+  },
+  {
+   "title": "Israeli defence minister seeks probe into Netanyahu's last-minute Iran attack order",
+   "source": "Middle East Eye",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFhkSi1WY2k1MngwR2wxalE0ckt2YWhsamRjWnhUdEE4bXJGQmlSSS1pLVdSdUk5MHNpbjdTMFE5SWtXcDI3MndWTmZWd2thSnNNZGFraGNqVmFZLWtfM21fdjNTWTBZaUcwNEFnLVVmd1FneEk1VEJHVnJjblBTWndHNno3S0dsNzItWjEyMzBFSlpvRnpjWGREZUpWLUZCNUlVVnpTT1NCTGFmdTVrRlhVSmx5ZHJhbXlQM1ZiTzJVc0dnWEJF?oc=5",
+   "published": "2026-12-26T05:04:00+00:00",
+   "id": "b60e17a59aac",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
@@ -6247,23 +6259,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine war briefing: Christmas ceasefire a ‘breath of fresh air’ say soldiers on the frontline",
-   "source": "The Guardian",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV2RzTEVCY2x5NkZhcGJUQS1BUzlFV09fdFk1T0xhaTY3Qm5ZeUhuejVWVWlMYnUzTGdfdEdDMTItd0FTMmtkaFpxb09JR0FBM1lmLV9WMEpQdl8wVTk3MUFybHhnZ3NDRjBKMkprcU1PZXJpZGRiRU5EV1l0bDliWXgwOWdhbHloTjlXVmZ0Y1VQNmR6ZEllSnpMMTZnSWxzMnpIT1B2bklmTWxYamFUSW1aYW1VY2FIUlFMLXQ2OXFOanRzNWV5Z0NqanQ3VWJyeThtUF9LX09kLTlOVWhJcVRHQ3pYUkhkblNyXw?oc=5",
-   "published": "2026-12-25T03:05:00+00:00",
-   "id": "f59e2217e3c2",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Pause des combats en Ukraine réduisant l'attrait immédiat pour les valeurs refuges.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|48e4901f17d7": 1796492771.2090764,
-  "news|4bd9dc4cdd62": 1796494574.7926412,
   "news|8d10987d89e2": 1796496372.9333842,
   "news|6ab9f60546ef": 1796498167.9756474,
   "news|fdfbe2c22e1c": 1796499978.4658687,
@@ -7578,7 +7576,8 @@
   "news|fc76e39d385b": 1798296370.177271,
   "news|31d8faaa5fe2": 1798296371.0309582,
   "news|50b7d00244cd": 1798303569.3626807,
-  "news|0b892f24761f": 1798305376.6791985
+  "news|0b892f24761f": 1798305376.6791985,
+  "news|b60e17a59aac": 1798310769.3973527
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8066,6 +8065,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-26T18:46:09.397428+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli defence minister seeks probe into Netanyahu's last-minute Iran attack order</b>\n📰 Middle East Eye · Sam 26/12 06:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFhkSi1WY2k1MngwR2wxalE0ckt2YWhsamRjWnhUdEE4bXJGQmlSSS1pLVdSdUk5MHNpbjdTMFE5SWtXcDI3MndWTmZWd2thSnNNZGFraGNqVmFZLWtfM21fdjNTWTBZaUcwNEFnLVVmd1FneEk1VEJHVnJjblBTWndHNno3S0dsNzItWjEyMzBFSlpvRnpjWGREZUpWLUZCNUlVVnpTT1NCTGFmdTVrRlhVSmx5ZHJhbXlQM1ZiTzJVc0dnWEJF?oc=5"
+  },
+  {
    "ts": "2026-12-26T17:16:16.679268+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli Defence Minister urges probe of Netanyahu over Iran strike plans</b>\n📰 Africanews · Sam 26/12 12:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOVkx6NVY4UnF5TkozaGR0YlVKLUtZbFhmeWwxT1NRTGVQYjQydUlzSFVSX2pYaFRyX05SRUNwWlk1ZURnMkZTVE1WeUlKT2ZsN1U4aXZVZXR2czhlbGp1eENMZjl4dHIwTFlnM2diazJYVmVBYVQxOXQtWVF3QjZLeTU2Y0Nxa0Vna00zSkxPQ3Jia3ZYY0VGbHpQaXNZc3JQbjdiR2ktTVgyQ1dHMVFsNNIBtgFBVV95cUxNbzloUUhnQTR6UkZDbTVOTjRUb1RDQzg2WC1EV1hPcHJNdDN2blZfWEw3c2Znd2hjTWpTa2hGRk5BaTNvR1gtUHVtb1R0ODRndnkzcVM2TmhjQUo0Nnk3S0NoZmNqczN0VHRjUDU2ZTJPb0kyZHRsOFZ4dlIzY2M3dTgwcW9aWHYwQWUzMTFVSkpEa1JGTGphSFdZOXFVOHdlZjY0b1hPOEVZRlJfN21kV0dVYVhJUQ?oc=5"
@@ -8359,11 +8363,6 @@
    "ts": "2026-12-25T06:31:32.305186+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>'They Better Behave': Trump Issues Christmas Day Warning To Iran Days After Ruling Out Immediate Strike</b>\n📰 NDTV Profit · Ven 25/12 07:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdTNfU1VORUxZYnIyd216ZUJGSENEM2dicDVnWGszRkRYZVM3bHZwQ0I4cDJ1bmpBTWwzX1VvSTN6Ty0tYTg3SUxBWG1yNUF4LTYyQklxS1JubFQxRVZhU3pZMVlaUlM0UjVXZlpKUjRDS2NiMVNydlRXeFh0aFlTbEcyd0hNZk1PMlVYb2V4OFliR2lDQ0t3SE9KUGRiX0JxYXRodWU5N044bUk2SmcySUtpSXFPeXJBVmplVkFxVlBkN3MtOTRoUi1FOXBpUTVpVjQzb3NTSWVDUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-25T06:16:07.007456+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>U.S. Treasury Market Braces for Twin Events: Buyback Expansion and CPI Set Up Tug-of-War Between Short and Long End</b>\n📰 BigGo Finance · Jeu 24/12 14:07\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE5CWWtncDJHeU03Y0lzQWUzcE4tZm1vZzFsWmY3UzM1RUVnbkY5a2QzcHlmdDVuc0U0VXhrT2FkU1picmRsbVJkUGNXWkttbFFfb3VleHRkN3UxN1I5ZWMwQ2Itc1h1NHg5UWNCYXVoU3QtVzNMQmc?oc=5"
   }
  ],
  "daily_forecast": {
