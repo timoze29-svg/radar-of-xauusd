@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "42cb6f71fe57",
-  "10adfe0ab562",
-  "77f755741002",
   "0477eef3da91",
   "cb4a3e86c2ac",
   "64e14c642e43",
@@ -3857,7 +3854,10 @@
   "d4c4fb7db605",
   "da3b82c4ca31",
   "cd6d8701cee9",
-  "00f71ba83f10"
+  "00f71ba83f10",
+  "c2d04ed18e7c",
+  "e037042243ce",
+  "fc32af0c5242"
  ],
  "news": [
   {
@@ -3897,6 +3897,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+   "source": "The Guardian",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?oc=5",
+   "published": "2026-12-26T21:54:00+00:00",
+   "id": "fc32af0c5242",
+   "impact": -6,
+   "cat": "géopolitique",
+   "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Israel strikes south of Beirut: What’s at stake in this escalation",
    "source": "L'Orient Today",
    "theme": "Moyen-Orient",
@@ -3904,6 +3916,18 @@
    "published": "2026-12-26T21:50:26+00:00",
    "id": "ab68a04cd257",
    "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "source": "BBC",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
+   "published": "2026-12-26T21:38:10+00:00",
+   "id": "e037042243ce",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6235,30 +6259,6 @@
    "cat": "géopolitique",
    "raison": "Spéculation géopolitique sur l'Iran maintenant une légère prime de risque sans catalyseur immédiat.",
    "method": "IA"
-  },
-  {
-   "title": "Huthi rebels vow military response to Israel escalation",
-   "source": "New Age BD",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OSTlkdE5LMDJhYlNxMW1sSGtIakM2UzlHVjVPdXAxSnUxNFdYa256YUQ0WGJqVElZdjNEbDdTanc4a0Ffb2pXOGNwbTc2VUhnMnBDMjBIMXhXSGZtSUZ5eS1wRktQMzZxWDlNaHNXd2RWUQ?oc=5",
-   "published": "2026-12-25T08:41:34+00:00",
-   "id": "fd0070944b64",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Menaces d'escalade régionale au Moyen-Orient soutenant l'attrait pour l'or refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Eisenkot weighs next steps on Iran following Trump talks",
-   "source": "JNS",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVEJYTjFoU0FKOG9wYmtLY0JWX1NmZnNEd0dMNUYzRm10bmtLQmZkT3R0dGhTMjNtWklFVVlaNGZ6Z1lfRlhtb2lYVXVfcUJTZGstbkNaYW1yVVJySXp1X0YyZjlqT2Z5RUZYcHVvdzJibHQ5NjBxQTVHOS1JSFhRRm85dGZjdnlIUDlGaVdOb2Z6RElNeHpkNQ?oc=5",
-   "published": "2026-12-25T08:37:30+00:00",
-   "id": "b78c8df5d753",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Tensions persistantes autour de l'Iran soutenant modestement la prime de risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7575,7 +7575,8 @@
   "news|68bc771e5b1c": 1798319771.4756331,
   "news|ab68a04cd257": 1798322495.3701973,
   "news|bf1817dcf54a": 1798325183.791413,
-  "news|aba80c91ab39": 1798325187.1246307
+  "news|aba80c91ab39": 1798325187.1246307,
+  "news|e037042243ce": 1798326104.7205513
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8063,6 +8064,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-26T23:01:44.720633+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Hezbollah's top military commander targeted in air strike, Israel says</b>\n📰 BBC · Sam 26/12 22:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5"
+  },
+  {
    "ts": "2026-12-26T22:46:27.124733+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus</b>\n📰 rancakmedia.com · Sam 26/12 22:04\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXItcEpFbExnVHVweFZPVFA1bGIwSWEyQjZLUnhuWUJ1eHNfMTFmTEd1d1JTS0RMNXZoUTl5UjJranphbWxMRWRkNWRpMFBLd3Zsa1BKS0VrdndxUFM3akxLTW1wMW9NOUVzSENsSFVaOHRJVDRQLXl2UEx5bndBSHFrSzhfWjRkVDYxaFh6X092enFVMHFCNlJ2cjBDRFAzR29CUQ?oc=5"
@@ -8356,11 +8362,6 @@
    "ts": "2026-12-25T12:16:23.727741+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump faces latest deadline in Canada trade war</b>\n📰 Politico · Ven 25/12 13:00\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5"
-  },
-  {
-   "ts": "2026-12-25T12:01:44.824147+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Huthi rebels vow military response to Israel escalation</b>\n📰 New Age BD · Ven 25/12 09:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMickFVX3lxTE9OSTlkdE5LMDJhYlNxMW1sSGtIakM2UzlHVjVPdXAxSnUxNFdYa256YUQ0WGJqVElZdjNEbDdTanc4a0Ffb2pXOGNwbTc2VUhnMnBDMjBIMXhXSGZtSUZ5eS1wRktQMzZxWDlNaHNXd2RWUQ?oc=5"
   }
  ],
  "daily_forecast": {
