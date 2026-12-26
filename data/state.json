@@ -661,46 +661,46 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1798171299.7089157,
+   "ts": 1798243306.3692067,
    "data": {
     "gold_hours": {
      "0": {
-      "n": 116,
+      "n": 115,
       "high": [
        [
         0,
-        14.7
+        13.9
        ],
        [
         15,
-        10.3
+        10.4
        ],
        [
         2,
-        8.6
+        8.7
        ]
       ],
       "low": [
        [
         0,
-        19.8
+        20.0
        ],
        [
         2,
-        11.2
+        11.3
        ],
        [
         16,
-        9.5
+        9.6
        ]
       ]
      },
      "1": {
-      "n": 123,
+      "n": 122,
       "high": [
        [
         22,
-        10.6
+        10.7
        ],
        [
         2,
@@ -714,20 +714,20 @@
       "low": [
        [
         0,
-        12.2
+        12.3
        ],
        [
         16,
-        10.6
+        10.7
        ],
        [
-        2,
-        8.1
+        3,
+        7.4
        ]
       ]
      },
      "2": {
-      "n": 122,
+      "n": 121,
       "high": [
        [
         2,
@@ -735,7 +735,7 @@
        ],
        [
         16,
-        9.8
+        9.9
        ],
        [
         14,
@@ -745,7 +745,7 @@
       "low": [
        [
         0,
-        13.1
+        13.2
        ],
        [
         14,
@@ -796,11 +796,11 @@
         13.8
        ],
        [
-        17,
-        11.2
+        0,
+        12.1
        ],
        [
-        0,
+        17,
         11.2
        ]
       ],
@@ -810,46 +810,46 @@
         12.1
        ],
        [
-        16,
-        8.6
+        15,
+        7.8
        ],
        [
-        2,
-        6.9
+        16,
+        7.8
        ]
       ]
      }
     },
     "dollar": {
-     "n_hours": 5966,
+     "n_hours": 5942,
      "horizon_h": 2,
-     "base_gold_up": 52.5,
-     "base_dxy_down": 47.6,
+     "base_gold_up": 52.6,
+     "base_dxy_down": 47.7,
      "down": {
       "3": {
-       "n": 244,
-       "p_dxy": 50.8,
-       "p_gold": 55.3,
+       "n": 242,
+       "p_dxy": 51.2,
+       "p_gold": 55.4,
        "gold_avg": 1.6
       },
       "4": {
        "n": 56,
        "p_dxy": 48.2,
        "p_gold": 58.9,
-       "gold_avg": 1.6
+       "gold_avg": 1.5
       }
      },
      "up": {
       "3": {
-       "n": 275,
-       "p_dxy": 55.3,
-       "p_gold": 48.7,
-       "gold_avg": -0.9
+       "n": 272,
+       "p_dxy": 55.1,
+       "p_gold": 48.9,
+       "gold_avg": -1.0
       },
       "4": {
-       "n": 77,
-       "p_dxy": 58.4,
-       "p_gold": 51.9,
+       "n": 76,
+       "p_dxy": 57.9,
+       "p_gold": 51.3,
        "gold_avg": -0.2
       }
      }
@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "9986a32f8d31",
-  "54856b7e3b43",
-  "285bdb665810",
-  "ee9fe8e4cdf2",
   "e5be1c6bcb5b",
   "4a3e8be2106b",
   "94d355585ce1",
@@ -3857,9 +3853,25 @@
   "6148327268ae",
   "e1b02fe4e993",
   "9739937056c9",
-  "672b81a7cdf3"
+  "672b81a7cdf3",
+  "4478107b716e",
+  "b093752691ac",
+  "ea229c007dab",
+  "38a77a2f3bb9"
  ],
  "news": [
+  {
+   "title": "No urgent threat, no US backing: Netanyahu’s reckless push for war with Iran",
+   "source": "Ynetnews",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEXzBFR05hUl9GMHpVSEI0OUUyUk9LcjEzYjNVbUQwU1Q0OGZxYWNVY082REQyckZfQlhhSEJjcVhVWmd3V3BxZEdGNUNpSE8zQjg0OTNwdW9CNHA2dGI0OVlfY29rNnlMcnM4OWJn?oc=5",
+   "published": "2026-12-25T23:54:30+00:00",
+   "id": "b093752691ac",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Christmas truce between Russia and Ukraine comes to end",
    "source": "AFP.com",
@@ -6247,22 +6259,9 @@
    "cat": "géopolitique",
    "raison": "Mise en œuvre du cessez-le-feu réduisant modestement la demande pour l'or refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-   "source": "NPR",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPalRmVEFad0ktVmljeTd0aGhZVVh5TjdZXzUxZFRZdThJX0Fmd0hJMzZhc25PVFM3LVRpTkxOUDJaa1BZcTY4Zk4tMENBblZKM2xnTk04clpnalZmMElwdUkzMHJSWW1COUQ3ODdCUWE3ZVJwdkRkLXFZenZKRHJDQkVsd2FWeWY3aDFzblVDM0JCNHFtU0RXNW0zYVVWWWdJcmhoRXRodW54djhYYjBuVDE1OWpUdTRIRElNcXNDNkE?oc=5",
-   "published": "2026-12-24T11:30:18+00:00",
-   "id": "eb7ef6cb51e9",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Cessez-le-feu temporaire réduisant modérément la prime de risque géopolitique sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|680026a83acf": 1796427973.2569838,
   "big|BTC|2026-12-05": 1796428902.2611496,
   "news|e4e9965d4e88": 1796436105.8169754,
   "news|f6bc883c1278": 1796438781.3837569,
@@ -7573,7 +7572,8 @@
   "news|54e2751b43f5": 1798236086.688617,
   "news|b2fc73c4c907": 1798238531.57275,
   "news|cd09fe367775": 1798238535.008291,
-  "news|98964286496a": 1798239698.7447665
+  "news|98964286496a": 1798239698.7447665,
+  "news|b093752691ac": 1798243301.4908216
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8061,6 +8061,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-26T00:01:41.490913+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>No urgent threat, no US backing: Netanyahu’s reckless push for war with Iran</b>\n📰 Ynetnews · Sam 26/12 00:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMibkFVX3lxTFBEXzBFR05hUl9GMHpVSEI0OUUyUk9LcjEzYjNVbUQwU1Q0OGZxYWNVY082REQyckZfQlhhSEJjcVhVWmd3V3BxZEdGNUNpSE8zQjg0OTNwdW9CNHA2dGI0OVlfY29rNnlMcnM4OWJn?oc=5"
+  },
+  {
    "ts": "2026-12-25T23:01:38.744834+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Experts warned US-Israel attacks on Iran could push oil to $150 per barrel</b>\n📰 Crypto Briefing · Ven 25/12 11:06\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxNTUZQQXBHUUR5aVFUYmtYcmVpX2JzUjRraktTZjRRTS1rM3hnQVVCaTRHTVRrWTQ0UFJhRlJfd3dZbGYyeFA1VUhoSERGencxd1B0c29NdzZrYjBKcG11Z1ZMS05KdFNLeDdLQmhDTm9PdjNfNm9ZZk9kLU90SUc5NTkyb1pJZG85WmxtbGo4NUVmeGRhV2Z5Tnp4aU9pSDNNS3lB?oc=5"
@@ -8354,11 +8359,6 @@
    "ts": "2026-12-24T18:01:38.368796+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 24/12 06:35\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ2hlRlY5RFh4YWgtOFBHaFNnc1dKRXh6Q243VXU0bUFUWk5TeThyVFM2Yk1jWUpnYWRUQkV6eGhZM3YzNzBzY296NXNwRlRXbWl1eFFVb0dvckZ4aUhsVHctOERRMkJJRTNZbVo1ZjVqejViYWxuaDRIY2Q0STZ2al9EVHlXVlgtbE9lSVhQbjZCSzZwTmtpM01uUWdxS2tPLWRj0gGoAUFVX3lxTE1wUUM0QkFNelExVzUzcVBxdnM2c1l4bklTdndFT3pzcEZVQXZkOVA0VHFRYXREZjAtcVhXcktBVi12VEZ6dVFRcEpVSEJZb0thLUs3NGY1d2pBV3BJOXdBS2NkWnJ1T0RrTWpzNm8yS2R5Q3ZnaDYyYmRMejdKYm5kd2RNZmhZOE9BdHRrU1NfdmlicXJUR3hZMDVTQldmN3lCWUFFYWIxdw?oc=5"
-  },
-  {
-   "ts": "2026-12-24T18:01:37.497609+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Former intelligence officer: Benjamin Netanyahu Iran strike directive 'political theater'</b>\n📰 The Jerusalem Post · Jeu 24/12 18:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKSjZ3ekFUSjJkQ2d1T1JhTmZ1WTZSVmdSWmtGbEtsY240SXlrVGxwZWd3RlF6RW1Xdmg4ejBoaUs4eW81cWZPMFVsMGJBNEt2VFk4czlrUQ?oc=5"
   }
  ],
  "daily_forecast": {
