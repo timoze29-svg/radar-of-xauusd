@@ -858,8 +858,6 @@
   }
  },
  "seen_news": [
-  "49a9c1de72a8",
-  "73938887e407",
   "dc41c868b941",
   "6e30f13bd35b",
   "023e773d2de3",
@@ -3857,7 +3855,9 @@
   "2a674a20f9d4",
   "5795a6049a9e",
   "7e42605a1f91",
-  "ab9dc8001856"
+  "ab9dc8001856",
+  "f10f7a919f91",
+  "ddfaacd1854a"
  ],
  "news": [
   {
@@ -4947,6 +4947,18 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeC1Ed0o3YWVobm5mOURJNTkxSTF5S0N5SmFCdHJOTVM0TndfRHk2QUk0dFNvMHgxRzRpUlM2Qnh1a0FQbVBlTmZuMzFoeGQxOFhac1FhRkZPVTYtOFNLSEZrVE9qeHBPMEtCallIOEFmNjlMVmN2dnloMy0yT0J0STNDb3VhcnZJdU44VTYxOHFPS0RPSzR3WS12RDF1M25kbF9uQUo1NNIBrAFBVV95cUxObmthZVoyUHozSDJPeXd0RzFWMENBRTg5N18yNU9zRWtXVFVWTUEtUUZ6bEo2Uk90LWJ2OHVaWTJnbHZxcGtPZW9XQ2JfQjNKZGhjVUxFRGhKRkMtTGhub1J2RHUwX0dPSU51WEp4RC12QTFNeC0yZy1WbVR0S3puQ0FYNFJaa1g3SU9TeHpfY0ctODZhY1p6V0plOUtqYnQ5MGpCalpWVjFhQU1Y?oc=5",
    "published": "2026-12-25T13:18:28+00:00",
    "id": "2b3be457d70b",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "'Complete demolition': Trump outlines 4-hour attack plan if Iran deal isn't reached by 8 p.m. ET Tuesday - ABC News",
+   "source": "Breaking News, Latest News and Videos",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGltUFRuUS1BMURfRS03WmV4dkprcE5rOER0YVozRERrYWVkYlJwZThQSVRHMVlFdlB0NUtfVC1ZQVk1Zm5JZllHb2hBUzhOMFJqMkl5LXBwRmxKMnRIY0s5c184VmVLRVVzYkIxMF9PSlBKLWpBWmhDTXJwaTEzelZfeEM4MUd6ODU1WXFMbnRIT1NaMWU2Wmc0LUhTSVgtbW42ctIBqgFBVV95cUxQOUZNOFlWUHFaRVlmRVBMS3FldGU0ci14NjEzS2hNT1dsbnp6YlJNX2ZyR1Iyck1hTlRYQW5UdVlJWlppMXpRNG9Fd296dXNod3dYdkFGOEpKT0lVTElQaWVveXZKLWFnSUt1Qmt1QjZIRUhfRERqNFpLZ1lnWjhVTi1VbjhRY0k3Und3ZHN5S0xXS3FKUjlkMmxiYU1BUFRrbjdXUHVMaVdyUQ?oc=5",
+   "published": "2026-12-25T12:59:57+00:00",
+   "id": "ddfaacd1854a",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6247,18 +6259,6 @@
    "cat": "géopolitique",
    "raison": "Appels convergents pour prolonger la trêve en Ukraine, pesant sur la valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
-   "source": "PBS",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDRUcWNLemYzQUVlWi1hdGE0aUpEd3o4Njh4VnBtMnVsQUlnRUFuVnZRbklveHdZSndxMVQ3RUdCRFMwalV2V1lTUWhub3FudGhkUGY2cldUOFQ3LTJiMEViUFdJU2FTV1c3U2NOaUFzS0RzRXVCLVVGbk5yLWZMWlppcXZZY1dGZkVHclY4NVpYWkc2OFFneWFNR3lVQXloSXMxSUl0MjIxNF90bVpv?oc=5",
-   "published": "2026-12-24T16:45:08+00:00",
-   "id": "f4b594a71061",
-   "impact": -5,
-   "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7571,7 +7571,8 @@
   "news|a17fa6cae7c5": 1798259496.515668,
   "news|5fe31690db14": 1798259500.0179625,
   "news|c9280b4d97b2": 1798267581.3223994,
-  "news|bbfeee82ab3d": 1798269373.9961288
+  "news|bbfeee82ab3d": 1798269373.9961288,
+  "news|ddfaacd1854a": 1798270289.2862644
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8059,6 +8060,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-26T07:31:29.286340+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>'Complete demolition': Trump outlines 4-hour attack plan if Iran deal isn't reached by 8 p.m. ET Tuesday - ABC News</b>\n📰 Breaking News, Latest News and Videos · Ven 25/12 13:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGltUFRuUS1BMURfRS03WmV4dkprcE5rOER0YVozRERrYWVkYlJwZThQSVRHMVlFdlB0NUtfVC1ZQVk1Zm5JZllHb2hBUzhOMFJqMkl5LXBwRmxKMnRIY0s5c184VmVLRVVzYkIxMF9PSlBKLWpBWmhDTXJwaTEzelZfeEM4MUd6ODU1WXFMbnRIT1NaMWU2Wmc0LUhTSVgtbW42ctIBqgFBVV95cUxQOUZNOFlWUHFaRVlmRVBMS3FldGU0ci14NjEzS2hNT1dsbnp6YlJNX2ZyR1Iyck1hTlRYQW5UdVlJWlppMXpRNG9Fd296dXNod3dYdkFGOEpKT0lVTElQaWVveXZKLWFnSUt1Qmt1QjZIRUhfRERqNFpLZ1lnWjhVTi1VbjhRY0k3Und3ZHN5S0xXS3FKUjlkMmxiYU1BUFRrbjdXUHVMaVdyUQ?oc=5"
+  },
+  {
    "ts": "2026-12-26T07:16:13.996209+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news</b>\n📰 The Globe and Mail · Ven 25/12 16:07\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiigJBVV95cUxQTEk1TlByXy1tX2gzUVM0YVJ0RHNQN04wdk9WMkUwWk0tUW04QnoxYzNVVV8tY1h2akZHVUltaW84OHUtcHdseFp6OHVaMGVrdUFTMUd1a2d6MXVaQk16RkV5aDRXR2hXQVhhdER2UWdsWjNVb1RFdERqdXdkd09QUUN6WGhicEFBY2NTblFoVjRpamJqVUZQcktXWERpZUpIZFNLQWlJR3FsSVhtbVpURGdXZGtfS0VuOEFXXzJUT0JHYUFKNDhwamVjTXk0V2t5dHNxUjFLaXItOWd0TGRxNkw5VUVOOVlUZHVQSEJvWlUwcXdpMFdJOUlEVGFQTW1CWGFYT05xUnlsZw?oc=5"
@@ -8352,11 +8358,6 @@
    "ts": "2026-12-24T21:31:24.235044+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iraq reports deaths in airstrike blamed on US, Israel then backtracks</b>\n📰 Ynetnews · Jeu 24/12 21:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuOGxqdlNZNE1FYmRHRlhkcmU4SHRIaXFob0tIZHdMWkVYM3dZOGtLbVBCR01leUxfdTVrSnVYN2V0dXB4dlBVY1ljYmp2NndSNDktTUZNTQ?oc=5"
-  },
-  {
-   "ts": "2026-12-24T21:01:39.071674+00:00",
-   "kind": "recap",
-   "text": "🌙 <b>BILAN DU JOUR — JEUDI 24/12</b>\nOr : <b>+3.2$</b> depuis minuit · plus haut 3663.4 (16h15) / plus bas 3621.4 (02h25) · range 42$\n\n<b>➖ JOURNÉE SANS DIRECTION</b>\nPrévu ce matin : 📉 BAISSIER (-30) à 3657.5 → maintenant 3644.8 (-12.7$)\nRange : 42$ réalisé vs ~95$ attendu (44%)\nNiveaux touchés : R1, PDH\n\n📈 <b>Fiabilité des prévisions</b> : 57% de bonnes directions (28 ✅ / 21 ❌ / 5 ➖ sur 54 jours)\n20 derniers jours : 35%  ·  ❌❌✅✅❌✅✅➖❌➖\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY -0.27% · Taux 10 ans +0.4 pb · Pétrole -0.81% · EUR/USD +0.27% · S&P 500 +0.74% · Argent +1.01%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Strait of Hormuz Tensions Escalate as Iran Seizes Ships, US Maintains Pressure Amid Fragile Diplomacy\n🟢 (+10) Benjamin Netanyahu adresses public amid escalating feud over canceled Iran strike\n🟢 (+10) Canada’s economy appears to be withstanding U.S. trade war, but at a cost: expert\n🟢 (+10) FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News\n\n📅 <b>Demain (vendredi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux."
   }
  ],
  "daily_forecast": {
