@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "9b6b006d3615",
-  "3f029298bd83",
-  "d17a9f90e00c",
   "ded9e69870cd",
   "a18082e63579",
   "31d7e8afd6db",
@@ -3857,7 +3854,10 @@
   "bc9131401bc4",
   "f8740c8928f1",
   "b039ecc73e85",
-  "ff4ce7fc1121"
+  "ff4ce7fc1121",
+  "2901d50cccd2",
+  "233839f236bd",
+  "b155bb4c2bb8"
  ],
  "news": [
   {
@@ -4264,6 +4264,18 @@
    "published": "2026-12-25T17:36:10+00:00",
    "id": "1461e39eda6b",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "China to retaliate over Trump’s AI chips export control bill",
+   "source": "The Times",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa182RDhkaUtpN1BRN2VxOXZnNk54MDJPcnR4eXd4cnZsWnVOU19ibHM5Y2otNEJ2bHNTc0VEend0ejJfVWd6REpoeGptWDFPdXdRREsyN2wtRXVuM1RYb0JJWk55Z0JYc1ZqODFnTld6QUtsQTAxMGhwSzNtZkZCbDNFYkVCeTZSZFZNQzh5RnFrLURQNklSclJZMTBTN2d4QS1v?oc=5",
+   "published": "2026-12-25T17:18:26+00:00",
+   "id": "233839f236bd",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6247,18 +6259,6 @@
    "cat": "dollar",
    "raison": "Un dollar proche de sommets pluriannuels pèse directement sur les cours de l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Escalation of tensions in the Middle East during C...",
-   "source": "arabcanadanews.ca",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLThvb093SklId2VjTEJ4eWVXUHU1elBNLVBQX194M2lBS2hESDRtcmdjTVMtSGtKamZxZWo2eXVmby03NEZrc0c1bmowMlAzajNybjFJV2JkSlRtUEJzYlhZNWdNQTBKWGdvVWo0X3A0NVM4cjVLUWdUaFN5NlZocnhJbXdneEIzYzNOM3dDLTV3MW1SbWJEX0NmMkZwZV9OU1AzVFczQXhpUUN0U2JGcnJzazI4Y1BUaVBFOTZmakF0SU5uamdQTUZfY3NzUEFzSUNIaldOWUNiLWYzZ3dLeG5tbGVZYWo3S2x1MkxUVG8?oc=5",
-   "published": "2026-12-24T13:12:14+00:00",
-   "id": "c31b4553cceb",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Regain de tensions au Moyen-Orient stimulant l'achat de valeur refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7575,7 +7575,8 @@
   "news|b093752691ac": 1798243301.4908216,
   "news|7e4df7a9aada": 1798244172.9356916,
   "news|4ec42960e424": 1798245972.3847806,
-  "news|2b3be457d70b": 1798247777.506788
+  "news|2b3be457d70b": 1798247777.506788,
+  "news|233839f236bd": 1798250496.9113314
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8063,6 +8064,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-26T02:01:36.911396+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>China to retaliate over Trump’s AI chips export control bill</b>\n📰 The Times · Ven 25/12 18:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxPa182RDhkaUtpN1BRN2VxOXZnNk54MDJPcnR4eXd4cnZsWnVOU19ibHM5Y2otNEJ2bHNTc0VEend0ejJfVWd6REpoeGptWDFPdXdRREsyN2wtRXVuM1RYb0JJWk55Z0JYc1ZqODFnTld6QUtsQTAxMGhwSzNtZkZCbDNFYkVCeTZSZFZNQzh5RnFrLURQNklSclJZMTBTN2d4QS1v?oc=5"
+  },
+  {
    "ts": "2026-12-26T01:16:17.506859+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump dismisses prospect of replacing Hegseth amid Iran war fallout, looming Democratic investigations - ABC News</b>\n📰 Breaking News, Latest News and Videos · Ven 25/12 14:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNeC1Ed0o3YWVobm5mOURJNTkxSTF5S0N5SmFCdHJOTVM0TndfRHk2QUk0dFNvMHgxRzRpUlM2Qnh1a0FQbVBlTmZuMzFoeGQxOFhac1FhRkZPVTYtOFNLSEZrVE9qeHBPMEtCallIOEFmNjlMVmN2dnloMy0yT0J0STNDb3VhcnZJdU44VTYxOHFPS0RPSzR3WS12RDF1M25kbF9uQUo1NNIBrAFBVV95cUxObmthZVoyUHozSDJPeXd0RzFWMENBRTg5N18yNU9zRWtXVFVWTUEtUUZ6bEo2Uk90LWJ2OHVaWTJnbHZxcGtPZW9XQ2JfQjNKZGhjVUxFRGhKRkMtTGhub1J2RHUwX0dPSU51WEp4RC12QTFNeC0yZy1WbVR0S3puQ0FYNFJaa1g3SU9TeHpfY0ctODZhY1p6V0plOUtqYnQ5MGpCalpWVjFhQU1Y?oc=5"
@@ -8356,11 +8362,6 @@
    "ts": "2026-12-24T19:16:17.436191+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Trump calls Fed \"biggest problem,\" blasts rate hikes as January odds hit 86%</b>\n📰 CEO Economy · Jeu 24/12 17:01\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjREN19nVGZfRHVkVWo5VUYxeVhROWdMT3ExZklFNlhUWkMzcUJnZnJaNmpmOE8xWFhmbnc2UmVWY0FuaGJjUmcxVGNsc2VlUklqalpaM211RURHNExJaDNEMHR0OXBkMm9xNVVOSXdybGNRUWl5MnZ5azVCUUdkODllQ1ptdHlCT0FfV3VIdjFaTDZic05HeTlOMnJrRHVLLUE?oc=5"
-  },
-  {
-   "ts": "2026-12-24T18:31:40.103738+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel army chief threatens to accelerate Iran strike</b>\n📰 Yeni Safak English · Jeu 24/12 10:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxQMk1vWTdweGNFXzAtbXlObVU2QkRCay10ZlpGRnEzV0doSjUzQnBwSGYxYlNIVnNSbHp6aktLM2tnaUJ2MUhqY1ZDZmk5MnFNWWdWa09sX3F1VnM4NUpjSmpyd1lXN3BZRXc2UUFxM2gxV2l1VXUwTFlEWGRJYi1VcWFFNTBOT1NET20xU3BudXF4NHJmaDE0?oc=5"
   }
  ],
  "daily_forecast": {
