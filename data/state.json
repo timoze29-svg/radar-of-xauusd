@@ -858,7 +858,6 @@
   }
  },
  "seen_news": [
-  "5c7c13591344",
   "1de0a2c06946",
   "8472f1e5a56e",
   "57b3ae8a256a",
@@ -3857,9 +3856,22 @@
   "ec0ea530002f",
   "ed57d107e147",
   "d2621418ebc2",
-  "f8999bb5b7e6"
+  "f8999bb5b7e6",
+  "ab68a04cd257"
  ],
  "news": [
+  {
+   "title": "Israel strikes south of Beirut: What’s at stake in this escalation",
+   "source": "L'Orient Today",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXQzSEs3aWp5TktuNkt4Rnh0dzRZRzJpY3ZJb3FucVk4OXdtaF96WlIwUWVQMW5ob1BSZ2dXZUVDY19FNnNjZ2JfTi1hM3h0d1FXTEpCcDdRbDRra2otaHdrZWRybmZ2Z2I1alY5b2VEVGNhbFFkU2xUWl9BMVl4R1h5V3VPQ0FqTC1rRC1PdTFqOUQ2RmVNYVRvTFVmcWJzWWVhM3ZoMjE0ckY5SVhFVGxYNll3UHV4?oc=5",
+   "published": "2026-12-26T21:50:26+00:00",
+   "id": "ab68a04cd257",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
    "source": "WMTW",
@@ -6247,22 +6259,9 @@
    "cat": "géopolitique",
    "raison": "Intensification des frappes russes stimulant la demande de valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans",
-   "source": "The Times of Israel",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGszaDRQemd6YjNVQlRUSXVGM1lKZExhMkx1UnU0Ulczam1xb1RLRTBtNEVONHhiSmZYMmFyME1LQVV2ZnI0X0FUZHB1ZlE3WUtaV283WkdXMVVabXBoanZIRG4yZVZGc0FqejdxQTM1ZFVrUWdIdDZTRGxydWd2TlhDMkZVdGcydjBBaW9RNW1iNFNLVUtWR3h0UllUcjdHTjR2ZVpTbFRucFBHaUJERXVn0gG3AUFVX3lxTE5TUHVIOFNVdFlVMkExNEstZVlPb09iemZRYlBLaHFmSTNlWTlsRDFucnE0ODJORF9XQmtjc0Y2ZnFRU1ZEck5BdllwN2R3RU1QenRNeWswMk5VY2ltV0xoRDFDTEd4NHl1emZmNXVNWGludDBodUVjSC1NV2t0TFNWUkV4RWo5NExWTDVYQlJkR1h0T0Rtc2pmTGVDTkVEQU55ZFlfbWVORGFMcEc1YnlYYjMtRk44WQ?oc=5",
-   "published": "2026-12-25T07:20:58+00:00",
-   "id": "6eb7f63f0f3d",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Risque accru de frappe contre l'Iran soutenant fortement la prime géopolitique de l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|0ae2193e8b77": 1796506285.958876,
   "news|ee9b0f8d08bf": 1796508964.8447013,
   "news|4a34923c353a": 1796509875.7897103,
   "news|b9df94f46668": 1796512567.7092683,
@@ -7575,7 +7574,8 @@
   "news|0a01c146d8f2": 1798317871.1957974,
   "news|f81155dae065": 1798318897.4980593,
   "news|eb33cb1372b6": 1798319768.0729787,
-  "news|68bc771e5b1c": 1798319771.4756331
+  "news|68bc771e5b1c": 1798319771.4756331,
+  "news|ab68a04cd257": 1798322495.3701973
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8063,6 +8063,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-26T22:01:35.370258+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Israel strikes south of Beirut: What’s at stake in this escalation</b>\n📰 L'Orient Today · Sam 26/12 22:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXQzSEs3aWp5TktuNkt4Rnh0dzRZRzJpY3ZJb3FucVk4OXdtaF96WlIwUWVQMW5ob1BSZ2dXZUVDY19FNnNjZ2JfTi1hM3h0d1FXTEpCcDdRbDRra2otaHdrZWRybmZ2Z2I1alY5b2VEVGNhbFFkU2xUWl9BMVl4R1h5V3VPQ0FqTC1rRC1PdTFqOUQ2RmVNYVRvTFVmcWJzWWVhM3ZoMjE0ckY5SVhFVGxYNll3UHV4?oc=5"
+  },
+  {
    "ts": "2026-12-26T21:16:11.475738+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel strikes Hezbollah military leader near Beirut</b>\n📰 Middle East Online · Sam 26/12 22:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijwFBVV95cUxOajNtc1J4a1dmWnZmZWcwVHdYbDU3ZHdHbXVOdWFXNWdzTEViMHlrUWhMbUF0dWhBd0ZaMjJzdWphV3JtZUlXUjhMYnpKQkIxR0pYc1NaMUJNQ0pJOHZRTkZHQ3NnVUg1MTVqVzQ3SnJtZ0RvOHN1WFVHNGFzQ09LMzR0UEJQbXh1cmNaUzhvaw?oc=5"
@@ -8356,11 +8361,6 @@
    "ts": "2026-12-25T11:31:24.904493+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed's \"Warsh Era\" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half</b>\n📰 BigGo Finance · Ven 25/12 07:55\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTFBGNVF4Sm56OUwyTGF0SF9GaWhuNmxJclZhVUtjTFZ0dHAtNk00dmJjWVFVYy13ME9pMWo0b0RaY19taGg2V2V2em1JRDNnZ2EwQzZSNjZ2cG8tYndpanZpWjNJamE3Q1JvejhnemhGSzFHSEstZkE?oc=5"
-  },
-  {
-   "ts": "2026-12-25T11:17:00.635447+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil prices decline as Trump cools tensions while tanker attacks keep supply risks alive</b>\n📰 المتداول العربي · Jeu 24/12 20:42\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMkdPYnE1OEhQUkxwU25nNzBCNjd1TlZTS0l4SzR1NUhwclUyeEpiXy1rRlBjblMyaUY4MjYzZ2FRNmFEUm1LN1BoZHdkWTNQWkE5cTRFNFpRRlBMakhjZnhRM05qMC1lOXZnVjFNSVFsTVlZYU43aWx1ZGNiaHcxVUZtNXhKTk1YeGo1Q2hibTdxRG1GbnFpTmF5S1ZFUzBEb2RwMXBuTDNIV0l6M0hoRTYtMXVsZWFuQ0M1cXVZTm0yZld1MmdCakE3TXZNcmlNXzdfUFEzcUxxMDA?oc=5"
   }
  ],
  "daily_forecast": {
