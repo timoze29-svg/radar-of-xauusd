@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798323351.3667667,
+   "ts": 1798326955.3836935,
    "data": [
     {
      "title": "BOJ Core CPI y/y",
@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "0477eef3da91",
-  "cb4a3e86c2ac",
-  "64e14c642e43",
-  "6555f120c05f",
   "8949c8d7fc3a",
   "b3c13d0205f4",
   "b9509e97e124",
@@ -3857,7 +3853,11 @@
   "00f71ba83f10",
   "c2d04ed18e7c",
   "e037042243ce",
-  "fc32af0c5242"
+  "fc32af0c5242",
+  "77294611b09e",
+  "470c80b0fa68",
+  "33af41201eba",
+  "49099e7e5616"
  ],
  "news": [
   {
@@ -3916,6 +3916,18 @@
    "published": "2026-12-26T21:50:26+00:00",
    "id": "ab68a04cd257",
    "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+   "source": "CNN",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5",
+   "published": "2026-12-26T21:38:24+00:00",
+   "id": "470c80b0fa68",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6247,22 +6259,9 @@
    "cat": "fed",
    "raison": "baissier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Are Trump and Eisenkot bluffing on Iran? A Saudi paper thinks they might be",
-   "source": "Israel National News",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92WnJqQ2liTVVkMGVvM1c4QTVGOVlDdTFvNWtOc0ZIVlJ4d2JkTkttRDk2OE5IS2dISl9jaUwxMnZ5b2FpdnNBMFlCUnItWkt6VVRWeTZweFJxQQ?oc=5",
-   "published": "2026-12-25T08:50:27+00:00",
-   "id": "a9f67857a83b",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Spéculation géopolitique sur l'Iran maintenant une légère prime de risque sans catalyseur immédiat.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|b9df94f46668": 1796512567.7092683,
   "news|dc64ccd1612b": 1796513488.280922,
   "news|71463364cc22": 1796513489.270674,
   "news|d701235bc0d6": 1796514370.1564748,
@@ -7576,7 +7575,8 @@
   "news|ab68a04cd257": 1798322495.3701973,
   "news|bf1817dcf54a": 1798325183.791413,
   "news|aba80c91ab39": 1798325187.1246307,
-  "news|e037042243ce": 1798326104.7205513
+  "news|e037042243ce": 1798326104.7205513,
+  "news|470c80b0fa68": 1798326973.277071
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8064,6 +8064,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-26T23:16:13.277141+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel says it targeted Hezbollah military chief in first strike near Beirut since June</b>\n📰 CNN · Sam 26/12 22:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5"
+  },
+  {
    "ts": "2026-12-26T23:01:44.720633+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Hezbollah's top military commander targeted in air strike, Israel says</b>\n📰 BBC · Sam 26/12 22:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5"
@@ -8357,11 +8362,6 @@
    "ts": "2026-12-25T12:46:08.504381+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Latest war news. Trump: ‘The cost of the war in Iran? Peanuts compared to the money made from Venezuela’</b>\n📰 Il Sole 24 ORE · Ven 25/12 13:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFJlaWdNcWw3bWZoQzM5MV9TOENHSXc4S3dKY1BlSG1VRVVpNDMyS2RZRGlEVm9QU2JMT08tOTEtakliY1dSWkwxZGFKNXVsNzllUVJxbnhDSm9lZXJXczdTZnhMNk43U1Y3c2oyNlZXTHRZVUtFY3VSM2VnTF9NdGFvbkNiYndPd2k3OTFTMXVvNzZneUppNXBlbFdIWjhBVmpDdjZFUDlzdWt6dGN6RmRHUUxZeXNpdFE?oc=5"
-  },
-  {
-   "ts": "2026-12-25T12:16:23.727741+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump faces latest deadline in Canada trade war</b>\n📰 Politico · Ven 25/12 13:00\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5"
   }
  ],
  "daily_forecast": {
