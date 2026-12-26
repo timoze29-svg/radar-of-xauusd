@@ -858,10 +858,6 @@
   }
  },
  "seen_news": [
-  "616d59f563d4",
-  "4df78b7a3ba0",
-  "75f9c2c31eed",
-  "431c94b7ab88",
   "51390f6248fc",
   "abcf3139a359",
   "1eeac4cb5fcc",
@@ -3857,7 +3853,11 @@
   "1361afe9be8c",
   "3d2b70d3900d",
   "0b58ed7aa2ac",
-  "9cd15769dfb6"
+  "9cd15769dfb6",
+  "0c71cbf53f08",
+  "4ec42960e424",
+  "c80aadbbfe75",
+  "7d678d2ac7f0"
  ],
  "news": [
   {
@@ -3880,6 +3880,18 @@
    "published": "2026-12-25T23:54:30+00:00",
    "id": "b093752691ac",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "source": "BBC",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5",
+   "published": "2026-12-25T23:21:36+00:00",
+   "id": "7d678d2ac7f0",
+   "impact": 1,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -4540,6 +4552,18 @@
    "published": "2026-12-25T12:41:40+00:00",
    "id": "fe5d420b0070",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump claims fallen soldiers said 'we cannot let Iran have a nuclear weapon' - ABC News",
+   "source": "Breaking News, Latest News and Videos",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjg5NHl4dWUyQ0JyWnVDQ2dkbHFxaGgycjRNcy1OYktOQXlaLUxqWk1aT2ZEdlVoWm9TakEwSXA3aTAwTmFjdXZOZEhHdzE2WVZOMzBXaHZvMU9FYzBqZ25Fb1hXbHBEdVcxWTZ6OG5xcmIzUEhhdkp3VEUxai11c09GZDctSVVaQUhsblhYUThGYWRwem91bE4yWU96QWJlcC1OMtIBqgFBVV95cUxQeDZUX3JYWnNEUjl0OXJpMmhodjg4TVFmbkg5UmxOMjdMRTFsOXVGUUFfbExtUWx6T1JOLTBBTDhwaTNMRzZ5REtCWHcyXzNjMlAyUU5yWlJpTkZwZnBJWXl1OXpBUGhMb1ZZd3dVNnhpbWQtVjc0U096VlVpM0d0dldmckpZVTZGVXd2VW02VnM1VWNyX3RwZGhpWU1jZ3hZWUxncGI1RW8xZw?oc=5",
+   "published": "2026-12-25T12:33:39+00:00",
+   "id": "4ec42960e424",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6235,30 +6259,6 @@
    "cat": "géopolitique",
    "raison": "Accalmie temporaire sur le front ukrainien réduisant légèrement la prime de guerre.",
    "method": "IA"
-  },
-  {
-   "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-   "source": "BBC",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZUUJEd2dnVWhXNDd1dHh5VlBYUzFXMV96SFYza0hsTXJzZHJlNk1mSjlUUW1EOE1FQ0V4NDZiZG5LYlJEOXFpdTQ0Q3lJdTNqR2RHZWxtRTA?oc=5",
-   "published": "2026-12-24T12:22:55+00:00",
-   "id": "2814298d129a",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Période de calme militaire limitant temporairement les flux vers les valeurs refuges.",
-   "method": "IA"
-  },
-  {
-   "title": "US missile seen hitting building near Iranian girls' school, experts say - ABC News",
-   "source": "Breaking News, Latest News and Videos",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWDlHRmd2UzVIcC02dS1GZ0JVMGZGME8zVlpBNF84TXZaWGpmU1RMdXBuVlFjRzFJS1NyandyTE1UQ2NmdmNYTUFCbDN4OTlKUlJfaWtVa3hTQTJ1TzM2R1NLb0c3UEVjbTl2YkwxUUJCYnp6cjNzZG1jem9hajhNQzRkWTd1dmwtdVZlaXFPTm1tclVhWmNPWWxNaUZOcVnSAaQBQVVfeXFMUG1CZktpZXBQRGNON3hBQXR4N2hnTkV3c2o2MC1UdnlSNVpIaHNtMWRtYVhPc1dadnNNdXpUWjRFaGJMS1BKb3puUUQyOC00akRwR2YzM1AxLXUyNTZwYm9NTHVfeEh3Y2JLenNab1BCcHNnRWVlWFF4OEtISUZ6bURjNTl6c0F0N2dJeEExbm1PemJLU1VUcmpJcHZJd21CMExBVW0?oc=5",
-   "published": "2026-12-24T12:17:13+00:00",
-   "id": "59f25cf683e0",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Implication militaire américaine directe contre l'Iran augmentant nettement le risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7573,7 +7573,8 @@
   "news|cd09fe367775": 1798238535.008291,
   "news|98964286496a": 1798239698.7447665,
   "news|b093752691ac": 1798243301.4908216,
-  "news|7e4df7a9aada": 1798244172.9356916
+  "news|7e4df7a9aada": 1798244172.9356916,
+  "news|4ec42960e424": 1798245972.3847806
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8061,6 +8062,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-26T00:46:12.384848+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump claims fallen soldiers said 'we cannot let Iran have a nuclear weapon' - ABC News</b>\n📰 Breaking News, Latest News and Videos · Ven 25/12 13:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjg5NHl4dWUyQ0JyWnVDQ2dkbHFxaGgycjRNcy1OYktOQXlaLUxqWk1aT2ZEdlVoWm9TakEwSXA3aTAwTmFjdXZOZEhHdzE2WVZOMzBXaHZvMU9FYzBqZ25Fb1hXbHBEdVcxWTZ6OG5xcmIzUEhhdkp3VEUxai11c09GZDctSVVaQUhsblhYUThGYWRwem91bE4yWU96QWJlcC1OMtIBqgFBVV95cUxQeDZUX3JYWnNEUjl0OXJpMmhodjg4TVFmbkg5UmxOMjdMRTFsOXVGUUFfbExtUWx6T1JOLTBBTDhwaTNMRzZ5REtCWHcyXzNjMlAyUU5yWlJpTkZwZnBJWXl1OXpBUGhMb1ZZd3dVNnhpbWQtVjc0U096VlVpM0d0dldmckpZVTZGVXd2VW02VnM1VWNyX3RwZGhpWU1jZ3hZWUxncGI1RW8xZw?oc=5"
+  },
+  {
    "ts": "2026-12-26T00:16:12.935768+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war - ABC News</b>\n📰 Breaking News, Latest News and Videos · Ven 25/12 13:29\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUYyS05relNIU1VLMUdYajFkcHROQTh3Q3hudTF6S0VNeDJ6bGpqRWxlckpPYmRVUXQtVC1GaEdUOWItZk9XY0ZkbFQyZm9LbklPaXh0U2hYb0xCa3hVNFYtbE5jYUIwX3M1dEpEd2ZVYllIekw3eGFrR3Z5ZnZGOU1zV3FLS09IbC11YUdjUG15UXhobkR6Nm12c19tMjd2aHF3WXpMVXBReGvSAbABQVVfeXFMUDRCRU5IcDVoTU9UMm1sTmNwZnd1cTdYQ2I3V1hiLW1pUDZTUDY1djFpU1ExeHF3TjlGMUVlMlhTRjdQXzhQU25HcUpDN0VEdHRYblQxZ042OTVpaWV6UkVXT2tWaDh3QWRPZDRLZTN1Wk9oOGdyRURRN1ZVOHg2cld4X003TC1ZZnlROVNEeU1NbkZUZjNyZzNBNUppZUd6bi1MUUI0STlfVVltUVpUMWk?oc=5"
@@ -8354,11 +8360,6 @@
    "ts": "2026-12-24T18:16:19.326477+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran targets Gulf countries' energy infrastructure after Israeli strike on gas field - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 24/12 06:41\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXdXYnRzQjhrelUzSGk2YV9CTFJjSm4tU1d5WVI1ZHI3ZHNIUkRVOV9DZU5PSGY0QThIanBjQWV0cDJLSGJqRGVNbmFCeW53a19OQkd5WFBCSmhiNElncFlfbk1QNTFjNUYwOEZJRHVWay1ZSmo3QmkycVZvQW5pYzN2dDZjMlV5cnhyWnhCdEQyREFEVkcyOGlpMHJBckI2ZFM4SVU2d0JaTGJNODhuaHFuSFA4cjjSAbwBQVVfeXFMUEExNGNzZERwWmJQUHFxZ204bVNPSEI2TXp4UEJhcVpkOENMdTVRejQ0SDlLYXVuWVhodnJucHlFUmtKb2liOFJ3Zll1aDlvNE5wSWVheW8zd1dKWXBLcWdtQXZ5M1NZa2lvQVVJczlSTUdZSUtSaGs2MHRJdHJGaXhNQWdMUFV2RnBSU3dFSU9iQWdtaE9MdGk1SXN0T2RkcXFyYXJKdXFmajBWX0xQRS1oZVhqMENFOW0zY00?oc=5"
-  },
-  {
-   "ts": "2026-12-24T18:01:39.196803+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>'Bully': Feud erupts between Trump and Ontario's Doug Ford over US-Canada trade war - ABC News</b>\n📰 Breaking News, Latest News and Videos · Jeu 24/12 06:31\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxORng2eU5QQWk1a21qSHlmMjZGR1ExSDh6NXAyNW1HZkd3ZE9HWl81SFRyT0xEcjJQTVg4bFBoT3ZMekNwN3pHd1cxZXBvSndhRkpseFZOM2hpalJidkd4VUl6bUpuTHN6cFgzUkszSVdzeFdLYlZ4NTJ5TFozNWYxdG5sWVhYaVJSN1hydWk3RzlERE1HNHVGUNIBngFBVV95cUxNWmljYjB6Vms3NUV3Qzg0MWxQcUo5VFI2RzFTTzNmSmhYM0VMODlDTjhfT19uaXhaOVM5azhnNXlJTEV3aFk5M3NWdnFxaEZsRVV6VzdGbGdpeEF6UG84cS1kNFVNT01oN21SODg3ajZ1SzdYZVozd2RuczViT3VGeUtTYjY5TmpqVV9YLWFtZTBJd3JpVENwVGM4c21WUQ?oc=5"
   }
  ],
  "daily_forecast": {
