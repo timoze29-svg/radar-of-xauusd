@@ -858,13 +858,6 @@
   }
  },
  "seen_news": [
-  "3336455cbe31",
-  "bf22a4504cbd",
-  "97eb8572c995",
-  "e873a3699dfa",
-  "05bf3d167211",
-  "49948702858c",
-  "0f70cf23cd43",
   "f4d44942b7a7",
   "803873c46355",
   "5ad8c6c0c086",
@@ -3857,7 +3850,14 @@
   "b60e17a59aac",
   "b67c275e0dd6",
   "4554b711951e",
-  "00f59cb76e0a"
+  "00f59cb76e0a",
+  "e8be59d71c80",
+  "637fd199c352",
+  "1572bca9e06c",
+  "35e1f18dac23",
+  "a3250fa8d917",
+  "f56edcb39dcb",
+  "5c75fd645018"
  ],
  "news": [
   {
@@ -3868,6 +3868,18 @@
    "published": "2026-12-26T18:50:04+00:00",
    "id": "00f59cb76e0a",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "US senator condemns Trump’s ‘illegal war’ on Iran, calls for its end",
+   "source": "Tehran Times",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNFVUbkNGTFMxM1p3RHBja1VUeWZDbC1OVTV4X0M2bm9FYjhvTnpGVTdvQ3Q1RnJTMVZONXBTNFUxM2lqcWtPRmdOS2xBYU9uRWw1c2tMbHF6R1NGY21yMkFlNEtrSDI5N3JJZUJxUnE2TzM0cy1XRWN4OWFNSjJ5bFR2WHFuNXVOVnFfVkxPeGJRVmdzajlGdWtidnRFQQ?oc=5",
+   "published": "2026-12-26T18:34:18+00:00",
+   "id": "35e1f18dac23",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6247,23 +6259,9 @@
    "cat": "géopolitique",
    "raison": "Spéculations crédibles sur une escalade militaire imminente profitant à la valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Analysis • Another war with Iran looms, but Eisenkot's most pressing challenge is at home",
-   "source": "Haaretz",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNckljZGxrMVItOEt0TEpBUjRRd3djVTM2b3JmMTlIZFRnemtUNE5tMkJrak1RRzBoNFFvV3M4UW52d0czWWZSenRaN1lZN0Y3bjZXOG1uM1E1QTdIUkx0MFZwRnh4Mkl2M1RTOFh1WVhnazZ0c2ZIVXpzWnBGQ2JTOWNoY00tSzFBTmVpZ3VQMDA4YXhxejNBbFRnbnRyc3RuZ1ZvMTMtd2hRNTl5b1QwUE9vUGhjVUtZWllmc2FfeEJoanFiWk9PdHZkcFJEXzJsZXlObnNacms1dURVNkM0MGdNYkVzNFVkcW5WUmN0THZlTHhwZjhTU25WWjlQT242VE42WFdsLUlRbHpsNDlJX3o4S1cyN2toZ0JUU1lHeEEtLW5fVDVr?oc=5",
-   "published": "2026-12-25T04:05:00+00:00",
-   "id": "033a3aaef680",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Risque d'escalade avec l'Iran maintenant une légère prime de risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|8d10987d89e2": 1796496372.9333842,
-  "news|6ab9f60546ef": 1796498167.9756474,
   "news|fdfbe2c22e1c": 1796499978.4658687,
   "news|32bbc37f5283": 1796499982.1405537,
   "news|b0a97014fda3": 1796500901.1309264,
@@ -7577,7 +7575,8 @@
   "news|31d8faaa5fe2": 1798296371.0309582,
   "news|50b7d00244cd": 1798303569.3626807,
   "news|0b892f24761f": 1798305376.6791985,
-  "news|b60e17a59aac": 1798310769.3973527
+  "news|b60e17a59aac": 1798310769.3973527,
+  "news|35e1f18dac23": 1798312572.8758347
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8065,6 +8064,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-26T19:16:12.875915+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US senator condemns Trump’s ‘illegal war’ on Iran, calls for its end</b>\n📰 Tehran Times · Sam 26/12 19:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxNNFVUbkNGTFMxM1p3RHBja1VUeWZDbC1OVTV4X0M2bm9FYjhvTnpGVTdvQ3Q1RnJTMVZONXBTNFUxM2lqcWtPRmdOS2xBYU9uRWw1c2tMbHF6R1NGY21yMkFlNEtrSDI5N3JJZUJxUnE2TzM0cy1XRWN4OWFNSjJ5bFR2WHFuNXVOVnFfVkxPeGJRVmdzajlGdWtidnRFQQ?oc=5"
+  },
+  {
    "ts": "2026-12-26T18:46:09.397428+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli defence minister seeks probe into Netanyahu's last-minute Iran attack order</b>\n📰 Middle East Eye · Sam 26/12 06:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFhkSi1WY2k1MngwR2wxalE0ckt2YWhsamRjWnhUdEE4bXJGQmlSSS1pLVdSdUk5MHNpbjdTMFE5SWtXcDI3MndWTmZWd2thSnNNZGFraGNqVmFZLWtfM21fdjNTWTBZaUcwNEFnLVVmd1FneEk1VEJHVnJjblBTWndHNno3S0dsNzItWjEyMzBFSlpvRnpjWGREZUpWLUZCNUlVVnpTT1NCTGFmdTVrRlhVSmx5ZHJhbXlQM1ZiTzJVc0dnWEJF?oc=5"
@@ -8358,11 +8362,6 @@
    "ts": "2026-12-25T07:01:34.463991+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Nasdaq 100 Forecast: NDX rebounds despite hawkish Fed expectations &amp; AI concerns</b>\n📰 Forex.com · Ven 25/12 06:12\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxQeUtEaExYOVJmTHNSY0puOHBMcWNzZDkwQTFVT1M1b0drS3pEMUhwQWhYV1VuVnBCbUs3RVJHZ3lxMnpYM1dWZExjRHU5RVJkOF9wRUp4eWQ0ZXVEZnpHM2dzWDlsOTBCcGpBUktvUGg4WnBKOERQS0Z5NXdubjdKMWJEU1JDZzY4UGxjTXh1bTliRktDSFJyRkNPa0hSdXRkQlg3NW1zeGo2TTEyVVZsUHdUVG4wSHY0cHZQcGVxTFhlQU5UYXln?oc=5"
-  },
-  {
-   "ts": "2026-12-25T06:31:32.305186+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>'They Better Behave': Trump Issues Christmas Day Warning To Iran Days After Ruling Out Immediate Strike</b>\n📰 NDTV Profit · Ven 25/12 07:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdTNfU1VORUxZYnIyd216ZUJGSENEM2dicDVnWGszRkRYZVM3bHZwQ0I4cDJ1bmpBTWwzX1VvSTN6Ty0tYTg3SUxBWG1yNUF4LTYyQklxS1JubFQxRVZhU3pZMVlaUlM0UjVXZlpKUjRDS2NiMVNydlRXeFh0aFlTbEcyd0hNZk1PMlVYb2V4OFliR2lDQ0t3SE9KUGRiX0JxYXRodWU5N044bUk2SmcySUtpSXFPeXJBVmplVkFxVlBkN3MtOTRoUi1FOXBpUTVpVjQzb3NTSWVDUQ?oc=5"
   }
  ],
  "daily_forecast": {
