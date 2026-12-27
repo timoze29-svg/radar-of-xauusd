@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "7b9e11d6dfa0",
-  "2421933cd8c8",
-  "a11acaa64459",
   "0ba43e74c26d",
   "af4e285d3deb",
   "ac8a33e77dd6",
@@ -3857,9 +3854,24 @@
   "0454925a1989",
   "56d996981623",
   "369d04cde137",
-  "44eb1ff61a5a"
+  "44eb1ff61a5a",
+  "50e910dfb7eb",
+  "4399ed845526",
+  "8b0d3c730de1"
  ],
  "news": [
+  {
+   "title": "Israeli Forces, Colonizers Escalate West Bank Attacks -",
+   "source": "IMEMC News",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZndsVjVnZUpjODNxb2RHTVJNem93bHY3R3hZbGI4T0JTVjZnaUpWNEpNS3ZDd1I5QnFsX2YzSzJkT2JFQnFRd3FCYUZ3Qmo4UEktSms3VzJ2OFNqaTNJWVJWNWgzWWVVV296SjFlMkwzeFJLTl9DUnVQdktuZFpiWnpkcGR0TU04?oc=5",
+   "published": "2026-12-26T23:47:53+00:00",
+   "id": "4399ed845526",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "2 women killed , 24 people injured in Saudi Arabia by debris from intercepted Houthi missile",
    "source": "aa.com.tr",
@@ -6247,22 +6259,9 @@
    "cat": "géopolitique",
    "raison": "Rhétorique belliqueuse envers l'Iran renforçant modérément la prime de risque géopolitique sur l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Houthi Escalation in Taiz Leaves One Dead and 16 Injured",
-   "source": "وكالة أنباء المرأة",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGRmckVva3UzUkVUMmVzVnl0TXhMMlhlMWNHcld6alBGbTVjdGtyT3ZJTjJ5WHNHX3hQXzFCaWJ5T1JmWk5zU3p2NnU4cUdXT1FvbHlfYUtPOHNuUDZqYUsyRmFCeUJnQWdfdDhXV0RxZmUzT0l4ay1uX0dURXRnZzJRY3lHRWNoMmlDb2VucXJjYjU5WU9ydjVPWVo?oc=5",
-   "published": "2026-12-25T10:16:00+00:00",
-   "id": "997afb6eb71e",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|c2c7e38ed9b0": 1796515298.954504,
   "news|dbe2d23ff9c8": 1796531494.2486122,
   "news|1b6f6e1239bd": 1796531498.3096306,
   "news|69347b0cb546": 1796532368.381255,
@@ -7578,7 +7577,8 @@
   "news|82a3571a5468": 1798328768.4184923,
   "news|9d93c7904fab": 1798328769.4102876,
   "news|df840f94c100": 1798328773.303637,
-  "news|65d3bc5f4ef9": 1798328774.2749743
+  "news|65d3bc5f4ef9": 1798328774.2749743,
+  "news|4399ed845526": 1798329713.8227272
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8066,6 +8066,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T00:01:53.822796+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Israeli Forces, Colonizers Escalate West Bank Attacks -</b>\n📰 IMEMC News · Dim 27/12 00:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZndsVjVnZUpjODNxb2RHTVJNem93bHY3R3hZbGI4T0JTVjZnaUpWNEpNS3ZDd1I5QnFsX2YzSzJkT2JFQnFRd3FCYUZ3Qmo4UEktSms3VzJ2OFNqaTNJWVJWNWgzWWVVV296SjFlMkwzeFJLTl9DUnVQdktuZFpiWnpkcGR0TU04?oc=5"
+  },
+  {
    "ts": "2026-12-26T23:46:14.275074+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel targets Hezbollah official in strike near Beirut</b>\n📰 bendigoadvertiser.com.au · Dim 27/12 00:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.bendigoadvertiser.com.au/story/9414179/israel-targets-hezbollah-official-in-strike-near-beirut/"
@@ -8359,11 +8364,6 @@
    "ts": "2026-12-25T16:02:13.344082+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Latest news on the war. Israel: 136 former MPs and ministers call for an end to violence against Arabs</b>\n📰 Il Sole 24 ORE · Ven 25/12 16:31\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFJlaWdNcWw3bWZoQzM5MV9TOENHSXc4S3dKY1BlSG1VRVVpNDMyS2RZRGlEVm9QU2JMT08tOTEtakliY1dSWkwxZGFKNXVsNzllUVJxbnhDSm9lZXJXczdTZnhMNk43U1Y3c2oyNlZXTHRZVUtFY3VSM2VnTF9NdGFvbkNiYndPd2k3OTFTMXVvNzZneUppNXBlbFdIWjhBVmpDdjZFUDlzdWt6dGN6RmRHUUxZeXNpdFE?oc=5"
-  },
-  {
-   "ts": "2026-12-25T14:19:22.357882+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Katz accuses Eisenkot of thwarting planned US-Israeli attack on Iran</b>\n📰 JNS · Ven 25/12 14:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnVrTXBtZTFTbmFJYmJ6eVlIRGctVTdLeTJqQnZ0Ty1vSl91b013eHkzWVdvbzRLRjl0YjA1RklIWWFXZUFXWUV5a3R2UDRNS2FVSXVnM0FBRDdBcE5vcWZKUkJRajl4bHhvRjRwME5BWEJVZ0xuTGFtdDVjbWpPanRpUnJIeHVIN1BZejFWelVBeDZqeUtTall5dHlkSGpMNVdyLVZ1cVA?oc=5"
   }
  ],
  "daily_forecast": {
