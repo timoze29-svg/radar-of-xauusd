@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798350352.9161775,
+   "ts": 1798353954.5114853,
    "data": [
     {
      "title": "Spanish Flash CPI y/y",
@@ -814,9 +814,6 @@
   }
  },
  "seen_news": [
-  "b9acb73ce8c8",
-  "806f240a24cc",
-  "edfb5055bc02",
   "fa06c9662566",
   "db6c58440cab",
   "a0b4916f1085",
@@ -3813,7 +3810,10 @@
   "f23c8898d7ab",
   "37fb598ff669",
   "6496d205b4f5",
-  "b3b8871aad51"
+  "b3b8871aad51",
+  "8b2c55b52a12",
+  "b674e868edb1",
+  "742a5ce49e0d"
  ],
  "news": [
   {
@@ -4327,6 +4327,18 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5",
    "published": "2026-12-26T21:38:24+00:00",
    "id": "470c80b0fa68",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Israel kills Hezbollah military chief in first major attack since Eisenkot took office",
+   "source": "CNN",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5",
+   "published": "2026-12-26T21:38:24+00:00",
+   "id": "8b2c55b52a12",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6203,18 +6215,6 @@
    "cat": "fed",
    "raison": "Rappel de la pression baissière exercée par le resserrement monétaire de la Fed.",
    "method": "IA"
-  },
-  {
-   "title": "Katz accuses Eisenkot of thwarting planned US-Israeli attack on Iran",
-   "source": "JNS",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnVrTXBtZTFTbmFJYmJ6eVlIRGctVTdLeTJqQnZ0Ty1vSl91b013eHkzWVdvbzRLRjl0YjA1RklIWWFXZUFXWUV5a3R2UDRNS2FVSXVnM0FBRDdBcE5vcWZKUkJRajl4bHhvRjRwME5BWEJVZ0xuTGFtdDVjbWpPanRpUnJIeHVIN1BZejFWelVBeDZqeUtTall5dHlkSGpMNVdyLVZ1cVA?oc=5",
-   "published": "2026-12-25T13:54:56+00:00",
-   "id": "9ae5d7a0fcf7",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Révélation d'une attaque avortée réduisant temporairement la probabilité d'une frappe imminente.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7534,7 +7534,8 @@
   "news|ccb896fb335c": 1798345084.2361197,
   "news|ed6f45f318bc": 1798348571.6648204,
   "news|0f12fe23df06": 1798349487.2087471,
-  "news|37fb598ff669": 1798353083.5184338
+  "news|37fb598ff669": 1798353083.5184338,
+  "news|8b2c55b52a12": 1798353973.2739024
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8022,6 +8023,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T06:46:13.273969+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel kills Hezbollah military chief in first major attack since Eisenkot took office</b>\n📰 CNN · Sam 26/12 22:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5"
+  },
+  {
    "ts": "2026-12-27T06:31:23.518496+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Jr. Says Iran War Was a Factor in Republican Midterm Defeat</b>\n📰 ClashReport · Dim 27/12 07:23\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ1FnTTU3dldsTk5OUUJyRFRWUjhhQ1VrYXprTGJPZldVMVlCRUpUbmlJTUtRSmpsc2RDZ2o3LXNoM1hBMUJUR3lhS1dxdlVOOGxFZFBub1h5MGo1bU1hbkd5SzRPaHoyWW1GV3M0ajZsREc1R1Y5Y2hNRGxWNktQX3JBRmdhd0h2SkgzdnYtLVJZQzR3bzJWWFlsX3NmbUFXT2lIQlRhV282QnZncGlZa3cteGh3bkNs?oc=5"
@@ -8315,11 +8321,6 @@
    "ts": "2026-12-25T20:31:35.863276+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Lieberman demands to probe Netanyahu's order to attack Iran during gov't change</b>\n📰 Haaretz · Ven 25/12 19:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAJBVV95cUxNMlp4ajBFRXQwcllpcXN1cUJnSGx6WVVvZjJuTnB0UlFtc095eXowZUFvcnBoVThrVW8tQ0lzWDVDdXBnYUhIM1gyRXdOV0U5WW5TR29Wc29vQmlNeEpMN05NX3UwQi1EVW9RVDBZaDNqMThSSjRyVzhFV2dNdlRneVM5Q0dqbjlWYWJTSzhOcFE0ekJaLU9MZ2E1Um5UTEp2VG0xLXFHdHVadHlocHRlanROdFFFY3pqdllrNEVWQXBVVEhUc2Q0a2k2WmlEbk1jOHZKT2RpQTUwbHRvRDNUVHlWU2NVaUFMVS1LOVZHN18tQVUxdnlmRWRDWFNUQmstQ01FWW5JZnZOd1MyZDlkZ0p3MG14UG5zb2c1bg?oc=5"
-  },
-  {
-   "ts": "2026-12-25T20:16:16.640948+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Sensex sinks 861 points as hawkish Fed roils global markets</b>\n📰 bfsi.economictimes.indiatimes.com · Ven 25/12 09:58\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzItWTdDXzBQTHpwZ01zTzVGZE9JcXh5NVU3MTIwMDNiaWhMRGdKTTZDTE5EVjh3T0ZDX2hNN1VuN2xtNl9lc2prQjUxekhSVng1YWRjcVN1MDRISzVpUzFJZ0lCVzM1V1J4QncxRy16d1dLYUkxY01TV2pBdUFwS3U1X0NRZ2RVZHhULVRDbVgtMkNacnNZSTdWUGNxT2ZrbW13OS0zZC0zMHlsQzBDYkdHYU53Z9IBuwFBVV95cUxOM2dkZ21FNl9rUTRfUlVfaENVY1QyR0UxT0pvQUhDeFZKVTRLV1BJYUpJaTZRMHltUWYydndCLXF1QVZCNE9SOTVvZ3dTcDU5dXV1MG1YaWNxbG9sekhVR1lxbmdRYkNyU3dUVGJkRDN5NFVkNVV1dkhoems0ajZHLVJ6TEpVM2tjcmVlNWs1M3o5YWhSSEQ4V29HZ0JYMVRRU0FXYW56MmFuYnVzaEl6UFNFeHdPbUgzeGI0?oc=5"
   }
  ],
  "daily_forecast": {
