@@ -858,9 +858,6 @@
   }
  },
  "seen_news": [
-  "1d007f4a686a",
-  "94071bd9aabc",
-  "9a8fca9a1024",
   "87c09ca51a90",
   "be03f50962de",
   "b418176c4f32",
@@ -3857,7 +3854,10 @@
   "3625ac115535",
   "38ec81fc11a2",
   "621eb46513d5",
-  "897aacfc5326"
+  "897aacfc5326",
+  "4a5c43b312de",
+  "9f00219e2522",
+  "0f12fe23df06"
  ],
  "news": [
   {
@@ -4432,6 +4432,18 @@
    "published": "2026-12-26T20:05:00+00:00",
    "id": "066a4d51849e",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Hezbollah Confirms Military Chief Assassinated by Israel in Mt. Lebanon Strike",
+   "source": "Haaretz",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOd2NqbnNhWkFnZTc1UkZCYmFQMW96X3lwZGNRTlFteF94czNrOThIUVBGSEZ4aWo4OEpwc0hoUWYwb2tBcy1ORDBpemctTkhyY0w4Vld0N1lzYVI4SkVZTEo0cVBWVG5nUkN6YVBzd0g3LVQxbmU2Ungyd2tIQ2p6bUFyMkRGREJPbU93Wm9pYUF4b2o1SjlFWnlqcFR1NU83aGtmZElaa3dZQ3J1X0FuWFMtQ0UzNG9jaUtOTWdaOHJRTy1VejdkNUtERHVKc2FrU1BINk92cDRzVWx6WGtsb0tVSzRZRmlxRmZ0MFVIbktpU2lQSm5KZUVGZzFvZElhOG9fM0ZmMTk?oc=5",
+   "published": "2026-12-26T20:05:00+00:00",
+   "id": "0f12fe23df06",
+   "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6247,18 +6259,6 @@
    "cat": "commerce",
    "raison": "Nouveaux droits de douane ciblés soutenant modestement les anticipations d'inflation.",
    "method": "IA"
-  },
-  {
-   "title": "Trump administration pays out milestone $100 billion in tariff refunds - ABC News",
-   "source": "Breaking News, Latest News and Videos",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
-   "published": "2026-12-25T13:19:30+00:00",
-   "id": "66a37fb5508c",
-   "impact": 1,
-   "cat": "politique US",
-   "raison": "Injection massive de liquidités et déficit accru favorables aux actifs tangibles.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7580,7 +7580,8 @@
   "news|5a05b48eb05e": 1798344101.3170667,
   "news|bef6cf5fe494": 1798344102.1107848,
   "news|ccb896fb335c": 1798345084.2361197,
-  "news|ed6f45f318bc": 1798348571.6648204
+  "news|ed6f45f318bc": 1798348571.6648204,
+  "news|0f12fe23df06": 1798349487.2087471
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8068,6 +8069,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T05:31:27.208854+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Hezbollah Confirms Military Chief Assassinated by Israel in Mt. Lebanon Strike</b>\n📰 Haaretz · Sam 26/12 21:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAJBVV95cUxOd2NqbnNhWkFnZTc1UkZCYmFQMW96X3lwZGNRTlFteF94czNrOThIUVBGSEZ4aWo4OEpwc0hoUWYwb2tBcy1ORDBpemctTkhyY0w4Vld0N1lzYVI4SkVZTEo0cVBWVG5nUkN6YVBzd0g3LVQxbmU2Ungyd2tIQ2p6bUFyMkRGREJPbU93Wm9pYUF4b2o1SjlFWnlqcFR1NU83aGtmZElaa3dZQ3J1X0FuWFMtQ0UzNG9jaUtOTWdaOHJRTy1VejdkNUtERHVKc2FrU1BINk92cDRzVWx6WGtsb0tVSzRZRmlxRmZ0MFVIbktpU2lQSm5KZUVGZzFvZElhOG9fM0ZmMTk?oc=5"
+  },
+  {
    "ts": "2026-12-27T05:16:11.664893+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US warship filmed off Cuba on Dec 24 as Trump weighs strike</b>\n📰 Nation Thailand · Dim 27/12 02:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxcjdmMFhrMDJQdk5YRlU2ZTBIWlJRM3MwTm1pZG1wajdlY1JUN21RaWpVUkJsNWU4eTBVdS1VRDdSTFltYkRDbGZ2dGQ4Ukh5aXhsNFlXeU9LcG1HTWdB?oc=5"
@@ -8361,11 +8367,6 @@
    "ts": "2026-12-25T20:01:39.156158+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel, US agree to establish strategic forum on war goals, Eisenkot says</b>\n📰 Iran International · Ven 25/12 14:53\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiUkFVX3lxTE12OGV3OWNKbUQ1SmxaS3ZGLW5HZF9ZVllxbUhWUkp6RFFHbGhVdk5zR1VFV3dhM1paZGNveXYzaDQ3SnVnVEh4TkNmSjFzT1VqeXc?oc=5"
-  },
-  {
-   "ts": "2026-12-25T20:01:38.251123+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Liberman urges probe into Netanyahu's last-minute Iran strike directive</b>\n📰 Latest news from Azerbaijan · Ven 25/12 20:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOUE5sTkxuOVBIcFVycU9Kd1pvVFJNQlEzNGYyTXA3R084WGJzUWVHczhCbjB0TUdBTTlrYnpJX1JCMk1rSVpjMVV0TWZ0RFlmYVB5d09rYkVUWkp4TEhQR1d2X3VlMURvNU5lMVZxTE9kaXhhdFlBZUh3Z3VSY05yeDBGdEZjSUVfMGNnVEJBOWJvdlVtZHIw?oc=5"
   }
  ],
  "daily_forecast": {
