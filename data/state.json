@@ -814,11 +814,6 @@
   }
  },
  "seen_news": [
-  "cc7384e12d0f",
-  "9769366fc0a5",
-  "92dcc20f40af",
-  "4ca813f16eee",
-  "e8b54f04642b",
   "2ca6f3a3a02d",
   "5efaf3ac2740",
   "a2cde35aa071",
@@ -3813,9 +3808,26 @@
   "9915a56b23bd",
   "a096d0d1bd4e",
   "01231317bc4c",
-  "2cf551e26794"
+  "2cf551e26794",
+  "cd022c4b98b4",
+  "696dad25f7cc",
+  "488a1695af9b",
+  "a5f6031964ca",
+  "f450112173df"
  ],
  "news": [
+  {
+   "title": "Donald Trump Jr. Breaks With His Father Over Iran War: ‘Not a Fan’",
+   "source": "Newsweek",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkhUQkhNNFRfdHhRM1FuV1NISHBldTFiOE4zdDNfVzhyRkFsTmlyM1BsUG9aZUFNMWdPVVJDQjBzQzV0Nk1oVElXelJHTHdIRHdJejVONkE5SHdYWGc0REZiV1E3MEU5V0JRc0hfM2dDQzdDWnRVemd1UHRKcHVJRXVmeGw1a0diaGw1NDRnNndwQThoWjd2bm1GZVI?oc=5",
+   "published": "2026-12-27T15:23:00+00:00",
+   "id": "696dad25f7cc",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
    "source": "Reuters",
@@ -6203,22 +6215,9 @@
    "cat": "géopolitique",
    "raison": "Poursuite attendue des hostilités en Ukraine, léger soutien refuge déjà largement intégré.",
    "method": "IA"
-  },
-  {
-   "title": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says",
-   "source": "CBS News",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5",
-   "published": "2026-12-26T07:46:50+00:00",
-   "id": "d4551c7076bd",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Reprise prévisible des frappes russes après la trêve de Noël, prime de risque stable.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|8686b71059f1": 1796570172.9838197,
   "news|6651acb66855": 1796572152.7820008,
   "news|9ace014a4c6a": 1796575023.1957765,
   "news|f7610a65138d": 1796575564.2398274,
@@ -7556,7 +7555,8 @@
   "news|ce26f2035ed9": 1798381889.1332362,
   "news|d2065844e3e7": 1798382775.6814132,
   "news|62e04b7a0ad2": 1798382776.6268435,
-  "news|cc36487018f9": 1798382777.5657132
+  "news|cc36487018f9": 1798382777.5657132,
+  "news|696dad25f7cc": 1798385507.617373
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8044,6 +8044,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T15:31:47.617448+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Donald Trump Jr. Breaks With His Father Over Iran War: ‘Not a Fan’</b>\n📰 Newsweek · Dim 27/12 16:23\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkhUQkhNNFRfdHhRM1FuV1NISHBldTFiOE4zdDNfVzhyRkFsTmlyM1BsUG9aZUFNMWdPVVJDQjBzQzV0Nk1oVElXelJHTHdIRHdJejVONkE5SHdYWGc0REZiV1E3MEU5V0JRc0hfM2dDQzdDWnRVemd1UHRKcHVJRXVmeGw1a0diaGw1NDRnNndwQThoWjd2bm1GZVI?oc=5"
+  },
+  {
    "ts": "2026-12-27T14:46:17.565854+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>The World in Brief: Israel kills Hizbullah’s military chief; Russian attacks menace Europe</b>\n📰 The Economist · Dim 27/12 01:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxPRG5DQ2pCS0JGNUlIdmdoaEhSS1VKX1ZnaEh0OGltOFFZcmV2dXlwY3hyUkhETHR2VEc2Y1o1d3RSemE5OTdyYjcyaHdodUpDM2I3WXFuT3NFNFJ1MGdLZFpnbmw4ajBPTlNxdWIxNXp3aklOSzFBN3hWb21oXzk1M2p3MHNYTjlUUFNCX1hfR2pTT1dIc19N?oc=5"
@@ -8337,11 +8342,6 @@
    "ts": "2026-12-26T21:16:11.475738+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel strikes Hezbollah military leader near Beirut</b>\n📰 Middle East Online · Sam 26/12 22:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijwFBVV95cUxOajNtc1J4a1dmWnZmZWcwVHdYbDU3ZHdHbXVOdWFXNWdzTEViMHlrUWhMbUF0dWhBd0ZaMjJzdWphV3JtZUlXUjhMYnpKQkIxR0pYc1NaMUJNQ0pJOHZRTkZHQ3NnVUg1MTVqVzQ3SnJtZ0RvOHN1WFVHNGFzQ09LMzR0UEJQbXh1cmNaUzhvaw?oc=5"
-  },
-  {
-   "ts": "2026-12-26T21:16:08.073064+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months</b>\n📰 WMTW · Sam 26/12 22:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFZCZC1ycjg1TGhvVXdKVi0tUW5vd1BQcm84bXZETlNSMnYxMjNPamxReFdpbVM1c0FqMTJsM1k5S3ZZb3huZERpX0JyTlp6cnNXSHN6UG1OamNsV3lZQTNUc3JTNkY0b3J2bE1XaTNfblNzbFFiTDlqWTB6MWhicEV5ajNpSEg3djJ1bUpwNjlMdFRp?oc=5"
   }
  ],
  "daily_forecast": {
