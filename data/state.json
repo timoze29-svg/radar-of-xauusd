@@ -814,8 +814,6 @@
   }
  },
  "seen_news": [
-  "130cc9ec067b",
-  "08f1e75b7c11",
   "b285ea24db7a",
   "81bf62e8330a",
   "a9d4244242ca",
@@ -3813,9 +3811,23 @@
   "75517902a369",
   "02bc33907f15",
   "71b18e72e653",
-  "2eca771a7550"
+  "2eca771a7550",
+  "a77b53731e34",
+  "94fcad79242b"
  ],
  "news": [
+  {
+   "title": "Secret report exposes US failures in Iran war, warns military is unprepared for war with China",
+   "source": "Ynetnews",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3SVlGaVRSa3JjVjJ2MjVTd3RuU1Z5Tlgwd3ZLQTFyZ2hZNnYyNnFIRHFvcm9CQ1JMNjdWMjhaZ3Z4aTQxY2VCaHhWdnZYcm9Hc1ljS2ln?oc=5",
+   "published": "2026-12-27T18:52:45+00:00",
+   "id": "a77b53731e34",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
    "source": "Axios",
@@ -6203,18 +6215,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Democrats Risk Owning Trump's Iran War Disaster if They End It Too Soon",
-   "source": "The Fulcrum",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3l5SVlCTmdXdjB3aWlWaXpHWThOSW9iOUZ2aGlVWC10dVAwVnc3REM0TFZYLU5hLXFPWTJqejFBZGFaeklVcGg5bm5RSFBUd19pZWFXRm9aam4zcERNVGN4dnRNS2ZiVVNQazlJYnVlNW9OamlwZ2QzLXQwV3QzNHpZU1E?oc=5",
-   "published": "2026-12-26T14:17:37+00:00",
-   "id": "31d8faaa5fe2",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7565,7 +7565,8 @@
   "news|f3ce06fec090": 1798396298.3699682,
   "news|ef9b7739cb46": 1798396299.2195237,
   "news|f6468cb19a2a": 1798396300.0042872,
-  "news|b5b18a216261": 1798397172.177571
+  "news|b5b18a216261": 1798397172.177571,
+  "news|a77b53731e34": 1798398098.3270118
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8053,6 +8054,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T19:01:38.327084+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Secret report exposes US failures in Iran war, warns military is unprepared for war with China</b>\n📰 Ynetnews · Dim 27/12 19:52\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3SVlGaVRSa3JjVjJ2MjVTd3RuU1Z5Tlgwd3ZLQTFyZ2hZNnYyNnFIRHFvcm9CQ1JMNjdWMjhaZ3Z4aTQxY2VCaHhWdnZYcm9Hc1ljS2ln?oc=5"
+  },
+  {
    "ts": "2026-12-27T18:46:12.177656+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Middle East conflict, latest news. Vance and Bessent to Iran: direct talks to prevent an escalation</b>\n📰 Il Sole 24 ORE · Dim 27/12 19:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxOUU1LWHJ6X2xMMXI1RnJwc29HNW5wQzBNclZVQVlwNFljTzJtRDJNSFlURk9wemcyaWN2aXI1OVRrNDQyVVNkeWsyRFBKaGpkVmtzZXR3bXhlN3ZxSzVVVDRqS1hqNFNRUTlFNlhYY0Zzal9oVlRyQ3BIeU9DY1QwZmpxWDVaQ2NXU1k0Qi1DQl94a2lmX0tDS1JxbnZ6YklxTHFvSXJzUU45OUVyRURMYnFxcWhLbVFlSEl0TGN4TWVDOE1JTHFlaWQ4WlV6OXM?oc=5"
@@ -8346,11 +8352,6 @@
    "ts": "2026-12-27T06:59:15.000177+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Hezbollah Confirms Military Chief Killed by Israel in Mount Lebanon Strike</b>\n📰 Haaretz · Sam 26/12 21:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAJBVV95cUxOd2NqbnNhWkFnZTc1UkZCYmFQMW96X3lwZGNRTlFteF94czNrOThIUVBGSEZ4aWo4OEpwc0hoUWYwb2tBcy1ORDBpemctTkhyY0w4Vld0N1lzYVI4SkVZTEo0cVBWVG5nUkN6YVBzd0g3LVQxbmU2Ungyd2tIQ2p6bUFyMkRGREJPbU93Wm9pYUF4b2o1SjlFWnlqcFR1NU83aGtmZElaa3dZQ3J1X0FuWFMtQ0UzNG9jaUtOTWdaOHJRTy1VejdkNUtERHVKc2FrU1BINk92cDRzVWx6WGtsb0tVSzRZRmlxRmZ0MFVIbktpU2lQSm5KZUVGZzFvZElhOG9fM0ZmMTk?oc=5"
-  },
-  {
-   "ts": "2026-12-27T06:46:13.273969+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel kills Hezbollah military chief in first major attack since Eisenkot took office</b>\n📰 CNN · Sam 26/12 22:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5"
   }
  ],
  "daily_forecast": {
