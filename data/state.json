@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798388155.577656,
+   "ts": 1798392671.7497675,
    "data": [
     {
      "title": "Spanish Flash CPI y/y",
@@ -814,9 +814,6 @@
   }
  },
  "seen_news": [
-  "5c0d0964aa81",
-  "52e72ed852d3",
-  "1e2755c13f2f",
   "8da9b65f208d",
   "416dfdee147a",
   "b11b144b358c",
@@ -3813,9 +3810,24 @@
   "b0739bf3e8bb",
   "c04825877823",
   "8021a1d6a291",
-  "8b77d0b3e2c2"
+  "8b77d0b3e2c2",
+  "d60bde2cc0d0",
+  "ef688efba71b",
+  "711f9dc857bc"
  ],
  "news": [
+  {
+   "title": "Costco lowering prices after nearly $500M tariff refund",
+   "source": "Gulf Coast News and Weather",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeTZLcTRvMkZvNmlIdWk2X29aUGNsUEtsVWVCZE1xUm8yUFRJcm9reERHdUFhMEs1bUhGUVBkZy1HSTVFalZ3ZHdfaGhkM01jZzAzOVhOVDNsSmZtQnV2RWN1NVVSakNRdDFHU3V1VlFtNlAtb3BfLTVkWFVTdTRqVkhqUEo2bXkxdG1OcWF4dUxCQ1BCSGJoeVZiaw?oc=5",
+   "published": "2026-12-27T17:20:00+00:00",
+   "id": "ef688efba71b",
+   "impact": 4,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
   {
    "title": "6 nations warn of escalation after armed incursion on Sudan’s eastern border",
    "source": "Arab News",
@@ -6203,18 +6215,6 @@
    "cat": "géopolitique",
    "raison": "Risque d'escalade prolongé au Moyen-Orient maintenant une prime de risque géopolitique active.",
    "method": "IA"
-  },
-  {
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "source": "BBC",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5",
-   "published": "2026-12-26T09:35:19+00:00",
-   "id": "7a08d0aabaa2",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Reprise attendue des frappes russes, impact marginal sur le cours de l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7560,7 +7560,7 @@
   "news|ea4ad7921a36": 1798389090.8769228,
   "news|07d140d0ad02": 1798390899.1958203
  },
- "last_bias_label": "Neutre",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-11-16": {
@@ -8046,6 +8046,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T17:31:31.230184+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Sentiment news 24h (+18), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
+  },
+  {
    "ts": "2026-12-27T17:16:08.097455+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Sentiment news 24h (+18), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
@@ -8339,11 +8344,6 @@
    "ts": "2026-12-26T23:46:14.275074+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel targets Hezbollah official in strike near Beirut</b>\n📰 bendigoadvertiser.com.au · Dim 27/12 00:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.bendigoadvertiser.com.au/story/9414179/israel-targets-hezbollah-official-in-strike-near-beirut/"
-  },
-  {
-   "ts": "2026-12-26T23:46:13.303741+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran nuclear policy remains unchanged : Foreign minister</b>\n📰 aa.com.tr · Dim 27/12 00:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://aa.com.tr/en/middle-east/iran-s-nuclear-policy-remains-unchanged-foreign-minister/4172122"
   }
  ],
  "daily_forecast": {
