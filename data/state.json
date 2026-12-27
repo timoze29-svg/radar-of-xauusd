@@ -814,11 +814,6 @@
   }
  },
  "seen_news": [
-  "fa06c9662566",
-  "db6c58440cab",
-  "a0b4916f1085",
-  "1ac31eed8125",
-  "e1936d51ceaa",
   "182e5c3c23b5",
   "e995fc74bf8a",
   "7626a7a92728",
@@ -3813,7 +3808,12 @@
   "b3b8871aad51",
   "8b2c55b52a12",
   "b674e868edb1",
-  "742a5ce49e0d"
+  "742a5ce49e0d",
+  "8913a7b6f6e7",
+  "45edfcb81d36",
+  "891f0e596204",
+  "00af55b69d05",
+  "3b981aab9d09"
  ],
  "news": [
   {
@@ -4448,6 +4448,18 @@
    "published": "2026-12-26T20:05:00+00:00",
    "id": "0f12fe23df06",
    "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Hezbollah Confirms Military Chief Killed by Israel in Mount Lebanon Strike",
+   "source": "Haaretz",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOd2NqbnNhWkFnZTc1UkZCYmFQMW96X3lwZGNRTlFteF94czNrOThIUVBGSEZ4aWo4OEpwc0hoUWYwb2tBcy1ORDBpemctTkhyY0w4Vld0N1lzYVI4SkVZTEo0cVBWVG5nUkN6YVBzd0g3LVQxbmU2Ungyd2tIQ2p6bUFyMkRGREJPbU93Wm9pYUF4b2o1SjlFWnlqcFR1NU83aGtmZElaa3dZQ3J1X0FuWFMtQ0UzNG9jaUtOTWdaOHJRTy1VejdkNUtERHVKc2FrU1BINk92cDRzVWx6WGtsb0tVSzRZRmlxRmZ0MFVIbktpU2lQSm5KZUVGZzFvZElhOG9fM0ZmMTk?oc=5",
+   "published": "2026-12-26T20:05:00+00:00",
+   "id": "891f0e596204",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6203,18 +6215,6 @@
    "cat": "géopolitique",
    "raison": "Tensions diplomatiques accrues mais impact opérationnel et sécuritaire très limité.",
    "method": "IA"
-  },
-  {
-   "title": "Gold trades 33% below its 2026 record as Fed rate hikes weigh",
-   "source": "PrimeXBT",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSk1IbUJTczZua0pSdjhweV9HVTZ6SDRLcG82bXZQOWtkVHJQWFJLVWlDRmh1d0dNM3NBbzh6b0RHZXVtZFRZMlRiRGxoZmcxMEVHRnNVNHpyb3hCQUZLRlNLUWgxZFdYUUdSblc5UDFKcFItTTVEcnBUMVJNWnVCNEpxVkU2UGx2SmNrR2JlUjI?oc=5",
-   "published": "2026-12-25T14:01:57+00:00",
-   "id": "faac2d38aeee",
-   "impact": -2,
-   "cat": "fed",
-   "raison": "Rappel de la pression baissière exercée par le resserrement monétaire de la Fed.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7535,9 +7535,10 @@
   "news|ed6f45f318bc": 1798348571.6648204,
   "news|0f12fe23df06": 1798349487.2087471,
   "news|37fb598ff669": 1798353083.5184338,
-  "news|8b2c55b52a12": 1798353973.2739024
+  "news|8b2c55b52a12": 1798353973.2739024,
+  "news|891f0e596204": 1798354755.0001042
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-16": {
@@ -8023,6 +8024,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T06:59:16.219903+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Sentiment news 24h (+18), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
+  },
+  {
+   "ts": "2026-12-27T06:59:15.000177+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Hezbollah Confirms Military Chief Killed by Israel in Mount Lebanon Strike</b>\n📰 Haaretz · Sam 26/12 21:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAJBVV95cUxOd2NqbnNhWkFnZTc1UkZCYmFQMW96X3lwZGNRTlFteF94czNrOThIUVBGSEZ4aWo4OEpwc0hoUWYwb2tBcy1ORDBpemctTkhyY0w4Vld0N1lzYVI4SkVZTEo0cVBWVG5nUkN6YVBzd0g3LVQxbmU2Ungyd2tIQ2p6bUFyMkRGREJPbU93Wm9pYUF4b2o1SjlFWnlqcFR1NU83aGtmZElaa3dZQ3J1X0FuWFMtQ0UzNG9jaUtOTWdaOHJRTy1VejdkNUtERHVKc2FrU1BINk92cDRzVWx6WGtsb0tVSzRZRmlxRmZ0MFVIbktpU2lQSm5KZUVGZzFvZElhOG9fM0ZmMTk?oc=5"
+  },
+  {
    "ts": "2026-12-27T06:46:13.273969+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel kills Hezbollah military chief in first major attack since Eisenkot took office</b>\n📰 CNN · Sam 26/12 22:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5"
@@ -8311,16 +8322,6 @@
    "ts": "2026-12-25T21:31:31.498652+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait</b>\n📰 The Times of Israel · Ven 25/12 21:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWldGMTVZclNubGVNN3lxZ1ZtTGw5NVRacVdOaU1rS0ZlYWN6Z3Q0ODMzNEstM3M3RGZQdWRZLVlLdzZSR0VycWQ0SHdzdGtRUnR6MXVaYzBXTGpzTDVjZUlMTHliT1BJM1R1YjNCMzhGZjc1b1VoU1gtcXhBYmdMRnFMczJ2emMxVDZGYnpLbV8wSGwxZmVqTzhMeW13RnFHU3hiYW1nc2hVSDVuOHZQS2xMNEJmUk5ONUdR?oc=5"
-  },
-  {
-   "ts": "2026-12-25T21:01:36.421845+00:00",
-   "kind": "recap",
-   "text": "🌙 <b>BILAN DU JOUR — VENDREDI 25/12</b>\n\n<b>➖ JOURNÉE SANS DIRECTION</b>\nPrévu ce matin : 📉 BAISSIER (-27) à 3644.8 → maintenant 3644.8 (+0.0$)\n\n📈 <b>Fiabilité des prévisions</b> : 57% de bonnes directions (28 ✅ / 21 ❌ / 6 ➖ sur 55 jours)\n20 derniers jours : 38%  ·  ❌✅✅❌✅✅➖❌➖➖\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +0.00% · Taux 10 ans +0.0 pb · Pétrole +0.00% · EUR/USD +0.15% · S&P 500 +0.00% · Argent +0.00%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Latest war news. Tehran designates the Australian Navy as a terrorist organisation\n🟢 (+10) Kuwait says Dec 24 drone attack launched from Iraq, condemns 'dangerous escalation'\n🟢 (+10) Trump faces latest deadline in Canada trade war\n🟢 (+8) Latest war news. Israel sets 15 April as deadline for Hamas to disarm. Houthis strike the port of Ras Isa\n\n📅 <b>Semaine prochaine</b> : calendrier complet dans la prévision de lundi 7h. Bon week-end 🍻"
-  },
-  {
-   "ts": "2026-12-25T20:31:35.863276+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Lieberman demands to probe Netanyahu's order to attack Iran during gov't change</b>\n📰 Haaretz · Ven 25/12 19:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAJBVV95cUxNMlp4ajBFRXQwcllpcXN1cUJnSGx6WVVvZjJuTnB0UlFtc095eXowZUFvcnBoVThrVW8tQ0lzWDVDdXBnYUhIM1gyRXdOV0U5WW5TR29Wc29vQmlNeEpMN05NX3UwQi1EVW9RVDBZaDNqMThSSjRyVzhFV2dNdlRneVM5Q0dqbjlWYWJTSzhOcFE0ekJaLU9MZ2E1Um5UTEp2VG0xLXFHdHVadHlocHRlanROdFFFY3pqdllrNEVWQXBVVEhUc2Q0a2k2WmlEbk1jOHZKT2RpQTUwbHRvRDNUVHlWU2NVaUFMVS1LOVZHN18tQVUxdnlmRWRDWFNUQmstQ01FWW5JZnZOd1MyZDlkZ0p3MG14UG5zb2c1bg?oc=5"
   }
  ],
  "daily_forecast": {
