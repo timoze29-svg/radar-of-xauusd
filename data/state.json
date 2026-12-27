@@ -814,14 +814,6 @@
   }
  },
  "seen_news": [
-  "805d1436ccf5",
-  "0a38f5c1c11e",
-  "663ebdf5c2f2",
-  "93c3934e9a5b",
-  "1b7a3d4adef8",
-  "abc5fe82f05d",
-  "f34c1fd232a5",
-  "33ec6db7ef9d",
   "7e17b5735df3",
   "f5f281dde07b",
   "ff98b6da5de0",
@@ -3813,7 +3805,15 @@
   "0c2939769592",
   "5d701e8018eb",
   "8ba5642c29c6",
-  "1c69d1aafd12"
+  "1c69d1aafd12",
+  "25a92e8c1811",
+  "cc79a5ca3795",
+  "423c05dc6be2",
+  "f1b4288acc57",
+  "ba8ebc4ce35d",
+  "3f68485a2917",
+  "141b61144acb",
+  "2a313a384a85"
  ],
  "news": [
   {
@@ -3824,6 +3824,18 @@
    "published": "2026-12-27T12:14:57+00:00",
    "id": "0c2939769592",
    "impact": 3,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Israel strikes Lebanon’s Bekaa Valley a day after killing Hezbollah military commander",
+   "source": "Goa Chronicle",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUzVSX29UcWNqX05ibkVIZmpJWkFVWldJa0x1cExidHRoLXNDYS11UUliWlNEUXd1b0R6SjFlUjBnRUJhMGFsUTJ5VG9TcFlBY3VpMHFGb3pWNS1vVVlWVlpKblllQXVNWDR6R0NZdkR6NHR1bVlrUUVybGJpdnhFX1cwRXdyQ0s2NlBhNmdfUDJFRjZxRXFlZEFDS1hFM1pnVlkxWXpqUzV2WElBVDBNbw?oc=5",
+   "published": "2026-12-27T12:12:59+00:00",
+   "id": "423c05dc6be2",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6203,22 +6215,9 @@
    "cat": "géopolitique",
    "raison": "Tensions régionales syriennes continues maintenant une tension latente au Moyen-Orient.",
    "method": "IA"
-  },
-  {
-   "title": "Trump says he has signed order imposing 100% tariff on anthracite coal, with caps for some trading partners",
-   "source": "联合早报",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbHFSVnlmSHFZbUNEdC03SXdSZG5BQlhwcDVWbWM3bmR4MXZpUnZqYWFGanNuazd2cUtRWW0tRExrVkVvTTh6endidlUxZnQ2Rk9CX3lnenFpT25BRUF6X2I3U3V2Z2R0dHdJNkVGdTlERWRjS1kwRExLVVpzZjhDUVBsbDBLbEs5YjY5YkJMQmJCWEdPV2VMOHA5MUpvbEs5UWFMUFhvOWxmYTluVGNad1A2SzNxM1BMTFkyY3l0Q2kzUkZRMHhtbC1mRllwZw?oc=5",
-   "published": "2026-12-26T00:17:44+00:00",
-   "id": "1971ad1eb0d9",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Nouveaux droits de douane de Trump ravivant les craintes d'inflation et de protectionnisme.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|1c43c576e938": 1796559559.5738673,
   "news|8bc8b4e51e12": 1796561170.3804724,
   "news|8ce4e16f07da": 1796562100.5818045,
   "news|82eef7a44243": 1796562970.606064,
@@ -7546,7 +7545,8 @@
   "news|284345ed01fe": 1798369340.094131,
   "news|0283adb6d470": 1798370187.3112798,
   "news|f925bcf2a247": 1798371086.3826492,
-  "news|4568776f0cd3": 1798373781.1236713
+  "news|4568776f0cd3": 1798373781.1236713,
+  "news|423c05dc6be2": 1798375565.7961867
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8034,6 +8034,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T12:46:05.796252+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel strikes Lebanon’s Bekaa Valley a day after killing Hezbollah military commander</b>\n📰 Goa Chronicle · Dim 27/12 13:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxPUzVSX29UcWNqX05ibkVIZmpJWkFVWldJa0x1cExidHRoLXNDYS11UUliWlNEUXd1b0R6SjFlUjBnRUJhMGFsUTJ5VG9TcFlBY3VpMHFGb3pWNS1vVVlWVlpKblllQXVNWDR6R0NZdkR6NHR1bVlrUUVybGJpdnhFX1cwRXdyQ0s2NlBhNmdfUDJFRjZxRXFlZEFDS1hFM1pnVlkxWXpqUzV2WElBVDBNbw?oc=5"
+  },
+  {
    "ts": "2026-12-27T12:16:21.123744+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US Troops Turn Against Trump’s Iran War? 250 Personnel Seek ‘Conscientious Objector’ Status</b>\n📰 The Times of India · Dim 27/12 12:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSWpMNGk1VkswTVpEdHZtdkUtd1BXZlRXMlJrRXpwZWdWeWJjQjZHMmY0UGZ1OGFBYVhmb2U0SmttR2NvX3p1aVFrWnRwRldnMW1YQ3lJRVdYRHBVVjgzMEdLZGN2TExvZW04RHBiY1VNU2tUUG5reUZBdkJTYkZBTm1lVC1NM2dPWDZKUEpwSmExbkQ3Mm9ORC1CX3JoYW1icnpJWDdOZ3ByaE5vOVdWNURJeGt2RGc1dGJQUlQ2Sjd4eFVhTEhVekpvUVExSEFLU2VNUGk0c0FJYlFXSERBT3JDamMwME44S0JpcVFaRlEyVUdadzhXUVcwTmPSAYICQVVfeXFMT2RJdTZvNHZmb1JIS2tiQVRPMWozUkFJUVg1eklXWExhTFYzaG82QnZpXy1PU014Zl93SVEwLW40N3B1X3I0XzRjM1R1bHFZalFucHlUc3FsT0lBR1VrbllMNnlOTHAwZHFLVllXM2F4a2loVDhFSVdfck9KT3pvRVdfX3JqQVdEVEVXblUzZXdVeTZQLUV4Vm9CQjZzTHhMcFA5cFNIRE4wQlRxU1lYN0gteFhobmRpZE5qbTJtRENIb2VENFRoY0xEOEtRS19XVmVnVUNickh4ZUYzdGs3Y3RDTDN1YUtrdkJDS3RBMV9MYWJuc25zQTBJandtOEpMWGl3?oc=5"
@@ -8327,11 +8332,6 @@
    "ts": "2026-12-26T11:31:31.902509+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Lieberman Urges AG to Probe Netanyahu Order to Attack Iran on Last Day in Office</b>\n📰 Haaretz · Ven 25/12 19:39\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAJBVV95cUxNMlp4ajBFRXQwcllpcXN1cUJnSGx6WVVvZjJuTnB0UlFtc095eXowZUFvcnBoVThrVW8tQ0lzWDVDdXBnYUhIM1gyRXdOV0U5WW5TR29Wc29vQmlNeEpMN05NX3UwQi1EVW9RVDBZaDNqMThSSjRyVzhFV2dNdlRneVM5Q0dqbjlWYWJTSzhOcFE0ekJaLU9MZ2E1Um5UTEp2VG0xLXFHdHVadHlocHRlanROdFFFY3pqdllrNEVWQXBVVEhUc2Q0a2k2WmlEbk1jOHZKT2RpQTUwbHRvRDNUVHlWU2NVaUFMVS1LOVZHN18tQVUxdnlmRWRDWFNUQmstQ01FWW5JZnZOd1MyZDlkZ0p3MG14UG5zb2c1bg?oc=5"
-  },
-  {
-   "ts": "2026-12-26T10:07:47.827374+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>UPDATES: US War on Iran, Day 302 — Israel’s Eisenkot Visits Trump</b>\n📰 EA WorldView · Sam 26/12 10:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnRrdkt2bGpwTDNpSEdBOXhhOXh3Q0diY2NyMUY2TmQyYWxHbUxxUEh3dmVSNjQ0TDRDUl9KdVB1V1UtR09rc3JoeDVNOUpjd295Tnl0OVlDcWl0QjJhbEZPZXh3NHNuZHBmUXBvdXBuNEp3Y2U0cFVtaHctOUowZ3p3?oc=5"
   }
  ],
  "daily_forecast": {
