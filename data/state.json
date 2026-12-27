@@ -814,7 +814,6 @@
   }
  },
  "seen_news": [
-  "05abeb71792d",
   "9dbfcea93f53",
   "9d50b050e059",
   "feef19df1659",
@@ -3813,9 +3812,22 @@
   "c94036eff784",
   "0283adb6d470",
   "ad6daf36149a",
-  "97f27b5697c8"
+  "97f27b5697c8",
+  "f925bcf2a247"
  ],
  "news": [
+  {
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "source": "Reuters",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+   "published": "2026-12-27T11:11:58+00:00",
+   "id": "f925bcf2a247",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander",
    "source": "Yahoo",
@@ -6203,22 +6215,9 @@
    "cat": "géopolitique",
    "raison": "Fin formelle de la trêve de Noël, retour au statu quo belliqueux.",
    "method": "IA"
-  },
-  {
-   "title": "Iran-backed group claims attack on US military base in Kuwait",
-   "source": "Українські Національні Новини (УНН)",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDRWZXhiT1JnXzVRUXB2alREUFdsLUphWnJMdmtDa2RqWnY2V0Y0RFBZMzRKODczMGNMTmk5S1VwRFRJU1VoNThrOS04UHdmVnF6Qlp4ZzQ5bURNWUNHX1lRcEFZS0pUVm1XN1NiYWJPd0VfOU9pbVRzR1ZEXzYxcWpCVEFLdnVsN1cySdIBiwFBVV95cUxNZ1RSODV4U1pnMnhJeTRNalZHSTREY25Nc0RkU1g3SkY1cmI2NnJBN2NvTzZJT1F6eDQtaTg5Y2tYREM2R3lpc3drZzhVdFh2YVBFckNJUDZtNGxkYjM5S1VpVkk4S1VlNTdCNjljTUNrTm5XRGpYeWUySjNHNnBybzdWV2t1bFdEM2Nv?oc=5",
-   "published": "2026-12-25T21:55:00+00:00",
-   "id": "54e2751b43f5",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Ciblage direct d'intérêts militaires américains par des proxys iraniens, risque de représailles.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|2bb2a8a99982": 1796556033.5397725,
   "news|1c43c576e938": 1796559559.5738673,
   "news|8bc8b4e51e12": 1796561170.3804724,
   "news|8ce4e16f07da": 1796562100.5818045,
@@ -7545,7 +7544,8 @@
   "news|81f90c94f3e3": 1798367879.4974566,
   "news|a04693c45f21": 1798368440.0987132,
   "news|284345ed01fe": 1798369340.094131,
-  "news|0283adb6d470": 1798370187.3112798
+  "news|0283adb6d470": 1798370187.3112798,
+  "news|f925bcf2a247": 1798371086.3826492
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8033,6 +8033,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T11:31:26.382743+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander</b>\n📰 Reuters · Dim 27/12 12:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5"
+  },
+  {
    "ts": "2026-12-27T11:16:27.311352+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander</b>\n📰 Yahoo · Dim 27/12 11:52\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxNdm1weE9STkUtVkdRNVByYTBKREt1aWFwWkRnbDVXREthYnBLTE5nd1BwTjl0ZnRySlh2eC1CdF8yWkQ1S25oYkh4RWRSTkR0allUdW8zek5tNndId1JZMmk5dzlCQmR1N3BILTdXTklhRTA1WmI0c3JuVVA5TER3UXA5elBwVTVqenc5enJlX09iRlh6OGZzcng2RWg3ZUtx?oc=5"
@@ -8326,11 +8331,6 @@
    "ts": "2026-12-26T09:40:56.481904+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Persistent inflation keeps Fed on track for further rate hikes in 2027</b>\n📰 Anadolu Ajansı · Sam 26/12 10:26\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRThoSUdGbHJhUlRJOTFURnRJQTJEVUk1WTRhT2pIV2VNRnkxZGZYWGdLZ2xVajRJNHBnQTJJTVJkcUZlLTFWcFdWS0MxVERnS0E1dnctZUhJSnZrZHB1ODRad0FqZmRtVjhPZWJ1SUlYN1FKOFpKQ2VNUnFRZlVONFpJbjdoM3hmWU1WUVJlM0hvel83TmI1Tk1GUjktdmJRV0NVR25iS2ExSnM?oc=5"
-  },
-  {
-   "ts": "2026-12-26T07:31:29.286340+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>'Complete demolition': Trump outlines 4-hour attack plan if Iran deal isn't reached by 8 p.m. ET Tuesday - ABC News</b>\n📰 Breaking News, Latest News and Videos · Ven 25/12 13:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGltUFRuUS1BMURfRS03WmV4dkprcE5rOER0YVozRERrYWVkYlJwZThQSVRHMVlFdlB0NUtfVC1ZQVk1Zm5JZllHb2hBUzhOMFJqMkl5LXBwRmxKMnRIY0s5c184VmVLRVVzYkIxMF9PSlBKLWpBWmhDTXJwaTEzelZfeEM4MUd6ODU1WXFMbnRIT1NaMWU2Wmc0LUhTSVgtbW42ctIBqgFBVV95cUxQOUZNOFlWUHFaRVlmRVBMS3FldGU0ci14NjEzS2hNT1dsbnp6YlJNX2ZyR1Iyck1hTlRYQW5UdVlJWlppMXpRNG9Fd296dXNod3dYdkFGOEpKT0lVTElQaWVveXZKLWFnSUt1Qmt1QjZIRUhfRERqNFpLZ1lnWjhVTi1VbjhRY0k3Und3ZHN5S0xXS3FKUjlkMmxiYU1BUFRrbjdXUHVMaVdyUQ?oc=5"
   }
  ],
  "daily_forecast": {
