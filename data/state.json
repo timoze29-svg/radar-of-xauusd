@@ -814,9 +814,6 @@
   }
  },
  "seen_news": [
-  "84acab6e76ad",
-  "e3ee843fc925",
-  "343fc41f07b0",
   "65ca36b614d7",
   "7d1212304f4e",
   "883641a54124",
@@ -3813,9 +3810,24 @@
   "09fb5a287b48",
   "86a8f87b0ccc",
   "1e2f0c27af4e",
-  "47497daf0c81"
+  "47497daf0c81",
+  "214b573924fa",
+  "81f90c94f3e3",
+  "6556725e5f25"
  ],
  "news": [
+  {
+   "title": "Eisenkot must step out of Netanyahu's shadow and look beyond Iran",
+   "source": "Ynetnews",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DaGwwZ3VXOWZBNFNYXzdNYkJhbHppbkcyTmE4WjZVckNjR2JCTDVEZ01Pd05ZU2lSSG9YTmsxYUpTdWVkS3FvQld1LXQxR0ZTRkRCYncyUHM1dlhVYWJMOW5uNDhaUFAzeXFpY2RR?oc=5",
+   "published": "2026-12-27T10:22:02+00:00",
+   "id": "214b573924fa",
+   "impact": 0,
+   "cat": "autre",
+   "raison": "aucun déclencheur",
+   "method": "mots-clés"
+  },
   {
    "title": "How Ukraine Is Fighting Russia Around the World",
    "source": "The New York Times",
@@ -3889,6 +3901,18 @@
    "method": "IA"
   },
   {
+   "title": "\"Dangerous escalation\": Aoun condemns Israeli strikes in Lebanon after Hezbollah military chief, Hamas commander killed",
+   "source": "ANI News",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaGVOc2F4a2lkLV9fX29YUklRcFMtVlExbHh1dV9KVzhaa3drNFFOT3FJQXJQQWJtMVBJLXJvS25UbVNZenFaUVBVR0pPQ01Id0gzT0VRLTN4MlJnZktTRUMxR2Q3N1ZndVp1RzhGUzlSSURhQnpyWmd0VncwakR1VDB5NWNwR3FFU2FRaU9UQzZ5Mmx5QnoyZFp3Y19LLUZYVi1fQWVxMHlJQktGRkVLS2FNdlVMRGhBRlZUNEVFd1hpRDExLUd3eS14ZHRmY0ptY3cxOUotZWN3RXpOdEtQc3N3WXlWczRrUWJicHNRT2Jkb0hxSXRwZXkyNEUtUQ?oc=5",
+   "published": "2026-12-27T09:33:00+00:00",
+   "id": "81f90c94f3e3",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Netanyahu's Iran bombshell risked turning political theater into war",
    "source": "The Jerusalem Post",
    "theme": "Iran / Israël",
@@ -3946,30 +3970,6 @@
    "impact": -2,
    "cat": "taux",
    "raison": "La perspective de hausses de taux réels pèse mécaniquement sur les métaux précieux.",
-   "method": "IA"
-  },
-  {
-   "title": "Polish psychic predicts US-Israeli strike on Iran in March 2027",
-   "source": "The Jerusalem Post",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wQVY5R2RPRjZZSnVKeTRrVC1MLVFJc2Y3NDMtUklsdld4azZsWlBya0RQeWJqdDNqV29KYnNTWlZ2MUdfWl9UX2tYZXFkbHFNdkE?oc=5",
-   "published": "2026-12-27T08:38:22+00:00",
-   "id": "e0fe0866eeb4",
-   "impact": 0,
-   "cat": "autre",
-   "raison": "Prédiction ésotérique dépourvue de toute influence sur les marchés financiers institutionnels.",
-   "method": "IA"
-  },
-  {
-   "title": "U.S. imports from Taiwan top China's for 1st time in 34 years",
-   "source": "Focus Taiwan",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mZ2lBT3QzeUZXNUg4Ri1QNlZSeE1fOWFYMzdsaVpuU1A5Y1h1ZHc0Z1ZOVXRGT19iYzhJRGwzLS0ySzg5dFhlcE85TTEwSnhhYUwwX3JkWQ?oc=5",
-   "published": "2026-12-27T08:23:00+00:00",
-   "id": "8d284ca9e100",
-   "impact": 0,
-   "cat": "commerce",
-   "raison": "Réorganisation commerciale structurelle sans incidence immédiate sur le dollar, les taux ou l'or.",
    "method": "IA"
   },
   {
@@ -7541,7 +7541,8 @@
   "news|6ad4133cac3d": 1798362675.0767932,
   "news|83d349e9f496": 1798363347.2016141,
   "news|450b6460fd1b": 1798365097.6422532,
-  "news|0976f84e1e57": 1798365101.3061488
+  "news|0976f84e1e57": 1798365101.3061488,
+  "news|81f90c94f3e3": 1798367879.4974566
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8029,6 +8030,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T10:37:59.497547+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>\"Dangerous escalation\": Aoun condemns Israeli strikes in Lebanon after Hezbollah military chief, Hamas commander killed</b>\n📰 ANI News · Dim 27/12 10:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaGVOc2F4a2lkLV9fX29YUklRcFMtVlExbHh1dV9KVzhaa3drNFFOT3FJQXJQQWJtMVBJLXJvS25UbVNZenFaUVBVR0pPQ01Id0gzT0VRLTN4MlJnZktTRUMxR2Q3N1ZndVp1RzhGUzlSSURhQnpyWmd0VncwakR1VDB5NWNwR3FFU2FRaU9UQzZ5Mmx5QnoyZFp3Y19LLUZYVi1fQWVxMHlJQktGRkVLS2FNdlVMRGhBRlZUNEVFd1hpRDExLUd3eS14ZHRmY0ptY3cxOUotZWN3RXpOdEtQc3N3WXlWczRrUWJicHNRT2Jkb0hxSXRwZXkyNEUtUQ?oc=5"
+  },
+  {
    "ts": "2026-12-27T10:05:55.210493+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -17)\nMoteurs principaux : Sentiment news 24h (+15), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
@@ -8322,11 +8328,6 @@
    "ts": "2026-12-26T04:31:40.018074+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Liberman asks AG to launch potential criminal probe of Netanyahu's last-minute Iran attack order</b>\n📰 The Times of Israel · Ven 25/12 16:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdF9KLVpZTTFNRXJ2dHdDYjRKc2tPS29pRmk1Qk8zYVpZelkxT2R3aTJWTWcweHA0djV3TWgxdk1pUVVJdzRCRUplLUFNSDRWNHR4VDZySjdZTWJoU3Bvb2QyWm9xRkdoTFE5TnhzaFVzSWdTMFpjejU1aGprenp3UFVTS2ViaVVuNXJrOVNQVTQxMi1EVWRaN3JlQWFoUVFfN0FwZ1dSUm1KVUxhVnRCWTQ4M2ttNkR6VEduUDdlZHdsSzZMaDJvNFdmZlhkMl80M1N1YWRmUFo?oc=5"
-  },
-  {
-   "ts": "2026-12-26T04:31:36.515762+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel’s Defense Minister Seeks Criminal Probe of Netanyahu’s Iran Strike Order</b>\n📰 The Defense Post · Sam 26/12 05:17\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxNLXFTby11VnhWekp5MXFubWttd2ZrTHNRUUpfYnU0cWFYa3RyaGFEOEJsUEtmbThnc3dzSnh2ZllXcHc2UHNSYUFvUDNsUmFhTi1fOUkwMk5HeXh1THRaVzVXVmZreGczdGVNWHpOOFdjQ3Z2Y05lYU1HeUpKOGNrRER4NUc0U1FhUE1hSkFCRG9SOXBkMmxtT0xwUkU1Q3VNZm9HQ2J1ZVRUU183OEpIOGV6bkNBT1U?oc=5"
   }
  ],
  "daily_forecast": {
