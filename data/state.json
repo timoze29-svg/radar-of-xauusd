@@ -814,8 +814,6 @@
   }
  },
  "seen_news": [
-  "8fb4712be803",
-  "d56f32195ca0",
   "ca6355235aec",
   "63b6b3c2b2f6",
   "66acee3a5e98",
@@ -3813,7 +3811,9 @@
   "afad6b1433be",
   "03018b981468",
   "066a457b5701",
-  "0bad7c113769"
+  "0bad7c113769",
+  "c775653e78b4",
+  "07d140d0ad02"
  ],
  "news": [
   {
@@ -3824,6 +3824,18 @@
    "published": "2026-12-27T16:38:08+00:00",
    "id": "0bad7c113769",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "IAF reservist indicted for using inside info on Iran war to net $52,000 on Polymarket",
+   "source": "The Times of Israel",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEJvaTZvalA2Ul9aem5EeXFOZlEzbkw0cm9malNFN25LdkF2Uk91X3Ribm5FZ2VCVVQyUk9BMlo5akVYV1ZTczhwS1VVd1M3TGxEdXlyazh2eG5EV09xUnBDRE9oT3hFcVVlZF83Qk55Rm5XZm84eFUycm5hQ0RsUTVaRVNRcTJ3YlhSM29zNFBGQXNYSWdfYXBQT0RXTjFiR1lsdjI0cG1GQTRuczZzcnA0eEnSAboBQVVfeXFMTndjWVFmaUxpdUFoQ2ctRk5MdmRKaXRmb2ZEa3FsTTU3N1FRN25lSFRLNlgwUkVqbG1nMnJpcEFXMkJyVXh0OHBqTkNGTnUzZGRIWmdJQVY4OUxVbHRzLXR4THFsYjdXb0NMSlB1dU9Lb0dTQWEzX2ttUHpHY1lMR0dnSGdkb1kxVkVsRGpSWkNlbm9SeWJES0dTWXBGV0hKYlktXzRKNloyNC1SV0FmOGt5SG5VczhhLVFn?oc=5",
+   "published": "2026-12-27T16:30:00+00:00",
+   "id": "07d140d0ad02",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6203,25 +6215,9 @@
    "cat": "géopolitique",
    "raison": "Reprise des frappes sur Kyiv ravivant les tensions et la prime de risque.",
    "method": "IA"
-  },
-  {
-   "title": "Report: Israeli defense chief seeks probe into Netanyahu over Iran strike plans",
-   "source": "chinadailyhk",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6bHh0aW9WMDEwNmNzT3gyek5IbEtCdmVPckFKY0hfWlNGd0Vzd3NaSDR0cUdicFMxRGpyemlsZUhnWHMzQ3dNVEFqLWg5RU5NZXpWZWxiem4?oc=5",
-   "published": "2026-12-26T09:15:02+00:00",
-   "id": "9a9501dd609f",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Tensions persistantes avec l'Iran et frictions internes soutenant légèrement l'actif refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|9ace014a4c6a": 1796575023.1957765,
-  "news|f7610a65138d": 1796575564.2398274,
-  "news|aef6bd6e4ba0": 1796575565.121586,
-  "news|5e29a458fdd6": 1796576492.3977308,
   "news|03fa8b42e408": 1796577368.4935284,
   "news|d20afda8fdb2": 1796579163.4387665,
   "news|5431367d30b9": 1796580970.5483162,
@@ -7561,7 +7557,8 @@
   "news|dca8e3c440bf": 1798388176.8408916,
   "news|3f26f58b2441": 1798388180.6099691,
   "news|aa50adcc2091": 1798388181.557627,
-  "news|ea4ad7921a36": 1798389090.8769228
+  "news|ea4ad7921a36": 1798389090.8769228,
+  "news|07d140d0ad02": 1798390899.1958203
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8049,6 +8046,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T17:01:39.195904+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>IAF reservist indicted for using inside info on Iran war to net $52,000 on Polymarket</b>\n📰 The Times of Israel · Dim 27/12 17:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEJvaTZvalA2Ul9aem5EeXFOZlEzbkw0cm9malNFN25LdkF2Uk91X3Ribm5FZ2VCVVQyUk9BMlo5akVYV1ZTczhwS1VVd1M3TGxEdXlyazh2eG5EV09xUnBDRE9oT3hFcVVlZF83Qk55Rm5XZm84eFUycm5hQ0RsUTVaRVNRcTJ3YlhSM29zNFBGQXNYSWdfYXBQT0RXTjFiR1lsdjI0cG1GQTRuczZzcnA0eEnSAboBQVVfeXFMTndjWVFmaUxpdUFoQ2ctRk5MdmRKaXRmb2ZEa3FsTTU3N1FRN25lSFRLNlgwUkVqbG1nMnJpcEFXMkJyVXh0OHBqTkNGTnUzZGRIWmdJQVY4OUxVbHRzLXR4THFsYjdXb0NMSlB1dU9Lb0dTQWEzX2ttUHpHY1lMR0dnSGdkb1kxVkVsRGpSWkNlbm9SeWJES0dTWXBGV0hKYlktXzRKNloyNC1SV0FmOGt5SG5VczhhLVFn?oc=5"
+  },
+  {
    "ts": "2026-12-27T16:31:31.871021+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Sentiment news 24h (+17), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
@@ -8342,11 +8344,6 @@
    "ts": "2026-12-26T23:46:09.410381+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel targets Hezbollah chief of staff Bilal Abu Issa in airstrike near Beirut</b>\n📰 nypost.com · Dim 27/12 00:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://nypost.com/2026/12/26/world-news/israel-targets-hezbollah-chief-of-staff-bilal-abu-issa-in-airstrike-near-beirut/"
-  },
-  {
-   "ts": "2026-12-26T23:46:08.418556+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US lawmakers sound alarm as Trump hints attack on Cuba could be imminent</b>\n📰 theguardian.com · Dim 27/12 00:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers"
   }
  ],
  "daily_forecast": {
