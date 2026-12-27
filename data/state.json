@@ -814,9 +814,6 @@
   }
  },
  "seen_news": [
-  "0d95b0e5100c",
-  "aa3534924840",
-  "85d4df7d6813",
   "1ea776c30bec",
   "fd02c465253c",
   "7d553b743ce0",
@@ -3813,9 +3810,24 @@
   "b94d4e378b75",
   "566e9a4aa83a",
   "06eea3d04a86",
-  "eae508b10f8c"
+  "eae508b10f8c",
+  "58b4680ff78f",
+  "bd5d927a6a86",
+  "bba77e1a895c"
  ],
  "news": [
+  {
+   "title": "Air Force officer charged over bets on Iran strikes",
+   "source": "Israel National News",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2alhhUVRtaVNGQklrQVJDWnBnMTJYWThuc1N4Y0JjLWN2RzBnT2ZjRGxWRGNMWk1DbUYyU1lUYVFWTDJFU0FUVEpHRGxxU2ZhLWlYNjlsazlUUQ?oc=5",
+   "published": "2026-12-27T13:31:37+00:00",
+   "id": "bba77e1a895c",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Aoun condemns 'dangerous escalation' after Israeli strikes in Lebanon",
    "source": "L'Orient Today",
@@ -3871,6 +3883,18 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
    "published": "2026-12-27T12:53:59+00:00",
    "id": "19a695eb376d",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+   "source": "BBC",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
+   "published": "2026-12-27T12:53:59+00:00",
+   "id": "bd5d927a6a86",
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6191,30 +6215,6 @@
    "cat": "géopolitique",
    "raison": "Tensions politiques internes israéliennes pouvant différer de nouvelles frappes contre l'Iran.",
    "method": "IA"
-  },
-  {
-   "title": "U.S.-China trade truce extended six months as Taiwan stocks rebound nearly 769 points",
-   "source": "International Business Times",
-   "theme": "Chine/Taïwan",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91TWp1RUZzUFNNcS1Cem50ZE5qNTlyclZTWGhNdGgzeU50bXRFZHdadHgtWXVpQTYzLWlkMmNVSUZzMVIwU3JFaFlBeFFSTWFFVnE3VElRYXliZWRNbFlsb3hBR0xfeVNLQ0NGVWJEMA?oc=5",
-   "published": "2026-12-26T04:04:11+00:00",
-   "id": "f06878d4248f",
-   "impact": -3,
-   "cat": "commerce",
-   "raison": "Trêve commerciale sino-américaine favorisant l'appétit pour le risque au détriment de l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump imposes new global tariffs, drawing protests from trading partners",
-   "source": "DD News",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR0NjTmp1aFctaUVTVTdVRVRKc05TVVFmQ1R0bFhsdUtTME45em5rRDZSNFNqeWMyclJZNC11UXV6ZjVwbG81OXM2c1phQTZJclpGVGV5dl9NWHI0c0R2UERQR0Q1VWpXdW9maHJLc3p0cVhUZS1RYmYtQTVBalA1N0lLdjhxZGlHQjZWZmlaNnlYRXN4TjRBQnJxSmtoQQ?oc=5",
-   "published": "2026-12-26T04:01:14+00:00",
-   "id": "8c29902ca370",
-   "impact": 4,
-   "cat": "commerce",
-   "raison": "Menaces de guerre commerciale et risques de stagflation relançant fortement l'attrait de l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7549,7 +7549,8 @@
   "news|430403789f49": 1798378291.6673265,
   "news|06eea3d04a86": 1798379185.581168,
   "news|b94d4e378b75": 1798379189.1716938,
-  "news|566e9a4aa83a": 1798379190.153569
+  "news|566e9a4aa83a": 1798379190.153569,
+  "news|bba77e1a895c": 1798380288.1563375
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8037,6 +8038,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T14:04:48.156415+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Air Force officer charged over bets on Iran strikes</b>\n📰 Israel National News · Dim 27/12 14:31\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2alhhUVRtaVNGQklrQVJDWnBnMTJYWThuc1N4Y0JjLWN2RzBnT2ZjRGxWRGNMWk1DbUYyU1lUYVFWTDJFU0FUVEpHRGxxU2ZhLWlYNjlsazlUUQ?oc=5"
+  },
+  {
    "ts": "2026-12-27T13:46:30.153682+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel launches strikes on Lebanon after killing Hezbollah military leader</b>\n📰 The Jakarta Post · Dim 27/12 12:19\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxPd2dGQmJYUVpBQmI4UjFBVmZpbHBKSFREMjRma2Jaa1Zna2pmckZPYXExblN4V2VEYXBSM3FkSHVNSlVSdi1XSlE5Q0JQZWlfWWx3aFRVQnR4aGoxQnYxaWJCMjcwMW0zVS13c3F5bGhRRl9MbHVNc2VwZGkxUHhmZG9qTzgta2Z0bHFfRFRfVUF0OGdfMGptNnBpZW9yd2Z6MUdFV2RSR1J5V0NxYUxDbnM2UXJwWkpxLUJIeUJ5RlFGbW9FQ2xwR2xIaWtrZ3g4Y1F5Tk5LMzVqc3Z1OEdTTVNjS2NOV216S2t2ZmRIZFlxQnp1VUFN?oc=5"
@@ -8330,11 +8336,6 @@
    "ts": "2026-12-26T14:46:11.031062+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Democrats Risk Owning Trump's Iran War Disaster if They End It Too Soon</b>\n📰 The Fulcrum · Sam 26/12 15:17\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3l5SVlCTmdXdjB3aWlWaXpHWThOSW9iOUZ2aGlVWC10dVAwVnc3REM0TFZYLU5hLXFPWTJqejFBZGFaeklVcGg5bm5RSFBUd19pZWFXRm9aam4zcERNVGN4dnRNS2ZiVVNQazlJYnVlNW9OamlwZ2QzLXQwV3QzNHpZU1E?oc=5"
-  },
-  {
-   "ts": "2026-12-26T14:46:10.177345+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched</b>\n📰 The Hill · Sam 26/12 15:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmRNRnFDeGw0UEg2SzhwTnEzU3l3TnRXTkJWcGpXdEV1QzlZZ2llc0lPSGR4Vk5xeFRRZHhlYnBPOTByQm5PN21FY19WLWhEel90Z3RZQ1B3aGdCUjEyZE9GMmxYd3BiM1dKNVVXZTAtb0NpazQzWENjSmdJVVpIV3dWZmVRZ9IBiwFBVV95cUxOWU5Jd1pKLWE0ZG5ySlF2cXN0bm9oUThtU3FDNkhETGUyUndpWlBoRjNrM25HeHZ6eGJnaE5iTTd3TlZCTzk1Z2Zqc0YwbWhidjhwUW90OGF5UlotWnNua1g4UWxsTWZ4TnY4ZFI0VW00Z1ByYVM3Unhlam9oWWpLSVVwV0VqMktucjBz?oc=5"
   }
  ],
  "daily_forecast": {
