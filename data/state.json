@@ -814,11 +814,6 @@
   }
  },
  "seen_news": [
-  "22160cea9346",
-  "8dee23b64b11",
-  "77b1572e6623",
-  "5348d29b7f14",
-  "e79468fec4b9",
   "e948dd425274",
   "a90f7a4b98fc",
   "808f9a7f5f6a",
@@ -3813,7 +3808,12 @@
   "3ed39554c3be",
   "d13d1a3c5595",
   "c001dc40f285",
-  "76e7b92ae7fa"
+  "76e7b92ae7fa",
+  "63b3dcd2f711",
+  "41fd41cdac93",
+  "284345ed01fe",
+  "d72247e32bb0",
+  "a64fad13cfe9"
  ],
  "news": [
   {
@@ -4079,6 +4079,18 @@
    "cat": "géopolitique",
    "raison": "Tensions persistantes en Ukraine offrant un léger soutien refuge marginal.",
    "method": "IA"
+  },
+  {
+   "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnpsRmVISGNWMnhqalZLcmJUS2hGRmZMREpRUUwxNHM3SWRUWXZUeVBPWjJxMFRlUjRUU1RLSzVzeHk1RUNGWVBHQVc4VGFXNkUyVWloTEtKWHZ3MkJkaWdDTEpNNVZqTnktYmNYbC1TVHdxLUY0bTgxSDdid1doeTFqZmtEZExMbVMxUXlqTnZUNGpkWXRMOEc2TUI5b0kwbXFjV3NZYUc?oc=5",
+   "published": "2026-12-27T07:05:04+00:00",
+   "id": "284345ed01fe",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "US War on Iran, Day 303: Israel Assassinates Senior Hezbollah Commander Near Beirut",
@@ -6203,18 +6215,6 @@
    "cat": "géopolitique",
    "raison": "Frappe au Yémen et avancées houthies, risques maintenus sur le fret maritime.",
    "method": "IA"
-  },
-  {
-   "title": "Russia-Ukraine Christmas ceasefire expires",
-   "source": "Anadolu Ajansı",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOay1SOW9VS3R3NHR6dHMtTHRwa3hlOC1aNkJNaEt4X0Z2UThFUUQzb05ld0lJQ0VtMzdRS0p3djJ5TVZPWUdVZHVLUmdoX3dDOG44S3JfRGw1WkhGWEE4SEdZcjhodDVPazJNa1NnRXFCU2RqWURuX3NMdnJ6QVhjd1ViMmg2TTF5?oc=5",
-   "published": "2026-12-25T21:19:40+00:00",
-   "id": "45ea8279703b",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Expiration du cessez-le-feu de Noël sans surprise pour les investisseurs.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7543,7 +7543,8 @@
   "news|450b6460fd1b": 1798365097.6422532,
   "news|0976f84e1e57": 1798365101.3061488,
   "news|81f90c94f3e3": 1798367879.4974566,
-  "news|a04693c45f21": 1798368440.0987132
+  "news|a04693c45f21": 1798368440.0987132,
+  "news|284345ed01fe": 1798369340.094131
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8031,6 +8032,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-27T11:02:20.094208+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel strikes Lebanon while protesters clash with police in Tel Aviv</b>\n📰 ABC News &amp; Headlines – Australian Broadcasting Corporation · Dim 27/12 08:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnpsRmVISGNWMnhqalZLcmJUS2hGRmZMREpRUUwxNHM3SWRUWXZUeVBPWjJxMFRlUjRUU1RLSzVzeHk1RUNGWVBHQVc4VGFXNkUyVWloTEtKWHZ3MkJkaWdDTEpNNVZqTnktYmNYbC1TVHdxLUY0bTgxSDdid1doeTFqZmtEZExMbVMxUXlqTnZUNGpkWXRMOEc2TUI5b0kwbXFjV3NZYUc?oc=5"
+  },
+  {
    "ts": "2026-12-27T10:47:20.098807+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel issues evacuation warning, launches fresh strikes in eastern Lebanon a day after killing Hezbollah commander near Beirut</b>\n📰 ANI News · Dim 27/12 11:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilgJBVV95cUxPa1RZaC1hb1ZSS3FXNFZZLTN2VDI3bTY2TWhZcWQyZEFWbV90ZTMwRzMxbTE2bC1ZclFzd19md3EyZG5QdW5RRXRUcmM3OFZWakhraFFHYUZkRjhkZUdrXzhDeWJ5ZnR3NTBjSTFpUElxTkRPeVE3WjBtTzNWdHFiTFVoN2xCbnlaaFoxM0lSSC1vTG1WRlVsMnBMN3VZZDluOHNQWWhLR1lYQ2NkZ3p2Z2xzUkwtclFJaVkxazVuTG5QVmtueEtWemtEcXh2aFhETjEtZmNfaVU3WVJxNG5QTUVMZ1A4dlN5QVFFTTBBRHdCSWQtRFJMeFZpclFveHZac1JNdnVKM29XcVFjMm1xU05CSmZydw?oc=5"
@@ -8324,11 +8330,6 @@
    "ts": "2026-12-26T07:16:13.996209+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news</b>\n📰 The Globe and Mail · Ven 25/12 16:07\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiigJBVV95cUxQTEk1TlByXy1tX2gzUVM0YVJ0RHNQN04wdk9WMkUwWk0tUW04QnoxYzNVVV8tY1h2akZHVUltaW84OHUtcHdseFp6OHVaMGVrdUFTMUd1a2d6MXVaQk16RkV5aDRXR2hXQVhhdER2UWdsWjNVb1RFdERqdXdkd09QUUN6WGhicEFBY2NTblFoVjRpamJqVUZQcktXWERpZUpIZFNLQWlJR3FsSVhtbVpURGdXZGtfS0VuOEFXXzJUT0JHYUFKNDhwamVjTXk0V2t5dHNxUjFLaXItOWd0TGRxNkw5VUVOOVlUZHVQSEJvWlUwcXdpMFdJOUlEVGFQTW1CWGFYT05xUnlsZw?oc=5"
-  },
-  {
-   "ts": "2026-12-26T06:46:21.322474+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump’s Repeated Claim of Control Over Hormuz and Threat to Destroy Iran</b>\n📰 اسلام تايمز · Sam 26/12 07:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQbjh6eWpINlY0T2V1WGg4YTQzOFBsNkxoZ0VnVkdPbEJlMWlHUExBNFotR1FvdWVYLXZyMGRVYXV2NFBrMFNrUy1KUGFfX1p1SFRxYnBNOGF6WmdGU3ktVlA3dThoRW1kSUx0NDZUOXNOb01DUTE0OF9TdUtoQURFbGhZR1c4Q2tFQTFYRTJrSkh1UmZwRE5uMGQxZjBnYnJ5Mk9LeE0xcExrbGdZQnNSMkJxcndtbE9SZEE?oc=5"
   }
  ],
  "daily_forecast": {
