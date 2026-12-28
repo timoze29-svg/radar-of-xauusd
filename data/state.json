@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1798422373.988016,
+   "ts": 1798444881.3307261,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798440371.7507195,
+   "ts": 1798444881.4950666,
    "data": [
     {
      "title": "Spanish Flash CPI y/y",
@@ -814,9 +814,6 @@
   }
  },
  "seen_news": [
-  "4551ad49fae1",
-  "8a46d58f5823",
-  "0bb063789615",
   "8a8903608c23",
   "32eab916503e",
   "c9029f4b12de",
@@ -3813,7 +3810,10 @@
   "39443e0e215e",
   "64e5eeba91e2",
   "345ae56ea3f2",
-  "5b455937b7b0"
+  "5b455937b7b0",
+  "fe5048bb923e",
+  "a86ade687f9d",
+  "b1e858599be8"
  ],
  "news": [
   {
@@ -7605,7 +7605,8 @@
   "news|61d90f4b5951": 1798443980.6705012,
   "news|09cdee9c0d70": 1798443981.5208957,
   "news|64e5eeba91e2": 1798443982.3469522,
-  "burst|Trump|166522": 1798443983.5206127
+  "burst|Trump|166522": 1798443983.5206127,
+  "brk|DXY|pdh|up|2026-12-28": 1798445291.3747985
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8093,6 +8094,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T08:08:11.374870+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 106.36 → prix : <b>106.41</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.61 | 60j -0.24"
+  },
+  {
    "ts": "2026-12-28T07:46:23.520682+00:00",
    "kind": "news_burst",
    "text": "🔥 <b>NEWS EN RAFALE : TRUMP</b>\n9 articles en 45 min (normale ≈ 1.6) → un sujet s'emballe\n\n🥇 Impact moyen : +8.2/10 → 🟢 plutôt HAUSSIER pour l'or\n\n• (+10) Trump Announces U.S. Precision Strike on Cuban Military Facility, Warns of Escalation — <i>Forth.News</i>\n• (+8) US launches strike on Cuba, Trump says — <i>CNN</i>\n• (+8) Trump says U.S. launched a ‘precision strike’ against Cuba — <i>CNBC</i>\n• (+8) U.S. military launches strikes against Cuba following weeks of anticipated action, Trump says — <i>CBS News</i>\n\n👀 Surveille le DXY et l'or : les gros mouvements suivent souvent ce genre de rafale."
@@ -8386,11 +8392,6 @@
    "ts": "2026-12-27T22:16:27.139647+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran says it will continue nuclear activities  stronger than before</b>\n📰 dunyanews.tv · Dim 27/12 22:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://dunyanews.tv/en/World/990498-iran-says-it-will-continue-nuclear-activities-stronger-than-before"
-  },
-  {
-   "ts": "2026-12-27T22:16:26.392437+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Text: Chip Bill Makes China Attack on Taiwan 'Inevitable'</b>\n📰 AI Weekly · Dim 27/12 22:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxQRV9GUzZaOGhvTHMzY2JhUFZpd2ZpMU5xeDVEYllPUXlTbllYRUFXT1dxREE1LWkyWW1CSmptNnZ6MkFhXzRRSnFaZnRicHhSeWwydlRtcUljekR5RXBWTkJuMWFVcVpNckRTZjJjN3RHZ2pTS3BDeVR2WGU4anZMQlpUbWNHQlBNdzhsNG9SNFI?oc=5"
   }
  ],
  "daily_forecast": {
