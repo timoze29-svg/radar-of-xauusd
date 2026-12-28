@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798426895.7247605,
+   "ts": 1798431356.1230385,
    "data": [
     {
      "title": "Spanish Flash CPI y/y",
@@ -814,10 +814,6 @@
   }
  },
  "seen_news": [
-  "82d661ffa766",
-  "44d316f99c80",
-  "88236c9949d6",
-  "6ce7b212f01c",
   "4b19ee18a926",
   "6cb19fc1b31b",
   "98f56c7806ec",
@@ -3813,7 +3809,11 @@
   "a5d194335f77",
   "fb9c40fe1f66",
   "9f1fcb46e15c",
-  "a03448f351c5"
+  "a03448f351c5",
+  "02b9e62ae05a",
+  "e974aaf70fe0",
+  "3d327cbfd434",
+  "d19854e41612"
  ],
  "news": [
   {
@@ -7586,7 +7586,7 @@
   "news|2305088a2240": 1798427770.3980565,
   "news|fb9c40fe1f66": 1798430497.9063792
  },
- "last_bias_label": "Neutre",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-11-16": {
@@ -8072,6 +8072,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T04:16:15.283968+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Sentiment news 24h (+19), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
+  },
+  {
    "ts": "2026-12-28T04:01:37.906477+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning</b>\n📰 The Block · Lun 28/12 03:09\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxQNDNzU3Y4Y2x0R0ZqanY4b1Qzdkt4WlJmLU5MLVhYNEZzMlZZNzRNSXVDTC0xNWVFWXZ6dU9tR2tiendGVmFFQm5YX0twRzFINmlsRTA4UXRXdnY4eElONHc4blRmemlvZWFMQjYtaGhOWTJNSVR0UGk2dHozcXlTYzUwMHBQci12WlotUUIwZVdGNmM?oc=5"
@@ -8365,11 +8370,6 @@
    "ts": "2026-12-27T17:31:31.230184+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Sentiment news 24h (+18), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
-  },
-  {
-   "ts": "2026-12-27T17:16:08.097455+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Sentiment news 24h (+18), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
   }
  ],
  "daily_forecast": {
