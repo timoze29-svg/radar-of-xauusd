@@ -526,7 +526,7 @@
    }
   },
   "cot": {
-   "ts": 1798451168.0648928,
+   "ts": 1798495281.7857552,
    "data": {
     "date": "2026-12-21",
     "net": 169813,
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798490757.5692892,
+   "ts": 1798495281.9060974,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -825,8 +825,6 @@
   }
  },
  "seen_news": [
-  "2bb2a8a99982",
-  "2d9002508f79",
   "35a59bb1e99c",
   "d2a4f3a92201",
   "beefc7d80d46",
@@ -3824,7 +3822,9 @@
   "f3913aec93af",
   "73b8f831f261",
   "49f291762c2f",
-  "6d2f1dca224d"
+  "6d2f1dca224d",
+  "d36ed109b345",
+  "be3cc8139a2f"
  ],
  "news": [
   {
@@ -3850,6 +3850,18 @@
    "cat": "géopolitique",
    "raison": "Tensions régionales et fragilité interne alimentant modérément la recherche de valeur refuge.",
    "method": "IA"
+  },
+  {
+   "title": "investingLive Americas FX news wrap 28 Dec: US stocks fall as chip concerns temper Santa Claus rally",
+   "source": "investingLive",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNckNJS3Vyek5ORGc1bWZpTW9NaUlCOUdaNEdJQlVza2YtcUU4OFVLSWVndjBabjRqUEtKV29XOGt1YW9zcGUxTzg0OXFQQjdhbks0ZGt5MlBuZTFmYUZiVVBpejc2NVkwc1RSSVF5VmtGY1BYeFM2cnZIU0ZYTG9hTmJsdFVtRTR1dHRNcl9nOENTTDhFYWp2MHJXM2NvU3lESFVXQVlLSXJQMF9paGNkUXJscWtyaTRTY3lQS01BSDQ0b2FWbDNNeXJjVQ?oc=5",
+   "published": "2026-12-28T21:29:19+00:00",
+   "id": "be3cc8139a2f",
+   "impact": 0,
+   "cat": "autre",
+   "raison": "aucun déclencheur",
+   "method": "mots-clés"
   },
   {
    "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
@@ -4029,30 +4041,6 @@
    "impact": 1,
    "cat": "géopolitique",
    "raison": "Posture militaire américaine ferme confirmée, apportant un soutien modeste à l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "US strike on Cuba was likely a violation of international law , experts say",
-   "source": "kktv.com",
-   "theme": "Géopolitique",
-   "link": "https://www.kktv.com/world/us-strike-on-cuba-was-almost-certainly-a-violation-of-international-law-experts-say",
-   "published": "2026-12-28T20:30:00+00:00",
-   "id": "d26a4ef28509",
-   "impact": 0,
-   "cat": "géopolitique",
-   "raison": "Débat juridique international sans incidence concrète sur les flux financiers mondiaux.",
-   "method": "IA"
-  },
-  {
-   "title": "Montana congressional delegation responds to Cuba strikes",
-   "source": "kxlf.com",
-   "theme": "Géopolitique",
-   "link": "https://www.kxlf.com/news/montana-politics/montana-congressional-delegation-responds-to-cuba-strikes",
-   "published": "2026-12-28T20:30:00+00:00",
-   "id": "c32f96401f3b",
-   "impact": 0,
-   "cat": "politique US",
-   "raison": "Réactions politiques locales américaines sans portée sur les marchés de matières premières.",
    "method": "IA"
   },
   {
@@ -4798,6 +4786,18 @@
    "cat": "géopolitique",
    "raison": "Cumul des tensions à Cuba et de frictions avec la Chine, très favorable à l'or.",
    "method": "IA"
+  },
+  {
+   "title": "Trump calls Cuba strikes a success: ‘We got the motherlode’",
+   "source": "NewsNation",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vaHJuUmhXV21IcXFFY2RkQmtESV8wTjdDSjJBUWhVUkJEX2F2M2FBdnViVTdqX09WdEEtNTJ0cjRuaGhtcFZGNkFUUmRackFWTUgzclA3YU9QQko3aC0xNjMyVnNTOWhfdVVkcnVHVWRSWTAxc0M5M0l6R3dnR1HSAYQBQVVfeXFMTUtmbElDdFg5SElzNnFZSTF2V29vSWFpMnczdEkySHEzUmFqbGhfckVnWUZDcnJ6SkY2enZNeDVhYkpPZGkwWTNnOElhWEltLXp1SnplTF80ZE02UEtCOXZocmZUQUdFbUxFTVI1a3NzUFRZbDRoY1RJTXo3QlVQNUhQY0xt?oc=5",
+   "published": "2026-12-28T18:13:29+00:00",
+   "id": "d36ed109b345",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "How US strikes on Cuba affect Israel, Iran, and Trump's foreign policy",
@@ -7779,7 +7779,8 @@
   "burst|Trump|166527": 1798491711.6276705,
   "rep|recap|2026-12-28": 1798491713.5461311,
   "news|c1c743def1d0": 1798492588.9922388,
-  "news|1ba9b2ed47cc": 1798493497.58182
+  "news|1ba9b2ed47cc": 1798493497.58182,
+  "news|d36ed109b345": 1798495305.0934858
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8267,6 +8268,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T22:01:45.093570+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump calls Cuba strikes a success: ‘We got the motherlode’</b>\n📰 NewsNation · Lun 28/12 19:13\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMif0FVX3lxTE1vaHJuUmhXV21IcXFFY2RkQmtESV8wTjdDSjJBUWhVUkJEX2F2M2FBdnViVTdqX09WdEEtNTJ0cjRuaGhtcFZGNkFUUmRackFWTUgzclA3YU9QQko3aC0xNjMyVnNTOWhfdVVkcnVHVWRSWTAxc0M5M0l6R3dnR1HSAYQBQVVfeXFMTUtmbElDdFg5SElzNnFZSTF2V29vSWFpMnczdEkySHEzUmFqbGhfckVnWUZDcnJ6SkY2enZNeDVhYkpPZGkwWTNnOElhWEltLXp1SnplTF80ZE02UEtCOXZocmZUQUdFbUxFTVI1a3NzUFRZbDRoY1RJTXo3QlVQNUhQY0xt?oc=5"
+  },
+  {
    "ts": "2026-12-28T21:31:37.581894+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana</b>\n📰 Reuters · Lun 28/12 22:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
@@ -8560,11 +8566,6 @@
    "ts": "2026-12-28T17:46:16.384988+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more</b>\n📰 kjrh.com · Lun 28/12 18:15\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://www.kjrh.com/politics/how-2026-reshaped-us-politics-maduros-capture-a-tariff-showdown-war-with-iran-and-a-blue-midterm-wave"
-  },
-  {
-   "ts": "2026-12-28T17:46:15.546369+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Cuba war : US Democrats vow to block funding , hold Trump to a</b>\n📰 punchng.com · Lun 28/12 18:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://punchng.com/cuba-war-us-democrats-vow-to-block-funding-hold-trump-accountable/"
   }
  ],
  "daily_forecast": {
