@@ -814,13 +814,6 @@
   }
  },
  "seen_news": [
-  "327b836aea95",
-  "19adfa03d82d",
-  "8e02fc1ef1a2",
-  "6f5c3ddd555c",
-  "c8a1bc83117a",
-  "55936ad6e536",
-  "c2008f72d85c",
   "e56b7f3c0764",
   "658dc4e4ce47",
   "63c20f2b94c7",
@@ -3813,9 +3806,28 @@
   "fc1caf8ff248",
   "82214d597601",
   "dc1f4b1b542c",
-  "03e9b1f57937"
+  "03e9b1f57937",
+  "7d7a704418ec",
+  "e7e14c0057c3",
+  "d6faf754f278",
+  "a21798edd219",
+  "4cf004a25aef",
+  "8ec94c4bea7d",
+  "07ea21b89e49"
  ],
  "news": [
+  {
+   "title": "U.S. auto tariffs hit $40.4 billion in first 10 months of 2026, with $50 billion projected by year-end",
+   "source": "Car Dealership Guy News",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY1Jjb2l5dXJ4UzRpMkNGUk1YUndPMXJyOTZhZFBwWTQyZVVJMFg5T0UwQ01iU3FCMjJlRkFBYVpiel9wMEFxS1pLc3laQ0ZvdjRTMVpJSXdSY2c5aTlmSmlOVVcyRmVoN2dSVDlvU014YnhHbndTTHVGWTZ0anNMZXdxbFZxUldHRjBjYUx5TXNnSDZrWWpkUW4yM2V2Rm50OW5fOWQ4LUZ3aFIxVWlCVEZ3ZWUzUE9zN0VyNHRjc01kRW5RWUYyZjJmSQ?oc=5",
+   "published": "2026-12-28T07:07:20+00:00",
+   "id": "d6faf754f278",
+   "impact": 4,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
   {
    "title": "Robin Brooks Sees Limited Treasury Yield Upside From Fed Pivot, Schwab’s Colin Martin Favors Bonds In 2027",
    "source": "TradingView",
@@ -3872,6 +3884,18 @@
    "published": "2026-12-28T05:45:34+00:00",
    "id": "03299928c5e7",
    "impact": 1,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
+   "source": "WSJ",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+   "published": "2026-12-28T05:43:00+00:00",
+   "id": "4cf004a25aef",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6191,35 +6215,9 @@
    "cat": "géopolitique",
    "raison": "Frictions locales au Yémen sans menace systémique majeure sur les flux mondiaux.",
    "method": "IA"
-  },
-  {
-   "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
-   "source": "Reuters",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-   "published": "2026-12-27T09:50:46+00:00",
-   "id": "09fb5a287b48",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Poursuite des frappes contre le Hezbollah entretenant la demande pour l'or refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "Gulf states face costly fallout after backing Trump amid Iran war: Report | Hindustan Times",
-   "source": "Hindustan Times",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeXA4ekdWTVNQZHVsR1padXpId1Npb05TR1VDT09wcEZLQXZ6Vm5NRlJhOXJTcDBfUExOTjhTd25faTNQdUtMS3RVa0JCaDBZczE0U1lxQjJSQWFzb3k2NkstNTFodml5dFBYTDlYWWZVemZwenpmWnhPM1RMeWVETFZ6cjgtbXZXTlUtaDUzSXY5VVNtY2N0NXpCbnJGelF0czg1Q2VIWkxGYmw3azdENHI1UERaYTFDOEZCdmlxTXhEdDNKVW1XaDd4V1U1UW4yS2RpWTZfWXNLb0nSAeABQVVfeXFMTzZBSjFUOU92WXBBdlMyOUJqQ2hVVzhtNElOZVBRSzlJb1NUSWRMd1EtMzhOaGo2elFVTzlFYUw3cm5zUFI3Y2h2Q193bzBtNVVsMi05T3J5UlV4ZTZxMnJ3eHZkTHZiTjRzcWJ5Q0RFbVlOUUZ2cThmbEhnM09iWmI0cU12Q1EybU1jS3owWVh3YnNmd3N6dm1ZYUtaVHBRSnVudXBIWXlxS0FtVUNSUTRGM3pmQW5GVE9NVUtfeW9JNUthQUVLRGtwRkY4RUJ3bjRoRE83NGowU2xEbGRjZ00?oc=5",
-   "published": "2026-12-27T09:48:52+00:00",
-   "id": "485c48c80ff7",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Incertitudes régionales et risque Trump/Iran, mais simple rapport d'analyse sans impact direct.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|171fe9f84419": 1796626909.3700497,
-  "news|1d6940e0a76f": 1796627761.7002676,
   "news|23523354fd7c": 1796629572.7092524,
   "news|f9943914c3f2": 1796638761.001626,
   "news|65cd29f9f42c": 1796638765.6126661,
@@ -7595,7 +7593,8 @@
   "news|a53679e92d18": 1798438572.2160385,
   "news|921943f81b06": 1798438573.144783,
   "news|a81cf4313a3f": 1798439488.5062463,
-  "news|82214d597601": 1798440389.9637067
+  "news|82214d597601": 1798440389.9637067,
+  "news|4cf004a25aef": 1798442182.1182353
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8083,6 +8082,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T07:16:22.118317+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill</b>\n📰 WSJ · Lun 28/12 06:43\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5"
+  },
+  {
    "ts": "2026-12-28T06:46:29.963789+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Robin Brooks Sees Limited Treasury Yield Upside From Fed Pivot, Schwab’s Colin Martin Favors Bonds In 2027</b>\n📰 TradingView · Lun 28/12 07:15\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYzByV2VMejRSc2tXekVfZ1otTTRnWXhwNjlSSWtPUkllYk9RU1N3NU9OY2VKWDdhTXpqNUZKaDNLRXpIaUQ2X1BnRnZKYjUtb1VXQ1BmdFFPTnpDSnVFaGdvR29pRFFTeWk2TW9BbHpEdDN5WGRkTEpnUWg2UlE3TTRFZUtxYjlVeEk3cFhjUjlCZXFNV3pONXdCVkxhQjVoUzJ3UVhMX0h4bE9yNDFNTGhJcXNCanpjSkdFR3dWWUd1RFRXeVN5QlgzSTFjMHJIWXdjSVJPNTJJX2hRTlY3NGFoTGozdERMOFhiYm5ub0JYQkFYdy1paEVB?oc=5"
@@ -8376,11 +8380,6 @@
    "ts": "2026-12-27T20:31:31.913406+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report</b>\n📰 The Hill · Dim 27/12 21:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxOanl4MmNTTkRjNXNtcldNWVEwVnpYUWNkS3l6dldSMGZPZzNlZE8xM3JHMkE0Z1I3SWZjZWtJQldzdGt4Q2hYVHBRalpYY1otZjAyMTYwQmpEeFBmc1d2enExS29ZdkY4ZkxGZXpCem15ZU85bGRMN0FPRnprOHpjaUc2eVotQVBkYTVVaG9zbncwQ0U?oc=5"
-  },
-  {
-   "ts": "2026-12-27T20:31:31.043358+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US urged Iran to hold direct talks 'within days' to avoid escalation: Report</b>\n📰 Anadolu Ajansı · Dim 27/12 21:17\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWFKUUFXMGRtM21qRVEwY2FPTmJWV1B2bHpFZGFmdzJmM0tGLU9LNmRmYS1fMjJ1ZF9vTVh0aEJQcjI5SGgxZ0lQWURIb2VGU2hISEp4VGJYaldlNlE2aFBNRFA3am56YXlvOERXYUZzd0hFWnNtT21uV3VGQ1UzdWhBeWxvelhIa3NGODZxZ1ZhN0FxY3hqUDN3UkVEREF1MkJzMWNIVG9reDY2OVc5VGxxYk1IUQ?oc=5"
   }
  ],
  "daily_forecast": {
