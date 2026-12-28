@@ -814,7 +814,6 @@
   }
  },
  "seen_news": [
-  "72b571733f83",
   "36e9e8b76ab6",
   "88f10304f32f",
   "85ad7f187581",
@@ -3813,7 +3812,8 @@
   "a2c017533a66",
   "8e1b5e93ca94",
   "7dc0f670e242",
-  "a263a0cef74d"
+  "a263a0cef74d",
+  "4dae6351c3c2"
  ],
  "news": [
   {
@@ -3896,6 +3896,18 @@
    "published": "2026-12-27T23:00:00+00:00",
    "id": "ed2c1b1bb5a8",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+   "source": "CNBC",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHlhSUtjeFNpdk1Yb2VOYmJ4STZjMXNRS2hXcnJlbnJZczV6SDBkQnRoMU1aZE9RVlhETmVBY09nVDNhMXZjdzQ0clRVV3V1TFJfeHYzai1hdV9LemJuVWlNZW05dERISUJXb2Vqakc1eTVXaXVHZHRqWFlmSEJnZTNUWUVqTG5ZUXE4Ny1jbTVTcDVCaUZsMWszQkRuNTlFSGtfMm5WQ3NjYUdsVmZ1eA?oc=5",
+   "published": "2026-12-27T22:45:36+00:00",
+   "id": "4dae6351c3c2",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6203,22 +6215,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
-   "source": "CBS News",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXAxcHZwMVM3YXFVWlNIdVNyWWozYTVfZzVDd2s1VHJGU1hGWUxrWmZfRzA0amtkODBnaTJ3a1l6YkMwTmtaYW1lYzhTY0FUMm9yS0xsQXZLVHlibk44MVdoYUJGQ2ZtaUJjcFJfM0ZhY3lNRUkxbHVhRDhSaDgxbThBQWl5N0VjQWpYclh0Y1R3WEo3azhsTFNIQnFRX3hDeUU5bg?oc=5",
-   "published": "2026-12-27T01:58:00+00:00",
-   "id": "621eb46513d5",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|641f78defd94": 1796600769.5931532,
   "news|04f0c23cba74": 1796602569.5254366,
   "news|8b32939a0ad5": 1796603482.2288816,
   "news|9828dfe29ac0": 1796604366.1749206,
@@ -7584,7 +7583,8 @@
   "news|cfc05af9705d": 1798411573.597327,
   "news|51f05368dec1": 1798414303.2444696,
   "news|d041009965d5": 1798414309.0058777,
-  "news|57cb53c4d555": 1798414309.9384828
+  "news|57cb53c4d555": 1798414309.9384828,
+  "news|4dae6351c3c2": 1798416099.8155634
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8072,6 +8072,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T00:01:39.815652+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Lawmakers recoil from potential war with Cuba, as Trump intensifies threats</b>\n📰 CNBC · Dim 27/12 23:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHlhSUtjeFNpdk1Yb2VOYmJ4STZjMXNRS2hXcnJlbnJZczV6SDBkQnRoMU1aZE9RVlhETmVBY09nVDNhMXZjdzQ0clRVV3V1TFJfeHYzai1hdV9LemJuVWlNZW05dERISUJXb2Vqakc1eTVXaXVHZHRqWFlmSEJnZTNUWUVqTG5ZUXE4Ny1jbTVTcDVCaUZsMWszQkRuNTlFSGtfMm5WQ3NjYUdsVmZ1eA?oc=5"
+  },
+  {
    "ts": "2026-12-27T23:31:49.938594+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Yearender : Iran through 2026 -- weathering war and sanctions</b>\n📰 austinglobe.com · Lun 28/12 00:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 http://www.austinglobe.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions"
@@ -8365,11 +8370,6 @@
    "ts": "2026-12-27T14:31:28.354793+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Activities of Iran atomic organization not to stop : nuclear chief - Xinhua</b>\n📰 english.news.cn · Dim 27/12 14:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://english.news.cn/20261227/7fd0406703f7494faf33c0c91a1260a8/c.html"
-  },
-  {
-   "ts": "2026-12-27T14:31:23.639967+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>1 Year Later : How A Deadly Crackdown and US War Ended Iran Nationwide Protests</b>\n📰 eaworldview.com · Dim 27/12 14:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://eaworldview.com/2026/12/1-year-after-irans-nationwide-protests/"
   }
  ],
  "daily_forecast": {
