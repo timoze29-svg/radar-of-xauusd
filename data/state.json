@@ -814,10 +814,6 @@
   }
  },
  "seen_news": [
-  "65c81f7b1d13",
-  "4cadb5b80071",
-  "b82e633c8197",
-  "d584a6e5ccff",
   "fb1517c5b137",
   "0b88b2b935c7",
   "4ae88aa7d0c0",
@@ -3813,7 +3809,11 @@
   "27a33c9e5825",
   "a4648ad7c74b",
   "8cbd73e34c5f",
-  "5a0613040d1b"
+  "5a0613040d1b",
+  "f97852f9ddcf",
+  "4e5cb39ca750",
+  "6f9ae80e25df",
+  "2d321bd25998"
  ],
  "news": [
   {
@@ -6218,9 +6218,6 @@
   }
  ],
  "fired": {
-  "news|a2b767e522a7": 1796623291.0415351,
-  "rep|weekly|2026-12-07": 1796623295.9483438,
-  "rep|daily|2026-12-07": 1796623296.9103928,
   "news|83c1c195e1d9": 1796625087.861503,
   "news|171fe9f84419": 1796626909.3700497,
   "news|1d6940e0a76f": 1796627761.7002676,
@@ -7593,27 +7590,13 @@
   "news|9b5a020f6043": 1798436782.139367,
   "news|8bf4fa9c22ba": 1798436782.994687,
   "brk|GOLD|pdh|dn|2026-12-28": 1798436784.0148325,
-  "news|27a33c9e5825": 1798437175.7049925
+  "news|27a33c9e5825": 1798437175.7049925,
+  "rep|weekly|2026-12-28": 1798437699.0166633,
+  "rep|daily|2026-12-28": 1798437699.978849
  },
  "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
-  "2026-11-16": {
-   "dir": "down",
-   "score": -49,
-   "p0": 3841.6001,
-   "exp_range": 101.2,
-   "levels": {
-    "P": 3894.87,
-    "R1": 3918.63,
-    "S1": 3862.53,
-    "R2": 3950.97,
-    "S2": 3838.77,
-    "PDH": 3927.2,
-    "PDL": 3871.1
-   },
-   "ts": "2026-11-16T06:02:12.792021+00:00"
-  },
   "2026-11-17": {
    "dir": "down",
    "score": -45,
@@ -8077,9 +8060,35 @@
     "PDL": 3581.6
    },
    "ts": "2026-12-25T06:01:52.176132+00:00"
+  },
+  "2026-12-28": {
+   "dir": "range",
+   "score": -14,
+   "p0": 3618.19995,
+   "exp_range": 85.3,
+   "levels": {
+    "P": 3648.57,
+    "R1": 3675.73,
+    "S1": 3619.53,
+    "R2": 3704.77,
+    "S2": 3592.37,
+    "PDH": 3677.6,
+    "PDL": 3621.4
+   },
+   "ts": "2026-12-28T06:01:39.127334+00:00"
   }
  },
  "alerts": [
+  {
+   "ts": "2026-12-28T06:01:39.127355+00:00",
+   "kind": "daily",
+   "text": "☀️ <b>PRÉVISION OR — LUNDI 28/12</b>\nPrix : <b>3618.20</b>  ·  Biais du jour : <b>↔️ RANGE / NEUTRE</b> (-14/100)\n\n<b>Pourquoi :</b>\n🟢 Sentiment news 24h : 200 news notées, moyenne +0.64\n🔴 Momentum or (vs MM50) : prix 3618 vs MM20 3700 / MM50 3839\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.85% vs Fed 4.14% → hausses anticipées\n\n🌏 <b>Session Asie</b> (depuis minuit) : -41.5$ · plus haut 3659.9 / plus bas 3597.5 (range 62$)\nDXY +0.17% sur la nuit\n⚠️ Plus bas de la veille (3621) déjà cassé\n\n📏 <b>Range attendu aujourd'hui : ~85$</b> (ATR 90$ × profil du lundi)\nDéjà fait en Asie : 62$ (73% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3704.8 | R1 3675.7 | <b>Pivot 3648.6</b> | S1 3619.5 | S2 3592.4\nVeille : PDH 3677.6 / PDL 3621.4  ·  Semaine passée : 3708 / 3582\n\n📅 <b>Annonces du jour</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📊 <b>Stats réelles</b>\n• Le lundi, l'or a fini en hausse <b>51%</b> du temps (280 jours, ~6.0 ans)\n• Hier : +0.78% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1043 cas)\n🕐 Le lundi, plus HAUT du jour souvent vers 0h (14%), 15h (10%) · plus BAS vers 0h (20%), 2h (11%) (heure de Paris)\n🔄 Phase 1 (lun→mer) en cours : -41.5$ depuis l'ouverture de la semaine\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n⚠️ <b>Le prix (3618) est déjà sorti du range S1 3620 – R1 3676</b>.\n👉 Pas de contre-tendance : suivre la cassure tant que le prix reste sous S1.\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>"
+  },
+  {
+   "ts": "2026-12-28T06:01:38.158930+00:00",
+   "kind": "weekly",
+   "text": "🗓 <b>PRÉVISION OR — SEMAINE DU 28/12/2026</b>\nPrix : <b>3618.20</b>  (-1.62% sur 5j)\n\n🧭 <b>Biais macro or : Neutre (-14/100)</b>\n🟢 Sentiment news 24h : 200 news notées, moyenne +0.64\n🔴 Momentum or (vs MM50) : prix 3618 vs MM20 3700 / MM50 3839\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.85% vs Fed 4.14% → hausses anticipées\n🔴 Taux réels 10 ans (20j) : 2.86% (+0.07 sur 20j)\n🔴 Taux US 10 ans (5j) : +6 pb sur 5 jours\n🟢 Positionnement COT (contrarian) : net spéculateurs 169 813 — percentile 3 ans 21%\n\n📐 <b>Niveaux clés or</b>\nR2 3771.8 | R1 3709.3 | <b>Pivot 3645.4</b> | S1 3582.9 | S2 3519.0\nSem. passée : PH 3708.0 / PB 3581.6 / clôt. 3646.7\nRange hebdo moyen (10 sem.) : <b>239$</b> | ATR jour : 89.8$\n\n📅 <b>News éco de la semaine</b>\n🔥 Mer 30/12 09:00 — EUR Spanish Flash CPI y/y (prév. 3.7%)\n🔥 Mer 30/12 20:00 — USD FOMC Meeting Minutes\n\n🔄 <b>Cycle hebdo (sur 313 semaines)</b>\nInversion jeu→ven vs lun→mer : <b>50.2%</b> des semaines (<b>53.5%</b> si lun→mer est fort, > 24$)\nRetracement médian quand ça inverse : 90.4%\nPlus haut de la semaine le plus souvent : Ven (31.6%) | plus bas : Lun (31.9%)\n\n📰 <b>Ce qui a bougé ce week-end / fin de semaine</b>\n🟢 (+10) Iran called the deadly strike on Hezbollah commander Mohammad Ali Sharaf a \"terrorist act,\" while Lebanon's president condemned the latest Israeli attacks as a \"dangerous escalation.\" | via ANC 24/7\n\nLink to the full story in the comments section.\n🟢 (+10) Yearender : Iran through 2026 -- weathering war and sanctions\n🟢 (+10) Israel escalates military action in Lebanon with airstrikes in Bekaa\n🟢 (+10) Israel expands attacks on Lebanon , signals further escalation\n🟢 (+8) US politicians warn Donald Trump against Cuba invasion as Cuba president vows  no surrender\n🟢 (+8) Trump cites Cuban drones , missiles as threat in comments to Fox News\n\n↔️ <b>Scénario principal : RANGE</b> entre 3583 et 3709.\nAttendre la cassure de la semaine passée (3582 / 3708) ou les grosses news pour prendre une direction. Jouer les extrêmes du range, pas le milieu.\n\n<i>Outil d'aide à la décision, pas un conseil financier.</i>"
+  },
   {
    "ts": "2026-12-28T05:52:55.705071+00:00",
    "kind": "news",
@@ -8369,26 +8378,16 @@
    "ts": "2026-12-27T20:01:42.047468+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Israel escalates military action in Lebanon with airstrikes in Bekaa</b>\n📰 kosovarja-ks.com · Dim 27/12 20:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.kosovarja-ks.com/en/2026/12/israel-escalates-military-action-lebanon-airstrikes-bekaa/"
-  },
-  {
-   "ts": "2026-12-27T19:16:20.941745+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel carries out more strikes in Lebanon a day after killing Hezbollah commander</b>\n📰 CNN · Sam 26/12 22:38\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5"
-  },
-  {
-   "ts": "2026-12-27T19:16:20.192181+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US National Debt Surges to Record $40.87 Trillion: Implications for Bitcoin, Stock Markets, a Fed Pivot, and the 2027 Outlook</b>\n📰 Crowdfund Insider · Dim 27/12 19:56\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdnpFVXJnaEVoSGFKcmdWdTlVbVdzd0ZUUlFDZE9KZjdvMHdLSTh4R2J5ZV9ydVAweUNYalpVZE10eWRWWHpJSFpmT25sWWtlM3RzLTBhUVNUR2pHVGFEdFhMdVMtQTlwM2hRelRZZmlYZlFsYjdTLXVmM3FjZUt1Q1FOY0M5aXFpb050SEF6cDYtSUJwRUx6eDFRWUNqV3ZCbkFuQzIzdUhHQTVWVkl6ay1pekl2dzBhWGhWVUMzdXZWT2NXcldILWJKNENVSENwV0RaNlRXVDNsR3M2aUg0NTUzMEFhNU1rUFNqdHJQa1V1N2hEUHBsTnBrbklJUQ?oc=5"
   }
  ],
  "daily_forecast": {
-  "date": "2026-12-25T06:01:56.536186+00:00",
-  "text": "☀️ <b>PRÉVISION OR — VENDREDI 25/12</b>\nPrix : <b>3644.80</b>  ·  Biais du jour : <b>📉 BAISSIER</b> (-27/100)\n\n<b>Pourquoi :</b>\n🔴 Momentum or (vs MM50) : prix 3645 vs MM20 3701 / MM50 3850\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.85% vs Fed 4.14% → hausses anticipées\n🟢 Sentiment news 24h : 137 news notées, moyenne +0.17\n\n📏 <b>Range attendu aujourd'hui : ~99$</b> (ATR 98$ × profil du vendredi)\n\n📐 <b>Niveaux du jour</b>\nR2 3674.7 | R1 3646.7 | <b>Pivot 3614.1</b> | S1 3586.1 | S2 3553.5\nVeille : PDH 3642.2 / PDL 3581.6  ·  Semaine passée : 3770 / 3633\n\n📅 <b>Annonces du jour</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📊 <b>Stats réelles</b>\n• Le vendredi, l'or a fini en hausse <b>56%</b> du temps (302 jours, ~6.0 ans)\n• Hier : +0.31% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1042 cas)\n🕐 Le vendredi, plus HAUT du jour souvent vers 16h (14%), 17h (11%) · plus BAS vers 0h (12%), 16h (9%) (heure de Paris)\n🔄 Phase 2 (jeu→ven) : lun→mer = -59.3$, depuis mercredi +26.2$ → inversion en cours ✅\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n🎯 <b>Scénario principal — ventes sur rebond</b>\nZone de vente : Pivot 3614 → R1 3647\nObjectifs : S1 3586 → PDL 3582 → S2 3554\n❌ Invalidation : clôture H1 au-dessus de R1 3647\n\n🔁 <b>Alternatif</b> : cassure de R1 → achat vers PDH 3642 → R2 3675\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>",
+  "date": "2026-12-28T06:01:39.978812+00:00",
+  "text": "☀️ <b>PRÉVISION OR — LUNDI 28/12</b>\nPrix : <b>3618.20</b>  ·  Biais du jour : <b>↔️ RANGE / NEUTRE</b> (-14/100)\n\n<b>Pourquoi :</b>\n🟢 Sentiment news 24h : 200 news notées, moyenne +0.64\n🔴 Momentum or (vs MM50) : prix 3618 vs MM20 3700 / MM50 3839\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.85% vs Fed 4.14% → hausses anticipées\n\n🌏 <b>Session Asie</b> (depuis minuit) : -41.5$ · plus haut 3659.9 / plus bas 3597.5 (range 62$)\nDXY +0.17% sur la nuit\n⚠️ Plus bas de la veille (3621) déjà cassé\n\n📏 <b>Range attendu aujourd'hui : ~85$</b> (ATR 90$ × profil du lundi)\nDéjà fait en Asie : 62$ (73% du range attendu)\n\n📐 <b>Niveaux du jour</b>\nR2 3704.8 | R1 3675.7 | <b>Pivot 3648.6</b> | S1 3619.5 | S2 3592.4\nVeille : PDH 3677.6 / PDL 3621.4  ·  Semaine passée : 3708 / 3582\n\n📅 <b>Annonces du jour</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📊 <b>Stats réelles</b>\n• Le lundi, l'or a fini en hausse <b>51%</b> du temps (280 jours, ~6.0 ans)\n• Hier : +0.78% → après une veille normale, l'or a monté le lendemain <b>54%</b> du temps (1043 cas)\n🕐 Le lundi, plus HAUT du jour souvent vers 0h (14%), 15h (10%) · plus BAS vers 0h (20%), 2h (11%) (heure de Paris)\n🔄 Phase 1 (lun→mer) en cours : -41.5$ depuis l'ouverture de la semaine\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n⚠️ <b>Le prix (3618) est déjà sorti du range S1 3620 – R1 3676</b>.\n👉 Pas de contre-tendance : suivre la cassure tant que le prix reste sous S1.\n\n<i>Bilan prévision vs réalité ce soir à 22h. Pas un conseil financier.</i>",
   "ai": false
  },
  "weekly_forecast": {
-  "date": "2026-12-21T06:01:46.885007+00:00",
-  "text": "🗓 <b>PRÉVISION OR — SEMAINE DU 21/12/2026</b>\nPrix : <b>3676.80</b>  (-0.35% sur 5j)\n\n🧭 <b>Biais macro or : Baissier (-16/100)</b>\n🔴 Momentum or (vs MM50) : prix 3677 vs MM20 3697 / MM50 3883\n🟢 Sentiment news 24h : 156 news notées, moyenne +0.43\n🔴 Taux US 10 ans (5j) : +10 pb sur 5 jours\n🔴 Dollar (DXY 5j) : +0.37% sur 5 jours\n🟢 Positionnement COT (contrarian) : net spéculateurs 168 557 — percentile 3 ans 20%\n⚪ Peur marchés (VIX) : VIX 17.4\n\n📐 <b>Niveaux clés or</b>\nR2 3831.5 | R1 3754.7 | <b>Pivot 3693.7</b> | S1 3616.9 | S2 3555.9\nSem. passée : PH 3770.5 / PB 3632.7 / clôt. 3677.9\nRange hebdo moyen (10 sem.) : <b>241$</b> | ATR jour : 107.6$\n\n📅 <b>News éco de la semaine</b>\n🔥 Mer 23/12 14:30 — USD Core PCE Price Index m/m (prév. 0.2%)\n• Mer 23/12 14:30 — USD Final GDP q/q (prév. 4.3%)\n🔥 Ven 25/12 00:30 — JPY Tokyo Core CPI y/y (prév. 3.2%)\n\n🔄 <b>Cycle hebdo (sur 313 semaines)</b>\nInversion jeu→ven vs lun→mer : <b>50.2%</b> des semaines (<b>53.5%</b> si lun→mer est fort, > 24$)\nRetracement médian quand ça inverse : 90.4%\nPlus haut de la semaine le plus souvent : Ven (31.6%) | plus bas : Lun (32.3%)\n\n📰 <b>Ce qui a bougé ce week-end / fin de semaine</b>\n🟢 (+8) Ukraine attacks Putin’s bridge to occupied Crimea, suspending rail traffic\n🟢 (+8) U.S.-Israeli strikes on Iran picked as Kyodo News' top international story of 2026\n🟢 (+8) Trump Says Three-Point Rate Cut Could Generate $20 Trillion Over Decade\n🟢 (+8) US Senate will probe how Trump took US to war in Iran, senior lawmaker says\n🟢 (+8) Trump Claims Rate Cuts Could Generate 20 Trillion Dollars\n🟢 (+8) ‘One last chance to fix’: Ex-Israeli defence minister claims Eisenkot blocked planned US-Israel strike on Iran over political fears | World News\n\n📉 <b>Scénario principal : BAISSIER</b>\nLun→mer : chercher des ventes sur rebond vers 3694 / 3755, objectifs 3617 puis 3556.\nJeu→ven : si la baisse lun→mer est forte, retour possible vers le pivot.\n❌ Invalidation : clôture journalière au-dessus de 3755.\n\n<i>Outil d'aide à la décision, pas un conseil financier.</i>",
+  "date": "2026-12-28T06:01:39.016632+00:00",
+  "text": "🗓 <b>PRÉVISION OR — SEMAINE DU 28/12/2026</b>\nPrix : <b>3618.20</b>  (-1.62% sur 5j)\n\n🧭 <b>Biais macro or : Neutre (-14/100)</b>\n🟢 Sentiment news 24h : 200 news notées, moyenne +0.64\n🔴 Momentum or (vs MM50) : prix 3618 vs MM20 3700 / MM50 3839\n🔴 Fed (2 ans vs taux Fed) : 2 ans 4.85% vs Fed 4.14% → hausses anticipées\n🔴 Taux réels 10 ans (20j) : 2.86% (+0.07 sur 20j)\n🔴 Taux US 10 ans (5j) : +6 pb sur 5 jours\n🟢 Positionnement COT (contrarian) : net spéculateurs 169 813 — percentile 3 ans 21%\n\n📐 <b>Niveaux clés or</b>\nR2 3771.8 | R1 3709.3 | <b>Pivot 3645.4</b> | S1 3582.9 | S2 3519.0\nSem. passée : PH 3708.0 / PB 3581.6 / clôt. 3646.7\nRange hebdo moyen (10 sem.) : <b>239$</b> | ATR jour : 89.8$\n\n📅 <b>News éco de la semaine</b>\n🔥 Mer 30/12 09:00 — EUR Spanish Flash CPI y/y (prév. 3.7%)\n🔥 Mer 30/12 20:00 — USD FOMC Meeting Minutes\n\n🔄 <b>Cycle hebdo (sur 313 semaines)</b>\nInversion jeu→ven vs lun→mer : <b>50.2%</b> des semaines (<b>53.5%</b> si lun→mer est fort, > 24$)\nRetracement médian quand ça inverse : 90.4%\nPlus haut de la semaine le plus souvent : Ven (31.6%) | plus bas : Lun (31.9%)\n\n📰 <b>Ce qui a bougé ce week-end / fin de semaine</b>\n🟢 (+10) Iran called the deadly strike on Hezbollah commander Mohammad Ali Sharaf a \"terrorist act,\" while Lebanon's president condemned the latest Israeli attacks as a \"dangerous escalation.\" | via ANC 24/7\n\nLink to the full story in the comments section.\n🟢 (+10) Yearender : Iran through 2026 -- weathering war and sanctions\n🟢 (+10) Israel escalates military action in Lebanon with airstrikes in Bekaa\n🟢 (+10) Israel expands attacks on Lebanon , signals further escalation\n🟢 (+8) US politicians warn Donald Trump against Cuba invasion as Cuba president vows  no surrender\n🟢 (+8) Trump cites Cuban drones , missiles as threat in comments to Fox News\n\n↔️ <b>Scénario principal : RANGE</b> entre 3583 et 3709.\nAttendre la cassure de la semaine passée (3582 / 3708) ou les grosses news pour prendre une direction. Jouer les extrêmes du range, pas le milieu.\n\n<i>Outil d'aide à la décision, pas un conseil financier.</i>",
   "ai": false
  },
  "ny_update": {
