@@ -814,8 +814,6 @@
   }
  },
  "seen_news": [
-  "b472147e89d6",
-  "ae5810e71fde",
   "9fa7eedb2f3a",
   "9cd9f45cd864",
   "6e1d96ae2ba5",
@@ -3813,7 +3811,9 @@
   "b49ec02bf457",
   "a624f3d01603",
   "113f2b639e70",
-  "507e78021f96"
+  "507e78021f96",
+  "b025243e1e3a",
+  "6ff4fcbe01b4"
  ],
  "news": [
   {
@@ -7669,7 +7669,7 @@
   "news|b49ec02bf457": 1798462898.6527956,
   "rep|update|2026-12-28": 1798462900.5208983
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-17": {
@@ -8155,6 +8155,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T13:16:25.845980+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Sentiment news 24h (+18), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
+  },
+  {
    "ts": "2026-12-28T13:01:39.740499+00:00",
    "kind": "ny_update",
    "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:01</b>\nPrix : <b>3606.10</b>  (-12.1$ depuis la prévision de ce matin)\nPrévision du matin : ↔️ RANGE / NEUTRE (-14) → maintenant -15 (Baissier)\n⚠️ Range CASSÉ → suivre la cassure\n📏 Range fait : 62$ sur ~85$ attendus (73%) → journée déjà bien remplie\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) U.S. launches airstrikes on Cuba, a major escalation after threatening the island for months\n🟢 (+10) Trump says U.S. has launched strikes on Cuba in a major escalation\n🟢 (+10) Taiwan rejects Trump's invasion warning as US-China chip tensions escalate\n🟢 (+10) Trump claims US destroyed Cuba drone , missile programme in military strike , warns against retaliation"
@@ -8448,11 +8453,6 @@
    "ts": "2026-12-28T09:18:17.620218+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>BREAKING : Trump Announces U . S . Military Strike Against Cuba</b>\n📰 1190talkradio.iheart.com · Lun 28/12 09:45\n🧠 Choc militaire inattendu stimulant instantanément la demande d'or refuge. [IA]\n🔗 https://1190talkradio.iheart.com/content/2026-12-28-breaking-trump-announces-us-military-strike-against-cuba/"
-  },
-  {
-   "ts": "2026-12-28T09:18:16.824064+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>Trump says U . S . launched  precision strike  against Cuba</b>\n📰 southcarolinapublicradio.org · Lun 28/12 09:45\n🧠 Action cinétique américaine imprévue générant de fortes tensions géopolitiques globales. [IA]\n🔗 https://www.southcarolinapublicradio.org/news/2026-12-28/trump-says-u-s-launched-precision-strike-against-cuba"
   }
  ],
  "daily_forecast": {
