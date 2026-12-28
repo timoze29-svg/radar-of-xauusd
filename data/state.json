@@ -814,7 +814,6 @@
   }
  },
  "seen_news": [
-  "5d2c46521615",
   "027d86b0c7c0",
   "1201e772715d",
   "bcf5717f9bea",
@@ -3813,7 +3812,8 @@
   "aff30468a66f",
   "b79c01b355ce",
   "6f602210aae7",
-  "f69d776627e1"
+  "f69d776627e1",
+  "863644569242"
  ],
  "news": [
   {
@@ -7586,9 +7586,10 @@
   "news|2f4de75ab7f5": 1798432285.2709622,
   "news|e097dcc6b456": 1798432286.1894367,
   "brk|DXY|pdh|up|2026-12-27": 1798432287.2377565,
-  "news|6f602210aae7": 1798434101.2384443
+  "news|6f602210aae7": 1798434101.2384443,
+  "brk|COPPER|pwh|up|2026-12-28/2027-01-03": 1798434973.584323
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-16": {
@@ -8074,6 +8075,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T05:16:14.607297+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -13)\nMoteurs principaux : Sentiment news 24h (+19), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
+  },
+  {
+   "ts": "2026-12-28T05:16:13.584389+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Cuivre</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 5.4610 → prix : <b>5.4875</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.55 | 60j 0.64"
+  },
+  {
    "ts": "2026-12-28T05:01:42.326786+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -17)\nMoteurs principaux : Sentiment news 24h (+19), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
@@ -8362,16 +8373,6 @@
    "ts": "2026-12-27T18:31:37.566105+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Report : Secret study says Air Force wasnt ready for Iran war , risks China conflict</b>\n📰 wcti12.com · Dim 27/12 18:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://wcti12.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict"
-  },
-  {
-   "ts": "2026-12-27T18:31:36.432831+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel Launches New Strikes in Lebanon After Killing Hezbollah Military Chief</b>\n📰 theepochtimes.com · Dim 27/12 18:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.theepochtimes.com/world/israel-launches-new-strikes-in-lebanon-after-killing-hezbollah-military-chief-6141693"
-  },
-  {
-   "ts": "2026-12-27T18:31:35.651490+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US popularity among Japanese falls to record low amid Iran war</b>\n📰 Nikkei Asia · Dim 27/12 19:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0doMGVQWkVPSTNxTTBWVTdjQUJqbW5rUkZNc0pvUExTeUtYZEpxYnd0UGZKMTFVZlhzVEFmMTNfWVdRZG9VQWUzcC1rbl9Zc3NzbXVCTVZOTVdybEFMelNEd05YZGlDTHEzc3ZFTmQ0UUJ5M1N4T2NCRjlWYl9ZQzVDVVFfQjktNXZVME42M0RvY2hUZlBITWYtOTRhUkVyQ1V1RHJKOWlWS0FtMXVYWmRnWlpNMVZRMHhN?oc=5"
   }
  ],
  "daily_forecast": {
