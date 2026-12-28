@@ -825,8 +825,6 @@
   }
  },
  "seen_news": [
-  "b8f6b140401e",
-  "3c530618050a",
   "cf108bad3e81",
   "792927817d2c",
   "deb7f43664dc",
@@ -3824,9 +3822,23 @@
   "be3cc8139a2f",
   "1cf4141c86f5",
   "9f07319b1048",
-  "52442220286f"
+  "52442220286f",
+  "0da14fae13ad",
+  "456e844d6157"
  ],
  "news": [
+  {
+   "title": "Gold Price Falls Below $3,600 After the US Strike on Cuba as the Dollar Gains",
+   "source": "FinanceFeeds",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1FqV1F2MWktNDhKZDJVdEJ4YXdIc3NSUWc4Wk9LVWVlNWVjRkR5aWRRVEdPV0xfOG5wNEQwSzBGbUZlSGRPZFRrR2NDeXprblphdGpGa0dEa3Z4RTZVRk5mYUVLcjB5OUlQeWtqQU91Mi1QOTl0ZEl3YjVVbnZ0SVprYTlmR3lfamdXMFJrWHVVRjNNSDZza25qRjNEajFKTFo0?oc=5",
+   "published": "2026-12-28T22:27:51+00:00",
+   "id": "0da14fae13ad",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "PSX sheds 487 points on lack of triggers",
    "source": "The Express Tribune",
@@ -3838,30 +3850,6 @@
    "cat": "autre",
    "raison": "aucun déclencheur",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump calls the Fed the ‘biggest and most dangerous enemy’ and demands lower rates",
-   "source": "astig.ph",
-   "theme": "Fed",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONjVpUDFNYnFPdjFROU1vSFY2WldSRFlDSmhiR3VLVE5JMUxFRF9UQ1BiZG9BYVQ3T0gxbUxTemViUGl0QzNON004VU1nbjVicG90SmVZb0t4dHdYMWNLMEw4ZHBhTnI2aWdsOHZVSjgyLTRLbHdlbkRfdEZCYk9HRDJtWQ?oc=5",
-   "published": "2026-12-28T22:12:52+00:00",
-   "id": "9f07319b1048",
-   "impact": 0,
-   "cat": "autre",
-   "raison": "aucun déclencheur",
-   "method": "mots-clés"
-  },
-  {
-   "title": "How the U.S. Used Ukraine",
-   "source": "Home ❧ Current Affairs",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93LXZmcThPWFNTQWhwQVBLTGtYNGJ2cVllaGZXSjZxUlpFQzg0ZFJRc0pCMTdyRjVsYjVDbFM1ekdFMlVmdjR2MVdWS3p0WkVJbXpxTk9hdWRMTEE4VWxiZE9DeU11dmNUang3eURueWlMaGVjeHVZc0kzYw?oc=5",
-   "published": "2026-12-28T21:31:27+00:00",
-   "id": "6d2f1dca224d",
-   "impact": 0,
-   "cat": "géopolitique",
-   "raison": "Article d'opinion sans déclencheur immédiat pour orienter les flux de capitaux.",
-   "method": "IA"
   },
   {
    "title": "The enemy is watching: Israel faces mounting security threats as internal divisions deepen",
@@ -4327,6 +4315,18 @@
    "published": "2026-12-28T19:30:58+00:00",
    "id": "838c3d992793",
    "impact": 2,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "‘We were all lied to’: Trump’s Cuba strikes reopen MAGA wounds",
+   "source": "Politico",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNODI1eEl5YlloNk9hU0s4QUFOd1ZncUdXbWJPdWx6S2cxVGNTX1lXdlgyQ1psbDhlcGJpNHMzb09XanVkV2lvbVI1bkVCbFVGUm1laWZsZUJVVHFEd19Rc3JyYUR1OFh0TzFmRERjUmZUeHJEMk5HYl9jMVFPMkVpTDJEUGlhYlpKTV9CUVRBei1mUndPcGJ5ODV6Yw?oc=5",
+   "published": "2026-12-28T19:18:00+00:00",
+   "id": "456e844d6157",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6229,10 +6229,6 @@
   }
  ],
  "fired": {
-  "news|e049a9455d1c": 1796681770.5509999,
-  "news|a6d2aad64e16": 1796683569.0592623,
-  "news|884858adbd5d": 1796683569.9105258,
-  "news|4021bdd4e5d5": 1796683570.7551906,
   "news|b01416bc55fd": 1796684498.6272182,
   "news|7aa7871a413d": 1796688973.572237,
   "news|531866298cdf": 1796693487.8721116,
@@ -7780,7 +7776,8 @@
   "rep|recap|2026-12-28": 1798491713.5461311,
   "news|c1c743def1d0": 1798492588.9922388,
   "news|1ba9b2ed47cc": 1798493497.58182,
-  "news|d36ed109b345": 1798495305.0934858
+  "news|d36ed109b345": 1798495305.0934858,
+  "news|456e844d6157": 1798497973.007977
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8268,6 +8265,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T22:46:13.008061+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>‘We were all lied to’: Trump’s Cuba strikes reopen MAGA wounds</b>\n📰 Politico · Lun 28/12 20:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxNODI1eEl5YlloNk9hU0s4QUFOd1ZncUdXbWJPdWx6S2cxVGNTX1lXdlgyQ1psbDhlcGJpNHMzb09XanVkV2lvbVI1bkVCbFVGUm1laWZsZUJVVHFEd19Rc3JyYUR1OFh0TzFmRERjUmZUeHJEMk5HYl9jMVFPMkVpTDJEUGlhYlpKTV9CUVRBei1mUndPcGJ5ODV6Yw?oc=5"
+  },
+  {
    "ts": "2026-12-28T22:01:45.093570+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump calls Cuba strikes a success: ‘We got the motherlode’</b>\n📰 NewsNation · Lun 28/12 19:13\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMif0FVX3lxTE1vaHJuUmhXV21IcXFFY2RkQmtESV8wTjdDSjJBUWhVUkJEX2F2M2FBdnViVTdqX09WdEEtNTJ0cjRuaGhtcFZGNkFUUmRackFWTUgzclA3YU9QQko3aC0xNjMyVnNTOWhfdVVkcnVHVWRSWTAxc0M5M0l6R3dnR1HSAYQBQVVfeXFMTUtmbElDdFg5SElzNnFZSTF2V29vSWFpMnczdEkySHEzUmFqbGhfckVnWUZDcnJ6SkY2enZNeDVhYkpPZGkwWTNnOElhWEltLXp1SnplTF80ZE02UEtCOXZocmZUQUdFbUxFTVI1a3NzUFRZbDRoY1RJTXo3QlVQNUhQY0xt?oc=5"
@@ -8561,11 +8563,6 @@
    "ts": "2026-12-28T17:46:17.189475+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Cuba strikes spark fury , cheers in US Congress</b>\n📰 breitbart.com · Lun 28/12 18:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.breitbart.com/news/trump-cuba-strikes-spark-fury-cheers-in-us-congress/"
-  },
-  {
-   "ts": "2026-12-28T17:46:16.384988+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more</b>\n📰 kjrh.com · Lun 28/12 18:15\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://www.kjrh.com/politics/how-2026-reshaped-us-politics-maduros-capture-a-tariff-showdown-war-with-iran-and-a-blue-midterm-wave"
   }
  ],
  "daily_forecast": {
