@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798444881.4950666,
+   "ts": 1798448483.4911568,
    "data": [
     {
      "title": "Spanish Flash CPI y/y",
@@ -814,10 +814,6 @@
   }
  },
  "seen_news": [
-  "a516c3612b97",
-  "48aac9811de8",
-  "c73047feff74",
-  "100ec53478e3",
   "fa205d4a13f5",
   "22adc01cb5b1",
   "4a7d08160d5d",
@@ -3813,7 +3809,11 @@
   "d50e3e95ae5b",
   "415c4a000a98",
   "f6490b21221d",
-  "5404c178523b"
+  "5404c178523b",
+  "e7a2116f73e1",
+  "eb56c0f7da2f",
+  "21ee181ab6e7",
+  "20a88b2db073"
  ],
  "news": [
   {
@@ -3827,6 +3827,18 @@
    "cat": "géopolitique",
    "raison": "Action militaire américaine renforçant l'incertitude globale et stimulant la demande de valeur refuge.",
    "method": "IA"
+  },
+  {
+   "title": "Gold Weekly Forecast: Fed Rate Hike Bets Fuel Year-End Selloff",
+   "source": "FXEmpire",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1I5SEMyYkp3TEVGUXZ6SHJNVUVBR0ZCb3JVSTY2UFhvVzFZSEE2QjNMNm1RejRxRFRrVXZORE9IM2hCckpBN1lDOFNGN1RnWHBFZUFrMFlWd3FQN1VSa0otTHYxTnI5bV9hQk9JenNwbzA3Uk44TDJaNGdMeVBYc2ZfMDY1WVd4SEo3MWxobUJjRUlSdWxmekFaelBWVXlaUFRJNFY1dDh6dDZqTm1xZFBn?oc=5",
+   "published": "2026-12-28T08:34:14+00:00",
+   "id": "e7a2116f73e1",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
   },
   {
    "title": "Trump calls Federal Reserve 'biggest enemy' of US, worse than China or Russia",
@@ -4150,6 +4162,18 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+   "source": "Reuters",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWVJTFVQaWE3MWZDTVVjTmdhRk83MUE4ZDNYcFJWTm1LYXMtNkxPa1VjTUdoN0ZHQnR6Y3M5WGhMUVNLYnZaWUJDX2FzdktrYXNpbkJCTWN2MXNUQWo3NHI1X2JJRV85WlRkR3NxeXBFQlA2XzJxNEpIT1dXT0RDSGV5aE1nX2tiTGExYml5TkwxUUE4R2RZMW5LU2xsSzNwUF9pakZ2TQ?oc=5",
+   "published": "2026-12-28T06:47:39+00:00",
+   "id": "21ee181ab6e7",
+   "impact": -5,
+   "cat": "géopolitique",
+   "raison": "baissier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6191,30 +6215,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Iran boosts military spending as war squeezes finances",
-   "source": "newcastleherald.com.au",
-   "theme": "Géopolitique",
-   "link": "https://www.newcastleherald.com.au/story/9414327/iran-boosts-military-spending-as-war-squeezes-finances/",
-   "published": "2026-12-27T13:30:00+00:00",
-   "id": "ce26f2035ed9",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "IDF strikes Hezbollah weapons depot and former missile plant",
-   "source": "israelnationalnews.com",
-   "theme": "Géopolitique",
-   "link": "https://www.israelnationalnews.com/flashes/701632",
-   "published": "2026-12-27T13:30:00+00:00",
-   "id": "f46688eac840",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7615,7 +7615,8 @@
   "news|111aeb67e232": 1798446847.086595,
   "news|3ab336f46d45": 1798446848.0682473,
   "news|7c4742a19eac": 1798446849.0574315,
-  "news|8c0dacf3b728": 1798446850.0439982
+  "news|8c0dacf3b728": 1798446850.0439982,
+  "news|e7a2116f73e1": 1798448519.5498254
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8103,6 +8104,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T09:01:59.549916+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold Weekly Forecast: Fed Rate Hike Bets Fuel Year-End Selloff</b>\n📰 FXEmpire · Lun 28/12 09:34\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1I5SEMyYkp3TEVGUXZ6SHJNVUVBR0ZCb3JVSTY2UFhvVzFZSEE2QjNMNm1RejRxRFRrVXZORE9IM2hCckpBN1lDOFNGN1RnWHBFZUFrMFlWd3FQN1VSa0otTHYxTnI5bV9hQk9JenNwbzA3Uk44TDJaNGdMeVBYc2ZfMDY1WVd4SEo3MWxobUJjRUlSdWxmekFaelBWVXlaUFRJNFY1dDh6dDZqTm1xZFBn?oc=5"
+  },
+  {
    "ts": "2026-12-28T08:50:34.592080+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -15)\nMoteurs principaux : Sentiment news 24h (+18), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
@@ -8396,11 +8402,6 @@
    "ts": "2026-12-28T01:16:17.392815+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>USD/JPY</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 162.024 → prix : <b>162.031</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.29 | 60j 0.05"
-  },
-  {
-   "ts": "2026-12-28T01:16:16.375830+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Taiwan Warning: Why He Calls a Chinese Attack \"Inevitable\" and What It Means</b>\n📰 Diplomacy and Law · Lun 28/12 02:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sUW0wU2wyc3FScUoteVJISmkybUpwWDc3MGM0RlV2UzZZZXVwWEZzZjBlTjFUNGF2VXVmMFhhZlQ2STdlREZUd21LdXNYMlpnYUwtV0s5N0VBeUhWdlE?oc=5"
   }
  ],
  "daily_forecast": {
