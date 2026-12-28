@@ -814,11 +814,6 @@
   }
  },
  "seen_news": [
-  "2fc7a19cc506",
-  "e071c5932977",
-  "3fdc2a60523c",
-  "27228da24442",
-  "646a04cb0cc7",
   "7ebae5d02a03",
   "c603116b1e79",
   "380a71790fe0",
@@ -3813,7 +3808,12 @@
   "4af9575ff674",
   "e097dcc6b456",
   "2f4de75ab7f5",
-  "894aeccefbb8"
+  "894aeccefbb8",
+  "e72cdedf510e",
+  "2785681f7fc1",
+  "4ac59e0540f8",
+  "2fc0aa1c4f7b",
+  "aff30468a66f"
  ],
  "news": [
   {
@@ -7589,7 +7589,7 @@
   "news|e097dcc6b456": 1798432286.1894367,
   "brk|DXY|pdh|up|2026-12-27": 1798432287.2377565
  },
- "last_bias_label": "Baissier",
+ "last_bias_label": "Neutre",
  "initialized": true,
  "forecasts": {
   "2026-11-16": {
@@ -8075,6 +8075,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T04:46:24.557527+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Sentiment news 24h (+19), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
+  },
+  {
    "ts": "2026-12-28T04:31:27.237800+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 106.36 → prix : <b>106.37</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.61 | 60j -0.24"
@@ -8368,11 +8373,6 @@
    "ts": "2026-12-27T18:31:34.065538+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Direct Talks: Vance and Bessent Sent Message to Avoid Escalation</b>\n📰 ClashReport · Dim 27/12 19:25\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxObEJLN05NQlNzb3RXWmxvUV80NjEybGRXc0pqVE1vOGctVDBhZC1WaUZ5aGVwT0FydEkyVnlZRk9HMmlkTk1XWHFZVXlQTkNBTTV0LXNuUTlSOHFOQVRoQmFoNnJPd1R3LW1OVmtCeWx4LWIxcnhwOXhSbU9ObjdaR3hiUXNHem93SHBEcDFyYi00Z3lkMFdXYm00OS1fX1h4dHJaYUFSVWVIRTZpNVNEM3VBS1dGTDBfblBvOTVodjNtUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-27T18:16:16.068155+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"</b>\n📰 Axios · Dim 27/12 19:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMickFVX3lxTE0wRDFZaXFaUVhmODB3NHFGZ0RjS0FsY3padTBtTUpkQ1pfRE9TM3Z1dzlOejBXSDl1RW4xNXFqLUVpX2hma055cGM2c2VEMktyajdSaXFfaEUyV0FWZ3R3RDE4WEdzZkxNTFdpUkZ4b0ZMQQ?oc=5"
   }
  ],
  "daily_forecast": {
