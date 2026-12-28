@@ -825,12 +825,6 @@
   }
  },
  "seen_news": [
-  "fa3b30bcf21a",
-  "5b0bca9d5b71",
-  "d58d93be0b7a",
-  "d80b9c401710",
-  "84b77221c191",
-  "4b06169ea03b",
   "2bb2a8a99982",
   "2d9002508f79",
   "35a59bb1e99c",
@@ -3824,9 +3818,39 @@
   "1007454bbf78",
   "21f059fd8150",
   "1ba9b2ed47cc",
-  "6b3c6e18b90e"
+  "6b3c6e18b90e",
+  "fd44bc9a09da",
+  "48bca2f58a1d",
+  "f3913aec93af",
+  "73b8f831f261",
+  "49f291762c2f",
+  "6d2f1dca224d"
  ],
  "news": [
+  {
+   "title": "How the U.S. Used Ukraine",
+   "source": "Home ❧ Current Affairs",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93LXZmcThPWFNTQWhwQVBLTGtYNGJ2cVllaGZXSjZxUlpFQzg0ZFJRc0pCMTdyRjVsYjVDbFM1ekdFMlVmdjR2MVdWS3p0WkVJbXpxTk9hdWRMTEE4VWxiZE9DeU11dmNUang3eURueWlMaGVjeHVZc0kzYw?oc=5",
+   "published": "2026-12-28T21:31:27+00:00",
+   "id": "6d2f1dca224d",
+   "impact": 0,
+   "cat": "géopolitique",
+   "raison": "Article d'opinion sans déclencheur immédiat pour orienter les flux de capitaux.",
+   "method": "IA"
+  },
+  {
+   "title": "The enemy is watching: Israel faces mounting security threats as internal divisions deepen",
+   "source": "Ynetnews",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6UHc1X053MTRYNWVfclAzR1I0M2k1YmZ6ZDBYOXpJSkxONFVsS1ZTZnE2bEZFS2ZtczFjel9FRzlaMUg3MkdHMEJ6OVRaMWtONklnMDN3?oc=5",
+   "published": "2026-12-28T21:31:16+00:00",
+   "id": "f3913aec93af",
+   "impact": 1,
+   "cat": "géopolitique",
+   "raison": "Tensions régionales et fragilité interne alimentant modérément la recherche de valeur refuge.",
+   "method": "IA"
+  },
   {
    "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
    "source": "Reuters",
@@ -3834,10 +3858,10 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
    "published": "2026-12-28T21:24:13+00:00",
    "id": "1ba9b2ed47cc",
-   "impact": 8,
+   "impact": 3,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Escalade militaire directe des États-Unis stimulant la demande pour la valeur refuge.",
+   "method": "IA"
   },
   {
    "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
@@ -3846,10 +3870,22 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOek15Y281VUZsSTBqMGRkZUk2Z2RnT3BURGtHejEwMnk5MkNCNnp1RllXSU5JZ01kX241ejhIWkhwZDdUVXJ1NW45WGZkcTA2VlBRQnZmeVdKYTNSXy1hT2N6RVhlakVDcUh1ekVHb2JJQ2N6UXNYaC1HMGwzalFwaHpCYzRUQ1VjUEZhdHNKUWtlemhoOHkzT242WmpBQ3NBcTRuNEFqUlNjeVEwYTl5RXFjakpyLTE1V19sT0VOTmk2TVFDTnc?oc=5",
    "published": "2026-12-28T20:59:00+00:00",
    "id": "c1c743def1d0",
-   "impact": -8,
+   "impact": -2,
    "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
+   "raison": "Persistance des hausses de taux de la Fed défavorable aux actifs sans rendement.",
+   "method": "IA"
+  },
+  {
+   "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
+   "source": "Fox News",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXVscjNoZmcwWFZ6OUNPcDBrOFA3RU16eFI5WGtObTlDaFlSY3FTX3NLWlFidFl3UG9XaUpmYktrTm45b0RJTGZlVHJiMDNha3BELVdtYlZuR1ZmQkM5endWZUR0Tkg2dnJJbW5YeDlDdkx2cWp4LTBoNzhFLXc4MkN3MVJudjVnYlVCUVE1ck41cVlwbTFCM3VYcTJKY3oyZ2Rv0gGoAUFVX3lxTE5WaUdsdVZMZUVDdjFPN3NPdHNBR1ZVdVVJMndwRDExeTNUZmNhNmJhRWxPX29vaEtoR3drVUZHM1Yyc1pPZHdnTk0xalQxSWFMNVhLbEVsZ2NUeW5YUlVseWtEcE1UX2xDaE1qUkg1aXNibnNjMTg4bU01eGk3QURPSXg1enhtSElIODFaQ3N5aEw3RXUyYWJDdVZTNXU0andOX1FKTklLdg?oc=5",
+   "published": "2026-12-28T20:52:52+00:00",
+   "id": "fd44bc9a09da",
+   "impact": 3,
+   "cat": "géopolitique",
+   "raison": "Rhétorique agressive envers Pékin et Téhéran alimentant la prime de risque géopolitique.",
+   "method": "IA"
   },
   {
    "title": "US Dollar Forecast: Are the US Strikes on Cuba a Non-Event?",
@@ -3858,10 +3894,22 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVFfUkRnUDcwcEZHWnduSEtLcUdGcDd1Ty15QnVSR0ZpMFY2dE81dzRORGJzT1BWTVZGaFl3YUZiWmtYNmw2ZkwtR2VqcVFKRTY3ZlVlUUMzZkNmTjFZOF9tWWt4MkhKSFJnNGFqUGd3UDJSTXlpTmVqT3lHeUNvYVNpVlRFSmJNQzFLdVRMZndDUlZtbjZaTzlaRDJRbmlCZW14WXl3Zw?oc=5",
    "published": "2026-12-28T20:51:45+00:00",
    "id": "1007454bbf78",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "impact": 0,
+   "cat": "dollar",
+   "raison": "Marché des changes considérant l'événement comme marginal, impact négligeable sur l'or.",
+   "method": "IA"
+  },
+  {
+   "title": "Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey",
+   "source": "ET Manufacturing",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUWIzNVZEMUtJUk9RaU5mMzV4RFZXRXh6UUFOOVdWVEx2UGpvVDRHd0pGRkZyYkVoSmFVdF85UXdzcW5IRVNVeS04Mi1pRXVvcERKZ0hWTWpQUm1qcWl4czl0Z2hydTlKSFVrOE1xNk9HVENxVmNwSDRrLVc4UlhTN0xKWXV5dDh1R3h5QjZFRHRXbGRHajBPT1VFN01IbFVLT3Z5Y2pLeEloc3Npa0t6WG5PVVpub2VhQWlpWkFDT0lveGVabXZySFJCNkxZejYyTkMzbklyUzAtQU5Ga2RGU1B0SGtfNmZyQUFVSkVvdk0zZ9IB9wFBVV95cUxORG0xU1ZqRERZM1BRR29XbkVycVRRdWMzMGhNOVI0bXJIRU81bUcyZ3dZUEpLdV8xeG1oUDZqTVFQMUc4S2VETWRGdmZSZ3AwSTh4cU5Zckh6VVdLTlNaaXBTWHV0S2NwV1BTbmJBM2Z4MnpZU3lhbzFyaDBHNms0a2w1XzFZTjZhNFp4VzZDYjlkOTlMUnIyUzU0d2JkMHFMRFQzeFBkaW0yX3BQVnBIQUVkUVplekczVW5xWFZPa3hva1pXZ3ppRFdWazdEQndNQlBRSWVPb3lNN2hNYmtzRnV3b3lLVFpwTDVBbk1oVEFhV3JmVnNN?oc=5",
+   "published": "2026-12-28T20:48:45+00:00",
+   "id": "49f291762c2f",
+   "impact": 1,
+   "cat": "autre",
+   "raison": "Croissance indienne robuste soutenant structurellement la demande physique d'or des ménages.",
+   "method": "IA"
   },
   {
    "title": "President Trump has now launched military strikes against eight countries since returning to office.\n\nThe strikes across the globe, and in particular the campaign against Iran, go against Trump’s 2024 campaign promise that he would not engage in new wars. https://wapo.st/3WayVjF",
@@ -3870,22 +3918,10 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb0RvbHQ5YkV2bGFqYUNyQ29iQmczQmoxMC1JVkw2OUVMTUU1SWxyUmlPbElsN0lzbFBmT0FRYzc0OWhPbG9TMExpU0tlbzBMQ3RhVC1xUkZzZWxQXzVWNmRjZ0lXVHFleG5vaVJLS00tWGFNT2ZZYWtWUFBHcmlnV083aVVmN1BYbXoxeDZUNEpRX1diYnZKcGY3SGEzUEdMNUp2WW1XQjRuNW5yQ1ZJem43X2lRbk0ycE9fcm53OHF5UHBzUE9LQzdTNzhLbS04VVhId3pNV2NuR2RSaUE?oc=5",
    "published": "2026-12-28T20:40:01+00:00",
    "id": "f1e8870bec94",
-   "impact": -4,
+   "impact": 4,
    "cat": "géopolitique",
-   "raison": "désescalade (attaque écartée / reportée) → baissier or",
-   "method": "mots-clés"
-  },
-  {
-   "title": "US strike on Cuba was likely a violation of international law , experts say",
-   "source": "kktv.com",
-   "theme": "Géopolitique",
-   "link": "https://www.kktv.com/world/us-strike-on-cuba-was-almost-certainly-a-violation-of-international-law-experts-say",
-   "published": "2026-12-28T20:30:00+00:00",
-   "id": "d26a4ef28509",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Multiplication des interventions militaires et risque iranien renforçant la prime de risque globale.",
+   "method": "IA"
   },
   {
    "title": "President Donald Trump claims US wiped out Cuba drone arsenal in  successful  strikes ; Havana disputes scale",
@@ -3894,10 +3930,10 @@
    "link": "https://www.ibtimes.co.in/president-donald-trump-claims-us-wiped-out-cubas-drone-arsenal-successful-strikes-havana-909573",
    "published": "2026-12-28T20:30:00+00:00",
    "id": "33ff775b003c",
-   "impact": 8,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Confirmation d'actions militaires maintenant un fond modéré d'aversion au risque.",
+   "method": "IA"
   },
   {
    "title": "Explainer : What behind Israel latest strikes in Lebanon and Gaza ?",
@@ -3906,22 +3942,10 @@
    "link": "http://www.bignewsnetwork.com/news/279530404/explainer-what-behind-israel-latest-strikes-in-lebanon-and-gaza",
    "published": "2026-12-28T20:30:00+00:00",
    "id": "992ee105adba",
-   "impact": 3,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Montana congressional delegation responds to Cuba strikes",
-   "source": "kxlf.com",
-   "theme": "Géopolitique",
-   "link": "https://www.kxlf.com/news/montana-politics/montana-congressional-delegation-responds-to-cuba-strikes",
-   "published": "2026-12-28T20:30:00+00:00",
-   "id": "c32f96401f3b",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Persistance des tensions au Proche-Orient soutenant timidement le métal jaune.",
+   "method": "IA"
   },
   {
    "title": "Donald Trump says  were not finished  after US attack on Cuba | Harwich and Manningtree Standard",
@@ -3930,10 +3954,10 @@
    "link": "https://www.harwichandmanningtreestandard.co.uk/news/national/26850173.donald-trump-says-were-not-finished-us-attack-cuba/",
    "published": "2026-12-28T20:30:00+00:00",
    "id": "b949e11baf98",
-   "impact": -4,
+   "impact": 2,
    "cat": "géopolitique",
-   "raison": "désescalade (attaque écartée / reportée) → baissier or",
-   "method": "mots-clés"
+   "raison": "Menaces de frappes futures alimentant l'incertitude et les achats de précaution.",
+   "method": "IA"
   },
   {
    "title": "Putin admits  responsibility  for missile entering Finland",
@@ -3942,22 +3966,10 @@
    "link": "https://www.hindustantimes.com/world-news/us-news/putin-admits-responsibility-for-missile-entering-finland-101798484269399.html",
    "published": "2026-12-28T20:30:00+00:00",
    "id": "a60cbdd00136",
-   "impact": 8,
+   "impact": 3,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Anti - Muslim attacks dominated right - wing media in 2026",
-   "source": "mediamatters.org",
-   "theme": "Géopolitique",
-   "link": "https://www.mediamatters.org/diversity-discrimination/anti-muslim-attacks-dominated-right-wing-media-2026",
-   "published": "2026-12-28T20:30:00+00:00",
-   "id": "0684fd2c8708",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Incident balistique touchant un membre de l'OTAN ravivant le risque d'escalade Est-Ouest.",
+   "method": "IA"
   },
   {
    "title": "World reacts to US attack on Cuba",
@@ -3966,10 +3978,10 @@
    "link": "http://www.greekherald.com/news/279530106/world-reacts-to-us-attack-on-cuba",
    "published": "2026-12-28T20:30:00+00:00",
    "id": "f3b61c708c3d",
-   "impact": 6,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Condamnations diplomatiques internationales maintenant une légère nervosité sur les marchés.",
+   "method": "IA"
   },
   {
    "title": "Trump Warns Cuba Against Retaliation After Strikes | NewsRadio 1450 / 1370 WKIP",
@@ -3978,34 +3990,10 @@
    "link": "https://1450wkip.iheart.com/content/2026-12-28-trump-warns-cuba-against-retaliation-after-strikes/",
    "published": "2026-12-28T20:30:00+00:00",
    "id": "48099274f422",
-   "impact": 10,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "From missile crisis to pre - dawn strike : The history of U . S .- Cuba relations",
-   "source": "bostonherald.com",
-   "theme": "Géopolitique",
-   "link": "https://www.bostonherald.com/2026/12/28/from-missile-crisis-to-pre-dawn-strike-the-history-of-u-s-cuba-relations/",
-   "published": "2026-12-28T20:30:00+00:00",
-   "id": "c58d10a9671c",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Trump gives shifting justifications for Cuba strikes",
-   "source": "caribbeanherald.com",
-   "theme": "Géopolitique",
-   "link": "http://www.caribbeanherald.com/news/279530372/trump-gives-shifting-justifications-for-cuba-strikes",
-   "published": "2026-12-28T20:30:00+00:00",
-   "id": "9f9abcf7e38d",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Risque de représailles évoqué maintenant une prime géopolitique résiduelle.",
+   "method": "IA"
   },
   {
    "title": "Unlike Emmanuel , I take care of business : Trump targets Macron over condemnation of US strike on Cuba",
@@ -4014,10 +4002,10 @@
    "link": "http://www.floridastatesman.com/news/279530418/unlike-emmanuel-i-take-care-of-business-trump-targets-macron-over-condemnation-of-us-strike-on-cuba",
    "published": "2026-12-28T20:30:00+00:00",
    "id": "8c730f7e4fbc",
-   "impact": 8,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Frictions diplomatiques entre alliés transatlantiques accroissant marginalement l'incertitude.",
+   "method": "IA"
   },
   {
    "title": "Putin says missile crossed into Finland last week in  unintentional  incident | Harwich and Manningtree Standard",
@@ -4026,22 +4014,10 @@
    "link": "https://www.harwichandmanningtreestandard.co.uk/news/national/26850321.putin-says-missile-crossed-finland-last-week-unintentional-incident/",
    "published": "2026-12-28T20:30:00+00:00",
    "id": "374041b0536c",
-   "impact": 8,
+   "impact": -1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Trump attacked Cuba to escape fallout from defeat in Iran : Senior MP",
-   "source": "presstv.co.uk",
-   "theme": "Géopolitique",
-   "link": "https://www.presstv.co.uk/Detail/2026/12/28/784297/trump-attacked-cuba-to-escape-fallout-from-iran-defeat-mp",
-   "published": "2026-12-28T20:30:00+00:00",
-   "id": "8c50e94933fb",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Reconnaissance d'un tir accidentel réduisant le risque immédiat d'affrontement avec l'OTAN.",
+   "method": "IA"
   },
   {
    "title": "Why Did the US Attack Cuba ? Trump Justifies Strike",
@@ -4050,34 +4026,34 @@
    "link": "https://www.newsweek.com/why-us-attack-cuba-trump-rubio-tensions-communist-12882254",
    "published": "2026-12-28T20:30:00+00:00",
    "id": "e577c1e1fdfc",
-   "impact": 3,
+   "impact": 1,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Posture militaire américaine ferme confirmée, apportant un soutien modeste à l'or.",
+   "method": "IA"
   },
   {
-   "title": "Cuba hopes international pressure will prevent further US attacks – Ghanamma . com",
-   "source": "ghanamma.com",
+   "title": "US strike on Cuba was likely a violation of international law , experts say",
+   "source": "kktv.com",
    "theme": "Géopolitique",
-   "link": "https://www.ghanamma.com/2026/12/28/cuba-hopes-international-pressure-will-prevent-further-us-attacks-2/",
+   "link": "https://www.kktv.com/world/us-strike-on-cuba-was-almost-certainly-a-violation-of-international-law-experts-say",
    "published": "2026-12-28T20:30:00+00:00",
-   "id": "284a4f6a334d",
-   "impact": 6,
+   "id": "d26a4ef28509",
+   "impact": 0,
    "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "raison": "Débat juridique international sans incidence concrète sur les flux financiers mondiaux.",
+   "method": "IA"
   },
   {
-   "title": "Imprisoned British couple in Iran sign letter appealing for help – Ghanamma . com",
-   "source": "ghanamma.com",
+   "title": "Montana congressional delegation responds to Cuba strikes",
+   "source": "kxlf.com",
    "theme": "Géopolitique",
-   "link": "https://www.ghanamma.com/2026/12/28/imprisoned-british-couple-in-iran-sign-letter-appealing-for-help/",
+   "link": "https://www.kxlf.com/news/montana-politics/montana-congressional-delegation-responds-to-cuba-strikes",
    "published": "2026-12-28T20:30:00+00:00",
-   "id": "2d5fdddde847",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
+   "id": "c32f96401f3b",
+   "impact": 0,
+   "cat": "politique US",
+   "raison": "Réactions politiques locales américaines sans portée sur les marchés de matières premières.",
+   "method": "IA"
   },
   {
    "title": "US Treasury Yields Rise After Weak Auction Demand",
@@ -4086,10 +4062,10 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmtiWEhRN3FFdWlIeVdwNGhBRGIzNU5MQUs3U2NzR0k5bVJNaTF5OTMtYzVUbjZNeHByYUh1T2xnY1p4bUt0cUt5bmpaNjZ4UFlCS2hzQXBUeHhJaTVBTlBWQTlSX2ZpXzlraHJsYWkzQl82QnViQlhma3RYZU43Q1AyLWM?oc=5",
    "published": "2026-12-28T20:07:30+00:00",
    "id": "d73219102b5c",
-   "impact": -5,
+   "impact": -3,
    "cat": "taux",
-   "raison": "baissier or (taux)",
-   "method": "mots-clés"
+   "raison": "Hausse des rendements obligataires américains augmentant le coût d'opportunité de l'or.",
+   "method": "IA"
   },
   {
    "title": "US Treasury yields rise after weak auctions revive supply worries",
@@ -4098,10 +4074,10 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelhsNGttN0Z3R09aRjYyYnJsRkRqeGt2b2xBM3ZpdzBHZWRsY21RQm9XSmxtMVg5NHRTQ0JkSlRMNmZNMEFzQzJNVWQ5Vk13NWw2dm1FUlNtX0ZMOGdYaDlJNWdHaGxMbllCQV9WakRzU3BteFpFdGpIVEhHelVhUmF1MkxaT1Z5LTlPSXlxOTUzeFJJWmpiZ1NmQ1p5YWFqSGZhMGQzNFBqQ29jT3gxZ0FSdmdxcm9V0gG-AUFVX3lxTE82dGg5WGp6RXZnV0VDNkhUNHNTVzg5SXAxSjFXOEN4R2FyWnhtUGVqTUNnUFpZaEZWTE5kN0dkeExRcFVIa3l3TmNVRGJBSGlDc211ZmlVVDlYdHd6d0l4UHEwS1dMU2JuX1pNUVR0dk5VdHA3RUJKUkRFQUhIdTZaNDByUnRoZWMyX3IzTy1va05WMkZDaDRGSS1BM29nTi1FMWphQkxtTHpCdHgwZ0theGVha0FRcWFXaUxZS1E?oc=5",
    "published": "2026-12-28T20:05:57+00:00",
    "id": "af39fa3ee6e9",
-   "impact": -5,
+   "impact": -3,
    "cat": "taux",
-   "raison": "baissier or (taux)",
-   "method": "mots-clés"
+   "raison": "Tension sur les taux réels souverains pesant directement sur la valorisation de l'or.",
+   "method": "IA"
   },
   {
    "title": "Crypto Market Analysis Today (December 28, 2026): Bitcoin Gains into Year-End as US Core PCE Inflation Rises to 3.4%",
@@ -4110,10 +4086,10 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzU2cm1qZ3dMOVBrYkczaEhUczdkU2lPSlpXMUpDVS1BVVdsLXB5QVRmR1hXbGxpbTIwenpXbW1BWG4wNmp5X2lUWmZhWHU1RU82VVk4Zm8zY3BadVlhU2FIYXpEeEVaYjhYb1l5eFlUQWtmR3Zmc2RCUXQyU2swSmVpUnFBc1hU?oc=5",
    "published": "2026-12-28T20:02:23+00:00",
    "id": "13012ccbd5df",
-   "impact": -1,
+   "impact": -2,
    "cat": "inflation",
-   "raison": "baissier or (inflation)",
-   "method": "mots-clés"
+   "raison": "Accélération du Core PCE renforçant les anticipations de durcissement monétaire de la Fed.",
+   "method": "IA"
   },
   {
    "title": "Thousands of Cubans gather in Havana for pro - government rally after US attacks",
@@ -4342,6 +4318,18 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
+  },
+  {
+   "title": "Shoe Firms Get China Tariff Reprieve Following Truce Extension",
+   "source": "WWD",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVRtMXlFOGdnTS1kT0xBeGJ0a1k4QnhYVGxFMks0YV9jZDhyQlRrUkszLXd1UWJfNnFaYVlMV0tiRURMa25nLTJ6YWgtSi1rbjFxa3Z3blJ2TmlIYjI4WHhwdnZMbEVUU0lGMTE0ekxGYnVJQ21PTmRlNzBRbzM5dThnNEJjN3NhSGNCaXF3WnROU0t1QkNYSFdRb2pTeU5MejV6d3R3ZjRWWF9oTzRoOVhxVGVlTmhHekE?oc=5",
+   "published": "2026-12-28T19:34:44+00:00",
+   "id": "73b8f831f261",
+   "impact": -1,
+   "cat": "commerce",
+   "raison": "Trêve tarifaire partielle apaisant les craintes d'escalade commerciale, légèrement défavorable à l'or.",
+   "method": "IA"
   },
   {
    "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
@@ -5470,6 +5458,18 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
+  },
+  {
+   "title": "Israel's killing of Hezbollah's military chief deepens tensions with Lebanon and Iran",
+   "source": "Latin Times",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOQVF0UVJsWHNBc1pOTHNXaThRR0xJdk93LVFWNndLWGpjUXV1eE0xZzgteTVKci0tbWRqSGxOak40WG4taDJUUlZyVW9Xc0pmNHNib0E0SFJOV19HOXN2b1BINlNHSzVManFXdVRFYTVnbEtLbmtkX3kzQzJKVVU?oc=5",
+   "published": "2026-12-28T16:34:28+00:00",
+   "id": "48bca2f58a1d",
+   "impact": 3,
+   "cat": "géopolitique",
+   "raison": "Élimination d'un haut responsable militaire risquant une riposte et favorisant la valeur refuge.",
+   "method": "IA"
   },
   {
    "title": "Donald Trump renews threats to strikes Iran's nuclear facilities",
