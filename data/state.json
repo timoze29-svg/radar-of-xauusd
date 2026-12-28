@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798482668.5756018,
+   "ts": 1798486271.9786649,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -825,8 +825,6 @@
   }
  },
  "seen_news": [
-  "14f1ff900518",
-  "de41e8f4107e",
   "c92733a783a7",
   "68cf47ba593d",
   "6359acbcc78e",
@@ -3824,9 +3822,23 @@
   "ed73b875abdb",
   "a1b1724633d2",
   "f595d86070b6",
-  "80656445292f"
+  "80656445292f",
+  "40092e9983e1",
+  "b51ffcd96e03"
  ],
  "news": [
+  {
+   "title": "US Hits Cuba With ‘Precision Strike’ in Major Escalation",
+   "source": "Bloomberg.com",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc3VEdGdhSDBFdXFoVjhndk05SVFld2F6UXJ5UFcyV3VOZVk3VWpuajdUR3VJeWs0Z0wtVXFfZ2htcnhnN29ydGdZbnJxWjlJaGxQRXJFNk83ZDZ2UUEzMlladjdOX3hpVndVak10ZjJOWnVZRkxmZFJUdGxOU0dyVDZJMUI4WE9HMlRMTXZ6R2pzOXE2MzlWZDBqTzk1RGxfT1JUQkl3RHRJWDVrTldCWGpUOGsxd0ptcHZxdHZIbEl1WUVTNVE?oc=5",
+   "published": "2026-12-28T19:01:34+00:00",
+   "id": "40092e9983e1",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "U.S. Bombing Of Cuba And Further Middle East Hostilities Fail To Ignite Oil Prices",
    "source": "Ship & Bunker",
@@ -6214,18 +6226,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "John Swinney condemns US attack on Cuba",
-   "source": "worcesternews.co.uk",
-   "theme": "Géopolitique",
-   "link": "https://www.worcesternews.co.uk/news/national/26849735.john-swinney-condemns-us-attack-cuba/",
-   "published": "2026-12-28T13:30:00+00:00",
-   "id": "29715903455f",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7757,7 +7757,8 @@
   "brk|US10Y|pwh|up|2026-12-28/2027-01-03": 1798482692.7094338,
   "news|980f182c43ae": 1798483580.0761719,
   "news|ed73b875abdb": 1798485385.0298376,
-  "news|80656445292f": 1798485388.658398
+  "news|80656445292f": 1798485388.658398,
+  "news|40092e9983e1": 1798486293.4534214
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8245,6 +8246,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T19:31:33.453491+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>US Hits Cuba With ‘Precision Strike’ in Major Escalation</b>\n📰 Bloomberg.com · Lun 28/12 20:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxOc3VEdGdhSDBFdXFoVjhndk05SVFld2F6UXJ5UFcyV3VOZVk3VWpuajdUR3VJeWs0Z0wtVXFfZ2htcnhnN29ydGdZbnJxWjlJaGxQRXJFNk83ZDZ2UUEzMlladjdOX3hpVndVak10ZjJOWnVZRkxmZFJUdGxOU0dyVDZJMUI4WE9HMlRMTXZ6R2pzOXE2MzlWZDBqTzk1RGxfT1JUQkl3RHRJWDVrTldCWGpUOGsxd0ptcHZxdHZIbEl1WUVTNVE?oc=5"
+  },
+  {
    "ts": "2026-12-28T19:16:29.832165+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Sentiment news 24h (+20), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
@@ -8538,11 +8544,6 @@
    "ts": "2026-12-28T15:16:30.456512+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Says US Strikes Cuba , Warns Of Further Attack</b>\n📰 worthynews.com · Lun 28/12 15:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.worthynews.com/120044-trump-us-strikes-cuba"
-  },
-  {
-   "ts": "2026-12-28T15:16:29.421521+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Says US Launched  Precision Strike  on Cuba</b>\n📰 kalb.com · Lun 28/12 15:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.kalb.com/2026/12/28/locked-loaded-ready-go-trump-warns-more-powerful-attack-if-cuba-responds-us-strikes/"
   }
  ],
  "daily_forecast": {
