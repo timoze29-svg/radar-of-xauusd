@@ -814,7 +814,6 @@
   }
  },
  "seen_news": [
-  "6159c7ba7a1b",
   "7f8791356f89",
   "6fe5541edac6",
   "7ffc9777f3ff",
@@ -3813,9 +3812,22 @@
   "678380730670",
   "a69a6681f038",
   "b51723c2bf37",
-  "30a3a7b5ab80"
+  "30a3a7b5ab80",
+  "96aec0332cb2"
  ],
  "news": [
+  {
+   "title": "Tariff Turbulence Tests U.S.–Taiwan Trade Momentum",
+   "source": "Taiwan Business TOPICS",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVg0SGN4bkQwM0xaZUN0cWNPOEVMYUtaNXRRNHlXWnhtYWp4clJWS3BKZ0RweEtkUkJ0a2hTbnd2ckRjU0hnR05TWFgwdmotSndhal9Ib3Z1T3V1S18tUkVlTll1OE5pRFgzbjFPSjM5d3B1MTVVLWxSSERZeGNtV3FVbEdXem1BNDdIeFZnZFg?oc=5",
+   "published": "2026-12-28T02:23:49+00:00",
+   "id": "96aec0332cb2",
+   "impact": 4,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump calls Federal Reserve the country's 'biggest and most dangerous enemy', presses for rate cuts",
    "source": "Goa Chronicle",
@@ -6203,23 +6215,9 @@
    "cat": "géopolitique",
    "raison": "baissier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Two killed , 24 injured as missile debris falls on Riyadh after Houthi attack",
-   "source": "tradearabia.com",
-   "theme": "Géopolitique",
-   "link": "https://tradearabia.com:443/News/491803/Two-killed-24-injured-as-missile-debris-falls-on-Riyadh-after-Houthi-attack",
-   "published": "2026-12-27T04:30:00+00:00",
-   "id": "efee8fe4e3f7",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Victimes civiles à Riyad confirmant la gravité des attaques et soutenant la valeur refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|09a16f40e1be": 1796609772.317326,
-  "news|e679b760ccc9": 1796609776.0362487,
   "news|b99481bad6dc": 1796614285.2291725,
   "news|063e9ca5b2e2": 1796614286.3281062,
   "news|593cfc977248": 1796616969.4721308,
@@ -7583,7 +7581,8 @@
   "brk|USDJPY|h20|up|2026-12-28/2027-01-03": 1798422391.3922327,
   "news|6988699078e1": 1798424167.005706,
   "news|11085d149277": 1798424169.0174403,
-  "news|1231bc2a3417": 1798424169.7930067
+  "news|1231bc2a3417": 1798424169.7930067,
+  "brk|GOLD|pdh|dn|2026-12-27": 1798425100.0146003
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8071,6 +8070,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T02:31:40.014649+00:00",
+   "kind": "breakout",
+   "text": "💥 <b>CASSURE MOYENNE</b> ⬇️\n\n<b>Or (XAUUSD)</b> casse le plus bas de la VEILLE\nNiveau : 3 621.40 → prix : <b>3 620.00</b>\nATR jour : 89.8$ | Pivot hebdo : 3693.7\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE en dessous dans <b>46%</b> des cas (extension médiane 12$, 688 cas).\n⚠️ Moins d'1 chance sur 2 : attention au faux break."
+  },
+  {
    "ts": "2026-12-28T02:16:09.793100+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US President Donald Trump warns Iran over renewed nuclear activity in an</b>\n📰 Al Arabiya English · Dim 27/12 23:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0lGMVBCdW8wclhzS2kycDlpSzV2VWpfRXF5RnZlMW5YYXZPM0h5R1VWMDdFeHVreHN1ZjlNczZJN1g5YkgycmRJZ0pQTWd3eUhrajJ5NmU2ZVVZc0hRdmZEZ0dyQ2ZNX1V0REhrbnFqMG95Wms3Q0VhV2t2dURnM2dVbzRWTHhhaHdtRmVtVHk2NmNqMTAwdWRwRXN2T1o3aUg5bXEtNTA5R3AxY1lhTVpidEZhNkdEWVo1MmE3ckFEREXSAcgBQVVfeXFMTUpnbldDTGFqQnFxQkhhNVlaTF84M2w0Q1dyVFZZM3dTWmF5VGY4alNBdGdNeUtjQm5RUE5hRzk2YTBybFlnSTFDMUNWbEs3VWpEZFJuQzRyYjF4NkJsYXhiaHF2Z0lhMzk3MWVQTnBJR21zeDBrekQwSTV1YlFfeElfVVNSei01RlhKUFhZRGtBY0hPZkQ4UjRxVGxrUjRUSnhsM1dvelYwYmI4OGJ4aWVEY2d0N3FJVjlMM3QwMnEyTUFVQWdhYms?oc=5"
@@ -8364,11 +8368,6 @@
    "ts": "2026-12-27T16:16:21.557723+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel kills Hezbollah military chief in major attack in Lebanon</b>\n📰 wdiy.org · Dim 27/12 16:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.wdiy.org/npr-news/2026-12-27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
-  },
-  {
-   "ts": "2026-12-27T16:16:20.610070+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US increases military presence near Cuba as Trump weighs possible attack</b>\n📰 newsradio1029.com · Dim 27/12 16:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.newsradio1029.com/2026/12/27/us-increases-military-presence-near-cuba-as-trump-weighs-possible-attack/"
   }
  ],
  "daily_forecast": {
