@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1798400055.1313794,
+   "ts": 1798422373.988016,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798418752.6647666,
+   "ts": 1798422374.034234,
    "data": [
     {
      "title": "Spanish Flash CPI y/y",
@@ -814,13 +814,6 @@
   }
  },
  "seen_news": [
-  "d7497c7f0cbf",
-  "b7993f2c247b",
-  "9fe355658850",
-  "c2549f9b6390",
-  "76b613c191ec",
-  "c3fc634d478b",
-  "bebafd235cc7",
   "5c8b4153e3ff",
   "03147f404679",
   "a537211b3807",
@@ -3813,7 +3806,14 @@
   "39e59e3d4679",
   "b0e03498902f",
   "54616c3e9b70",
-  "47319d8e8b68"
+  "47319d8e8b68",
+  "10dbc06bbcaf",
+  "4c4e38ea238a",
+  "6def2bb50ce9",
+  "30267bba4076",
+  "c0f7ab891c98",
+  "0fb0ae57f757",
+  "daeece444f4f"
  ],
  "news": [
   {
@@ -3824,6 +3824,18 @@
    "published": "2026-12-28T01:08:45+00:00",
    "id": "f7db3281a350",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "FOCUS: China to focus on domestic priorities in 2027, Taiwan invasion improbable",
+   "source": "Japan Wire by Kyodo News",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ORkxMVHNiTDdCOFN4ZWI4OUZQMnFiM2xwUmgxUU1mOUMwLWl0VVlYV3dNMGZtSXVzQTE1dWxnRnJDUzllSzNVLW94WU5QTURxRGpTVUFUdnRidw?oc=5",
+   "published": "2026-12-28T01:02:00+00:00",
+   "id": "0fb0ae57f757",
+   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6203,26 +6215,9 @@
    "cat": "géopolitique",
    "raison": "Reprise des frappes lourdes russes après trêve, réactivant l'attrait pour la sécurité.",
    "method": "IA"
-  },
-  {
-   "title": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
-   "source": "The Guardian",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
-   "published": "2026-12-27T02:53:00+00:00",
-   "id": "7f75baf298a3",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Menaces d'attaques russes imminentes incitant à des couvertures prudentielles sur l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|1b7e14f5b72d": 1796607082.8183162,
-  "news|47ef2b61f40a": 1796607083.6465168,
-  "news|7f07a9e32589": 1796607084.4563556,
-  "news|f92b8b0ff6fa": 1796607085.2540362,
-  "news|dd2f2055c08e": 1796607086.0639193,
   "news|09a16f40e1be": 1796609772.317326,
   "news|e679b760ccc9": 1796609776.0362487,
   "news|b99481bad6dc": 1796614285.2291725,
@@ -7584,7 +7579,8 @@
   "news|f7db3281a350": 1798420572.6841738,
   "news|39e59e3d4679": 1798420576.375736,
   "brk|USDJPY|pwh|up|2026-12-28/2027-01-03": 1798420577.3927631,
-  "cyc_rev|2026-12-28/2027-01-03": 1798420578.2206357
+  "cyc_rev|2026-12-28/2027-01-03": 1798420578.2206357,
+  "brk|USDJPY|h20|up|2026-12-28/2027-01-03": 1798422391.3922327
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8072,6 +8068,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T01:46:31.392284+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>USD/JPY</b> casse le plus haut sur 20 JOURS\nNiveau : 162.190 → prix : <b>162.237</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j 0.29 | 60j 0.05"
+  },
+  {
    "ts": "2026-12-28T01:16:18.220673+00:00",
    "kind": "cycle",
    "text": "✅ <b>INVERSION HEBDO CONFIRMÉE</b>\nPhase 2 (jeu→ven) : lun→mer = -59.3$, depuis mercredi +32.4$ → inversion en cours ✅\nRetracement actuel : 54.6% du mouvement lun→mer"
@@ -8365,11 +8366,6 @@
    "ts": "2026-12-27T15:49:15.557064+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>‘Dangerous escalation’: Lebanon’s warning after Israel kills Hezbollah chief</b>\n📰 The Daily Telegraph · Dim 27/12 16:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSU5ZOThRQVFnMVhtVzRNRUVXaHlaanp0TEV6cWk0ai15SjkzWmRPbTZFd3JlVVpQekF4cmdhTEFka1Q5SmE5Rk1LNlAwUlZsU3d5U0l0RFZFSTdmM3hrWnR2VHdDUEhGUWtoeFh4OVhFQVVDdzJ4YmVCUV96amk1dThnTl9ZV3FtNFRmR19WMW05aEVTX3pEUzhBQ2d5bEF0M2Naa2FnVVdHc1NwSjEwaUNpNXdGV2M3clhSVWpfWVFLaThZcmc3c01pQ25KTDNqaEszcGwzc0JjSXJLNktIZzhnWEk2aHZweHNiQXA5NjVjNDBHNXVzeVlIRDZfUDhEdmZhbHFVSk0?oc=5"
-  },
-  {
-   "ts": "2026-12-27T15:31:47.617448+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Donald Trump Jr. Breaks With His Father Over Iran War: ‘Not a Fan’</b>\n📰 Newsweek · Dim 27/12 16:23\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkhUQkhNNFRfdHhRM1FuV1NISHBldTFiOE4zdDNfVzhyRkFsTmlyM1BsUG9aZUFNMWdPVVJDQjBzQzV0Nk1oVElXelJHTHdIRHdJejVONkE5SHdYWGc0REZiV1E3MEU5V0JRc0hfM2dDQzdDWnRVemd1UHRKcHVJRXVmeGw1a0diaGw1NDRnNndwQThoWjd2bm1GZVI?oc=5"
   }
  ],
  "daily_forecast": {
