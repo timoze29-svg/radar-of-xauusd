@@ -814,10 +814,6 @@
   }
  },
  "seen_news": [
-  "6fb0e585aac5",
-  "5504aae30a13",
-  "3ed9298442e4",
-  "4fb1a94d9974",
   "e6ac7f1fa6f9",
   "230f1144132b",
   "ad06c3f7be5e",
@@ -3813,9 +3809,25 @@
   "1e9bb793891b",
   "cc1e6bf9371a",
   "1e1e97e7273d",
-  "bba801e8b542"
+  "bba801e8b542",
+  "b99e3bc97e81",
+  "e488c329dad7",
+  "22594c9ae80a",
+  "fb350259cef1"
  ],
  "news": [
+  {
+   "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+   "source": "WSJ",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+   "published": "2026-12-28T00:10:00+00:00",
+   "id": "22594c9ae80a",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Gold weakens as US inflation keeps rate hikes in play",
    "source": "Bangkok Post",
@@ -6203,22 +6215,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Two killed , 24 injured in Riyadh after Houthi missile attack , says Saudi DCD",
-   "source": "batonrougepost.com",
-   "theme": "Géopolitique",
-   "link": "http://www.batonrougepost.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd",
-   "published": "2026-12-27T02:30:00+00:00",
-   "id": "68e83c6670ac",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|44ddd594a57a": 1796605296.819715,
   "news|e989003d78fb": 1796605300.4322894,
   "news|11e34fb3d71e": 1796605301.2650664,
   "news|1b7e14f5b72d": 1796607082.8183162,
@@ -7582,7 +7581,8 @@
   "news|d041009965d5": 1798414309.0058777,
   "news|57cb53c4d555": 1798414309.9384828,
   "news|4dae6351c3c2": 1798416099.8155634,
-  "news|1e9bb793891b": 1798418772.4288106
+  "news|1e9bb793891b": 1798418772.4288106,
+  "news|22594c9ae80a": 1798419697.3378956
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8070,6 +8070,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T01:01:37.337997+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill</b>\n📰 WSJ · Lun 28/12 01:10\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5"
+  },
+  {
    "ts": "2026-12-28T00:46:12.428891+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Live - Trump warns Iran over nuclear program, US offer of direct talks still unanswered</b>\n📰 Iran International · Dim 27/12 21:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5"
@@ -8363,11 +8368,6 @@
    "ts": "2026-12-27T14:31:30.101462+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Sentiment news 24h (+18), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
-  },
-  {
-   "ts": "2026-12-27T14:31:29.133329+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran boosts military spending as war squeezes finances</b>\n📰 newcastleherald.com.au · Dim 27/12 14:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.newcastleherald.com.au/story/9414327/iran-boosts-military-spending-as-war-squeezes-finances/"
   }
  ],
  "daily_forecast": {
