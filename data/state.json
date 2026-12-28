@@ -590,8 +590,19 @@
    }
   },
   "calendar": {
-   "ts": 1798461069.9337106,
+   "ts": 1798465554.9291615,
    "data": [
+    {
+     "title": "President Trump Speaks",
+     "country": "USD",
+     "impact": "Medium",
+     "date": "2026-12-28T09:30:00-05:00",
+     "forecast": "",
+     "previous": "",
+     "actual": "",
+     "gold_label": "",
+     "gold_weight": 4
+    },
     {
      "title": "Spanish Flash CPI y/y",
      "country": "EUR",
@@ -814,9 +825,6 @@
   }
  },
  "seen_news": [
-  "732054b22a42",
-  "c8bcb2b14d76",
-  "b5a0c925ebeb",
   "b5c13125f807",
   "5d9df7e6419e",
   "5968d038edd3",
@@ -3813,7 +3821,10 @@
   "7ab82a2eb38d",
   "36191287164f",
   "10dbbca58f88",
-  "91a9a3dd0751"
+  "91a9a3dd0751",
+  "734d72c9dce9",
+  "5355ff4d284d",
+  "19d92b7f811e"
  ],
  "news": [
   {
@@ -3946,6 +3957,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump Threatens Tariffs on Countries Supplying Oil to Cuba",
+   "source": "politicstoday.org",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVUhDakw1Qm9zTjM5UnRUa2VIT3NkSVRyclhHX0I5RGZBNmZadHUzSS11N3ZEbzYwNGRmQ1dWU0hPNmZLYWxteWlUeE1CZFBJZ21KcFZVSDZIVnB4bkxuM040a1g3R0doZWw0UGVVckxJOTZXRHQxeGlIdHhYaDlyMVdKR2xqYnllenk3UA?oc=5",
+   "published": "2026-12-28T12:06:24+00:00",
+   "id": "5355ff4d284d",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
    "method": "mots-clés"
   },
   {
@@ -6200,18 +6223,6 @@
    "published": "2026-12-27T21:45:00+00:00",
    "id": "84994daf0761",
    "impact": 2,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Secret report found Air Force was unprepared for Iran war",
-   "source": "sun-sentinel.com",
-   "theme": "Géopolitique",
-   "link": "https://www.sun-sentinel.com/2026/12/27/secret-report-found-air-force-was-unprepared-for-iran-war/",
-   "published": "2026-12-27T21:45:00+00:00",
-   "id": "d77e9b619a13",
-   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
