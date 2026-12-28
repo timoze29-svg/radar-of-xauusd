@@ -825,10 +825,6 @@
   }
  },
  "seen_news": [
-  "5164a1ecebcb",
-  "fcc51a7687ea",
-  "301849c42082",
-  "70f9c0ad9045",
   "f53326af9163",
   "fc5ade755d98",
   "8c24605d925a",
@@ -3824,7 +3820,11 @@
   "82c3fb610095",
   "b2d6bb3479db",
   "e5030e5460b6",
-  "835d8de1b651"
+  "835d8de1b651",
+  "f8a4646d63d2",
+  "d7b5b5ddc777",
+  "edb97ea2bd79",
+  "ea4d4e331a70"
  ],
  "news": [
   {
@@ -3846,6 +3846,18 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1FqV1F2MWktNDhKZDJVdEJ4YXdIc3NSUWc4Wk9LVWVlNWVjRkR5aWRRVEdPV0xfOG5wNEQwSzBGbUZlSGRPZFRrR2NDeXprblphdGpGa0dEa3Z4RTZVRk5mYUVLcjB5OUlQeWtqQU91Mi1QOTl0ZEl3YjVVbnZ0SVprYTlmR3lfamdXMFJrWHVVRjNNSDZza25qRjNEajFKTFo0?oc=5",
    "published": "2026-12-28T22:27:51+00:00",
    "id": "0da14fae13ad",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "US strike on Cuba tests China's support, raises Taiwan questions",
+   "source": "Nikkei Asia",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeTlicUd1STVqVk9pc2ZzQWJRU25UaWV1QmJRR2FxVXBQWldDR1NrTWczc2hQM1Mybl80ZnpBeFNBeXgzWTJUbkJGZUZ2azcyRjFuNlhERC1xOW5hYVU2ZmRVM0lVb2FaYmhBa2RRMFlycnVKUGI4VnVtcmx2QXREZ01kR283VXJaZGhzUjVzVFF5aTVBZHpELTlEM0dKcEZHWTQ3eUxPdFRBUkxubzBBckV2Y2xpbXl4REo4NEFSSmFOZGhhX09TVEx4dVl0NFRWaDVLRA?oc=5",
+   "published": "2026-12-28T21:56:00+00:00",
+   "id": "ea4d4e331a70",
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -4522,6 +4534,18 @@
    "cat": "fed",
    "raison": "Attaques contre l'indépendance de la Fed fragilisant le dollar et soutenant l'or.",
    "method": "IA"
+  },
+  {
+   "title": "What we know about the U.S. military strike on Cuba",
+   "source": "PBS",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZE5kNVg5VnhJYVViM3hUR1BCcjBrcTFaaHpUZnliNU92TVdkX0dnQUU3MWNfUFNJU2E0WUo5YkpGOHJOU3A0RXVqOEI2UDgtanhfTFdORlk4OWlROExUY2hRQTdxNXF1VVNSd3E0VXQwVC03MDBmTnoxQVJGUHpTRVZ5RF9VSnRaR2k4Z2xB?oc=5",
+   "published": "2026-12-28T18:36:25+00:00",
+   "id": "f8a4646d63d2",
+   "impact": 2,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "State Department Warns Americans In Cuba To Shelter | PowerTalk 1460 AM & 101 . 1 FM",
@@ -6199,30 +6223,6 @@
    "published": "2026-12-28T14:45:00+00:00",
    "id": "af8432b190f2",
    "impact": 10,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-   "source": "Al Jazeera",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN01EOVhBTDhTOWswb0V1ZWp4M0xBYmVQWE02elpZM21PQ2ZKT3cwbWNEeG1ZU0N4QzFJaUhwWngxc21VMW1JVlk2ejZKWTY4bUZLUEdadmxRaUhPbkVEQWxscmVJQWk3QjlDMnE0bTRhMlUyZlNwRnI2Nl9XVWw1SEYzLU53UG9xVktNQUxIa0VvZjBiTFBIS1RBaW05NHhKY3BYUXMyUkxTMDl4VTBj0gG0AUFVX3lxTE1Hd0xWR01zMnJLa0pyYlhhQWd6VFRicldpckNNemY1NDh3YzU2R1lWM2VTRll4Rms5RlVtOEp6QVBGVWoxeFRHMU1DTkNFZWdVd3J2YzBJN056QWlndEtuRU0xMkRCYVFENXRnRHEtS0tZem9FeXdSUEd3VkVJZzl4NjJJWGhhUEZzVmgzS0hqWkVQdklWNDRfWU1JLU5HZE9TbmN2Q3hUTlVDRjJJd3BvZmhuXw?oc=5",
-   "published": "2026-12-28T14:36:32+00:00",
-   "id": "8ba90aab8d0e",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-   "source": "Al Jazeera",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0lsNzdWWFRnRVVOVnk1c0dDYWdwTFNGMWVFNjFzN1pMUFZwQVFtNFI3emJ0ek1lVXUyYlNjYWhHRHFHZmRmaFQ5eUQxUEdodm01S3NkVjhxUUZMYkdjUEFva2Q3cDF2TG9PVnRFa1A5QlFNYlFrWEVadHNIV2pzbDk0X3pzZ3FpYjd1dVRRTFhPdF9nRkQ2bzRR0gGfAUFVX3lxTE1SLXM5RUdnb0FxQVhYaXMwazd4VENJSVQ4NUhBdEdmSkZOS1hZSTZWYjdkNjd4ZmM1VnptMnJYNTVHRmkyaXM2dXlUZExxbTAwV0wza2FiNnFtc2ZlWEczVWtzTnRXdnpDNGxnaWlMd3NKd01hMkVERHc1TVQ4WkZzMk1VeWJONC1nS0QxSVB6UnNsZ0ZuekZLcnVKRmhnQQ?oc=5",
-   "published": "2026-12-28T14:33:56+00:00",
-   "id": "2cc6e61b2e99",
-   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
