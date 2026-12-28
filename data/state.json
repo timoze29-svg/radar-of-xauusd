@@ -825,7 +825,6 @@
   }
  },
  "seen_news": [
-  "c2bd271c7db1",
   "147c843ac051",
   "b888f0254783",
   "d92c039c3043",
@@ -3824,9 +3823,22 @@
   "83db22d2e348",
   "7b03900c1ffe",
   "e9e49de12031",
-  "d2d9b29e9b59"
+  "d2d9b29e9b59",
+  "980f182c43ae"
  ],
  "news": [
+  {
+   "title": "Iran war latest: Trump says Tehran is in its ‘final period’",
+   "source": "thenationalnews.com",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGt5OGJHX20zd0thLWNPZjd1UGJoMDN4MzdOLU1xSk9TZzdma0Nwc2NuZk1OS3hSVDNlUUI1dEpWLUgzWkMtSWNaVUcwRHZpcUh0ZUhLbDY5ZUgzbTBrc29TYUdhbDFjazhUMEZna1ZoS01YNWtqTGdnLWY2OHplMTRCeDJLSU4telZvOVBycEtIY3lsZXVMYWZR?oc=5",
+   "published": "2026-12-28T18:43:09+00:00",
+   "id": "980f182c43ae",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
    "source": "Al Jazeera",
@@ -6214,22 +6226,9 @@
    "cat": "fed",
    "raison": "baissier or (fed)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
-   "source": "The Guardian",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlc4a0pERC11dUlsei1zd1l3VDZSRFZmVlBMYXk2RDdLR05JVXFBQUVqM0xmT0QyWTFvOC12aWVvR3IwY1ZuXzU0aWhoUF85Wmp4TzZKaGxhd1pKcGJSUUxLdzlkcEpNT3QzY2txN2l5bGphNm11M0xEOFZUUmJKSDRNTUpnX3JsRVNtRGVTZDI2dw?oc=5",
-   "published": "2026-12-28T12:22:00+00:00",
-   "id": "a624f3d01603",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|d13b87d70e71": 1796668295.46282,
   "news|a2b630a519f3": 1796672780.0588524,
   "brk|OIL|pwh|dn|2026-12-07/2026-12-13": 1796672784.793306,
   "news|cec3066bb462": 1796673706.1323726,
@@ -7755,7 +7754,8 @@
   "burst|Trump|166526": 1798481789.9446206,
   "news|e9e49de12031": 1798482690.7391515,
   "news|7b03900c1ffe": 1798482691.6651015,
-  "brk|US10Y|pwh|up|2026-12-28/2027-01-03": 1798482692.7094338
+  "brk|US10Y|pwh|up|2026-12-28/2027-01-03": 1798482692.7094338,
+  "news|980f182c43ae": 1798483580.0761719
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8243,6 +8243,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T18:46:20.076326+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran war latest: Trump says Tehran is in its ‘final period’</b>\n📰 thenationalnews.com · Lun 28/12 19:43\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxObGt5OGJHX20zd0thLWNPZjd1UGJoMDN4MzdOLU1xSk9TZzdma0Nwc2NuZk1OS3hSVDNlUUI1dEpWLUgzWkMtSWNaVUcwRHZpcUh0ZUhLbDY5ZUgzbTBrc29TYUdhbDFjazhUMEZna1ZoS01YNWtqTGdnLWY2OHplMTRCeDJLSU4telZvOVBycEtIY3lsZXVMYWZR?oc=5"
+  },
+  {
    "ts": "2026-12-28T18:31:32.709482+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Taux US 10 ans</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 5.042 → prix : <b>5.044</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.1 | 60j 0.08"
@@ -8536,11 +8541,6 @@
    "ts": "2026-12-28T15:01:50.239050+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>Pétrole WTI</b> casse le plus bas de la SEMAINE PASSÉE\nNiveau : 80.24 → prix : <b>80.19</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.23 | 60j -0.37"
-  },
-  {
-   "ts": "2026-12-28T15:01:49.172283+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Internal report reveals US Air Force was unprepared for war with Iran</b>\n📰 Israel Hayom · Dim 27/12 18:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlhJM0ZGQzRaSk5lM1VxQUNWLWF0ekpzLWd6Ylczdy1FTUZ5aWZScE1qVGRIMTJPSzQzQkgwaFo0TlJMU1p1b2hoalhaU2F4ZUNSZklFb2xVa2lWTVlkNld5aXBVelZUVTl0SjFFWW5ibXptWm9vc2dpd2dfbUpIQnY5N2toMUJscC14T3Y4RElHRmY3M0lOLTlGUE4tdlp0UV9LMS00Um9wZ3BTaHc?oc=5"
   }
  ],
  "daily_forecast": {
