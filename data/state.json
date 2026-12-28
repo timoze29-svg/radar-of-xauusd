@@ -814,8 +814,6 @@
   }
  },
  "seen_news": [
-  "9a015bf05b2f",
-  "8e78f5d1446b",
   "124b0a0aa5f5",
   "aa71b5730818",
   "1b2a48c99a5a",
@@ -3813,7 +3811,9 @@
   "37e81f5cc93f",
   "ac60971e4925",
   "14e223be2c19",
-  "62280af90051"
+  "62280af90051",
+  "10ec8085e64c",
+  "b70ce0968a08"
  ],
  "news": [
   {
@@ -4124,6 +4124,18 @@
    "published": "2026-12-28T10:08:50+00:00",
    "id": "b4341c419ca3",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Taiwan rejects Trump's invasion warning as US-China chip tensions escalate",
+   "source": "Türkiye Today",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1lNOXQ0MmF2SU40MlBidWJqXzhkQVF1dlFzMXNSTkM5VjhZbWduVk5nZ1dXckF0TjdiVERQLW1UaFRpR1o4RkxxNmFuMXl4MTZqX3pqd2dNQzZGRXBIb0JvOWtKc0VPVXI3YjB6OV9KTGpFOE1JLUdzODNlcWJwdjRLTXlvU0xMYU1WUHdqT2lzUkJreHd0OUpXMXViMHJsZXBEeVhMb0VlQVhvS0t3b050cTVtTDA?oc=5",
+   "published": "2026-12-28T10:05:00+00:00",
+   "id": "b70ce0968a08",
+   "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6203,18 +6215,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Arab News | Israel launches wave of strikes on eastern Lebanon , after killing Hezbollah military commander",
-   "source": "arabnews.com",
-   "theme": "Géopolitique",
-   "link": "https://www.arabnews.com/middle-east/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-3017973",
-   "published": "2026-12-27T20:30:00+00:00",
-   "id": "3201d6f58079",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7662,7 +7662,8 @@
   "news|62280af90051": 1798458397.1013405,
   "news|d725f40307c3": 1798458397.8823867,
   "news|27083d9d10e4": 1798458398.6813238,
-  "news|d6edd54fba19": 1798458399.45732
+  "news|d6edd54fba19": 1798458399.45732,
+  "news|b70ce0968a08": 1798459428.554569
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8150,6 +8151,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T12:03:48.554644+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Taiwan rejects Trump's invasion warning as US-China chip tensions escalate</b>\n📰 Türkiye Today · Lun 28/12 11:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1lNOXQ0MmF2SU40MlBidWJqXzhkQVF1dlFzMXNSTkM5VjhZbWduVk5nZ1dXckF0TjdiVERQLW1UaFRpR1o4RkxxNmFuMXl4MTZqX3pqd2dNQzZGRXBIb0JvOWtKc0VPVXI3YjB6OV9KTGpFOE1JLUdzODNlcWJwdjRLTXlvU0xMYU1WUHdqT2lzUkJreHd0OUpXMXViMHJsZXBEeVhMb0VlQVhvS0t3b050cTVtTDA?oc=5"
+  },
+  {
    "ts": "2026-12-28T11:46:39.457438+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Called Iran War Success, But Secret US Report Reveals Military Failures</b>\n📰 NDTV · Lun 28/12 07:19\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQmowOXJMYjlSa1I5V0Qtb0wzZnMxTENUUFdOT1hqWGtTMWs4VVdKc09qZjVtZ2UxU2pDT2VCUFcxYWFnTmJVX1AteGxhVkVUZTVhUDA3TTdJb1FaaGRyV2tYTnI4WHlJbUo4Zm0tSnB3d00zdndXNlVLeFpCNmw2TE1XeURCOFdGbEVMdTJrYy1mbmlKaE9EYkhPVVBFY0FzdlZvNjRraGFTVGNPOUpDR3ZxN18tWHJwZzU1R2VDVl9VRndGa1hxR1FENE13Mk1oaVpzM3oxaTU2ZzNvUy12ZE9HUdIB6wFBVV95cUxPR1NiNm53aUhhSHVvVHZpdHNHSXRadGJUY3Mya0tzcjVZbnM0T1RMdVZKN0htR1ZkM2RqRHM4U3dpUl9SbjdkaU5weWlvd3hmWnF1UWk2V2NHbjZoYXlpMzREbE9NdkVxZEdRQUhtZ3lucGliUmJQdFlqYjFqOU1CQ19RNlNJcnZXU0ZKcnRZSFVwRF9OOVpKcDVERWxiWTliZWFpSkpZSl91WmdTcHN3WmJEYlNHQ0dzb092YXJ2T21TZk1yaXE5M2lGSDUtN3Ywa0V4VFhGT0UtRmxGMVVLWVVnOFFPY2s3eEVr?oc=5"
@@ -8443,11 +8449,6 @@
    "ts": "2026-12-28T08:34:09.057523+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran condemns US attack on Cuba</b>\n📰 The Times of Israel · Lun 28/12 08:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxPUS03VWlkajZjVWg0UXBCMGQtbkk5aXVTbDlZQXVPUFFBczNUS1RDM1ZKMHFsaFNCU21JaGFDT2xlYUxEdDl0aVJiSjdSTHB4TlhsNFoybW9sbnZ4T3pPY2UxVmw2XzNrcTdDTXlnUHR2RllaZElkTVo3ZVBNOHZpU3VxUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-28T08:34:08.068338+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US launches 'precision strike against Cuba,' Trump says</b>\n📰 ABC7 Los Angeles · Lun 28/12 09:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxPckdOV1lmUjVhU0t5RXVQVnZkU00zT2IzbXpxTXhUb0VWUjhPZ1pxcnJVWVE2TktLZDJHTFk2MVp3eEF0TFpwa3p1bWFDSVY1ZDZCWk5IWGlLR0wzWG9mNVZwel9YLUFCNEZnd3BDZmwwRWUyRGY5YnVtWjhIdUM5bFQ1ekc1RzY3M3RWT0xCcGkzVlNqLWUzS2ZSRGFiVE5IZ3F0TGJlNA?oc=5"
   }
  ],
  "daily_forecast": {
