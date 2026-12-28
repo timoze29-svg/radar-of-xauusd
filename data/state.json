@@ -814,9 +814,6 @@
   }
  },
  "seen_news": [
-  "7ebae5d02a03",
-  "c603116b1e79",
-  "380a71790fe0",
   "5d2c46521615",
   "027d86b0c7c0",
   "1201e772715d",
@@ -3813,7 +3810,10 @@
   "2785681f7fc1",
   "4ac59e0540f8",
   "2fc0aa1c4f7b",
-  "aff30468a66f"
+  "aff30468a66f",
+  "b79c01b355ce",
+  "6f602210aae7",
+  "f69d776627e1"
  ],
  "news": [
   {
@@ -4018,6 +4018,18 @@
    "impact": -8,
    "cat": "fed",
    "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Is China going to attack Taiwan? The 'inevitable' warning sent for Trump, and what US intelligence has said",
+   "source": "Nacionale",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMGlYWHVQdk5EYkFxYnJqWHJvb2ZlWktfTEJuZzJwNWo2TDUwalNRNllwelAtY084Nm9UNDJBNnRSWkpfaVZVRXp2YkhoWlZsSGFia0VQWlkyNGVkZGV6N0FSUzJvc0VVaEtLSDNMYVlCYWxOcGZsLWNmRjRjcndqTGhJRS1uNkxHR3Iya2Z4c1JGa3VUbXJkZmx0OXFOeTZTREc0eDJ0TFV1ZncwalFnNE5hTWRoZUdX?oc=5",
+   "published": "2026-12-28T01:35:31+00:00",
+   "id": "6f602210aae7",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6203,23 +6215,9 @@
    "cat": "géopolitique",
    "raison": "Tensions persistantes en Ukraine offrant un léger soutien refuge marginal.",
    "method": "IA"
-  },
-  {
-   "title": "Weekly Outlook | Fed minutes focus on分歧 over rate hikes—can the \"Santa Claus rally\" return? The deadline for Trump to sign the CHIPS Act is approaching.",
-   "source": "富途牛牛",
-   "theme": "Fed",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnZsOFhSeVdfLWt5aVRIbVhGZzNaeExtU2QyMUV0eWNETEFFYW1sUHlOSWgzRHd1VVBwUTVQOFVzOWFKSU15QktMZXVGUlpTcW5HMjFicUllQUVyS2MyRjNmbzV2U2JWZmhPQl96ckFqN0Iya2hvSVV0TmdKM1E0ZGR3ZDN3UGV3TlJjbW1pLU9GRjJiOExmUzgyTTRwdlU?oc=5",
-   "published": "2026-12-27T07:11:00+00:00",
-   "id": "430403789f49",
-   "impact": -8,
-   "cat": "fed",
-   "raison": "baissier or (fed)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|5b68000ddb7a": 1796618767.8846688,
-  "news|996da829a7bf": 1796618768.764332,
   "news|a2b767e522a7": 1796623291.0415351,
   "rep|weekly|2026-12-07": 1796623295.9483438,
   "rep|daily|2026-12-07": 1796623296.9103928,
@@ -7587,9 +7585,10 @@
   "news|4af9575ff674": 1798432284.3461356,
   "news|2f4de75ab7f5": 1798432285.2709622,
   "news|e097dcc6b456": 1798432286.1894367,
-  "brk|DXY|pdh|up|2026-12-27": 1798432287.2377565
+  "brk|DXY|pdh|up|2026-12-27": 1798432287.2377565,
+  "news|6f602210aae7": 1798434101.2384443
  },
- "last_bias_label": "Neutre",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-11-16": {
@@ -8075,6 +8074,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T05:01:42.326786+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -17)\nMoteurs principaux : Sentiment news 24h (+19), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
+  },
+  {
+   "ts": "2026-12-28T05:01:41.238532+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Is China going to attack Taiwan? The 'inevitable' warning sent for Trump, and what US intelligence has said</b>\n📰 Nacionale · Lun 28/12 02:35\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMGlYWHVQdk5EYkFxYnJqWHJvb2ZlWktfTEJuZzJwNWo2TDUwalNRNllwelAtY084Nm9UNDJBNnRSWkpfaVZVRXp2YkhoWlZsSGFia0VQWlkyNGVkZGV6N0FSUzJvc0VVaEtLSDNMYVlCYWxOcGZsLWNmRjRjcndqTGhJRS1uNkxHR3Iya2Z4c1JGa3VUbXJkZmx0OXFOeTZTREc0eDJ0TFV1ZncwalFnNE5hTWRoZUdX?oc=5"
+  },
+  {
    "ts": "2026-12-28T04:46:24.557527+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>Neutre</b> (score -14)\nMoteurs principaux : Sentiment news 24h (+19), Momentum or (vs MM50) (-14), Fed (2 ans vs taux Fed) (-9)"
@@ -8363,16 +8372,6 @@
    "ts": "2026-12-27T18:31:35.651490+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US popularity among Japanese falls to record low amid Iran war</b>\n📰 Nikkei Asia · Dim 27/12 19:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0doMGVQWkVPSTNxTTBWVTdjQUJqbW5rUkZNc0pvUExTeUtYZEpxYnd0UGZKMTFVZlhzVEFmMTNfWVdRZG9VQWUzcC1rbl9Zc3NzbXVCTVZOTVdybEFMelNEd05YZGlDTHEzc3ZFTmQ0UUJ5M1N4T2NCRjlWYl9ZQzVDVVFfQjktNXZVME42M0RvY2hUZlBITWYtOTRhUkVyQ1V1RHJKOWlWS0FtMXVYWmRnWlpNMVZRMHhN?oc=5"
-  },
-  {
-   "ts": "2026-12-27T18:31:34.868394+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report</b>\n📰 The Independent · Dim 27/12 19:19\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVpERVJuNG9aNDdOLUhqLUxGY29Kc2tHellweEhJS0U1OUlZMUVqa0VncS1MalhSQjN2azN2M2hvbXhnUk8xSUF0bGVnbllPcHdObmRmejdIaDFlaGVfOWt5dHVtQmRUTm1JdXFoX0pXUWpBSjVGNExHUEsxVm5sQ2JqdGtJd1dETTFFMHlHcHhfS3RFTG9zdjkwcWhTRGxLN2F4RF9pOFgzdms1SkpLR1F3?oc=5"
-  },
-  {
-   "ts": "2026-12-27T18:31:34.065538+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran Direct Talks: Vance and Bessent Sent Message to Avoid Escalation</b>\n📰 ClashReport · Dim 27/12 19:25\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxObEJLN05NQlNzb3RXWmxvUV80NjEybGRXc0pqVE1vOGctVDBhZC1WaUZ5aGVwT0FydEkyVnlZRk9HMmlkTk1XWHFZVXlQTkNBTTV0LXNuUTlSOHFOQVRoQmFoNnJPd1R3LW1OVmtCeWx4LWIxcnhwOXhSbU9ObjdaR3hiUXNHem93SHBEcDFyYi00Z3lkMFdXYm00OS1fX1h4dHJaYUFSVWVIRTZpNVNEM3VBS1dGTDBfblBvOTVodjNtUQ?oc=5"
   }
  ],
  "daily_forecast": {
