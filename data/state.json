@@ -825,8 +825,6 @@
   }
  },
  "seen_news": [
-  "fe928d936c42",
-  "0d7f217f500f",
   "fa3b30bcf21a",
   "5b0bca9d5b71",
   "d58d93be0b7a",
@@ -3824,9 +3822,23 @@
   "c1c743def1d0",
   "13012ccbd5df",
   "1007454bbf78",
-  "21f059fd8150"
+  "21f059fd8150",
+  "1ba9b2ed47cc",
+  "6b3c6e18b90e"
  ],
  "news": [
+  {
+   "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+   "source": "Reuters",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+   "published": "2026-12-28T21:24:13+00:00",
+   "id": "1ba9b2ed47cc",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
    "source": "MarketWatch",
@@ -6214,18 +6226,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Six More Months of China Truce , and Greenland Rare Earths Press On",
-   "source": "thesudburystar.com",
-   "theme": "Géopolitique",
-   "link": "https://www.thesudburystar.com/press-releases/globe-newswire/six-more-months-of-china-truce-and-greenlands-rare-earths-press-on/",
-   "published": "2026-12-28T14:30:00+00:00",
-   "id": "e15eec593436",
-   "impact": -5,
-   "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7778,7 +7778,8 @@
   "news|8c50e94933fb": 1798491710.3592913,
   "burst|Trump|166527": 1798491711.6276705,
   "rep|recap|2026-12-28": 1798491713.5461311,
-  "news|c1c743def1d0": 1798492588.9922388
+  "news|c1c743def1d0": 1798492588.9922388,
+  "news|1ba9b2ed47cc": 1798493497.58182
  },
  "last_bias_label": "Neutre",
  "initialized": true,
@@ -8266,6 +8267,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-28T21:31:37.581894+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana</b>\n📰 Reuters · Lun 28/12 22:24\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
+  },
+  {
    "ts": "2026-12-28T21:16:28.992341+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.</b>\n📰 MarketWatch · Lun 28/12 21:59\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxOek15Y281VUZsSTBqMGRkZUk2Z2RnT3BURGtHejEwMnk5MkNCNnp1RllXSU5JZ01kX241ejhIWkhwZDdUVXJ1NW45WGZkcTA2VlBRQnZmeVdKYTNSXy1hT2N6RVhlakVDcUh1ekVHb2JJQ2N6UXNYaC1HMGwzalFwaHpCYzRUQ1VjUEZhdHNKUWtlemhoOHkzT242WmpBQ3NBcTRuNEFqUlNjeVEwYTl5RXFjakpyLTE1V19sT0VOTmk2TVFDTnc?oc=5"
@@ -8559,11 +8565,6 @@
    "ts": "2026-12-28T17:46:15.546369+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Cuba war : US Democrats vow to block funding , hold Trump to a</b>\n📰 punchng.com · Lun 28/12 18:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://punchng.com/cuba-war-us-democrats-vow-to-block-funding-hold-trump-accountable/"
-  },
-  {
-   "ts": "2026-12-28T17:46:14.700057+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>US strikes on Cuba risk deeper turmoil and could trigger escalation, warn international experts</b>\n📰 ANI News · Lun 28/12 18:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxOb0JtZ3ludlQ5dTV0RE1lUWhnLU1TSXBFXzJDUG1mN2NfWVE0WFBDM0tCVmNHUHJIbHZlajhXVktZUXBySC1BNng2SzktcDZXeVh2OGJ0OVh3VnRMRGJsbS1MMVZsZlF0M2ZjbURhQ2FjWHlvM1lzN09UZ2tvNnFLQkl3Z3puZmVkaERrU0RBQU1hbEk0VmlaSzhyZmNhaC1iQmlzZ1BzM1R6Mkh0cExkLURaV3FGNXZSd25RbURNV0RWUnNud3VGdWEwMlBmZUpibXNRNTgxb181dUkyWmpIM2h3?oc=5"
   }
  ],
  "daily_forecast": {
