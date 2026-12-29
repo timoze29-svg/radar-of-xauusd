@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798578074.8473067,
+   "ts": 1798581676.125007,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -825,10 +825,6 @@
   }
  },
  "seen_news": [
-  "a868f187cbb9",
-  "0b2796fbb443",
-  "38dcb76910a4",
-  "04a7768b64c3",
   "42971a70050a",
   "1e6540a83d2e",
   "2a674a20f9d4",
@@ -3824,7 +3820,11 @@
   "fb43ee0c3a5a",
   "53adcfae07eb",
   "b731be0e4149",
-  "981b5390cd5a"
+  "981b5390cd5a",
+  "386130af6f76",
+  "6cc69c2a792f",
+  "dc47e836332e",
+  "3ff4c97f81d7"
  ],
  "news": [
   {
@@ -3882,6 +3882,18 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajJtdTRkZ1Q2VjVPdjNCWFFoX29iU3Z4cW41N0MyZlVka19WVDh6a2xyck9fSWRMb1R3dkxYZm9JN2xJSFJNRTlVTDl3bkVMaUxiSFVGbVU0b1RLaVZ1aTVPZ2JMOHRlT3Q1cXRaVkg1T25pcTdDV0lrdVMyNHNHSk9xYS1rOEtIcTluRFFRZ2tLY2Y3WjV6dkxBTDlxY2xfcUZibU5za1c?oc=5",
    "published": "2026-12-29T20:41:53+00:00",
    "id": "4dbf98624b21",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
+   "source": "Fox News",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGc3RzdUR25ZekZ5RmJkQWpkUkd1Tl9TY2hOb2hzdWk5VkhWaGtVTHJ6UzUxREVZcllram15azlYLUkyMEdpSWkzQ2ZHR0JBdkdUNzZZMWZwZVp5amNHd0ZkbGNYTXQ0RUc5Y0R4QmpFYjZiR0xwYS1zVk4zNUZkQzRwbFpNbjFEbkN1RDNIRU1FdXozQ05uSGNB0gGfAUFVX3lxTE1uV0ZEcW5rS1ozaXAxaVo1TDZKN2t4X0M1ZjU2SWJldzVQbm45RGt4MmI5OFp2eHlucmZJRnBNdUg2a2lFdFdkWUJDZ3BZLXp1VzREVVBBSlNMamVaazdfX1hWNUFkR0d5MVlqTXhhZ3hTZ3JGSTRsd3lldV92UEotTnlQcGlzMHlrSUM3ejNQa1RlbEZHNVVxa3RGODBNUQ?oc=5",
+   "published": "2026-12-29T20:33:17+00:00",
+   "id": "6cc69c2a792f",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6214,25 +6226,9 @@
    "cat": "politique US",
    "raison": "Condamnations politiques nationales soulignant l'escalade militaire, effet de marché très limité.",
    "method": "IA"
-  },
-  {
-   "title": "Reaction split after US airstrikes on Cuba",
-   "source": "wbko.com",
-   "theme": "Géopolitique",
-   "link": "https://www.wbko.com/2026/12/29/reaction-split-after-us-airstrikes-cuba/",
-   "published": "2026-12-29T09:15:00+00:00",
-   "id": "8ad18c67f4a7",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Persistance des tensions militaires à Cuba maintenant une légère prime de risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|318359c136e4": 1796763709.127597,
-  "rep|recap|2026-12-08": 1796763714.4714136,
-  "news|ea7d74bf416f": 1796764565.257299,
-  "news|2f707aeada2a": 1796765490.07186,
   "news|a8eb226e5b5e": 1796769963.84708,
   "news|32f37f1a8cd2": 1796769967.364505,
   "news|00e305a5016a": 1796770898.5721247,
@@ -7856,7 +7852,8 @@
   "news|b9b82d4ae410": 1798577169.8543775,
   "news|4dbf98624b21": 1798578097.498523,
   "news|ebf89543bd47": 1798578101.3318834,
-  "rep|recap|2026-12-29": 1798578103.2251947
+  "rep|recap|2026-12-29": 1798578103.2251947,
+  "news|6cc69c2a792f": 1798581698.8573945
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8344,6 +8341,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-29T22:01:38.857470+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana</b>\n📰 Fox News · Mar 29/12 21:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGc3RzdUR25ZekZ5RmJkQWpkUkd1Tl9TY2hOb2hzdWk5VkhWaGtVTHJ6UzUxREVZcllram15azlYLUkyMEdpSWkzQ2ZHR0JBdkdUNzZZMWZwZVp5amNHd0ZkbGNYTXQ0RUc5Y0R4QmpFYjZiR0xwYS1zVk4zNUZkQzRwbFpNbjFEbkN1RDNIRU1FdXozQ05uSGNB0gGfAUFVX3lxTE1uV0ZEcW5rS1ozaXAxaVo1TDZKN2t4X0M1ZjU2SWJldzVQbm45RGt4MmI5OFp2eHlucmZJRnBNdUg2a2lFdFdkWUJDZ3BZLXp1VzREVVBBSlNMamVaazdfX1hWNUFkR0d5MVlqTXhhZ3hTZ3JGSTRsd3lldV92UEotTnlQcGlzMHlrSUM3ejNQa1RlbEZHNVVxa3RGODBNUQ?oc=5"
+  },
+  {
    "ts": "2026-12-29T21:01:42.362800+00:00",
    "kind": "recap",
    "text": "🌙 <b>BILAN DU JOUR — MARDI 29/12</b>\nOr : <b>-52.8$</b> depuis minuit · plus haut 3637.7 (09h40) / plus bas 3550.2 (20h35) · range 88$\n\n<b>✅ PRÉVISION JUSTE</b>\nPrévu ce matin : 📉 BAISSIER (-20) à 3626.5 → maintenant 3556.4 (-70.1$)\nRange : 88$ réalisé vs ~81$ attendu (108%)\nNiveaux touchés : P, S1, S2, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 59% de bonnes directions (30 ✅ / 21 ❌ / 6 ➖ sur 57 jours)\n20 derniers jours : 38%  ·  ✅❌✅✅➖❌➖➖✅✅\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +0.35% · Taux 10 ans +2.8 pb · Pétrole -1.67% · EUR/USD -0.40% · S&P 500 -0.35% · Argent -1.69%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes\n🟢 (+10) EU voices concern over US strikes on Cuba , calls for restraint and de - escalation\n🟢 (+8) Renewed US strikes on Iran remain on the table as Gulf fears grow\n🟢 (+8) Iran security chief : US attack on Cuba exposes Washington desperation over war on Iran\n\n📅 <b>Demain (mercredi)</b>\n🔥 <b>20:00</b> 🇺🇸 FOMC Meeting Minutes"
@@ -8637,11 +8639,6 @@
    "ts": "2026-12-29T13:01:45.992441+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>UK  cant support  Trump strike against Cuba</b>\n📰 newcastleherald.com.au · Mar 29/12 13:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.newcastleherald.com.au/story/9415091/uk-cant-support-trumps-strike-against-cuba/"
-  },
-  {
-   "ts": "2026-12-29T13:01:45.063172+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Critics around the globe rebuke US attack on Cuba as Trump seeks to reassert American dominance</b>\n📰 newspressnow.com · Mar 29/12 13:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.newspressnow.com/news/world_news/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american/article_a8f74f96-d8c6-5e28-b1f7-f98e55a976f1.html"
   }
  ],
  "daily_forecast": {
