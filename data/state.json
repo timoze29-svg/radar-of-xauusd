@@ -825,12 +825,6 @@
   }
  },
  "seen_news": [
-  "8de990a26905",
-  "dacd52c8e1e0",
-  "617d7496f3b3",
-  "80e501186683",
-  "5ae4ce7132c0",
-  "a29ea6ef94a0",
   "a88b5fe81741",
   "ad8f68af8ac5",
   "45ea8279703b",
@@ -3824,7 +3818,13 @@
   "f93a8487fc82",
   "01f576057c23",
   "fb0da91ce679",
-  "8f93293d82f3"
+  "8f93293d82f3",
+  "d8e816f83a09",
+  "d9f57c306979",
+  "987494762130",
+  "a533014e9ceb",
+  "84617924a0a5",
+  "c35430d38050"
  ],
  "news": [
   {
@@ -4171,6 +4171,18 @@
    "published": "2026-12-29T16:21:13+00:00",
    "id": "bf8ff2de9498",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump Said He’d ‘Have the Honor of Taking Cuba’ Months Before US Strikes",
+   "source": "GV Wire",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUlE2el8wcnNJaE5PWWVfOTE4ajByZXJkQmNqS3VyV0hRUkN2MDNxMGtCSTFSV0c1ZDhRZlJNTWEyZDdXMEF4TnUzQ0RFOTNyNXI1aUZSTGJfNlFVVTdzM2FwSWRSQ0xLaFdMSmJUa2ktVU4yYmtRVDdqWWsweXl6SHZKZnBJSVpERmlHNkJ6WUIyNURORmFqWWV5dFVjZzBnanc?oc=5",
+   "published": "2026-12-29T16:13:51+00:00",
+   "id": "84617924a0a5",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6214,22 +6226,9 @@
    "cat": "géopolitique",
    "raison": "Poursuite des hostilités en Ukraine sans rupture stratégique majeure.",
    "method": "IA"
-  },
-  {
-   "title": "Cuba defiant as Trump threatens more US attacks",
-   "source": "geo.tv",
-   "theme": "Géopolitique",
-   "link": "https://www.geo.tv/latest/696860-cuba-defiant-as-trump-threatens-more-us-attacks",
-   "published": "2026-12-29T07:15:00+00:00",
-   "id": "0e1439fe98c4",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Menaces de frappes supplémentaires alimentant une prime de risque géopolitique.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|a198b36e9b53": 1796753777.1930983,
   "news|9cd5b6db04d6": 1796754683.2521021,
   "news|5f1b0ebcc219": 1796760971.3910375,
   "news|ebcf47ed114e": 1796762069.4751112,
@@ -7841,7 +7840,8 @@
   "news|449bb7c418fa": 1798564584.699326,
   "news|ca9e7a5f718c": 1798566376.7766745,
   "news|454d60d9d376": 1798566377.7035224,
-  "news|00ba575cb3bf": 1798567294.7716687
+  "news|00ba575cb3bf": 1798567294.7716687,
+  "news|84617924a0a5": 1798568179.4720974
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8329,6 +8329,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-29T18:16:19.472210+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Said He’d ‘Have the Honor of Taking Cuba’ Months Before US Strikes</b>\n📰 GV Wire · Mar 29/12 17:13\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOUlE2el8wcnNJaE5PWWVfOTE4ajByZXJkQmNqS3VyV0hRUkN2MDNxMGtCSTFSV0c1ZDhRZlJNTWEyZDdXMEF4TnUzQ0RFOTNyNXI1aUZSTGJfNlFVVTdzM2FwSWRSQ0xLaFdMSmJUa2ktVU4yYmtRVDdqWWsweXl6SHZKZnBJSVpERmlHNkJ6WUIyNURORmFqWWV5dFVjZzBnanc?oc=5"
+  },
+  {
    "ts": "2026-12-29T18:01:34.771736+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says Iran ‘desperate’ for war to end, blames Democrats for obstructing deal</b>\n📰 Middle East Eye · Mar 29/12 17:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMUdJaTJWOGhXUlhERU14TE1mazNGSmdiMDhRNVlidWQwS3RpWTNJSGlpakpiaVF3S2NNVk5KTjR3TkJxQUhDaDVJQVlwdE9lT0Q2MHEyXzRLaVRySExYNHY1amRGUF93WFZ5dElrVFZDQlBRTkVpOUt1R3UybGM4N21reTIyQkZoV1JXYWpDc2c1cVhuRWJzdkwxVjVmUUdNVk5pN1VuNHpqREF2TjNEeGJwaUZZelhCN1J2RXFzZ1JTdw?oc=5"
@@ -8622,11 +8627,6 @@
    "ts": "2026-12-29T10:46:17.081961+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace</b>\n📰 Al Jazeera · Mar 29/12 10:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0lKZnhJcVpJRUJrTl9jQzNzTFpxU3BGc2h6YVVtR1Yxc0VRVHpxZE9Iclp5YThMaUZaWmpEWnNRWEVhbFNwck5mSjJTNVhHUnNvUWFUNmtZaXpOOWE0MkVhUFBoNEJqa2dkMnAwaEdhVmptOHBNdnRSTzJUWmZSeVpjWUxWZjlQQTk3RVNGSy0wUU9MX0U4eFp4ME40NE14UGFId09jOUtZbW5MUlFLTXdOR1c?oc=5"
-  },
-  {
-   "ts": "2026-12-29T10:46:16.179870+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Claims Cuba Attacks Were ‘Very Popular’ As He Defends Strikes On Havana Military Facilities</b>\n📰 Forbes Middle East · Mar 29/12 11:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOTBLdksxM3ZkT1Fhb2pqZWRKa1VXcS02X0dOamNVSXB0QW1WTXdWVWk3c1h4eF9VckZqR05KVXBrRTdKZko1MEFIY2s1a0ZVMTBxV3BDeXBzRjZTSUk4My1IRzllc2hJVWZOeVRmaWJ4eUdsR2gwNl9iQXRnQ0sxVnBPQ0ZRZnhTQk45LXhDaUV1cWRHVUM5YnpNM3hnVWN6ckwtTkdhREZqQjgwMUhiSDB1VmExaEVWZ29DX2VCWkxWNXBXWmE3MjB5SG1WdHB1SWFMT1dFajI2dHh2elpoZjFqRThIUQ?oc=5"
   }
  ],
  "daily_forecast": {
