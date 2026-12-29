@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798528551.7916956,
+   "ts": 1798532154.9643836,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -825,11 +825,6 @@
   }
  },
  "seen_news": [
-  "ef2f32d1f627",
-  "8e12d7248e5e",
-  "aacfa901fa8b",
-  "a2e07b5b8c18",
-  "117b697bda7b",
   "6aef66be655a",
   "1fa81d9c79fe",
   "21f547b0dcbd",
@@ -3824,7 +3819,12 @@
   "32b4f29c16ac",
   "ca70f868ef61",
   "421723561928",
-  "b5180710e511"
+  "b5180710e511",
+  "2f6d5b28af95",
+  "416dfdee147a",
+  "2035d4e26fe7",
+  "0fed3480f5e6",
+  "20f92e83ab55"
  ],
  "news": [
   {
@@ -3886,6 +3886,18 @@
    "cat": "géopolitique",
    "raison": "Tensions accrues autour de Taïwan et de Cuba stimulant la demande de refuge.",
    "method": "IA"
+  },
+  {
+   "title": "As Trump strikes Cuba, is he also sending a message to China on Taiwan?",
+   "source": "CNN",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIYjRVa1JZZXZyS1ZKWk5HRWQ3akYxdkN3cGpDM29TOVdVSkhjbXJFaVAtT0pabVhWVmV5Y0pzN0Z5ME8tUEFBd00zTUxEYm1kNW1pSWxpZ1NOZUZzeDRpaVJFSFh5a1A0SUc1WkxkdnlaTm05RGNDbA?oc=5",
+   "published": "2026-12-29T07:54:00+00:00",
+   "id": "0fed3480f5e6",
+   "impact": 3,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "United States Dollar Index holds near 21-month highs as FOMC Meeting Minutes approach",
@@ -4519,6 +4531,18 @@
    "published": "2026-12-29T04:23:39+00:00",
    "id": "a66f4ed962d6",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Cuban-American community divided over US strikes on Cuba, as some celebrate military action while others condemn escalation",
+   "source": "ANI News",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUEJDdUNxSGdWeVN6eUluamhxbFRTUk53NTNJSGZ0X3BDTDdTQUF6elJiUk1ZS2pid0h0MDZrdTEwaWhvUXBWZ3lRTzNXZDRHbDBZSXlMaTBWQlBQNFBpRnBYUmRJTllzQllaMVI5SXhxaV9qcE4yRWoxdXBQS2VfTDNEWm5WR0xlWktnZUdyUXpaeVJOV0tLVTUtVzlUYlN2elBaX1R3a25EQnAtSUs4U0V2YjhMWExIZlJfYzBoejFrTmN0dWVrZG8xeE0xQzRPVFRyajVKRzhIODl6RWlSdTlHOGN5YTZkR3dVMHdNTTZmaUl5c1NwSlpKMENWVFFLcGl0TA?oc=5",
+   "published": "2026-12-29T04:18:00+00:00",
+   "id": "2f6d5b28af95",
+   "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6202,30 +6226,6 @@
    "cat": "géopolitique",
    "raison": "Risque d'implication et de réactions des superpuissances rivales russe et chinoise.",
    "method": "IA"
-  },
-  {
-   "title": "Iran strongly condemns U . S . military",
-   "source": "iranherald.com",
-   "theme": "Géopolitique",
-   "link": "http://www.iranherald.com/news/279529401/iran-strongly-condemns-us-military-aggression-against-cuba",
-   "published": "2026-12-28T18:30:00+00:00",
-   "id": "c434f7f4dfcf",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Condamnation verbale standard sans risque d'embrasement militaire immédiat supplémentaire.",
-   "method": "IA"
-  },
-  {
-   "title": "From Embargo to Air Strikes : Washington Old Quarrel With Cuba Takes a New Turn – Ghanamma . com",
-   "source": "ghanamma.com",
-   "theme": "Géopolitique",
-   "link": "https://www.ghanamma.com/2026/12/28/from-embargo-to-air-strikes-washingtons-old-quarrel-with-cuba-takes-a-new-turn-5/",
-   "published": "2026-12-28T18:30:00+00:00",
-   "id": "b7d19aa45e66",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Passage d'un embargo à des actions cinétiques augmentant le risque souverain.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7803,7 +7803,8 @@
   "news|0e1439fe98c4": 1798530379.7119923,
   "news|7f993ce771f2": 1798531847.5074208,
   "brk|DXY|pdh|up|2026-12-29": 1798531848.4988608,
-  "brk|DXY|pwh|up|2026-12-28/2027-01-03": 1798531849.2896602
+  "brk|DXY|pwh|up|2026-12-28/2027-01-03": 1798531849.2896602,
+  "news|2f6d5b28af95": 1798532191.6850345
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8291,6 +8292,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-29T08:16:31.685141+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Cuban-American community divided over US strikes on Cuba, as some celebrate military action while others condemn escalation</b>\n📰 ANI News · Mar 29/12 05:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihAJBVV95cUxPUEJDdUNxSGdWeVN6eUluamhxbFRTUk53NTNJSGZ0X3BDTDdTQUF6elJiUk1ZS2pid0h0MDZrdTEwaWhvUXBWZ3lRTzNXZDRHbDBZSXlMaTBWQlBQNFBpRnBYUmRJTllzQllaMVI5SXhxaV9qcE4yRWoxdXBQS2VfTDNEWm5WR0xlWktnZUdyUXpaeVJOV0tLVTUtVzlUYlN2elBaX1R3a25EQnAtSUs4U0V2YjhMWExIZlJfYzBoejFrTmN0dWVrZG8xeE0xQzRPVFRyajVKRzhIODl6RWlSdTlHOGN5YTZkR3dVMHdNTTZmaUl5c1NwSlpKMENWVFFLcGl0TA?oc=5"
+  },
+  {
    "ts": "2026-12-29T08:10:49.289735+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la SEMAINE PASSÉE\nNiveau : 106.48 → prix : <b>106.49</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.65 | 60j -0.24"
@@ -8584,11 +8590,6 @@
    "ts": "2026-12-28T21:01:44.819928+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>President Donald Trump claims US wiped out Cuba drone arsenal in  successful  strikes ; Havana disputes scale</b>\n📰 ibtimes.co.in · Lun 28/12 21:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.ibtimes.co.in/president-donald-trump-claims-us-wiped-out-cubas-drone-arsenal-successful-strikes-havana-909573"
-  },
-  {
-   "ts": "2026-12-28T20:46:29.574512+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump's war on Cuba is a double-edged sword for Israel</b>\n📰 The Jerusalem Post · Lun 28/12 20:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE9qMEJPMkYtczYxTm5peTdJcmlvaVN2R1NwbEtBejZHaC1KT21GZUFVLUNTWEdVMW1DRVppZzJldUx6U04ydVoySUN0b0JjTUQ0OFRGVjNKMjViZW44NU5INTRMNGlZa2JpMEV3RG5WOGdieFFYTzRXU2dzaw?oc=5"
   }
  ],
  "daily_forecast": {
