@@ -825,14 +825,6 @@
   }
  },
  "seen_news": [
-  "8bc0daeaee26",
-  "4626251f757f",
-  "8c992b070eb4",
-  "15eb020ce788",
-  "03fca63645bc",
-  "326bef6f8723",
-  "bfa350ebacdd",
-  "90ce6d3652c1",
   "38af9e2f3a11",
   "58c388a9c2ce",
   "5c6a50e7a3a0",
@@ -3824,9 +3816,41 @@
   "e54a6723e4a5",
   "0e1439fe98c4",
   "47c5d2a5a826",
-  "b352eee71a30"
+  "b352eee71a30",
+  "2767d2e45693",
+  "7f993ce771f2",
+  "4508deff5992",
+  "0f1bad76944a",
+  "78d2abca6496",
+  "df259d8e89cc",
+  "20f92e83ab55",
+  "43dc182dd953"
  ],
  "news": [
+  {
+   "title": "U.S. Treasury yields rise on inflation and fiscal concerns",
+   "source": "Traders Union",
+   "theme": "Dette US",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaVlQMzAtWjVkS2lzeFhYRmFxTHNKdVBiemVCTkZWdjlpamRMaHByUEp1eWdHbVNjdlFySWU1aWFCV3ZMbm5kSExETmNnMlAyWkptd1B2OUJIOUgxQk1MaXNUbWRVQ3JRTkZoMkROT3d0Um9ESVBvWDJVRTVYUDV3aw?oc=5",
+   "published": "2026-12-29T07:55:31+00:00",
+   "id": "43dc182dd953",
+   "impact": -5,
+   "cat": "taux",
+   "raison": "baissier or (taux)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Do Trump’s Cuba strikes send a message to China on Taiwan?",
+   "source": "CNN",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIYjRVa1JZZXZyS1ZKWk5HRWQ3akYxdkN3cGpDM29TOVdVSkhjbXJFaVAtT0pabVhWVmV5Y0pzN0Z5ME8tUEFBd00zTUxEYm1kNW1pSWxpZ1NOZUZzeDRpaVJFSFh5a1A0SUc1WkxkdnlaTm05RGNDbA?oc=5",
+   "published": "2026-12-29T07:54:00+00:00",
+   "id": "df259d8e89cc",
+   "impact": 3,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "We asked military experts what to expect from Russia's war in Ukraine in 2027 — here is their outlook",
    "source": "The Kyiv Independent",
@@ -6202,30 +6226,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Trump Warns Cuba Against Retaliation After Strikes",
-   "source": "newsradio967.iheart.com",
-   "theme": "Géopolitique",
-   "link": "https://newsradio967.iheart.com/content/2026-12-28-trump-warns-cuba-against-retaliation-after-strikes/",
-   "published": "2026-12-28T17:45:00+00:00",
-   "id": "3f34402c7d36",
-   "impact": 10,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "12 killed in airstrike at Yemeni market , and other Mideast news",
-   "source": "wboc.com",
-   "theme": "Géopolitique",
-   "link": "https://www.wboc.com/news/international/12-killed-in-airstrike-at-yemeni-market-and-other-mideast-news/article_69d0a719-a81a-5980-ade2-83c55162ec67.html",
-   "published": "2026-12-28T17:45:00+00:00",
-   "id": "5a6f50c24c97",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7800,7 +7800,8 @@
   "news|523d58a02a44": 1798530374.27134,
   "news|634ea39657cf": 1798530378.0198588,
   "news|71c4c48d81a9": 1798530378.8699758,
-  "news|0e1439fe98c4": 1798530379.7119923
+  "news|0e1439fe98c4": 1798530379.7119923,
+  "news|7f993ce771f2": 1798531644.5593445
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8288,6 +8289,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-29T08:07:24.559456+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>World pans US strikes on Cuba as Trump threatens more attacks; Israel silent</b>\n📰 The Times of Israel · Lun 28/12 16:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDJhdk5BejNIUWtoZXFOY2xOdFRGdE5sdFNBTGJ1VW9zZXVIaFpMb3ZHU0h0UkVYaFdNQV9RRUVpVThxSU5nU09jRWtiWjAtSE5ZM3I1RVJrT3Q5Z0RnOExYOGJybE5fTlpkOUMtSHZjMnpUSlFLWnRVWTg1YVJlRkxrMXV0MDAyWEZIclN3R3FrVGZZVVdYSDJHdHVRcFFKRnFPa2hnLThJQdIBrwFBVV95cUxNVW11elB6TzRCVTNJWDNPc29TVkVsbFBfSjh1OF93VDMxSXctVnpjWkJ0QVk0b0ZlWWlKNjhETXIxdHBhMUIwcnRndzVua3ctdWxVWXhMMDM4WG95OWZLTnVIYmpiSVJORHRTbXA2bEVpODQ2c0dFYV9Xem5UaHBQMzYwUjJXS3QwNC1nX1VpV0k5S1N2T3hKcE14bUZDYlMyOUFaRE9ZN0k0VDFHOEhZ?oc=5"
+  },
+  {
    "ts": "2026-12-29T07:46:19.712091+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Cuba defiant as Trump threatens more US attacks</b>\n📰 geo.tv · Mar 29/12 08:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.geo.tv/latest/696860-cuba-defiant-as-trump-threatens-more-us-attacks"
@@ -8581,11 +8587,6 @@
    "ts": "2026-12-28T20:46:27.672621+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>NC leaders react after Trump orders military strikes in Cuba</b>\n📰 wral.com · Lun 28/12 21:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.wral.com/news/nccapitol/cuba-strike-military-attack-nc-reaction-congress-house-senate-war-powers-december-2026/"
-  },
-  {
-   "ts": "2026-12-28T20:46:26.730099+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Cuba Was Already Fighting Economic Malaise and an Exodus Before Trump Ordered Military Strikes</b>\n📰 ibtimes.com · Lun 28/12 21:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.ibtimes.com/cuba-economic-crisis-before-trump-strikes-3811347"
   }
  ],
  "daily_forecast": {
