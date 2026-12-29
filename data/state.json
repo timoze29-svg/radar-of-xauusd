@@ -825,10 +825,6 @@
   }
  },
  "seen_news": [
-  "1b2ff0ca82cc",
-  "1d19eaab5c18",
-  "e2561cc8018f",
-  "79da5125e7ea",
   "7edcd718eeaa",
   "aeafd74480d3",
   "66efe555a7fd",
@@ -3824,7 +3820,11 @@
   "8c5cbe6699a5",
   "d86c7ec49ee8",
   "f49db828dcf3",
-  "1979e6616ac8"
+  "1979e6616ac8",
+  "1c9132310ad5",
+  "84d6ab8b30e5",
+  "eb509f32243f",
+  "30a22167cf52"
  ],
  "news": [
   {
@@ -4891,6 +4891,18 @@
    "published": "2026-12-28T22:27:51+00:00",
    "id": "0da14fae13ad",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "US Bombs Iran for Ninth Day as Standoff Over Hormuz Deepens",
+   "source": "EnergyNow.com",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFJtUDhOb0FwSndubnJsYlAtMXFTSUxLd1RwS1dBcHZpcXN4RjRZOVlLQmpvSER6Y1VJTlAzbnhQWmJ3MUtpUlptQm9YMXc0cVBTaWt3RERQSERCdjJxRGdaU2ROQTdyaUNiNmJfenJWb0MzVUpOcUZGYkxFeGE1OFBfbktYeVhidmdOMUE2aElOR25F?oc=5",
+   "published": "2026-12-28T22:15:05+00:00",
+   "id": "84d6ab8b30e5",
+   "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6210,18 +6222,6 @@
    "link": "https://www.chroniclelive.co.uk/news/world-news/uk-foreign-office-updates-travel-35111651",
    "published": "2026-12-28T17:30:00+00:00",
    "id": "bd781d63d805",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "NATO AIRSPACE : Finland Briefs Ukraine On Russian Cruise Missile Shot Down Over Its Territory",
-   "source": "theyeshivaworld.com",
-   "theme": "Géopolitique",
-   "link": "https://www.theyeshivaworld.com/news/general/2642328/nato-airspace-finland-briefs-ukraine-on-russian-cruise-missile-shot-down-over-its-territory.html",
-   "published": "2026-12-28T17:30:00+00:00",
-   "id": "7acfcb656932",
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -7794,7 +7794,8 @@
   "news|55374749b1a1": 1798524116.0370305,
   "rep|daily|2026-12-29": 1798524118.3284583,
   "news|96a3debfdcfa": 1798525902.2308085,
-  "news|d86c7ec49ee8": 1798526783.6765735
+  "news|d86c7ec49ee8": 1798526783.6765735,
+  "news|84d6ab8b30e5": 1798527699.2866695
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8282,6 +8283,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-29T07:01:39.286789+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>US Bombs Iran for Ninth Day as Standoff Over Hormuz Deepens</b>\n📰 EnergyNow.com · Lun 28/12 23:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFJtUDhOb0FwSndubnJsYlAtMXFTSUxLd1RwS1dBcHZpcXN4RjRZOVlLQmpvSER6Y1VJTlAzbnhQWmJ3MUtpUlptQm9YMXc0cVBTaWt3RERQSERCdjJxRGdaU2ROQTdyaUNiNmJfenJWb0MzVUpOcUZGYkxFeGE1OFBfbktYeVhidmdOMUE2aElOR25F?oc=5"
+  },
+  {
    "ts": "2026-12-29T06:46:23.676651+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident</b>\n📰 NPR · Mar 29/12 07:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE5JN1JqdkZxalV5LV9DdDRPNkJ2cFhtSVZ6WWstbW1qVVM1SjZrM0xxT3J5T21IY0sxMl90WHJDeU0xSFE5a3NfMXFLLXpNVno3eXdvZ0swa244YVBXeW1PN2ItVDM2dDF4dlB0WURMdkpkLWc?oc=5"
@@ -8575,11 +8581,6 @@
    "ts": "2026-12-28T20:16:19.814947+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>The Latest : Trump justifies strikes on Cuba , claiming its drones could reach the US in  minute | National</b>\n📰 dailygazette.com · Lun 28/12 20:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.dailygazette.com/ade/ap/national/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in/article_1edcafd2-3998-5580-a707-5b9609df123d.html"
-  },
-  {
-   "ts": "2026-12-28T20:16:18.957814+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says end goal for Cuban strikes is</b>\n📰 kenyastar.com · Lun 28/12 20:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 http://www.kenyastar.com/news/279530183/trump-says-end-goal-for-cuban-strikes-is-a-free-cuba"
   }
  ],
  "daily_forecast": {
