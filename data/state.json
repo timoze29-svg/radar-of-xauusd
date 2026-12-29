@@ -825,8 +825,6 @@
   }
  },
  "seen_news": [
-  "7957ec113ba3",
-  "122de6f713d4",
   "dbff4d630946",
   "a47632b5ba67",
   "ae797a0d4aad",
@@ -3824,7 +3822,9 @@
   "dfaa7ae3730b",
   "74387c128151",
   "d0aea8f64ed4",
-  "b26a27a54678"
+  "b26a27a54678",
+  "14207cbf8572",
+  "6d3a97b47e77"
  ],
  "news": [
   {
@@ -3859,6 +3859,18 @@
    "published": "2026-12-29T16:10:00+00:00",
    "id": "db2249a45cc3",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Vance to meet Israeli security chief as Trump weighs Iran strikes – report",
+   "source": "Iran International",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xOVNGMXFkSHppVGdFR1FseXA3MnhRUU1hRk55NGJDbjdaQk1vTXRxNHFVUjBqRHd5czdEcmJLOUZuUXRDQU9CTDNvRVA?oc=5",
+   "published": "2026-12-29T15:59:38+00:00",
+   "id": "6d3a97b47e77",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6214,22 +6226,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Arizona Lawmakers Split On Cuba Strikes",
-   "source": "arizonadailyindependent.com",
-   "theme": "Géopolitique",
-   "link": "https://arizonadailyindependent.com/2026/12/28/arizona-lawmakers-split-on-cuba-strikes/",
-   "published": "2026-12-29T04:30:00+00:00",
-   "id": "48c07bd27521",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|ff090eee7244": 1796747606.5923584,
   "news|f29f85fb65db": 1796750169.1186557,
   "news|6c3c102fad71": 1796750173.1209054,
   "news|969f39b92057": 1796751978.7961535,
@@ -7836,7 +7835,10 @@
   "brk|EURUSD|pwh|dn|2026-12-28/2027-01-03": 1798560109.4325657,
   "brk|EURUSD|h20|dn|2026-12-28/2027-01-03": 1798560110.3603652,
   "brk|EURUSD|h250|dn|2026-12-28/2027-01-03": 1798560112.2928195,
-  "news|74387c128151": 1798561893.9269345
+  "news|74387c128151": 1798561893.9269345,
+  "news|6d3a97b47e77": 1798562782.6600707,
+  "brk|DXY|h20|up|2026-12-28/2027-01-03": 1798562783.581354,
+  "brk|DXY|h250|up|2026-12-28/2027-01-03": 1798562784.3279953
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8324,6 +8326,21 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-29T16:46:24.328081+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MAJEURE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut sur 1 AN\nNiveau : 106.65 → prix : <b>106.66</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.65 | 60j -0.25"
+  },
+  {
+   "ts": "2026-12-29T16:46:23.581411+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut sur 20 JOURS\nNiveau : 106.65 → prix : <b>106.66</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.65 | 60j -0.25"
+  },
+  {
+   "ts": "2026-12-29T16:46:22.660154+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Vance to meet Israeli security chief as Trump weighs Iran strikes – report</b>\n📰 Iran International · Mar 29/12 16:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xOVNGMXFkSHppVGdFR1FseXA3MnhRUU1hRk55NGJDbjdaQk1vTXRxNHFVUjBqRHd5czdEcmJLOUZuUXRDQU9CTDNvRVA?oc=5"
+  },
+  {
    "ts": "2026-12-29T16:31:33.926997+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes</b>\n📰 PBS · Mar 29/12 17:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxQS0paV1VBbV9mc3JVRG9PRG5nQjRHQ2drT3ZVVHBSSFNCYzBOSmFnbk9aSDhmUFFQenhlbWVDUmVaQ09EcXZxWXViSVQ3RS1oemw3c2p3VDNxMnhkTmpYN3lxY3BBRGRLOTdYRVJQei1TRXhabGl5NmZDcFdxcS1EUGpDUWx5dlVNLXUxV0wyb0hDZVgxQ0toYnJWSVVqOGxMYTF4Zm1NdzFmVXM5RjMxWUoxQzdHaS15OHhMZnh4UkhZa0tPQnE5STU2OA?oc=5"
@@ -8607,21 +8624,6 @@
    "ts": "2026-12-29T09:03:42.730533+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Putin admits Russian missile crossed into Finland in an  unintentional  incident – Ghanamma . com</b>\n📰 ghanamma.com · Mar 29/12 09:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.ghanamma.com/2026/12/29/putin-admits-russian-missile-crossed-into-finland-in-an-unintentional-incident-4/"
-  },
-  {
-   "ts": "2026-12-29T09:03:41.746519+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Experts doubt Trump claim that Cuban drones hit in strikes posed an immediate threat to US : Report</b>\n📰 caribbeanherald.com · Mar 29/12 09:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 http://www.caribbeanherald.com/news/279531083/experts-doubt-trump-claim-that-cuban-drones-hit-in-strikes-posed-an-immediate-threat-to-us-report"
-  },
-  {
-   "ts": "2026-12-29T09:03:33.273117+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Cheap Street Bully : Javed Akhtar Slams Donald Trump Over US Attack On Cuba , Calls It  Unprovoked And Unjustified Act</b>\n📰 freepressjournal.in · Mar 29/12 09:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.freepressjournal.in/entertainment/cheap-street-bully-javed-akhtar-slams-donald-trump-over-us-attack-on-cuba-calls-it-unprovoked-and-unjustified-act"
-  },
-  {
-   "ts": "2026-12-29T09:03:32.278891+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump seeks dominance over Western Hemisphere with Cuba strikes – NBC4 Washington</b>\n📰 nbcwashington.com · Mar 29/12 09:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.nbcwashington.com/news/national-international/cuba-strikes-trump-seeks-dominance-western-hemisphere/4200742/"
   }
  ],
  "daily_forecast": {
