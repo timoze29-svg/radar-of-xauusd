@@ -526,7 +526,7 @@
    }
   },
   "cot": {
-   "ts": 1798495281.7857552,
+   "ts": 1798539355.5106602,
    "data": {
     "date": "2026-12-21",
     "net": 169813,
@@ -825,12 +825,6 @@
   }
  },
  "seen_news": [
-  "32c695ed8a18",
-  "ca3a452db668",
-  "e1fb4c6fe524",
-  "c93555c55e15",
-  "8775dddfa162",
-  "5800add7cd1c",
   "4962fae23455",
   "f368870c3709",
   "59f25cf683e0",
@@ -3824,9 +3818,27 @@
   "7ae560a8080a",
   "429faf79f40d",
   "06b631b08b2e",
-  "d67d94235d2d"
+  "d67d94235d2d",
+  "c0c14cec610f",
+  "7f6371c7f8ac",
+  "fe7f23df8570",
+  "164412934a44",
+  "c9fddd570811",
+  "96ebd9f6a938"
  ],
  "news": [
+  {
+   "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+   "source": "The New York Times",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaU94LVQ0Z0xjcGgtQm1EUGh4cHk1bkJKMzVWNjdGLWJ5b1kzV0EyOURmR29hNXNsVllhdWItOXM0MU45WHFaTXkzTXE5V3lpUUJYLWZKQVBsYUlMQ2tMWGdTTGNsVHdsXzlmd3NPYm1xMUlVeEZHUE9ZZ1ItZjFPSmU5ZVNtN2pGLTBEMA?oc=5",
+   "published": "2026-12-29T10:01:45+00:00",
+   "id": "c9fddd570811",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Ukraine Reveals Secret Drone Strikes on Russia’s Iskanders, S-400 and Rare Strategic Warfare Systems",
    "source": "UNITED24 Media",
@@ -5904,6 +5916,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Queens lawmakers slam Trump over Cuba airstrikes",
+   "source": "QNS.com",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHdHdJWGVFU24xRllmS2xJVk8zdFZ2NTZoT0RwT0IyV201QnBTWTRaZkhCTXRRbjNIMm93WFU1czNRTWtRSlJKNDUzc2gtSzJNWDhPbFJVUzhpVU1CMlRnR3FkMjJaZGtwX09vVUdXd1lNRnF1eHpF?oc=5",
+   "published": "2026-12-28T22:05:17+00:00",
+   "id": "fe7f23df8570",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Israel launches fresh strikes on Hezbollah in Lebanon",
    "source": "DW.com",
    "theme": "Moyen-Orient",
@@ -6202,34 +6226,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "No Deal In Sight : Iran Rejects  Meaningles US Outreach As Trump Concedes War Was  Unpopular",
-   "source": "zerohedge.com",
-   "theme": "Géopolitique",
-   "link": "https://www.zerohedge.com/geopolitical/no-deal-sight-iran-rejects-meaningless-us-outreach-trump-concedes-war-was-unpopular",
-   "published": "2026-12-28T20:00:00+00:00",
-   "id": "caefd08f01d9",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Trump orders Cuba attack as lawmakers warn of instability - The Washington Informer",
-   "source": "washingtoninformer.com",
-   "theme": "Géopolitique",
-   "link": "https://www.washingtoninformer.com/trump-attacks-cuba-shipyard/",
-   "published": "2026-12-28T20:00:00+00:00",
-   "id": "f4dcc5a92349",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|366872f1b15e": 1796724280.9325123,
   "news|852f108dc29e": 1796725007.442645,
   "news|b872fba41ece": 1796726798.6304018,
   "news|dec7111a00f6": 1796726799.5302272,
@@ -7800,7 +7799,8 @@
   "news|2176f819ede2": 1798535022.7304251,
   "news|feaf4a0c3db6": 1798535023.709815,
   "news|64a3b0cf499a": 1798535876.5796895,
-  "burst|Trump|166531": 1798537723.2141848
+  "burst|Trump|166531": 1798537723.2141848,
+  "news|fe7f23df8570": 1798539378.634956
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8288,6 +8288,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-29T10:16:18.635041+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Queens lawmakers slam Trump over Cuba airstrikes</b>\n📰 QNS.com · Lun 28/12 23:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTFBHdHdJWGVFU24xRllmS2xJVk8zdFZ2NTZoT0RwT0IyV201QnBTWTRaZkhCTXRRbjNIMm93WFU1czNRTWtRSlJKNDUzc2gtSzJNWDhPbFJVUzhpVU1CMlRnR3FkMjJaZGtwX09vVUdXd1lNRnF1eHpF?oc=5"
+  },
+  {
    "ts": "2026-12-29T09:48:43.214254+00:00",
    "kind": "news_burst",
    "text": "🔥 <b>NEWS EN RAFALE : TRUMP</b>\n6 articles en 45 min (normale ≈ 1.6) → un sujet s'emballe\n\n🥇 Impact moyen : +2.5/10 → 🟢 plutôt HAUSSIER pour l'or\n\n• (+5) 'Taiwan is part of China': Trump's remarks fuel invasion fears as Cuba attack sets off alarm — <i>Ynetnews</i>\n• (+3) Trump seeks dominance over Western Hemisphere with Cuba strikes – NBC Bay Area — <i>nbcbayarea.com</i>\n• (+3) Trump seeks dominance over Western Hemisphere with Cuba strikes – NBC10 Philadelphia — <i>nbcphiladelphia.com</i>\n• (+2) Geoffrey Robertson opinion : Trump has shattered international law . The conflict may not end with Cuba — <i>brisbanetimes.com.au</i>\n\n👀 Surveille le DXY et l'or : les gros mouvements suivent souvent ce genre de rafale."
@@ -8581,11 +8586,6 @@
    "ts": "2026-12-28T21:16:28.992341+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.</b>\n📰 MarketWatch · Lun 28/12 21:59\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxOek15Y281VUZsSTBqMGRkZUk2Z2RnT3BURGtHejEwMnk5MkNCNnp1RllXSU5JZ01kX241ejhIWkhwZDdUVXJ1NW45WGZkcTA2VlBRQnZmeVdKYTNSXy1hT2N6RVhlakVDcUh1ekVHb2JJQ2N6UXNYaC1HMGwzalFwaHpCYzRUQ1VjUEZhdHNKUWtlemhoOHkzT242WmpBQ3NBcTRuNEFqUlNjeVEwYTl5RXFjakpyLTE1V19sT0VOTmk2TVFDTnc?oc=5"
-  },
-  {
-   "ts": "2026-12-28T21:01:52.691991+00:00",
-   "kind": "recap",
-   "text": "🌙 <b>BILAN DU JOUR — LUNDI 28/12</b>\nOr : <b>-53.7$</b> depuis minuit · plus haut 3659.9 (00h00) / plus bas 3594.1 (14h30) · range 66$\n\n<b>✅ PRÉVISION JUSTE</b>\nPrévu ce matin : ↔️ RANGE / NEUTRE (-14) à 3618.2 → maintenant 3606.0 (-12.2$)\nRange : 66$ réalisé vs ~85$ attendu (77%)\nNiveaux touchés : P, S1, PDL\n\n📈 <b>Fiabilité des prévisions</b> : 58% de bonnes directions (29 ✅ / 21 ❌ / 6 ➖ sur 56 jours)\n20 derniers jours : 38%  ·  ✅✅❌✅✅➖❌➖➖✅\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +0.26% · Taux 10 ans +0.4 pb · Pétrole -0.58% · EUR/USD -0.33% · S&P 500 -0.18% · Argent -2.13%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Trump Warns Cuba Against Retaliation After Strikes | NewsRadio 1450 / 1370 WKIP\n🟢 (+10) Trump Warns Cuba Against Retaliation After Strikes | NewsTalk WMEQ\n🟢 (+10) US attack on Cuba follows decades of hostility and months of escalation\n🟢 (+10) Trump Orders Overnight Precision Strike on Cuba , Warns Communist Regime Against Retaliation\n\n📅 <b>Demain (mardi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux."
   }
  ],
  "daily_forecast": {
