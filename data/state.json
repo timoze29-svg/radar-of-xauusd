@@ -825,8 +825,6 @@
   }
  },
  "seen_news": [
-  "a2dabfe2c976",
-  "8c4dde5ac4e8",
   "1c1e185f47ff",
   "f9188a8f2d9c",
   "f7fff0047759",
@@ -3824,7 +3822,9 @@
   "a8c32a11bed9",
   "b2fd3f0358c0",
   "2945dd1124c9",
-  "dbc485021c86"
+  "dbc485021c86",
+  "fc50f384b749",
+  "b9b82d4ae410"
  ],
  "news": [
   {
@@ -4075,6 +4075,18 @@
    "published": "2026-12-29T19:57:39+00:00",
    "id": "b17aa3dd6441",
    "impact": 7,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
+   "source": "The Guardian",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeFN4eUIzOVdTZzA4NDZtY2llM2dHMzlHdjhUUjRUN0ZKcExMaGxmNWs5azIwWDF5T3FZOC1kV2JTR3h4cTZkRzNqa0h2OGZud1dIaDg5cDR2bGFFM1ByRTBlam40TG13N1Rsc3ZqaU0xeUI5TlYwbUxoSkkweWRFUHhlcE95SWtCSmc4bGVkdnZnUk4wa09famRhOWMzcjBRVi1ENk56SUxHNzY2YnZTdkFGNml0Ui1NV2dDVE1zblhYZ3l2QWpnVjl2TGRRUQ?oc=5",
+   "published": "2026-12-29T19:49:00+00:00",
+   "id": "b9b82d4ae410",
+   "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6214,22 +6226,9 @@
    "cat": "géopolitique",
    "raison": "Préoccupation diplomatique standard n'entraînant pas de réallocation significative vers l'or refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Leading bank sticks to $5,000 gold target and tips silver to do even better in 2027",
-   "source": "Proactive financial news",
-   "theme": "Banques centr.",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX3dzdC1ySDl0eFVMTG9qV2tMOWNrZXBEUmtqUmhCS29BQU5hS09FeEhBVmJJY3pzZVNJa09sTFdQb1V0d2hZN2ZoQkY0a3FCZUhaNmdjdG9hQ3lQZ1dlWjB1M04tX1lKZk1Va2pRcU1JS3BaRkNZV2NSbjdCOTJKcW04LTVRUDFQUUJfWUlSekxBZ1g4S0ZCaURxWjg3TWdldFgxMG82NjNlREVneGVIOWhxY1dmQkZxOW9OT3dWY2VOSG8yZnVqWllGbXRjQUJaZmc3eEphY0lJSERIcDBRai1Vc2RaSWM5?oc=5",
-   "published": "2026-12-29T09:01:00+00:00",
-   "id": "d1f65496480e",
-   "impact": 1,
-   "cat": "or",
-   "raison": "Objectif de cours optimiste renforçant marginalement le sentiment haussier.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|ebcf47ed114e": 1796762069.4751112,
   "news|318359c136e4": 1796763709.127597,
   "rep|recap|2026-12-08": 1796763714.4714136,
   "news|ea7d74bf416f": 1796764565.257299,
@@ -7853,7 +7852,8 @@
   "news|8b7b63e0bb7b": 1798576296.8559744,
   "news|f490f5625e45": 1798576297.7256994,
   "news|a8c32a11bed9": 1798576298.5881174,
-  "news|dbc485021c86": 1798576299.4518356
+  "news|dbc485021c86": 1798576299.4518356,
+  "news|b9b82d4ae410": 1798577169.8543775
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8341,6 +8341,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-29T20:46:09.854441+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes</b>\n📰 The Guardian · Mar 29/12 20:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxQeFN4eUIzOVdTZzA4NDZtY2llM2dHMzlHdjhUUjRUN0ZKcExMaGxmNWs5azIwWDF5T3FZOC1kV2JTR3h4cTZkRzNqa0h2OGZud1dIaDg5cDR2bGFFM1ByRTBlam40TG13N1Rsc3ZqaU0xeUI5TlYwbUxoSkkweWRFUHhlcE95SWtCSmc4bGVkdnZnUk4wa09famRhOWMzcjBRVi1ENk56SUxHNzY2YnZTdkFGNml0Ui1NV2dDVE1zblhYZ3l2QWpnVjl2TGRRUQ?oc=5"
+  },
+  {
    "ts": "2026-12-29T20:31:39.451956+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>U . S . Lawmakers Divided Over Trump Military Strikes Against Cuba</b>\n📰 indianewengland.com · Mar 29/12 21:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://indianewengland.com/u-s-lawmakers-divided-over-trumps-military-strikes-against-cuba/"
@@ -8634,11 +8639,6 @@
    "ts": "2026-12-29T12:46:18.333948+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>COMMENTARY: Fed wins war of independence, but brickbats keep coming</b>\n📰 Reuters · Mar 29/12 12:26\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWRnMWFPVVFubm56WFdEM1Fvc1lrTWRvalpiMjdXV2NSRkNWYlgzRUF5ZG9DNGpYT0N3NDNBaDlIQ2p0bHVaQ1Y4TDlXUVFualBvWl9GMVY2dWNIWVJuZ2MyOXNWdHozenZOSUdJSGFPZUhKTElwVE5DNTV2aEtfeVdXcGxtVURubGdTOXg0cmpYQ3dUUkx5OUNJRHQ2aERpMWZzV0FOM25QbUlYMEFneTM0MmxrZDF6SWZEYk9fdXhpMS0xU0E?oc=5"
-  },
-  {
-   "ts": "2026-12-29T12:46:17.363193+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump calls US attack on Cuba a ‘flawless performance,’ warns against retaliation</b>\n📰 WPLG Local 10 · Mar 29/12 13:22\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVmJ4RFZiSDQ3RWRHSjVpWGEyRXY1OXNtOEdqTEZmcjM1S2NRS1JvS2hwUkxETGk1VzVneVN1eEFBX0gwUG9WT1BlYXRMZGpYM19vZENWcFpSbDd3SHRXRHlWUzcxZlZFVzI5TWVET3dWdldFcnRzQy1UTERsWEtEdkRmV0Q1UERhWHBXQllWTU1UbTJuSXNKYzgxczFqbjBpU09vUC0xMzE1VnVOTThlXzFFRy1seHhoLTlTWGpCc2haWXc?oc=5"
   }
  ],
  "daily_forecast": {
