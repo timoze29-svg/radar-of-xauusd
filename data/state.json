@@ -1,17 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1798489865.5998473,
+   "ts": 1798511471.591237,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.86,
-     "date": "2026-12-22",
-     "chg5": 0.09,
-     "chg20": 0.07,
+     "last": 2.87,
+     "date": "2026-12-24",
+     "chg5": 0.01,
+     "chg20": 0.14,
      "hist": [
-      2.25,
-      2.26,
       2.24,
       2.3,
       2.31,
@@ -129,18 +127,19 @@
       2.86,
       2.84,
       2.87,
-      2.86
+      2.86,
+      2.86,
+      2.87
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
      "last": 2.17,
-     "date": "2026-12-24",
-     "chg5": 0.04,
-     "chg20": 0.05,
+     "date": "2026-12-28",
+     "chg5": 0.03,
+     "chg20": 0.02,
      "hist": [
-      2.24,
       2.25,
       2.25,
       2.23,
@@ -259,6 +258,7 @@
       2.15,
       2.16,
       2.17,
+      2.17,
       2.17
      ],
      "gold_rel": 1
@@ -266,12 +266,10 @@
     "US2Y": {
      "name": "Taux US 2 ans",
      "last": 4.85,
-     "date": "2026-12-22",
-     "chg5": 0.18,
-     "chg20": 0.22,
+     "date": "2026-12-24",
+     "chg5": 0.04,
+     "chg20": 0.24,
      "hist": [
-      4.17,
-      4.14,
       4.13,
       4.19,
       4.21,
@@ -389,6 +387,8 @@
       4.81,
       4.81,
       4.86,
+      4.85,
+      4.86,
       4.85
      ],
      "gold_rel": -1
@@ -396,7 +396,7 @@
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 4.14,
-     "date": "2026-12-22",
+     "date": "2026-12-25",
      "chg5": 0.0,
      "chg20": 0.25,
      "hist": [
@@ -420,9 +420,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
-      3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -507,6 +504,9 @@
       3.89,
       3.89,
       3.89,
+      4.14,
+      4.14,
+      4.14,
       4.14,
       4.14,
       4.14,
@@ -825,9 +825,6 @@
   }
  },
  "seen_news": [
-  "745db2943d08",
-  "86599d4e4a2f",
-  "8c73791341dc",
   "a9c0420840fb",
   "963be12c37c7",
   "18576d7424b9",
@@ -3824,7 +3821,10 @@
   "b1016c219cfa",
   "c9fc5a5f8605",
   "f7e53a16b434",
-  "7dccd3591e6d"
+  "7dccd3591e6d",
+  "adc08504c3b6",
+  "0939bcf08781",
+  "a0fb6f6c1bc7"
  ],
  "news": [
   {
@@ -4257,6 +4257,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Today's USD exchange rate (December 29): The US dollar surges.",
+   "source": "Vietnam.vn",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TSlVxSGVCZkJjNjk2RWVoMXVrcVI5SlhrRm5vcnRNRkNueDBtQldyOFB0dzQ3VEt6M1ZSWlVCcC04Nlp4QXdJeHQzTnZUQW83Z3ZFSHV0VVItc0t3UmRBZnZMVWxPNVlLMGIxbmw4NUtrdW81NzJF?oc=5",
+   "published": "2026-12-28T23:06:42+00:00",
+   "id": "0939bcf08781",
+   "impact": -5,
+   "cat": "dollar",
+   "raison": "baissier or (dollar)",
    "method": "mots-clés"
   },
   {
@@ -6214,18 +6226,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "NATO to deploy surveillance aircraft to Nordic region after Finland missile incident",
-   "source": "stripes.com",
-   "theme": "Géopolitique",
-   "link": "https://www.stripes.com/theaters/europe/2026-12-28/nato-nordic-surveillance-deployment-23884119.html",
-   "published": "2026-12-28T16:15:00+00:00",
-   "id": "670b131bc49d",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7785,7 +7785,7 @@
   "news|53d226f610d5": 1798510583.0716753,
   "news|6a9020b93298": 1798510583.960334
  },
- "last_bias_label": "Neutre",
+ "last_bias_label": "Baissier",
  "initialized": true,
  "forecasts": {
   "2026-11-17": {
@@ -8271,6 +8271,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-29T02:31:34.574958+00:00",
+   "kind": "bias",
+   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Neutre → <b>Baissier</b> (score -18)\nMoteurs principaux : Sentiment news 24h (+20), Momentum or (vs MM50) (-14), Taux réels 10 ans (20j) (-9)"
+  },
+  {
    "ts": "2026-12-29T02:16:23.960456+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>President Trump announces  precision strike  on Cuba drone and missile programme</b>\n📰 dailyexcelsior.com · Mar 29/12 03:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.dailyexcelsior.com/president-trump-announces-precision-strike-on-cubas-drone-and-missile-programme/"
@@ -8564,11 +8569,6 @@
    "ts": "2026-12-28T18:16:26.323899+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Cymru Cuba condemns the escalating threat of a US invasion</b>\n📰 morningstaronline.co.uk · Lun 28/12 18:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://morningstaronline.co.uk/article/cymru-cuba-condemns-escalating-threat-us-invasion"
-  },
-  {
-   "ts": "2026-12-28T18:16:25.454400+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump Warns Cuba Against Retaliation After Strikes</b>\n📰 newsradio967.iheart.com · Lun 28/12 18:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://newsradio967.iheart.com/content/2026-12-28-trump-warns-cuba-against-retaliation-after-strikes/"
   }
  ],
  "daily_forecast": {
