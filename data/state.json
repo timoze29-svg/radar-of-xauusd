@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1798578956.7011576,
+   "ts": 1798600558.538671,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
      "last": 2.87,
-     "date": "2026-12-24",
-     "chg5": 0.01,
-     "chg20": 0.14,
+     "date": "2026-12-28",
+     "chg5": 0.03,
+     "chg20": 0.08,
      "hist": [
-      2.24,
       2.3,
       2.31,
       2.31,
@@ -129,18 +128,18 @@
       2.87,
       2.86,
       2.86,
+      2.87,
       2.87
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.17,
-     "date": "2026-12-28",
+     "last": 2.18,
+     "date": "2026-12-29",
      "chg5": 0.03,
-     "chg20": 0.02,
+     "chg20": 0.03,
      "hist": [
-      2.25,
       2.25,
       2.23,
       2.24,
@@ -259,18 +258,18 @@
       2.16,
       2.17,
       2.17,
-      2.17
+      2.17,
+      2.18
      ],
      "gold_rel": 1
     },
     "US2Y": {
      "name": "Taux US 2 ans",
      "last": 4.85,
-     "date": "2026-12-24",
+     "date": "2026-12-28",
      "chg5": 0.04,
-     "chg20": 0.24,
+     "chg20": 0.16,
      "hist": [
-      4.13,
       4.19,
       4.21,
       4.16,
@@ -389,6 +388,7 @@
       4.86,
       4.85,
       4.86,
+      4.85,
       4.85
      ],
      "gold_rel": -1
@@ -396,7 +396,7 @@
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 4.14,
-     "date": "2026-12-25",
+     "date": "2026-12-28",
      "chg5": 0.0,
      "chg20": 0.25,
      "hist": [
@@ -417,9 +417,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
-      3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -504,6 +501,9 @@
       3.89,
       3.89,
       3.89,
+      4.14,
+      4.14,
+      4.14,
       4.14,
       4.14,
       4.14,
@@ -825,14 +825,6 @@
   }
  },
  "seen_news": [
-  "3b77f1b053c6",
-  "e8399e9a0db0",
-  "4fff8a0155f3",
-  "b7aa715cb108",
-  "68bc771e5b1c",
-  "eb33cb1372b6",
-  "a104c10f7d05",
-  "fbce8df9f0c7",
   "5477579bda70",
   "ec0ea530002f",
   "ed57d107e147",
@@ -3824,9 +3816,41 @@
   "8de61cd87d2a",
   "c85511e339d4",
   "d175840b15cc",
-  "3ccf551b384a"
+  "3ccf551b384a",
+  "656e2472d280",
+  "0d58a452a567",
+  "090e66586ff2",
+  "8d87a4251082",
+  "319579262e03",
+  "d625e6342525",
+  "ccf3e0b36ae9",
+  "f238a7c916e5"
  ],
  "news": [
+  {
+   "title": "Whitmer: Trump tariffs caused Republican losses in Michigan",
+   "source": "News/Talk/Sports 94.9 WSJM",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmRSeGszOFd1bFl3aU1vX3NXYjVWZFFTa2xUM2FwcnFSblVhM0otcUlieG5yTTE2VXJyaVB6bHJrdFVFUDFWbnBGZEJudl9fSzZTQVlfby1qQUZmZDRHbU5CdGF3OHJ6Q3ZOUkFBY0RCQ0MtclBTMVlrTUtjVXhlRUFkamFGR0ZDYmFyZTl5T2JaaHFfZEE?oc=5",
+   "published": "2026-12-30T03:03:47+00:00",
+   "id": "319579262e03",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+   "source": "Al Jazeera",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1UyNk9USWVwdWEteGtxdlNBc1ctMUNta25abTBJczc3cXllQnd1UmdlMkw2Q2FuaGN4b0N5V1ZfM3ItcDVVYW1VQlpIaFdEZDhXS0dwazNOdDZUVW9sLS1OT2tydW5Sa2dNYWVXeFVza2N4UnBlSFVIaFBYdkZrR0tKNXVxd3FqWDFBclpqVk9KMmVwbldia0RURDBSWVFzZEFHN21iWldXUjJ6b0ZxLXlUYU5rS3fSAbwBQVVfeXFMTTFsM1NXdVZicmpZS0ZyQ3VheU55OXJRQ2ZxbnZxd2QyNkQ2UXo3MEdMQnRWMURsbGJDdlJrbHRTcWJRN2RNMTVBV0tDOFBITVJ4OXNGN2lOVzk2a21GTkJtZXFYVFhCendhT0hTY0hyM3JHT1V0QWw5Y2t1cmNES1lRQWNUVGxTaUlLWUxYSmVydnJJZXhsT0JsdzJheDg5T2tGa0dab0N5STBJYkF5V2RZMU1qZWxsM21TVTA?oc=5",
+   "published": "2026-12-30T03:00:02+00:00",
+   "id": "d625e6342525",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
    "source": "Yahoo Finance",
@@ -3943,6 +3967,18 @@
    "published": "2026-12-30T01:13:00+00:00",
    "id": "6e9bb0ddfcd5",
    "impact": 1,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "US claims Cuba had capability to strike US",
+   "source": "Nine.com.au",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0tLenBqZXhzZjBoalVWQ19xd09QVDJ6ZHZTWFJVdFE3Vm12dUh4aEhNNVhpbVNJcUJDZ3VvLWZob3loWjBYQWVIeS15ZVRfTHJIVldRX3U1WllIZVpmS1U2ZEN0X0hVRHJMMmR0eUd6MDVUdHI0d2ZBVW5QRkl2OFhIYk1ZdTEzcVdWdnp4NFgwRnFCdDJMNVNla3BoN3lJYjRjbG5xQ0JCU01DaXJz?oc=5",
+   "published": "2026-12-30T01:10:07+00:00",
+   "id": "8d87a4251082",
+   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6190,48 +6226,9 @@
    "cat": "géopolitique",
    "raison": "Confirmation de la fermeté américaine maintenant une prime de risque géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "UK  cant support  US strikes on Cuba , says Miliband",
-   "source": "bbc.co.uk",
-   "theme": "Géopolitique",
-   "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o",
-   "published": "2026-12-29T12:30:00+00:00",
-   "id": "8fdcdadd8d69",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Divergences diplomatiques augmentant légèrement le sentiment d'incertitude globale.",
-   "method": "IA"
-  },
-  {
-   "title": "How is China reacting to US strikes on Cuba?",
-   "source": "BBC",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9obHIwWnM0azlVamxJUVZPN0tEVWljZ0toakNTWldJZTl5TzE0Q014V2Z6cXJaTks1QUNvd0k2b1JPV1dYRmpLOVBGLWI5cXRFZEp0c296WEE?oc=5",
-   "published": "2026-12-29T12:28:14+00:00",
-   "id": "c60f02edaaa2",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Risque de frictions accrues entre grandes puissances favorable à l'or refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "List of Trump Policies Democrats May Target When They Take Congress in Days",
-   "source": "Newsweek",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOG8tS090M2tRcnNveHBqQThYbG5veU9SNm1QeVBUZk1QeVFFbVdla24xbjZQcVA2dnlNaWFiX1cxeG5EUExmM0RicEZtMGhoT3ZRaEp5MlNEQTQwcFl5ekh6Ym0tamdGOVdqT1JuVEFzWndHc2N0dGtlSkxVbEdfcGN1a1VvcHJDcjY4eTl1cw?oc=5",
-   "published": "2026-12-29T12:27:00+00:00",
-   "id": "05f708721350",
-   "impact": 1,
-   "cat": "politique US",
-   "raison": "L'incertitude politique et le risque de blocage législatif soutiennent marginalement l'or.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|d71203c16659": 1796781711.3183534,
-  "brk|GOLD|pdh|dn|2026-12-08": 1796781715.1002145,
-  "news|958b7448148c": 1796786178.149983,
   "news|da630eed67e1": 1796787088.8157322,
   "news|65d4aa7e2f11": 1796787988.6817944,
   "news|fba0670964d8": 1796788895.4306931,
@@ -7866,7 +7863,8 @@
   "news|1dcfc751728f": 1798595169.2692392,
   "news|aea5e2a5b3c3": 1798595170.3045335,
   "news|a5302ee991ac": 1798595171.298767,
-  "news|f04c66c8f2fa": 1798596100.5196965
+  "news|f04c66c8f2fa": 1798596100.5196965,
+  "news|d625e6342525": 1798600578.4896443
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8354,6 +8352,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-30T03:16:18.489739+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says Rubio holding daily talks with Cuba after US strikes</b>\n📰 Al Jazeera · Mer 30/12 04:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1UyNk9USWVwdWEteGtxdlNBc1ctMUNta25abTBJczc3cXllQnd1UmdlMkw2Q2FuaGN4b0N5V1ZfM3ItcDVVYW1VQlpIaFdEZDhXS0dwazNOdDZUVW9sLS1OT2tydW5Sa2dNYWVXeFVza2N4UnBlSFVIaFBYdkZrR0tKNXVxd3FqWDFBclpqVk9KMmVwbldia0RURDBSWVFzZEFHN21iWldXUjJ6b0ZxLXlUYU5rS3fSAbwBQVVfeXFMTTFsM1NXdVZicmpZS0ZyQ3VheU55OXJRQ2ZxbnZxd2QyNkQ2UXo3MEdMQnRWMURsbGJDdlJrbHRTcWJRN2RNMTVBV0tDOFBITVJ4OXNGN2lOVzk2a21GTkJtZXFYVFhCendhT0hTY0hyM3JHT1V0QWw5Y2t1cmNES1lRQWNUVGxTaUlLWUxYSmVydnJJZXhsT0JsdzJheDg5T2tGa0dab0N5STBJYkF5V2RZMU1qZWxsM21TVTA?oc=5"
+  },
+  {
    "ts": "2026-12-30T02:01:40.519794+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>The Dollar Index Advanced Over 8% in 2026, with Signals for Further Gains on Hawkish Fed / Turbulent Geopolitical Situation</b>\n📰 Action Forex · Mer 30/12 01:46\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilgJBVV95cUxOcExUYUVGYm1rX2s5T0dCXzJsbGRBTzV2OG5qbFdRNEdWNklpZW50SDRqOGRfWlNKeU9XaXVhV2Z1cXJLVktObWtlWFhLZ1ZYMjZxaFF5RjZJNDBMZDI2QXc2MVNDTWFsVjd1MlpJbFNVUkl3aHJmX0FfYzhlN3liLVdBR2dmRGtMdDRXbjJMa25Oa1pydDVDNDNYV2hMSVB1aDhIUUY5VktjbnRCT3hhdGsxa3llaENqZ2kwQW9ycnBmcW9nU1BZOURVZ0IxYUJFXzJFbmt2UEdHTFZ5SVJETVhBeW9jQWxUN2RRNmZYbi1nTHhfbE50MkMwTnVqYTlwdEUxR3hObGp4N1NfRFl1V0R3eERmQQ?oc=5"
@@ -8647,11 +8650,6 @@
    "ts": "2026-12-29T16:01:47.531165+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>The New York Times. . The chaos, confusion and death during the early days of America’s conflict in Iran were the tragic results of rushed planning and misjudgments as the U.S. and Israel barreled into a war their leaders suggested would yield a quick victory. Nicholas Kulish, our reporter covering warfare, explains.</b>\n📰 Facebook · Mar 29/12 16:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeUl2cWZ6RlJ6QjhCRm9IdjhoeHIzNXpMUXhGbWJkYWVSY3R2Si1KZlRHNEFTcVg4ODBPaGNCZVFGMHRZNTZDU1phSXY0b2QxNThhWHJkR1hrSW1xQVJjTXgwTVhaMHdwR3NVd19tMFYxWTNBMmlCVF9Ick8yQVhRZjdXcmpLZ3lOa3JNREtQamNhWDZybHVpci10Z0NkLXQ4d0VtbEstUVlXNHpaNEJpRm4xZjZ2U0YxTmZUZjdBZGhER0tSNXd4Tk1RTEZvcDFSUUFvSA?oc=5"
-  },
-  {
-   "ts": "2026-12-29T16:01:46.636192+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Middle East conflict: Israel hits south Lebanon villages with at least 12 air strikes</b>\n📰 The National · Mar 29/12 16:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5"
   }
  ],
  "daily_forecast": {
