@@ -825,7 +825,6 @@
   }
  },
  "seen_news": [
-  "fde29bfbf045",
   "cdb200bb525f",
   "4df6d225d87a",
   "18c99fff0ea8",
@@ -3824,7 +3823,8 @@
   "3aeb47ad5b12",
   "10ff2038a354",
   "488222da1c3b",
-  "3ecf2e3c08ed"
+  "3ecf2e3c08ed",
+  "885dcdfd52d1"
  ],
  "news": [
   {
@@ -3862,6 +3862,18 @@
    "cat": "or",
    "raison": "Sentiment de marché négatif dans les médias, impact baissier très marginal sur les flux.",
    "method": "IA"
+  },
+  {
+   "title": "Trump hails 'extremely good' Cuba talks as world warns against strikes",
+   "source": "Euronews",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMS1vc2oxbkpsRGtrb0Zsakxzb2kxdThQMjNYR21yVGlDMlRsMmM1MzNfdjFZZGNrOHltdHBsbGRmOEJTNjFLZnoxcjN1ZFc1V3lJX0ktaTNjeVpLMk1UVEJDWEdMWGRybGRmZnBKQXFTREVuSEtPcDlZQ1hJbVhZNm1FLUMwMVhucUNlbmprenp6alVKNi1HTTdGOHFaX1hTcmhESWVPa0ZRZ3M5UFNaN3ExX0lQWmc2cGpLWExB?oc=5",
+   "published": "2026-12-30T07:55:19+00:00",
+   "id": "885dcdfd52d1",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "106.80 area: US Dollar Index (DXY) holds near 21-month high ahead of FOMC Minutes",
@@ -4089,18 +4101,6 @@
    "impact": 0,
    "cat": "politique US",
    "raison": "Analyse partisane intérieure américaine neutre pour les cours des métaux précieux.",
-   "method": "IA"
-  },
-  {
-   "title": "How Trump officials justified US strikes on Cuba",
-   "source": "ky3.com",
-   "theme": "Géopolitique",
-   "link": "https://www.ky3.com/2026/12/29/trump-officials-give-variety-reasons-justify-cuban-airstrikes-drones-monroe-doctrine/",
-   "published": "2026-12-30T06:30:00+00:00",
-   "id": "51e860f8685e",
-   "impact": 0,
-   "cat": "politique US",
-   "raison": "Explications rétroactives de l'administration américaine, sans nouvelle impulsion de marché.",
    "method": "IA"
   },
   {
@@ -7868,7 +7868,9 @@
   "news|144c5c22dac3": 1798616774.0084624,
   "news|8dd86da40559": 1798618648.0713892,
   "news|1660dbaff655": 1798619744.005059,
-  "brk|DXY|pdh|up|2026-12-30": 1798619745.1041546
+  "brk|DXY|pdh|up|2026-12-30": 1798619745.1041546,
+  "news|885dcdfd52d1": 1798621360.51966,
+  "big|COPPER|2026-12-30": 1798621364.3993742
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8356,6 +8358,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-30T09:02:44.399435+00:00",
+   "kind": "big_move",
+   "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Cuivre\n+0.1300 aujourd'hui = 1.5× l'ATR\n🥇 🟢 haussier pour l'or"
+  },
+  {
+   "ts": "2026-12-30T09:02:40.519743+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump hails 'extremely good' Cuba talks as world warns against strikes</b>\n📰 Euronews · Mer 30/12 08:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxOMS1vc2oxbkpsRGtrb0Zsakxzb2kxdThQMjNYR21yVGlDMlRsMmM1MzNfdjFZZGNrOHltdHBsbGRmOEJTNjFLZnoxcjN1ZFc1V3lJX0ktaTNjeVpLMk1UVEJDWEdMWGRybGRmZnBKQXFTREVuSEtPcDlZQ1hJbVhZNm1FLUMwMVhucUNlbmprenp6alVKNi1HTTdGOHFaX1hTcmhESWVPa0ZRZ3M5UFNaN3ExX0lQWmc2cGpLWExB?oc=5"
+  },
+  {
    "ts": "2026-12-30T08:35:45.104221+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 106.83 → prix : <b>106.88</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.65 | 60j -0.25"
@@ -8644,16 +8656,6 @@
    "ts": "2026-12-29T20:31:37.725823+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Republicans Will Pay a Price for Trump Strike on Cuba</b>\n📰 foreignpolicy.com · Mar 29/12 21:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://foreignpolicy.com/2026/12/29/trump-united-states-cuba-strike-drones-rubio-vance-republicans/?tpcc=recirc_trending062921"
-  },
-  {
-   "ts": "2026-12-29T20:31:36.856065+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran security chief : US attack on Cuba exposes Washington desperation over war on Iran</b>\n📰 presstv.co.uk · Mar 29/12 21:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.presstv.co.uk/Detail/2026/12/29/784384/iran-security-chief-us-attack-on-cuba-exposes-washingtons-desperation-over-war-on-iran"
-  },
-  {
-   "ts": "2026-12-29T20:16:14.959010+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>'I CONDEMN THESE STRIKES AS A VIOLATION OF INTERNATIONAL LAW'\n\nUnited Nations Secretary-General Antonio Guterres on Tuesday, Dec. 29, condemned U.S. military strikes against Cuba, calling them a violation of international law and urging both countries to de-escalate tensions.\n\nAddressing the U.N. Security Council, Guterres said the strikes, carried out on Monday, Dec. 28, violated the U.N. Charter, which prohibits the use of force against the territorial integrity or political independence of any state.\n\n\"All concerned must step back from further military action, exercise maximum restraint, and act with utmost care to avoid miscalculation,” Guterres said.\n\nMoreover, he warned that further military action could trigger a wider confrontation and called for maximum restraint to avoid miscalculation. | via Reuters\n\nVisit www.gmanetwork.com/news for more updates.</b>\n📰 Facebook · Mar 29/12 20:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTkhKS09FZzVGTjdoTDQxYmpmdFdtN3RtbGFabzE1T1VjWUpPY09YN0NTYzFRNW1adEV3VUZ3c1U4M1VmelFVVDdDTG96Vkk5a2RPdWo4cUJUNXdMbHpEaVdyQm5WQWpUMG8yZHIwMVdKbU10enpSNVRWQWF4QmE2RURFb2ZZeHUwUlRxRndhUndTUVFUQUVab0YwWmNORmlramdhbVV3bW1ub1U2VVI4TlNLYm9KVlZKb3hZX21NZFNzN1VBUDNFMXpFWkZ5UE8yNU56MQ?oc=5"
   }
  ],
  "daily_forecast": {
