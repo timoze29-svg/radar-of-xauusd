@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1798644669.041775,
+   "ts": 1798667152.7887743,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.87,
-     "date": "2026-12-28",
-     "chg5": 0.03,
-     "chg20": 0.08,
+     "last": 2.89,
+     "date": "2026-12-29",
+     "chg5": 0.02,
+     "chg20": 0.11,
      "hist": [
-      2.3,
       2.31,
       2.31,
       2.32,
@@ -129,7 +128,8 @@
       2.86,
       2.86,
       2.87,
-      2.87
+      2.87,
+      2.89
      ],
      "gold_rel": -1
     },
@@ -266,11 +266,10 @@
     "US2Y": {
      "name": "Taux US 2 ans",
      "last": 4.85,
-     "date": "2026-12-28",
-     "chg5": 0.04,
-     "chg20": 0.16,
+     "date": "2026-12-29",
+     "chg5": -0.01,
+     "chg20": 0.11,
      "hist": [
-      4.19,
       4.21,
       4.16,
       4.21,
@@ -389,6 +388,7 @@
       4.85,
       4.86,
       4.85,
+      4.85,
       4.85
      ],
      "gold_rel": -1
@@ -396,7 +396,7 @@
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 4.14,
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "chg5": 0.0,
      "chg20": 0.25,
      "hist": [
@@ -416,7 +416,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -501,6 +500,7 @@
       3.89,
       3.89,
       3.89,
+      4.14,
       4.14,
       4.14,
       4.14,
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798662683.2777731,
+   "ts": 1798667152.842777,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -825,12 +825,6 @@
   }
  },
  "seen_news": [
-  "82732123135f",
-  "19b8c6778968",
-  "b0c5774a8827",
-  "ea0424066551",
-  "0f0d5e3f9845",
-  "ff98f8e4fcb3",
   "89c61747aa36",
   "84994daf0761",
   "97e0af3eec16",
@@ -3824,9 +3818,39 @@
   "683ed261d1e9",
   "9f3dd4ba3741",
   "f6512f37b09e",
-  "416a34ba0833"
+  "416a34ba0833",
+  "f7c59a92a48a",
+  "2e6641aaa06c",
+  "060ac5b0bbcb",
+  "f562e9c6fe8d",
+  "8c6874b09e82",
+  "8cb198b627e9"
  ],
  "news": [
+  {
+   "title": "Israel on alert as Trump weighs fresh strikes on Iran",
+   "source": "Israel Hayom",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlFFT0U3TTR0enZNNTFSV2lsMzNuMUVGQXB5TnB5ajdxbHE3YnlJbXc5Q19FM3JyWTBLR0ZDNkI1UDFsT0o3OFRaUWYtejRQQVRINjA0eEt5SnFZSnRac1VlckdITVQ4WS1JNFE3cE1qbTgyVzdfX3J3TnAtX0NadU1zSlhqVDQzaElUU0Zkb2UyM0lNRE51WQ?oc=5",
+   "published": "2026-12-30T21:28:16+00:00",
+   "id": "060ac5b0bbcb",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "On the Brink: Regional Deterrence, Escalation Risks, and Lebanon’s Internal Fault Lines | Opinion | 360LiveNews",
+   "source": "Howl.Link",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zMFVGR01NTEduTVJuU1pDZDZXMkxtUTMyWFdDd1hxRUFqU013WlZRUEZCdm5Zc3dEeHVV?oc=5",
+   "published": "2026-12-30T21:18:59+00:00",
+   "id": "f562e9c6fe8d",
+   "impact": 2,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "New Year's ceasefire between Russia, Ukraine goes into effect",
    "source": "Anadolu Ajansı",
@@ -3849,6 +3873,18 @@
    "impact": -5,
    "cat": "géopolitique",
    "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+   "source": "Al Jazeera",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaUdPbzRtMXBSeTVvc194el9HTUpxdkFfeExWTnBoNTB3Nmh5clcyVC1oOHl0ZmR2aTJBZGwzTHFMYnJNclpIYUF3eW9DTDFHNG5SV1phWkVxSWdqMWxPUWpLNlk5X1FYc0Yzd1k3ZzBOcVlJMXVBMXlsaGdaRXZLenlqQVdQVHM2bkg3dGwzZXV0cEJLSC1wd1ZMOE1HVWoxT09rWmtZT01oaDN1MzJGMjJKd9IBuAFBVV95cUxNMEt4Yk9TRzB1V2x6cEtpLWI1OTdwR0xOUXRqV0s2UWxLdE0ydTZMazUtQzQ4dF83WXFxMEE3UU9HX2RRQTZyRFhpMllOQWRHTTF0TVpZNEZQSFk5VkZnQkRjdHB6VkpDZkdGNE0wQlZXQkNEVzB3cjQ5NFNaZV9pTm5UYS1NSnZLMU10MUU4Zmg1SzJTc1JtWDdNbW1FeW1lSFVETWVLNHcxQ3hPVTByRHJuTTh5Nklk?oc=5",
+   "published": "2026-12-30T21:00:52+00:00",
+   "id": "8cb198b627e9",
+   "impact": 2,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -4257,6 +4293,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Russia Touts New Round of Peace Talks With Kyiv After Trump Call",
+   "source": "Bloomberg",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVdrUmFnS0lITWNESTRjLVhRcTRycjY3dUszUFplUnB3VlA3UG9xcUpJRmdTamdtZ0g5ajVIN0owTjNGYnZCcUVyeEgwTXFnMHNJZVZCdjBxN2xWTG5YZ1FxWVhWbm5NSklid25SaHhVZlA1cU1KYWFncm1FeWVsU0pZQkV0WGFuYWJHTXFOUjhfWlZjczRreWxTbEZKRFpvSjk3NjgzX3Fsd0VUS1gtbHh5UlNIUQ?oc=5",
+   "published": "2026-12-30T18:55:12+00:00",
+   "id": "8c6874b09e82",
+   "impact": -6,
+   "cat": "géopolitique",
+   "raison": "baissier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6178,54 +6226,6 @@
    "cat": "géopolitique",
    "raison": "Multiplication des frappes russes consolidant la demande d'actifs refuges à court terme.",
    "method": "IA"
-  },
-  {
-   "title": "China , Russia UN envoys question US rationale in Cuba strike",
-   "source": "spokesman.com",
-   "theme": "Géopolitique",
-   "link": "https://www.spokesman.com/stories/2026/dec/29/china-russia-un-envoys-question-us-rationale-in-cu/",
-   "published": "2026-12-30T01:15:00+00:00",
-   "id": "5668a6b9cc5c",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Frictions diplomatiques entre puissances nucléaires soutenant modérément le cours du métal jaune.",
-   "method": "IA"
-  },
-  {
-   "title": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
-   "source": "The Guardian",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5",
-   "published": "2026-12-30T01:13:00+00:00",
-   "id": "6e9bb0ddfcd5",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Instabilité militaire persistante en Europe orientale alimentant la prime de risque géopolitique.",
-   "method": "IA"
-  },
-  {
-   "title": "US claims Cuba had capability to strike US",
-   "source": "Nine.com.au",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0tLenBqZXhzZjBoalVWQ19xd09QVDJ6ZHZTWFJVdFE3Vm12dUh4aEhNNVhpbVNJcUJDZ3VvLWZob3loWjBYQWVIeS15ZVRfTHJIVldRX3U1WllIZVpmS1U2ZEN0X0hVRHJMMmR0eUd6MDVUdHI0d2ZBVW5QRkl2OFhIYk1ZdTEzcVdWdnp4NFgwRnFCdDJMNVNla3BoN3lJYjRjbG5xQ0JCU01DaXJz?oc=5",
-   "published": "2026-12-30T01:10:07+00:00",
-   "id": "8d87a4251082",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Justification sécuritaire de Washington laissant craindre de nouvelles représailles militaires.",
-   "method": "IA"
-  },
-  {
-   "title": "Israel warned Trump of possible threat to Mar-a-Lago before Cuba strikes, report says",
-   "source": "Ynetnews",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBETldrdEd0WEtsOTIzWktTTk1maWplM0Vta0JmQU9Ya0VMQkxxUVZZNXJ3c1BTNFl3SjBqZGVrYjBvWE9vbVVVQ0ZuLUFsVFZxMV9oblN3?oc=5",
-   "published": "2026-12-30T00:55:11+00:00",
-   "id": "294b093fd69d",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Révélation sécuritaire confirmant la nervosité géopolitique sans choc de marché direct.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7881,7 +7881,8 @@
   "news|53a22e933808": 1798665377.6609104,
   "news|9e7417be6d90": 1798665378.5384214,
   "news|88d29bb0afc9": 1798665382.1987333,
-  "news|416a34ba0833": 1798666285.945018
+  "news|416a34ba0833": 1798666285.945018,
+  "news|060ac5b0bbcb": 1798667186.5429308
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8369,6 +8370,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-30T21:46:26.543009+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel on alert as Trump weighs fresh strikes on Iran</b>\n📰 Israel Hayom · Mer 30/12 22:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlFFT0U3TTR0enZNNTFSV2lsMzNuMUVGQXB5TnB5ajdxbHE3YnlJbXc5Q19FM3JyWTBLR0ZDNkI1UDFsT0o3OFRaUWYtejRQQVRINjA0eEt5SnFZSnRac1VlckdITVQ4WS1JNFE3cE1qbTgyVzdfX3J3TnAtX0NadU1zSlhqVDQzaElUU0Zkb2UyM0lNRE51WQ?oc=5"
+  },
+  {
    "ts": "2026-12-30T21:31:25.945077+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump said US powerless if China attacked Taiwan - analyst</b>\n📰 A News · Mer 30/12 21:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxNMzF2Y19XUmpkYnh5NUtNRHJFMjVvSWVHczZwZEp1UUlidTRDY3JOQll0VXlqR3dacEpuY3ZJdVBpdGVaQjVpT1VwUFRzQUs3aDR5TXNLeWM1aGFGajhtc1FFV0xpWU1Pc3RKMGF0U2xjOGEzTjZGTXZWUDJXZmxDY0xBRWllckV2eVd2WnBsQXlnbUh2dG5yLXlseW5MYzDSAaQBQVVfeXFMTVZZNF91QUNoVUlyQlJJVnlDbGFNbXlpd2pIbkttdWNfOWdmZlUxOHBKOWlnVGNzSzVHUXBVdkVvQzBxazk1R0R2dEM1RTVhd2oxTUxsaURIVllPWDVRampoYnkzV01hRFBlRDlBMXU3YWdKM0hBSy1uN1dBUURMZnRsM1d3aV9TVlRvUnl2ZzZmUE93Sm45cHF1MmJtejJrZTg5Y0I?oc=5"
@@ -8662,11 +8668,6 @@
    "ts": "2026-12-30T11:47:46.664911+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>America Cannot Win the Iran War Without Dominating the Caspian</b>\n📰 gatestoneinstitute.org · Mer 30/12 12:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.gatestoneinstitute.org/23094/iran-caspian-sea"
-  },
-  {
-   "ts": "2026-12-30T11:47:43.139731+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Disruption serves no one : Iran President Masoud Pezeshkian calls for regional stability around Hormuz</b>\n📰 middleeaststar.com · Mer 30/12 12:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 http://www.middleeaststar.com/news/279533313/disruption-serves-no-one-iran-president-masoud-pezeshkian-calls-for-regional-stability-around-hormuz"
   }
  ],
  "daily_forecast": {
