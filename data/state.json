@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798614958.1320071,
+   "ts": 1798619466.2016091,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -825,10 +825,6 @@
   }
  },
  "seen_news": [
-  "00af55b69d05",
-  "3b981aab9d09",
-  "3a6161a9b085",
-  "38c95d456cb9",
   "d1ab848839eb",
   "8b9127984544",
   "9e26963af003",
@@ -3824,9 +3820,25 @@
   "6769a07226b5",
   "da08c288fa25",
   "a18418ae0cfd",
-  "f0734a44f4c0"
+  "f0734a44f4c0",
+  "1660dbaff655",
+  "94879c4869e9",
+  "78c66b488f42",
+  "6ab5e7dd1f08"
  ],
  "news": [
+  {
+   "title": "China continuing to prepare for potential Taiwan invasion: US report",
+   "source": "Taipei Times",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kcEl3UlI0YmdRV256bkR6dXdCWnJKWlZRZVppOHFGT01UaXlVaERnbXJZeE1uSFk4czdMYUtEdVFBOGdRbllsSUlIMEZqZmkzM2I4dXhYUUZYQkZzaHp5RVVOeDloUExiV2ktS2ZlbUNDLThzNGtWTQ?oc=5",
+   "published": "2026-12-30T08:12:55+00:00",
+   "id": "78c66b488f42",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "106.80 area: US Dollar Index (DXY) holds near 21-month high ahead of FOMC Minutes",
    "source": "www.tmgm.com",
@@ -3862,6 +3874,18 @@
    "cat": "géopolitique",
    "raison": "Attaque d'un pétrolier en mer Rouge ravivant la prime de risque géopolitique.",
    "method": "IA"
+  },
+  {
+   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "source": "BBC",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5",
+   "published": "2026-12-30T07:34:28+00:00",
+   "id": "1660dbaff655",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
   },
   {
    "title": "Russian Missiles Attack Ukraine Ahead Of New Cease-Fire And POW Exchange",
@@ -6202,30 +6226,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Vance to meet Israeli security chief as Trump weighs Iran strikes – report",
-   "source": "Iran International",
-   "theme": "Trump / Iran",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xOVNGMXFkSHppVGdFR1FseXA3MnhRUU1hRk55NGJDbjdaQk1vTXRxNHFVUjBqRHd5czdEcmJLOUZuUXRDQU9CTDNvRVA?oc=5",
-   "published": "2026-12-29T15:59:38+00:00",
-   "id": "6d3a97b47e77",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Middle East conflict: Israel hits south Lebanon villages with at least 12 air strikes",
-   "source": "The National",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5",
-   "published": "2026-12-29T15:59:13+00:00",
-   "id": "d83da1a4f127",
-   "impact": 8,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7866,7 +7866,9 @@
   "news|75a4a9f17a92": 1798614979.0545077,
   "news|ae7cfef3190e": 1798614980.050753,
   "news|144c5c22dac3": 1798616774.0084624,
-  "news|8dd86da40559": 1798618648.0713892
+  "news|8dd86da40559": 1798618648.0713892,
+  "news|1660dbaff655": 1798619744.005059,
+  "brk|DXY|pdh|up|2026-12-30": 1798619745.1041546
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8354,6 +8356,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-30T08:35:45.104221+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Dollar Index DXY</b> casse le plus haut de la VEILLE\nNiveau : 106.83 → prix : <b>106.88</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.65 | 60j -0.25"
+  },
+  {
+   "ts": "2026-12-30T08:35:44.005193+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says US talking to Cuba 'on daily basis' after strikes</b>\n📰 BBC · Mer 30/12 08:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5"
+  },
+  {
    "ts": "2026-12-30T08:17:28.071524+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Donald Trump Just 'Declared War' on a New Enemy and This Time We Aren't Talking Cuba or Iran</b>\n📰 National Security Journal · Mar 29/12 20:03\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUkySVZyWm5KQmZET1dQaWw3N0N3U2FFX2tnRDBKQVJ4QUdpYnQ5YXVWS0kyRG9zYy1rcW9YYWZzQk1JTzMxdERtRmJWZnExLVdlcVF4bVdjdF9nSkpZZlRiRDdlVE5lbnBWRnB2RHkzNGpLV3p6WTZfQW1Rd21xWWJrNnM4WjA5cFRPZWk0QmJtVG9OUlFmQi11am1DN043enp0cFJVRUQyQkV6Tk4yQXBaenJMZDh2NG96T3BkZC1uLTFt?oc=5"
@@ -8642,16 +8654,6 @@
    "ts": "2026-12-29T20:16:14.959010+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>'I CONDEMN THESE STRIKES AS A VIOLATION OF INTERNATIONAL LAW'\n\nUnited Nations Secretary-General Antonio Guterres on Tuesday, Dec. 29, condemned U.S. military strikes against Cuba, calling them a violation of international law and urging both countries to de-escalate tensions.\n\nAddressing the U.N. Security Council, Guterres said the strikes, carried out on Monday, Dec. 28, violated the U.N. Charter, which prohibits the use of force against the territorial integrity or political independence of any state.\n\n\"All concerned must step back from further military action, exercise maximum restraint, and act with utmost care to avoid miscalculation,” Guterres said.\n\nMoreover, he warned that further military action could trigger a wider confrontation and called for maximum restraint to avoid miscalculation. | via Reuters\n\nVisit www.gmanetwork.com/news for more updates.</b>\n📰 Facebook · Mar 29/12 20:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTkhKS09FZzVGTjdoTDQxYmpmdFdtN3RtbGFabzE1T1VjWUpPY09YN0NTYzFRNW1adEV3VUZ3c1U4M1VmelFVVDdDTG96Vkk5a2RPdWo4cUJUNXdMbHpEaVdyQm5WQWpUMG8yZHIwMVdKbU10enpSNVRWQWF4QmE2RURFb2ZZeHUwUlRxRndhUndTUVFUQUVab0YwWmNORmlramdhbVV3bW1ub1U2VVI4TlNLYm9KVlZKb3hZX21NZFNzN1VBUDNFMXpFWkZ5UE8yNU56MQ?oc=5"
-  },
-  {
-   "ts": "2026-12-29T19:31:46.152324+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says</b>\n📰 The Kyiv Independent · Mar 29/12 19:54\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxON2FXWHZzd3BacUFrcklQU2RQN1RqUHNaLUc2OWhnN3VndDNMejdaS0M5WEVaUGgtZkNsdll3bFVPc2dfV2F4bHhVVWxKNWZYTExqeUNqM0doenIxWWF2eGxQVFV6akJ4OXU3dFhrS1V0Q194NHhsQlBMZnV5RWx5ZjRpOVRIYU5tWkpzYnRfQTBrQk5yWDFkMnRVRDhpOHUxeFFNa1E2eWgtY1hKcW1KWk5Sa3FRMkI1MlFvQkI1Rnoxb08wNnVoTE0xUmlQdmF5bjBv?oc=5"
-  },
-  {
-   "ts": "2026-12-29T19:01:58.350775+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Kamala Harris Demands Democrats Stop Trump  Reckles Strikes on Cuba</b>\n📰 radaronline.com · Mar 29/12 19:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://radaronline.com/p/kamala-harris-democrats-stop-trump-cuba-domestic-failures/"
   }
  ],
  "daily_forecast": {
