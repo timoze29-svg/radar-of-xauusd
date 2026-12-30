@@ -825,8 +825,6 @@
   }
  },
  "seen_news": [
-  "e17cdfc65ff3",
-  "87ec34ae1a53",
   "9b6763c63e87",
   "26876d6c7ed9",
   "b82ca3b38096",
@@ -3824,7 +3822,9 @@
   "48382af9680b",
   "95224e8aa57c",
   "eaa3debe6318",
-  "63ff6c37cebe"
+  "63ff6c37cebe",
+  "72f05e209297",
+  "4028f5c1398d"
  ],
  "news": [
   {
@@ -5880,6 +5880,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Palestine stands with Cuba after US attack, urges de-escalation | America News",
+   "source": "Yeni Safak English",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOME5mUkJYbkxmVS00U1QyMmowRFd0MGdxT0dPTm1pdVdpWk80M2dpdWI2Xzg2RlA5WWZkTjBaRmhGbDAxSGhzeTI5QnBXZldQY3dBRXhSZUw0N3Q2aU5Vd3VqcFZlaWxacGlNaXJDNUZhdUFSaXBoYnhBZHBwcnJXbzFnbVpzdGhnTFJxM3BYZWNOMC1DOHV2eE1CQVllSVJuNmVn?oc=5",
+   "published": "2026-12-29T15:19:29+00:00",
+   "id": "72f05e209297",
+   "impact": 7,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "US intervention in Cuba isn’t new. So why are some linking the latest strike to Israel?",
    "source": "The Times of Israel",
    "theme": "Iran / Israël",
@@ -6213,18 +6225,6 @@
    "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Treasury yields climb after soft auctions as global bond selloff spreads",
-   "source": "PrimeXBT",
-   "theme": "Dette US",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1RfNS1vT3VxZFp2Nk9xWDM5VDROSjBKbmZyMVJmSnZtYVpVa2hSMzMyTzR1WmxjSEVzMlZ3UXN4OUtoVGlZbms1RW9DMWF6dkNYaHZiaS1Qa1VlN2NfbGdXM0JaVmJwM3gzOEJQWl80NTlCdG9iNHNWQlNTcjVXZjN0cmpGTlpvNjJsOUZzTEZacHBvRjkxY0pZSWM3bHZL?oc=5",
-   "published": "2026-12-29T13:02:29+00:00",
-   "id": "5cb4d4734507",
-   "impact": -5,
-   "cat": "taux",
-   "raison": "baissier or (taux)",
    "method": "mots-clés"
   }
  ],
@@ -7867,7 +7867,8 @@
   "news|d625e6342525": 1798600578.4896443,
   "news|fbaf5132a620": 1798601095.2166734,
   "news|eaa3debe6318": 1798601096.201961,
-  "news|294b093fd69d": 1798601097.3880558
+  "news|294b093fd69d": 1798601097.3880558,
+  "news|72f05e209297": 1798601488.2172647
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8355,6 +8356,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-30T03:31:28.217386+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+7/10)\n\n<b>Palestine stands with Cuba after US attack, urges de-escalation | America News</b>\n📰 Yeni Safak English · Mar 29/12 16:19\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxOME5mUkJYbkxmVS00U1QyMmowRFd0MGdxT0dPTm1pdVdpWk80M2dpdWI2Xzg2RlA5WWZkTjBaRmhGbDAxSGhzeTI5QnBXZldQY3dBRXhSZUw0N3Q2aU5Vd3VqcFZlaWxacGlNaXJDNUZhdUFSaXBoYnhBZHBwcnJXbzFnbVpzdGhnTFJxM3BYZWNOMC1DOHV2eE1CQVllSVJuNmVn?oc=5"
+  },
+  {
    "ts": "2026-12-30T03:24:57.388162+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel warned Trump of possible threat to Mar-a-Lago before Cuba strikes, report says</b>\n📰 Ynetnews · Mer 30/12 01:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTFBETldrdEd0WEtsOTIzWktTTk1maWplM0Vta0JmQU9Ya0VMQkxxUVZZNXJ3c1BTNFl3SjBqZGVrYjBvWE9vbVVVQ0ZuLUFsVFZxMV9oblN3?oc=5"
@@ -8648,11 +8654,6 @@
    "ts": "2026-12-29T16:01:52.292912+00:00",
    "kind": "breakout",
    "text": "💥 <b>CASSURE MAJEURE</b> ⬇️\n\n<b>EUR/USD</b> casse le plus bas sur 1 AN\nNiveau : 1.06646 → prix : <b>1.06610</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.43 | 60j -0.18"
-  },
-  {
-   "ts": "2026-12-29T16:01:50.360461+00:00",
-   "kind": "breakout",
-   "text": "💥 <b>CASSURE FORTE</b> ⬇️\n\n<b>EUR/USD</b> casse le plus bas sur 20 JOURS\nNiveau : 1.06646 → prix : <b>1.06610</b>\n\n🥇 Lecture or : <b>🔴 baissier pour l'or</b>\nCorrélation avec l'or : 20j -0.43 | 60j -0.18"
   }
  ],
  "daily_forecast": {
