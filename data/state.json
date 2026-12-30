@@ -526,14 +526,13 @@
    }
   },
   "cot": {
-   "ts": 1798626671.1565137,
+   "ts": 1798670754.6899352,
    "data": {
-    "date": "2026-12-21",
-    "net": 169813,
-    "chg_week": 1256,
-    "percentile_3y": 21,
+    "date": "2026-12-28",
+    "net": 166059,
+    "chg_week": -3754,
+    "percentile_3y": 18,
     "hist": [
-     227632,
      251238,
      244770,
      205396,
@@ -584,13 +583,14 @@
      160260,
      167713,
      168557,
-     169813
+     169813,
+     166059
     ],
-    "lecture": "Positionnement neutre"
+    "lecture": "Spéculateurs peu positionnés → carburant haussier dispo"
    }
   },
   "calendar": {
-   "ts": 1798667152.842777,
+   "ts": 1798670754.8452315,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -825,14 +825,6 @@
   }
  },
  "seen_news": [
-  "d77e9b619a13",
-  "da9deed573d7",
-  "ace01021eb44",
-  "9af5a058fac5",
-  "b890aa177ad3",
-  "5b3986f655a5",
-  "b7d91a648ec3",
-  "c597bad4423e",
   "ed25a58df43a",
   "9ce8224accd1",
   "3949c03f8420",
@@ -3824,9 +3816,29 @@
   "8c3784b5a5f2",
   "2d96964b3842",
   "4cbb10e31d5c",
-  "738607b4a83b"
+  "738607b4a83b",
+  "e1d8b6ce9218",
+  "048c489bd19e",
+  "a2b721f4bfd6",
+  "6d4f39df4ba6",
+  "5071dab5e0b5",
+  "06d14f9b04de",
+  "14e3a23b56a7",
+  "1934d6dda98f"
  ],
  "news": [
+  {
+   "title": "Ukraine hit by huge missile and drone attack shortly before ceasefire with Russia began",
+   "source": "The Guardian",
+   "theme": "Russie/Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+   "published": "2026-12-30T22:35:02+00:00",
+   "id": "14e3a23b56a7",
+   "impact": 1,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Cabinet Suppliers Warn Against Delay on Imposing Tariffs",
    "source": "Kitchen & Bath Design News",
@@ -3847,6 +3859,18 @@
    "published": "2026-12-30T22:09:06+00:00",
    "id": "c1a87050df2f",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump holds cabinet-level meeting to weigh restarting Iran strikes",
+   "source": "USA Today",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1ozbC1vRGUtTDR0OGh1WFZTeGFUQ205OW1VYV81UzFXNWJWQ3lVS2lqM1dUcE1hN0poN1d2cXNlTXpXbWl5R3JKQnJtVmJnNDJ2Sl9XMmctaFphMHR1dnl6THlNY3AtSXUtcEZSVi01UC1hcUc1RUtWWm9fMVlkWFFpaExqaWF5TExGNDRmeExEZGFSYUcyX1hEMXZWUjBu?oc=5",
+   "published": "2026-12-30T22:09:00+00:00",
+   "id": "048c489bd19e",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -3873,6 +3897,18 @@
    "impact": 5,
    "cat": "taux",
    "raison": "haussier or (taux)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report",
+   "source": "Kitco",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5",
+   "published": "2026-12-30T21:43:48+00:00",
+   "id": "e1d8b6ce9218",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
    "method": "mots-clés"
   },
   {
@@ -3945,6 +3981,18 @@
    "impact": -5,
    "cat": "géopolitique",
    "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Shield of the Americas tells Cuban regime not to retaliate",
+   "source": "NewsNation",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pRmgzX041Z1BBa2FWVzBXNGlXS1BaMklZdkVVWW84ZWZTOFc3QWZUc0pYcXdVdHozM3FOQ2xVcVVEcS1xQ2w2SnJLNC1OSXcxRFltcU41TDZQbDRKMV9JaGF4REhCaUREV0dEWHRYUdIBdEFVX3lxTE5SYjhEUTJqZjE0azBXV1VUUUhZQlh0VThNd2wtU0hrOUdhc2xnM2hqT19WRXJkSktwUEVfLWRKeHZ6blh1dk1hbkRXa2lHSlpSeUkybnA1a3FjbkVjNWJZb1p3cW9DeGZXclVITlNzWi1nNFFj?oc=5",
+   "published": "2026-12-30T21:09:01+00:00",
+   "id": "a2b721f4bfd6",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -4411,6 +4459,18 @@
    "published": "2026-12-30T19:10:53+00:00",
    "id": "c172de2ed865",
    "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "China is Increasingly Confident It Can Get the U.S. to Stay Out of a Taiwan Invasion: Pentagon Report",
+   "source": "Yahoo",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3ctUFozY25PWmhrZ000NnZodUFUYXliand6NEwtZDd3ckZHelpfcWduNmhsZDFvM3FvbzRscVdQM2UzV3RIM2hYM3ZfTUNzdVpRcEd4OEtIdlEwY1hOUHBZUVhVRURyWG5kN3cwYWp2LWNVVWNRc0M3a3FvZnZmZHhzQnJ4VFl2UkRTTTg4QjZRanlUb0Nn?oc=5",
+   "published": "2026-12-30T19:10:04+00:00",
+   "id": "1934d6dda98f",
+   "impact": 6,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6166,71 +6226,9 @@
    "cat": "géopolitique",
    "raison": "Volonté d'affirmation géopolitique américaine soutenant modérément l'aversion au risque.",
    "method": "IA"
-  },
-  {
-   "title": "Gold Slides as Rate Hike Concerns Persist",
-   "source": "VT Markets",
-   "theme": "Banques centr.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0FOTlc1U1VsbzVrbjF6NG5DSG0tVHFRRDdSWUY2NlkyVlhpWENRbkZSNVlTeGZfb1o5SmhNZEpENFBxMHluaFhVMUM5Zi11Tm1vMGlmY0JzX3lfX0oyZk56OVMwWDhzSDhVNEpkQlVfb0p1Yk42dEE4Yl8yelZlYnM5cjJnb0hqY0ZZ?oc=5",
-   "published": "2026-12-30T04:14:17+00:00",
-   "id": "462a2ac9c58d",
-   "impact": -4,
-   "cat": "fed",
-   "raison": "Les craintes de resserrement monétaire renforcent les taux réels et affaiblissent l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "US rushed into Iran war and kept allies out of loop, leading to tragic missteps, NYT reports",
-   "source": "The Times of Israel",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1RGSEpSZlI3S3dQMlVGWldYRkJDZmgyenNFaTlLRjNVdzJFNGtzaDYtMndVSW5KT0JONE1yMjFsNmcwVzM2aHdvNjJhczRWcFNzWV9ZemVoRDJzaXc2VVFkNTZhRjllTnlBTGl3UzRCb1QxSmpTUDhEeWFSY2U5dmh1bUVYdmdxSGNFX1NlQ09CSWlQNUFMQ2RSWEhHbDcxQUVzanp3YXMweXNNbDdlSVQ2LVdjcU9BOVhmM3dn0gHDAUFVX3lxTE9vOVd0LVpzNTJPc3hkNFlrdUJMYm9LVnkzWGRYU0JCRDVLM3pfZkJEck1sb2JpMnd6aU56NGMtZFEzOGVkQWtWcURjNldNM1FnaGhZdVNpMnEwQVVacU9MV000dHNIWjF4dms2OUVSV2lTRmo4V1lHX2cyTENsNHRGd2wyYWN1OTNMSXdyMnp0N1JfeGtHZFRKbEgzYURVcHB6NVZ6a05CR2VhemNsM192bEdJa0hoQm03d0RyUXBZQXE4aw?oc=5",
-   "published": "2026-12-30T04:10:34+00:00",
-   "id": "144c5c22dac3",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Révélations de tensions majeures autour de l'Iran, environnement d'insécurité favorable à l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Gold reserves by country: Top 20 countries with the most gold in 2026",
-   "source": "Equiti Global",
-   "theme": "Banques centr.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1ZnQU5Ta3ZLRnBDV3FaV0UyTXpfX3cxb0I1bUQxOXVDeFpiQmsxOHZXZmVHd1hFSmJPN2xrNldfSE1yR2loZW44LWdweWJJem1SMGJDTGcwRmxwREpYWEhzMWNPdEd0aHdWY3ZQQ181ZGV6QlVfMy1nZXozUTNydy0tRUlyeC14?oc=5",
-   "published": "2026-12-30T04:07:46+00:00",
-   "id": "5efaf3ac2740",
-   "impact": 5,
-   "cat": "banques centrales",
-   "raison": "haussier or (banques centrales)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-   "source": "Al Jazeera",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1UyNk9USWVwdWEteGtxdlNBc1ctMUNta25abTBJczc3cXllQnd1UmdlMkw2Q2FuaGN4b0N5V1ZfM3ItcDVVYW1VQlpIaFdEZDhXS0dwazNOdDZUVW9sLS1OT2tydW5Sa2dNYWVXeFVza2N4UnBlSFVIaFBYdkZrR0tKNXVxd3FqWDFBclpqVk9KMmVwbldia0RURDBSWVFzZEFHN21iWldXUjJ6b0ZxLXlUYU5rS3fSAbwBQVVfeXFMTTFsM1NXdVZicmpZS0ZyQ3VheU55OXJRQ2ZxbnZxd2QyNkQ2UXo3MEdMQnRWMURsbGJDdlJrbHRTcWJRN2RNMTVBV0tDOFBITVJ4OXNGN2lOVzk2a21GTkJtZXFYVFhCendhT0hTY0hyM3JHT1V0QWw5Y2t1cmNES1lRQWNUVGxTaUlLWUxYSmVydnJJZXhsT0JsdzJheDg5T2tGa0dab0N5STBJYkF5V2RZMU1qZWxsM21TVTA?oc=5",
-   "published": "2026-12-30T03:00:02+00:00",
-   "id": "d625e6342525",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Pourparlers quotidiens confirmés, limitant le risque d'escalade militaire brutale.",
-   "method": "IA"
-  },
-  {
-   "title": "Seven Saudi ports under Houthi threat after group claims strikes on energy facilities",
-   "source": "geo.tv",
-   "theme": "Géopolitique",
-   "link": "https://www.geo.tv/latest/696998-seven-saudi-ports-under-houthi-threat-after-claimed-strikes-on-energy-facilities",
-   "published": "2026-12-30T03:00:00+00:00",
-   "id": "2394e6fde7d9",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Menaces directes sur les infrastructures énergétiques saoudiennes, risque d'inflation stagflationniste.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|7afe4e335b4d": 1796855489.009688,
-  "news|754588414852": 1796855489.856439,
   "news|10e47390c334": 1796856377.6606872,
   "news|46b491586034": 1796858171.5466375,
   "news|bf818230ebe9": 1796858175.0489812,
@@ -7887,7 +7885,9 @@
   "news|3602572f7a44": 1798668112.5655344,
   "news|e00ea2abe9f4": 1798668113.4368086,
   "news|11f81d43518d": 1798668980.8913338,
-  "news|dbb32d267a38": 1798668981.7653303
+  "news|dbb32d267a38": 1798668981.7653303,
+  "news|048c489bd19e": 1798670773.588767,
+  "news|e1d8b6ce9218": 1798670777.0873103
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8375,6 +8375,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-30T22:46:17.087439+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report</b>\n📰 Kitco · Mer 30/12 22:43\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5"
+  },
+  {
+   "ts": "2026-12-30T22:46:13.588843+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump holds cabinet-level meeting to weigh restarting Iran strikes</b>\n📰 USA Today · Mer 30/12 23:09\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1ozbC1vRGUtTDR0OGh1WFZTeGFUQ205OW1VYV81UzFXNWJWQ3lVS2lqM1dUcE1hN0poN1d2cXNlTXpXbWl5R3JKQnJtVmJnNDJ2Sl9XMmctaFphMHR1dnl6THlNY3AtSXUtcEZSVi01UC1hcUc1RUtWWm9fMVlkWFFpaExqaWF5TExGNDRmeExEZGFSYUcyX1hEMXZWUjBu?oc=5"
+  },
+  {
    "ts": "2026-12-30T22:16:21.765432+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>WaPo: Trump deceived Americans on 'nearly every aspect' of Iran War</b>\n📰 FOX 5 DC · Mer 30/12 20:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uUnR2TlRMZGdCVzk2T0NrQ1o5b0xQV0VSSDFTNGUwVGdRWjhXcnBCMVBKWDZvM0JqZFhOQjkya2FzeVZtdFd3RENnbmw1aDZ6dHMxX29CSWFlQVNUSmfSAWNBVV95cUxNa1JFN3NkM3R6eG1MOTBjUmNaSUw2Z0h3ZkRVcDRCaVpLUlhJT19ocldBaU5pcjlpcHlpNjhfeVlIWVVlb291UU92S0d5OUNTb245RXpXa0w5OWExTzZxZTdUMHM?oc=5"
@@ -8663,16 +8673,6 @@
    "ts": "2026-12-30T13:02:10.605514+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says Iran war would end ‘immediately’ with US unity | America News</b>\n📰 Yeni Safak English · Mer 30/12 09:55\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxNRmc0VkNReEw2WTdVTHVScE1GRmMxN3N0b3V5Sjd3QU5kMXV5bjBPSmY2ektQZldNNmVFT01DZndlZ2I5T2RZYzVZSzVXS2FWR1BEZFYwWElyUW9WTUdlVWhyUnV5QUpCQl8zV2FNMy1CU25rOFpER0FYMDJ1d0FHeVJETjhlMlRHS1U3dGdFLVkxNmE3X2tDazN3?oc=5"
-  },
-  {
-   "ts": "2026-12-30T13:02:09.769633+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>White House Hails Cuba Strike as Trump Hosts Regional Leaders</b>\n📰 Bloomberg.com · Mer 30/12 13:13\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNNkZYMDBaUmxkelFMR1AxaEdhZmpqaVF2TFB2NlRJQmlVYWs1V0NfX3Z1YlBvV29fMGZrS0ktRm5QeGFybHRKZVpVajYwR2Z6VHNmM24xWGJZdkJuSE5NWTZ1TjE4SDc3UXZJSDdmODNFLUdnam1HZFpMWnlQZ3FKQkpZQUdDdjd5Y1pZcUZRUFd2MVd5V0NoeWlfWHFQZEIzN0pnX3I1eUU0cmVpM005Z3JR?oc=5"
-  },
-  {
-   "ts": "2026-12-30T13:02:07.729927+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Cuba attack : Trump faces international criticism , but finds support from regional allies</b>\n📰 breakingnews.ie · Mer 30/12 13:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.breakingnews.ie/world/cuba-attack-trump-faces-international-criticism-but-finds-support-from-regional-allies-1604427665.html"
   }
  ],
  "daily_forecast": {
