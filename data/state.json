@@ -825,13 +825,6 @@
   }
  },
  "seen_news": [
-  "c434f7f4dfcf",
-  "b7d19aa45e66",
-  "649a8898b16a",
-  "988a0263cd6c",
-  "844c2ce55785",
-  "e2bf78ceb3c4",
-  "20643636e50c",
   "288c0ccbfe50",
   "04063a604d23",
   "ea6f68b1f24d",
@@ -3824,7 +3817,14 @@
   "38fc8564670a",
   "f3cd3a0c6432",
   "69714fbc0236",
-  "76fbbe7cd195"
+  "76fbbe7cd195",
+  "a3c576526a68",
+  "db839f54f930",
+  "02dbc73ba539",
+  "149267bdfa60",
+  "f63ae6443bc7",
+  "65e41d0b8d24",
+  "ab6670e09d9b"
  ],
  "news": [
   {
@@ -3837,6 +3837,18 @@
    "impact": -4,
    "cat": "géopolitique",
    "raison": "désescalade (attaque écartée / reportée) → baissier or",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Oil futures climb about 6% as Middle East tensions escalate",
+   "source": "Traders Union",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTlVoamVRZWVtSVVKOXBBRjdWc2thUWozeFBVc2hxeWp4bGhvZ1YzeEl2SFpZd3ZnZFFRck1vWk5CYXpaMGQxaW1Nam9HR1Ryc3RzV2tNdnRWSUNQQVNCX0FWU25rVGowdS02d2tkWFJUanE5M3drU0lkSUNJVEJuV0pPUFZsVjhWS0FMYjE2ZzZwQQ?oc=5",
+   "published": "2026-12-31T21:11:40+00:00",
+   "id": "db839f54f930",
+   "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -3919,6 +3931,18 @@
    "published": "2026-12-31T20:15:00+00:00",
    "id": "da150021cff6",
    "impact": 6,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Israel's cabinet meets as Iran vows 'unlimited' response to any strike",
+   "source": "Haaretz",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG43bG1BSU1vM3JQTThydU9ZRnlNRU9Wa3piY3NERXZEaF8tQVdyWUJFZGxRUWhnamZkNDRGSFBuZXZNY3lobEdrSE9seU95Vm1MQ0YtZ1hONklKdENTbUJuUHl3RmdXVmhQY0d5RmRWa1RjSUlYNFljNkt5SVBaRlBoZFBNS2dYeWNuRWpFdFFFblFXY1VEMy1GSURVNk9GZzQ4STlCMlFwUnRRY01BT3NGTENnTXJlbHo3aTRiMXVlZjdJMzdzY2U1TkNBX0QxX3ZBa2E3VWlaVjQycVJqOG4zcjR4emNjR0tJUXhLUQ?oc=5",
+   "published": "2026-12-31T19:58:00+00:00",
+   "id": "a3c576526a68",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6202,34 +6226,9 @@
    "cat": "géopolitique",
    "raison": "Implication chinoise en Ukraine accentuant les frictions géopolitiques globales.",
    "method": "IA"
-  },
-  {
-   "title": "Indian rupee set for worst month since March as dollar , oil harden",
-   "source": "moneycontrol.com",
-   "theme": "Géopolitique",
-   "link": "https://www.moneycontrol.com/news/business/indian-rupee-set-for-worst-month-since-march-as-dollar-oil-harden-14114527.html",
-   "published": "2026-12-31T09:30:00+00:00",
-   "id": "518974d8be31",
-   "impact": -1,
-   "cat": "or",
-   "raison": "Affaiblissement de la roupie limitant la demande physique de joaillerie en Inde.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump Signs 15 - Year Ban on Chinese Cars : How Mercedes - Benz Navigated the Restrictions",
-   "source": "openthemagazine.com",
-   "theme": "Géopolitique",
-   "link": "https://openthemagazine.com/business/explained-trump-signs-15-year-ban-on-chinese-cars-in-america-how-did-mercedes-benz-escape",
-   "published": "2026-12-31T09:30:00+00:00",
-   "id": "55b4bb8d116f",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Mesures protectionnistes strictes alimentant le risque de guerre commerciale.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|9c848317a324": 1796938295.176193,
   "news|131eebb260ca": 1796939171.4509947,
   "news|2e25c270e554": 1796940102.0426502,
   "news|672b81a7cdf3": 1796940969.4204512,
@@ -7922,7 +7921,9 @@
   "news|e2ed6ad5fa43": 1798750916.2922199,
   "news|fc65284ea2e2": 1798750917.2848291,
   "rep|recap|2026-12-31": 1798750920.4016123,
-  "news|da2c98579a7e": 1798751771.609271
+  "news|da2c98579a7e": 1798751771.609271,
+  "news|a3c576526a68": 1798753567.0250065,
+  "news|149267bdfa60": 1798753570.46758
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8410,6 +8411,16 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-31T21:46:10.467692+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed minutes show officials backed more rate hikes as inflation progress stalled</b>\n📰 Social News XYZ · Jeu 31/12 03:42\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxOOFpVX1pYeDBXTXJzV2RmdWJ0MkM5QkZPYmVHdGZublU2SGh3bW9ZajhNTURUZ3VMa0ZlcnlnOEdMOVlTUXQ3RmpXc1JJQWFESTVPZTFVSXhjZ29qb0tFUUxURjluNnFrLXZNcngzYU1LQWd0YlQ0TGZkbFVZWTkyRmdtMFoydGFJYWI3NDdSbHRSWF9OWmxoUE4ySzBTTlR6dkw0Tmg3dnV6Nk01NFB3YWplZ1lMeTJFc1HSAboBQVVfeXFMTjhaVV9aWHgwV01yc1dkZnVidDJDOUJGT2JlR3Rmbm5VNkhod21vWWo4TU1EVGd1TGtGZXJ5ZzhHTDlZU1F0N0ZqV3NSSUFhREk1T2UxVUl4Y2dvam9LRVFMVEY5bjZxay12TXJ4M2FNS0FndGJUNExmZGxVWVk5MkZnbTBaMnRhSWFiNzQ3Umx0UlhfTlpsaFBOMkswU05UenZMNE5oN3Z1ejZNNTRQd2FqZWdZTHkyRXNR?oc=5"
+  },
+  {
+   "ts": "2026-12-31T21:46:07.025093+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel's cabinet meets as Iran vows 'unlimited' response to any strike</b>\n📰 Haaretz · Jeu 31/12 20:58\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG43bG1BSU1vM3JQTThydU9ZRnlNRU9Wa3piY3NERXZEaF8tQVdyWUJFZGxRUWhnamZkNDRGSFBuZXZNY3lobEdrSE9seU95Vm1MQ0YtZ1hONklKdENTbUJuUHl3RmdXVmhQY0d5RmRWa1RjSUlYNFljNkt5SVBaRlBoZFBNS2dYeWNuRWpFdFFFblFXY1VEMy1GSURVNk9GZzQ4STlCMlFwUnRRY01BT3NGTENnTXJlbHo3aTRiMXVlZjdJMzdzY2U1TkNBX0QxX3ZBa2E3VWlaVjQycVJqOG4zcjR4emNjR0tJUXhLUQ?oc=5"
+  },
+  {
    "ts": "2026-12-31T21:16:11.609363+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Mideast war risk spikes on speculation over new Iran strikes</b>\n📰 AFR · Jeu 31/12 20:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNS2FKSEtuN25MTm9OSnVqb1BidWo5aDlSeW91NkNGd0xybDJRbzNhN3l6MTdsS2U0bU4yU0lPRE5yTVlqN1pDVmdGMnYzbW56aHpoZ3pmYmFobENGUUltbFBPN2poNjlOWi02ZG9SYkZtRkdBT3UtdWgxUkVMOU5VVEcxejB4dWEyZ3lGUGdWX3M4TWpaN1B6NGxuRThoSGctaUUyYnQ3aF9SWjZMaFA1TzlUNS0?oc=5"
@@ -8698,16 +8709,6 @@
    "ts": "2026-12-31T12:46:36.947693+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Almost all Fed monetary policy committee participants see more rate hikes likely</b>\n📰 Investing.com · Mer 30/12 22:13\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxPR2NNaTZfVXJMMzRJcXFoSFlSclpHcGlfNVZLNUF2bHBMVXlUenhCelFmdV8zYXlWTWpKWk52OVhLOUtRdVBIT2RtbW40aTVKRWl6djhaOFFEMTBJTFhlX1lBWDZsUHNMUVoyaFRESkVXVzREMXNKdk1zZDl0SFh1Vl8wMFIydjE1Ny1wTENuLXRnSzZ6bWRtOW81Mm94a3hmS2trR1N0RlhpSDYtMVh4REhDcjlZUFZzcG1XUS00Y1hnX1NVa0NJRHVkRF8?oc=5"
-  },
-  {
-   "ts": "2026-12-31T12:46:33.735999+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed Minutes Signal Strong Rate Hikes as Gold Falls for Fourth Day to Test $3,500 Level</b>\n📰 NewsBreak: Local News &amp; Alerts · Jeu 31/12 02:05\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTUtPdnctZzU2YkJ6blpVR1g4cnZmb1kydW9mT2R2TVliUFNPa2oxRGhNeERUVHNsREt5MmxQSEFVSjNuRDZSY0FXRjE4QzhOc1IyeDEwdDI2VHlfQnVjUmlvNFY1WkdLalo1a0F5amY0YkNuVnNBYzh0Q3VURUxaQ0NJZi1QSnc2QUdwY0hJdTZ0d3ROeFpPTkR4WXY5YXlyZzJaN2E5QzNiWThqa1pvSDZWWms0Z1JOVWNpa3RSTjdJd1dTek8xV1pIQjdCYmJ0U19iY0xyQkU4OVpZUXcw?oc=5"
-  },
-  {
-   "ts": "2026-12-31T12:16:23.568186+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years</b>\n📰 CNBC · Jeu 31/12 09:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5"
   }
  ],
  "daily_forecast": {
