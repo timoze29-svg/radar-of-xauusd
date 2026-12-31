@@ -825,10 +825,6 @@
   }
  },
  "seen_news": [
-  "3d327cbfd434",
-  "d19854e41612",
-  "f1d6f4e1979d",
-  "6de9f230f309",
   "14231b00cf8d",
   "7ca6726bbfba",
   "4af9575ff674",
@@ -3824,9 +3820,25 @@
   "eb53fbd90f4c",
   "2d1e48ac9e7a",
   "c00ab6660ea9",
-  "4391c255fc40"
+  "4391c255fc40",
+  "c6f776f9fee3",
+  "be11c3137c1b",
+  "087ccf593711",
+  "edb56fd93439"
  ],
  "news": [
+  {
+   "title": "South Korea's 2026 inflation accelerates to 2.7%, raises prospects of rate hikes in 2027",
+   "source": "The Economic Times",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMjF5a0lobzV6WjVsRjdlSDdLcFFubERhV3Y2QmpQcmpvZUx1Yk9wSENxWW9LSmw4dG9LZm10ZE1Vd0RyYjdieHJFOU1Ya3pwU3dURG5UWjhUdUZmci1yT1NSLVlwWHlscUtVZHdQc3lGUEVEbUU1dWVNWS1na010Zmw2bFhqVkFyOFluVGtmbGxQdnFOelliNGtyZUs2MlE2YTZyV0t5bWtZMEs5ZXRsNmEybElMRkxLUFRnazFlN1FlREw0OTRrNm1lSmtHakVuX244QUJYcGw2aGpOb3ktdmYzSlJJVXNOWUVvbVhpRnFqeW9Td09ZeDZrVEpOSGVwSkl6LUdB0gGLAkFVX3lxTE5sRjUtejZfQ3BSalI0Mk02MzQ2NExlSVJxY3pYb25aX1F3MzZrNXFoekpIeGFkeGJOWm5aUXBTWkFnX3ZQU1pSWXg4YUVPVFRZXzRuVDd4Q0VMengxcWQzc3gwQ3Z3cmt1Q002TWdIS2JzTnFzRGhMUEQxc0g4dVJ1QVNJY0VyWmxQUkhDXzNzXzZBd1pCMkl6MnIyNGMxSy1Ob2dsdjlQUUJLN2p5cGJKSU44RVY1VnhscjZYY2l6WVJoc3RNODNLU2pMU2w5Q3pBX2I3aG9FUUJqRjNfSzBCTm13Y3pZQTROR1pEUHNUeWk5bG9fN2lwZjVVTTc3TEE4OFJDMmhaWG40dw?oc=5",
+   "published": "2026-12-31T05:16:54+00:00",
+   "id": "c6f776f9fee3",
+   "impact": -9,
+   "cat": "fed",
+   "raison": "baissier or (fed, inflation)",
+   "method": "mots-clés"
+  },
   {
    "title": "Gold Price Outlook Weakens as Fed Minutes Point to More Rate Hikes",
    "source": "CEOWORLD magazine",
@@ -6214,25 +6226,9 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "PNP warns security firms of sanctions over guard gun misuse",
-   "source": "tribune.net.ph",
-   "theme": "Géopolitique",
-   "link": "https://tribune.net.ph/2026/12/30/pnp-warns-security-firms-of-sanctions-over-guards-gun-misuse",
-   "published": "2026-12-30T12:15:00+00:00",
-   "id": "e109752c7f19",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|370924c5ddea": 1796878915.2318723,
-  "cyc_end|2026-12-07/2026-12-13": 1796879769.6673086,
-  "cyc_rev|2026-12-07/2026-12-13": 1796879770.5475821,
-  "news|f8b39b474142": 1796880687.594448,
   "rep|daily|2026-12-10": 1796882503.7068152,
   "news|e5ed164e0227": 1796886101.2480168,
   "news|6d1cd4cd264d": 1796886969.8757236,
@@ -7909,7 +7905,12 @@
   "news|e7fa2d1d84a6": 1798690573.9305465,
   "news|803973a7fd9d": 1798691490.8752306,
   "news|1b7f7c12d1d3": 1798693309.582144,
-  "news|527a1d12e0eb": 1798693313.3814583
+  "news|527a1d12e0eb": 1798693313.3814583,
+  "news|c6f776f9fee3": 1798695084.2433145,
+  "brk|GOLD|pdh|up|2026-12-31": 1798695085.2720814,
+  "big|SILVER|2026-12-31": 1798695086.1414258,
+  "big|COPPER|2026-12-31": 1798695087.1304092,
+  "cyc_end|2026-12-28/2027-01-03": 1798695087.9777908
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8397,6 +8398,31 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-31T05:31:27.977851+00:00",
+   "kind": "cycle",
+   "text": "🔄 <b>CYCLE HEBDO — FIN DE PHASE 1</b>\n\nLun→Mer : <b>-126.1$</b> (mouvement FORT)\nHistorique : inversion jeu→ven dans <b>53.2%</b> des semaines baissières (53.5% quand le mouvement est fort)\nRetracement médian quand ça inverse : 90.4%\n\n🎯 Zones de retour : 38.2% 3581.77 | 50% 3596.65 | 61.8% 3611.53\n📈 Biais jeu→ven : RETOUR À LA HAUSSE — à confirmer avec le biais macro."
+  },
+  {
+   "ts": "2026-12-31T05:31:27.130452+00:00",
+   "kind": "big_move",
+   "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Cuivre\n+0.9905 aujourd'hui = 11.4× l'ATR\n🥇 🟢 haussier pour l'or"
+  },
+  {
+   "ts": "2026-12-31T05:31:26.141464+00:00",
+   "kind": "big_move",
+   "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Argent (XAG)\n+2.081 aujourd'hui = 1.6× l'ATR\n🥇 🟢 haussier pour l'or"
+  },
+  {
+   "ts": "2026-12-31T05:31:25.272125+00:00",
+   "kind": "breakout",
+   "text": "🚀 <b>CASSURE MOYENNE</b> ⬆️\n\n<b>Or (XAUUSD)</b> casse le plus haut de la VEILLE\nNiveau : 3 583.00 → prix : <b>3 588.00</b>\nATR jour : 86.0$ | Pivot hebdo : 3645.4\n\n📊 <b>Historique</b> : quand l'or casse ce niveau, il CLÔTURE au-dessus dans <b>50%</b> des cas (extension médiane 12$, 773 cas)."
+  },
+  {
+   "ts": "2026-12-31T05:31:24.243378+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-9/10)\n\n<b>South Korea's 2026 inflation accelerates to 2.7%, raises prospects of rate hikes in 2027</b>\n📰 The Economic Times · Jeu 31/12 06:16\n🧠 baissier or (fed, inflation) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihgJBVV95cUxQMjF5a0lobzV6WjVsRjdlSDdLcFFubERhV3Y2QmpQcmpvZUx1Yk9wSENxWW9LSmw4dG9LZm10ZE1Vd0RyYjdieHJFOU1Ya3pwU3dURG5UWjhUdUZmci1yT1NSLVlwWHlscUtVZHdQc3lGUEVEbUU1dWVNWS1na010Zmw2bFhqVkFyOFluVGtmbGxQdnFOelliNGtyZUs2MlE2YTZyV0t5bWtZMEs5ZXRsNmEybElMRkxLUFRnazFlN1FlREw0OTRrNm1lSmtHakVuX244QUJYcGw2aGpOb3ktdmYzSlJJVXNOWUVvbVhpRnFqeW9Td09ZeDZrVEpOSGVwSkl6LUdB0gGLAkFVX3lxTE5sRjUtejZfQ3BSalI0Mk02MzQ2NExlSVJxY3pYb25aX1F3MzZrNXFoekpIeGFkeGJOWm5aUXBTWkFnX3ZQU1pSWXg4YUVPVFRZXzRuVDd4Q0VMengxcWQzc3gwQ3Z3cmt1Q002TWdIS2JzTnFzRGhMUEQxc0g4dVJ1QVNJY0VyWmxQUkhDXzNzXzZBd1pCMkl6MnIyNGMxSy1Ob2dsdjlQUUJLN2p5cGJKSU44RVY1VnhscjZYY2l6WVJoc3RNODNLU2pMU2w5Q3pBX2I3aG9FUUJqRjNfSzBCTm13Y3pZQTROR1pEUHNUeWk5bG9fN2lwZjVVTTc3TEE4OFJDMmhaWG40dw?oc=5"
+  },
+  {
    "ts": "2026-12-31T05:01:53.381571+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Weighs Fresh Round of Major Strikes on Iran, Report Says</b>\n📰 Bloomberg.com · Jeu 31/12 04:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkNkX1kyNHRIZEFYemhpcEpKSTZiTXFHSExEMG5kYjJJR1pJY3o4Zm1NcU9mTDVwZzlvZWJJaWVldGM1TzJmZWFCVlFyOTZ6QTloajdjQW1oTXFzeXB6eTFmand0S1lfbU4tdmY3dC1MTXF1Sk1KcjQ4ZzgwSjk3MkFuVURBMFFnZXBKaHpPb2M5NWp3a1lFQTA5dzYzc2haUFZxeklhQ3dCWm5naXc?oc=5"
@@ -8670,31 +8696,6 @@
    "ts": "2026-12-30T22:16:20.891401+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold wallows at five-week low on Fed's hawkish tilt, dollar strength</b>\n📰 Reuters · Mer 30/12 21:03\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5"
-  },
-  {
-   "ts": "2026-12-30T22:01:53.436908+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Hawkish Fed minutes reinforce case for more rate hikes (US10Y)</b>\n📰 Seeking Alpha · Mer 30/12 21:19\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXFSSUFXOFM5bnVrOFZTWFV2dFRBZWpzTk1fc194R3NkUzhhdi02OXFmazZSNk1tVnR1TXRVVU10Q0lCcmltTmxWZzUxVW94bGQxVlpOb1F6SVhLb0wyLTdMQVBxbndVUjBnM09UcDhGN0ZERnNFNzF0Um1xcUtmTFFtVTZ5dUE2clhtUUVLbUVlal8zVFVB?oc=5"
-  },
-  {
-   "ts": "2026-12-30T22:01:52.565668+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed officials see further rate hikes amid US inflation concern, minutes show</b>\n📰 The Guardian · Mer 30/12 22:20\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5"
-  },
-  {
-   "ts": "2026-12-30T22:01:51.716150+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>investingLive Americas FX news wrap 30 Dec: It's a Wrap: Hawkish Fed minutes add to stock market woes</b>\n📰 investingLive · Mer 30/12 22:21\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0NOU25kM21zc2xNTnZFS1JZVXQ0dW81cGlhQU1ZTDdMMkJVWl9GRlJIR29lTjJqVFJ1b2J1V1dnQVRFRzhZa1ptdi1LYXlIYTgyR3JoXzhGdnNZa1BTelRRZUtMZi1DVGl6c0dXNGJZYkxYcXFLS0ZEcHJEM3lGN3ZSdmJsRXZZcnhQb0JKRGtfT3NMTE5hTWFPaHpVT2lRQm9ad2tJanM2a2hEb1dpdzlScHpyMVpyWl9Ea21HMjZnMnhCMGR2NlJ4NA?oc=5"
-  },
-  {
-   "ts": "2026-12-30T22:01:50.846162+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump officials to meet on Iran as Israel fears possible Iranian attack</b>\n📰 Israel National News · Mer 30/12 22:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPMFRyYTNOQTJhTXpQekVLOHIyZVRLTmtXUU5BekwwX3VqOWs3VWVzdmdSZDhVLXdFcXFITVJhcHhWU2pUd29NcGZxbW9EMEhnQndXOXRwR05xUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-30T21:46:26.543009+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel on alert as Trump weighs fresh strikes on Iran</b>\n📰 Israel Hayom · Mer 30/12 22:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlFFT0U3TTR0enZNNTFSV2lsMzNuMUVGQXB5TnB5ajdxbHE3YnlJbXc5Q19FM3JyWTBLR0ZDNkI1UDFsT0o3OFRaUWYtejRQQVRINjA0eEt5SnFZSnRac1VlckdITVQ4WS1JNFE3cE1qbTgyVzdfX3J3TnAtX0NadU1zSlhqVDQzaElUU0Zkb2UyM0lNRE51WQ?oc=5"
   }
  ],
  "daily_forecast": {
