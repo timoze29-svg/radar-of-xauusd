@@ -825,9 +825,6 @@
   }
  },
  "seen_news": [
-  "2a82a7c85d76",
-  "4d87b6e7e5c6",
-  "2e68c84ecc29",
   "64df465a0ac2",
   "99b5b743c3af",
   "61b4444b1ffb",
@@ -3824,9 +3821,24 @@
   "f15c390ca2ba",
   "00616cb310ee",
   "77c3dabbd44c",
-  "74d13575ad32"
+  "74d13575ad32",
+  "487258a50a33",
+  "2dcd748f4291",
+  "6f7039b23593"
  ],
  "news": [
+  {
+   "title": "Fed rate hike fears drag gold price towards worst annual loss since 2013",
+   "source": "Mining.com",
+   "theme": "Or",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5",
+   "published": "2026-12-31T14:00:20+00:00",
+   "id": "487258a50a33",
+   "impact": -8,
+   "cat": "fed",
+   "raison": "baissier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
    "source": "Reuters",
@@ -6214,23 +6226,9 @@
    "cat": "géopolitique",
    "raison": "Risque aigu d'escalade militaire majeure au Moyen-Orient, forte demande de valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Israel on heightened alert amid fears of a potential Iranian or Hezbollah attack: Hebrew media",
-   "source": "Anadolu Ajansı",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZnlNbzUxT2VqbUstRnJUMy1oUEVKNEJlaHZBMWZNMGdwX0FWZm02SjJXUTVta3lUOWNlMkxCU1czMUpnMUkxY1VsQ1A4cFpocXlRSlpwUkNHQm1pa1hVMV9lWWVXcWRBYUk1R2w0YXo1eHhBa3dtM0poN3YzWEV5Y1Q2RnFpQXlDX0wwczdGVEN4cFJOejg1MHVzTDVmb1EwZ09iQnZTcFhWa1AxVVNXQ2UtaDlyRVhFT3EzZUx5d2ZaQTFjQ3k5M0VnYkFLeTVzYmUtcw?oc=5",
-   "published": "2026-12-31T00:06:17+00:00",
-   "id": "87250ea91ade",
-   "impact": 3,
-   "cat": "géopolitique",
-   "raison": "Crainte de riposte imminente, soutien haussier classique pour la valeur refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|c6bfd91e89a5": 1796911300.5449548,
-  "post|2026-12-10T08:30:00-05:00": 1796911304.734107,
   "news|58eb66d5618a": 1796912177.5205352,
   "news|eb36db504305": 1796912178.3998144,
   "news|feffca438391": 1796912179.2401822,
@@ -7923,7 +7921,8 @@
   "brk|US10Y|h20|up|2026-12-28/2027-01-03": 1798724777.282066,
   "big|US10Y|2026-12-31": 1798724778.0738294,
   "brk|US05Y|h20|up|2026-12-28/2027-01-03": 1798724778.860094,
-  "big|US05Y|2026-12-31": 1798724779.643212
+  "big|US05Y|2026-12-31": 1798724779.643212,
+  "news|487258a50a33": 1798725717.895178
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8411,6 +8410,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-31T14:01:57.895257+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Fed rate hike fears drag gold price towards worst annual loss since 2013</b>\n📰 Mining.com · Jeu 31/12 15:00\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5"
+  },
+  {
    "ts": "2026-12-31T13:46:20.453191+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -40)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-12), Fed (2 ans vs taux Fed) (-9)"
@@ -8704,11 +8708,6 @@
    "ts": "2026-12-31T03:31:34.769521+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Cuivre</b> casse le plus haut sur 20 JOURS\nNiveau : 5.6375 → prix : <b>6.1010</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.35 | 60j 0.49"
-  },
-  {
-   "ts": "2026-12-31T03:31:33.633951+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Weighs New Round of Major Strikes Against Iran</b>\n📰 The New York Times · Jeu 31/12 04:12\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5"
   }
  ],
  "daily_forecast": {
