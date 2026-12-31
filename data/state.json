@@ -825,13 +825,6 @@
   }
  },
  "seen_news": [
-  "053d75f5f6c9",
-  "9a1801885d73",
-  "912fdd9c110e",
-  "4dd51e3cc16e",
-  "c9b2ef088064",
-  "690e0acd9fcb",
-  "78a2a6941c32",
   "669f02f477f2",
   "52667ca33e86",
   "c434f7f4dfcf",
@@ -3824,7 +3817,14 @@
   "17a184c89d6f",
   "fc65284ea2e2",
   "da150021cff6",
-  "c266747fc8c6"
+  "c266747fc8c6",
+  "9b4f6d6066fe",
+  "39078350be51",
+  "da2c98579a7e",
+  "a89e7bbc693d",
+  "a240c5f58e2a",
+  "38fc8564670a",
+  "f3cd3a0c6432"
  ],
  "news": [
   {
@@ -3957,6 +3957,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Mideast war risk spikes on speculation over new Iran strikes",
+   "source": "AFR",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS2FKSEtuN25MTm9OSnVqb1BidWo5aDlSeW91NkNGd0xybDJRbzNhN3l6MTdsS2U0bU4yU0lPRE5yTVlqN1pDVmdGMnYzbW56aHpoZ3pmYmFobENGUUltbFBPN2poNjlOWi02ZG9SYkZtRkdBT3UtdWgxUkVMOU5VVEcxejB4dWEyZ3lGUGdWX3M4TWpaN1B6NGxuRThoSGctaUUyYnQ3aF9SWjZMaFA1TzlUNS0?oc=5",
+   "published": "2026-12-31T19:30:00+00:00",
+   "id": "da2c98579a7e",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6214,18 +6226,6 @@
    "cat": "taux",
    "raison": "Menace de hausses de taux Fed, rendements réels accrus très baissiers pour l'or.",
    "method": "IA"
-  },
-  {
-   "title": "Russia , Ukraine enter 2 - day New Year ceasefire , set to swap more prisoners",
-   "source": "thehindu.com",
-   "theme": "Géopolitique",
-   "link": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
-   "published": "2026-12-31T09:30:00+00:00",
-   "id": "b5cffd68122d",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Trêve temporaire apaisant ponctuellement la prime de risque de guerre.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7921,7 +7921,8 @@
   "news|6aa364788db5": 1798750915.2945995,
   "news|e2ed6ad5fa43": 1798750916.2922199,
   "news|fc65284ea2e2": 1798750917.2848291,
-  "rep|recap|2026-12-31": 1798750920.4016123
+  "rep|recap|2026-12-31": 1798750920.4016123,
+  "news|da2c98579a7e": 1798751771.609271
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8409,6 +8410,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-31T21:16:11.609363+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Mideast war risk spikes on speculation over new Iran strikes</b>\n📰 AFR · Jeu 31/12 20:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNS2FKSEtuN25MTm9OSnVqb1BidWo5aDlSeW91NkNGd0xybDJRbzNhN3l6MTdsS2U0bU4yU0lPRE5yTVlqN1pDVmdGMnYzbW56aHpoZ3pmYmFobENGUUltbFBPN2poNjlOWi02ZG9SYkZtRkdBT3UtdWgxUkVMOU5VVEcxejB4dWEyZ3lGUGdWX3M4TWpaN1B6NGxuRThoSGctaUUyYnQ3aF9SWjZMaFA1TzlUNS0?oc=5"
+  },
+  {
    "ts": "2026-12-31T21:01:59.406465+00:00",
    "kind": "recap",
    "text": "🌙 <b>BILAN DU JOUR — JEUDI 31/12</b>\n\n<b>➖ JOURNÉE SANS DIRECTION</b>\nPrévu ce matin : 📉 BAISSIER (-29) à 3588.0 → maintenant 3587.8 (-0.2$)\n\n📈 <b>Fiabilité des prévisions</b> : 60% de bonnes directions (31 ✅ / 21 ❌ / 7 ➖ sur 59 jours)\n20 derniers jours : 47%  ·  ✅✅➖❌➖➖✅✅✅➖\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +0.45% · Taux 10 ans +14.4 pb · EUR/USD -0.58% · S&P 500 -0.88%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Hormuz attacks boosted the Gulf Coast importance . Cuba attacks expose its vulnerability .\n🟢 (+10) Trump weighs renewed strikes on Iran as Israel prepares for potential escalation\n🟢 (+10) Donald Trump weighs Iran strikes as tensions in Strait of Hormuz escalate\n🟢 (+8) From Diplomacy To Evacuation : How A Divided Caribbean Is Responding To Trump Cuba Strike - Dominican Republic Post – Caribbean News , Business , Travel &amp; Culture\n\n📅 <b>Demain (vendredi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux."
@@ -8702,11 +8708,6 @@
    "ts": "2026-12-31T12:16:23.568186+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years</b>\n📰 CNBC · Jeu 31/12 09:40\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5"
-  },
-  {
-   "ts": "2026-12-31T12:16:22.562473+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran 'loaded, locked' against any renewed US strikes, foreign minister warns</b>\n📰 DW.com · Jeu 31/12 11:29\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxPamJ4Yy13UEdWTlVhR3FpM244dHhJYjRMdmNJNE9xbV8wRGdEVzNuRWNNeGg1aXotZ2ZfbGl6RG5xOUJqZk1WS3RLdU5ta0xUcFBObWJ0YW1VWFlvSWNfTVNJbnVTOEF0QVh0LWVmWFl5dDhmdHJWNkVqZDJFUlExVnJmYjFwS2dXRlNzZ2NqTXJHNlFqaEpyMkNIX1U0bEJy0gGgAUFVX3lxTE9CbkZxVHA5X2hVWWEwamRvUzBjTWJDRXlOakxvMmpfWElTM0pMRnVmSDltWjBFel8xdlJFRGI5bXI0VGVYSTJza3NXcEhvTkMtRXVkTjA4WllYanpWUDFWNXFsM2w4b0tKT1lqMndnSGNPTmw3dFJ0b2ZYUy1WMmFfcHJpUkNWUnFxWG9QdlBYZDBISnh6ZS14U3RJTVF5Q1E?oc=5"
   }
  ],
  "daily_forecast": {
