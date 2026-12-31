@@ -6229,7 +6229,6 @@
   }
  ],
  "fired": {
-  "rep|update|2026-12-10": 1796907706.3990965,
   "news|d2d762682e68": 1796908569.1249976,
   "news|7f786752096b": 1796908570.0451715,
   "pre15m|2026-12-10T08:30:00-05:00": 1796908571.1087518,
@@ -7919,7 +7918,8 @@
   "news|e0aa75252b96": 1798719382.562344,
   "news|4eb1a768ff35": 1798719383.568081,
   "news|07b41c9de233": 1798721193.7359078,
-  "news|7b307b3b3ddc": 1798721196.947569
+  "news|7b307b3b3ddc": 1798721196.947569,
+  "rep|update|2026-12-31": 1798722190.7612462
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8407,6 +8407,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-31T13:03:09.773145+00:00",
+   "kind": "ny_update",
+   "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:03</b>\nPrix : <b>3567.00</b>  (-21.0$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-29) → maintenant -32 (Baissier)\n⏳ En zone de vente (entre pivot et R1) : attendre une confirmation\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Obama Cuba negotiator Ricardo Ziga on Trump airstrikes :  It a recipe for unintended escalation\n🟢 (+10) Stocks: R.I.P. Santa Rally, killed by drama from Washington via copper tariffs, war, and the Fed\n🟢 (+10) Trump's 50% tariffs on Canada take effect as Carney vows to retaliate - ABC News\n🟢 (+10) Iran warns against renewed U.S. strikes as Israel braces for possible escalation"
+  },
+  {
    "ts": "2026-12-31T12:46:36.947693+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Almost all Fed monetary policy committee participants see more rate hikes likely</b>\n📰 Investing.com · Mer 30/12 22:13\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxPR2NNaTZfVXJMMzRJcXFoSFlSclpHcGlfNVZLNUF2bHBMVXlUenhCelFmdV8zYXlWTWpKWk52OVhLOUtRdVBIT2RtbW40aTVKRWl6djhaOFFEMTBJTFhlX1lBWDZsUHNMUVoyaFRESkVXVzREMXNKdk1zZDl0SFh1Vl8wMFIydjE1Ny1wTENuLXRnSzZ6bWRtOW81Mm94a3hmS2trR1N0RlhpSDYtMVh4REhDcjlZUFZzcG1XUS00Y1hnX1NVa0NJRHVkRF8?oc=5"
@@ -8700,11 +8705,6 @@
    "ts": "2026-12-31T02:46:13.751355+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>Gold price falls again as the Fed signals more rate hikes</b>\n📰 Kitco · Jeu 31/12 03:16\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1FBYnlZcU1iSUtyUE1ka0hMcTdmTVpzbDNIb1F0VG15TGpsTHM2eW14OXliUUpEaGN1MGlSNXVhMDBjZC01anZSUVUybXNDUkU1emZ5MWMxcHNrTWVSYTFyYmRxcVItMzBBZGl4MFhoSzczcFFCVHE5Sy1LVHJEbE5oc0dCaGpTVHVaTV8zNXE5b1BLNUE?oc=5"
-  },
-  {
-   "ts": "2026-12-31T02:31:29.858026+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>US 10-year Treasury yield set for highest year-end close in 25 years as inflation and rate hikes drive up borrowing costs</b>\n📰 联合早报 · Jeu 31/12 03:04\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS2M0RGJUQVdrM1ctZGRVcF8yT1duSG52azA1Z0tGZ1BWU3Y3bWd1SlJzLThqMkc5YUtWTUhVU05nUy1PQzRoMm81YUtkSG9MemI2YjdiZGdEZ2xqa3JOMGM2TU9Kam9nU2RDaWhQZ1g5dHlMMTd1MEM2UklVNTA1OHFFVXRXZWlkNXlic0pBOHh4V2ZPUjFKVGFReDNDcnlKeTF6YTBQMnk0bDZ1N0xzUTlaQlZ4UEJldnp2MnFJaEM5ajBXazRYWnlXQjF4QV9D?oc=5"
   }
  ],
  "daily_forecast": {
@@ -8718,8 +8718,8 @@
   "ai": false
  },
  "ny_update": {
-  "date": "2026-12-30T13:02:12.720628+00:00",
-  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:02</b>\nPrix : <b>3539.10</b>  (-33.9$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-25) → maintenant -30 (Baissier)\n✅ Le scénario baissier TIENT\n📏 Range fait : 46$ sur ~98$ attendus (47%) → il reste de la place\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\n🔥 <b>20:00</b> 🇺🇸 FOMC Meeting Minutes\n    🦅 Ton dur (hausses à venir, inflation trop haute) → dollar ↑ taux ↑ → <b>or ↓</b>\n    🕊 Ton doux (pause, baisse possible, inquiétude emploi) → dollar ↓ → <b>or ↑</b>\n\n📰 <b>News depuis ce matin</b>\n🟢 (+8) Inside Trump Deceptive War On Iran\n🟢 (+8) Elon Musk Holds a Key to the Ukraine War : Why Putin , Trump and Zelenskyy All Need Him as Starlink Row Grows\n🟢 (+8) Cuba attack : Trump faces international criticism , but finds support from regional allies\n🟢 (+8) White House Hails Cuba Strike as Trump Hosts Regional Leaders",
+  "date": "2026-12-31T13:03:10.761210+00:00",
+  "text": "🗽 <b>UPDATE AVANT NEW YORK — 14:03</b>\nPrix : <b>3567.00</b>  (-21.0$ depuis la prévision de ce matin)\nPrévision du matin : 📉 BAISSIER (-29) → maintenant -32 (Baissier)\n⏳ En zone de vente (entre pivot et R1) : attendre une confirmation\n\n💵 Dollar : pas de pression nette sur la dernière heure\n\n📅 <b>Cet après-midi / ce soir</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux.\n\n📰 <b>News depuis ce matin</b>\n🟢 (+10) Obama Cuba negotiator Ricardo Ziga on Trump airstrikes :  It a recipe for unintended escalation\n🟢 (+10) Stocks: R.I.P. Santa Rally, killed by drama from Washington via copper tariffs, war, and the Fed\n🟢 (+10) Trump's 50% tariffs on Canada take effect as Carney vows to retaliate - ABC News\n🟢 (+10) Iran warns against renewed U.S. strikes as Israel braces for possible escalation",
   "ai": false
  },
  "track": [
