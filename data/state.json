@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798697754.0167263,
+   "ts": 1798702261.8927166,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -825,8 +825,6 @@
   }
  },
  "seen_news": [
-  "52f114b8df70",
-  "385c2dc237c5",
   "887e0b90850b",
   "e5c6da32dc1f",
   "dfbcee8c9082",
@@ -3824,7 +3822,9 @@
   "0e6a89832522",
   "db14416d06b3",
   "34b609b87e68",
-  "453e7e9ca8bf"
+  "453e7e9ca8bf",
+  "e4b792ca71f1",
+  "ac06e5a0d8e7"
  ],
  "news": [
   {
@@ -4125,6 +4125,18 @@
    "impact": 4,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Sources: Trump convenes Cabinet members as he considers new Iran strikes",
+   "source": "CNN",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53czVYWTVoeEdMUG54OUtRNS11QVhTcDV3cmhheTNhTU5Wejkya3A0Vkxnb28yWWtyQ05zTmx1ZDVnYWFta3hnX094WFItMkVXVk5GQ3gzeDFsSUpxZEtjUFNrU3VYSEdKdDJYVExBbDVteG1O?oc=5",
+   "published": "2026-12-31T03:27:45+00:00",
+   "id": "ac06e5a0d8e7",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6214,18 +6226,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Oil Prices Fall as Ample Supply Outweighs Shipping Risks, Houthi Strikes",
-   "source": "WSJ",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
-   "published": "2026-12-30T13:47:00+00:00",
-   "id": "fdb79046064f",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7914,7 +7914,8 @@
   "rep|daily|2026-12-31": 1798696900.7533386,
   "news|18e0f996c9b0": 1798697773.8979568,
   "news|693fd3febe97": 1798701371.3287537,
-  "news|1a497cb1970e": 1798701374.7103937
+  "news|1a497cb1970e": 1798701374.7103937,
+  "news|ac06e5a0d8e7": 1798702285.3628073
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8402,6 +8403,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-31T07:31:25.362912+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Sources: Trump convenes Cabinet members as he considers new Iran strikes</b>\n📰 CNN · Jeu 31/12 04:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidEFVX3lxTE53czVYWTVoeEdMUG54OUtRNS11QVhTcDV3cmhheTNhTU5Wejkya3A0Vkxnb28yWWtyQ05zTmx1ZDVnYWFta3hnX094WFItMkVXVk5GQ3gzeDFsSUpxZEtjUFNrU3VYSEdKdDJYVExBbDVteG1O?oc=5"
+  },
+  {
    "ts": "2026-12-31T07:16:14.710515+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Shafaq News..Israel braces for possible Iran, Hezbollah attacks</b>\n📰 شفق نيوز · Jeu 31/12 07:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNU1lKcHJSWWxZV3VzdGtpNDY3SVhMNGdfMk5XVkg4N294anNPZ1VZT1djdERka2NDeWJFZnFmbUh0cU9aQ2l2bldWa1dQSWF6cXRqZEpsRGRSSWc2Y3NYaklaRTVsSjRTZHB2Nk56SU8weVdkUFpucWJWQzNSdFNBbTR0OA?oc=5"
@@ -8695,11 +8701,6 @@
    "ts": "2026-12-31T00:01:48.915235+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Cuba Strikes Fallout : Trump Faces Backlash | Newsradio 600 KOGO</b>\n📰 kogo.iheart.com · Jeu 31/12 00:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://kogo.iheart.com/content/2026-12-30-cuba-strikes-fallout-trump-faces-backlash/"
-  },
-  {
-   "ts": "2026-12-31T00:01:45.126173+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Cuba strikes are a hard sell with a war - weary American public</b>\n📰 reason.com · Jeu 31/12 00:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/"
   }
  ],
  "daily_forecast": {
