@@ -825,8 +825,6 @@
   }
  },
  "seen_news": [
-  "22594c9ae80a",
-  "fb350259cef1",
   "4a9eb12f4180",
   "34a5f308a066",
   "f7db3281a350",
@@ -3824,7 +3822,9 @@
   "40c874a17d26",
   "835f7408fd99",
   "673a78edca15",
-  "defcd9bdccdc"
+  "defcd9bdccdc",
+  "b8f16b7510b7",
+  "0cfa49f4aeb0"
  ],
  "news": [
   {
@@ -3918,6 +3918,18 @@
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZnlNbzUxT2VqbUstRnJUMy1oUEVKNEJlaHZBMWZNMGdwX0FWZm02SjJXUTVta3lUOWNlMkxCU1czMUpnMUkxY1VsQ1A4cFpocXlRSlpwUkNHQm1pa1hVMV9lWWVXcWRBYUk1R2w0YXo1eHhBa3dtM0poN3YzWEV5Y1Q2RnFpQXlDX0wwczdGVEN4cFJOejg1MHVzTDVmb1EwZ09iQnZTcFhWa1AxVVNXQ2UtaDlyRVhFT3EzZUx5d2ZaQTFjQ3k5M0VnYkFLeTVzYmUtcw?oc=5",
    "published": "2026-12-31T00:06:17+00:00",
    "id": "87250ea91ade",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
+   "source": "CBS News",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODU3UzhpNEVibmpGWGdaNWkxMnNyZE5va25xeXFWODNmTVVpZTl2dnZDbXFPejduYmtiYUgxa3lvYXJGSGhxVzJIVG9EVjUwYjNHa1JwcXNjUWJVTWtuNWlPNHR5N3VvTm40NmFldk16RUtYOEo5TndLWG5zLTA2WHFtc0xoV2NjRUtHWThYY1lMOFVTdFg4MlRR?oc=5",
+   "published": "2026-12-31T00:05:00+00:00",
+   "id": "b8f16b7510b7",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6214,22 +6226,9 @@
    "cat": "dollar",
    "raison": "Un dollar fort à un sommet de 21 mois pèse mécaniquement sur le cours de l'or.",
    "method": "IA"
-  },
-  {
-   "title": "US Dollar Index (DXY) holds near 21-month peak ahead of FOMC Minutes",
-   "source": "FXStreet",
-   "theme": "Dollar",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYU05akV5bDZqYkhyNXVHckxETXRpaXdWNnBzei1jM25XM2txWThGRzktb29sM19nVXh0d3BQbHhKMGd0RkVaWG1rQ2lNWjVnQjd0Z1NvMXVibTdPdlktNHJEMUt0Y3QtbVNtYXlsUmc0VDBKNlh6RVA5R2cxN0RsdE4yM0FhNkNZY2dydDIwSWtkQWFUZ1ZrQUk3OENkbVZybG15VENrR2dVQlVuQko0emNuNmpuYzNVb2xWRk5n?oc=5",
-   "published": "2026-12-30T07:44:52+00:00",
-   "id": "02d861a3a18c",
-   "impact": -3,
-   "cat": "dollar",
-   "raison": "La fermeté du dollar américain réduit l'attrait de l'or libellé en devise américaine.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|9332cc01b03f": 1796865365.3489423,
   "news|15825ae9918d": 1796868097.9791787,
   "news|2ece6a9e182f": 1796868975.7155848,
   "news|5450c46ee530": 1796870767.1527836,
@@ -7899,7 +7898,8 @@
   "news|30222ea3d1df": 1798678906.555364,
   "news|80c97a6ab800": 1798678907.3382657,
   "news|defcd9bdccdc": 1798678908.1208148,
-  "big|BTC|2026-12-31": 1798678909.250983
+  "big|BTC|2026-12-31": 1798678909.250983,
+  "news|b8f16b7510b7": 1798679777.2204347
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8387,6 +8387,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-31T01:16:17.220515+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump meets with advisers on war with Iran's future, days after attacking Cuba</b>\n📰 CBS News · Jeu 31/12 01:05\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxNODU3UzhpNEVibmpGWGdaNWkxMnNyZE5va25xeXFWODNmTVVpZTl2dnZDbXFPejduYmtiYUgxa3lvYXJGSGhxVzJIVG9EVjUwYjNHa1JwcXNjUWJVTWtuNWlPNHR5N3VvTm40NmFldk16RUtYOEo5TndLWG5zLTA2WHFtc0xoV2NjRUtHWThYY1lMOFVTdFg4MlRR?oc=5"
+  },
+  {
    "ts": "2026-12-31T01:01:49.251048+00:00",
    "kind": "big_move",
    "text": "🌋 <b>MOUVEMENT ANORMAL</b> — Bitcoin\n+3 334 aujourd'hui = 1.5× l'ATR\n🥇 ⚪ neutre pour l'or"
@@ -8680,11 +8685,6 @@
    "ts": "2026-12-30T18:46:13.906281+00:00",
    "kind": "pre_event",
    "text": "⏰ <b>14 MIN — ZONE DANGEREUSE</b>\n\n🇺🇸 <b>FOMC Meeting Minutes</b>  prév. — | préc. —\n\n⚠️ Spread qui s'écarte + mèches dans les 2 sens.\n👉 Pas d'entrée 5 min avant / après. Remonte ou sécurise tes stops si tu es en position."
-  },
-  {
-   "ts": "2026-12-30T18:31:30.979842+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump misled Americans about ‘nearly every element of Iran war,’ damning report says</b>\n📰 The Independent · Mer 30/12 18:22\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUV2Wjc5SV9lSWowSnFPeDl0RDd5cXdxZmpKMDRQcmZLVUQyaUxBNUNrVHVpMHNyVGRYajFkZ1lXNjJUdW5GV0hKNFROcDQ5SW9pakl1ZWV0RzZUY1g1MFprMzJKQTA5MG4zODlTc2lPbkhHSGxwVjYzdUsycGJZN2lJLWg2VWt1eFdibWxOTy0wZUZGU19hZTVaNDNhVUtNSjlzZko3Yi1rdGhMRllmQm1oTnk?oc=5"
   }
  ],
  "daily_forecast": {
