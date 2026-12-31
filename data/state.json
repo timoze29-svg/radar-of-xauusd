@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1798667152.7887743,
+   "ts": 1798689686.099219,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -135,12 +135,11 @@
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.18,
-     "date": "2026-12-29",
-     "chg5": 0.03,
-     "chg20": 0.03,
+     "last": 2.16,
+     "date": "2026-12-30",
+     "chg5": 0.0,
+     "chg20": -0.02,
      "hist": [
-      2.25,
       2.23,
       2.24,
       2.26,
@@ -259,7 +258,8 @@
       2.17,
       2.17,
       2.17,
-      2.18
+      2.18,
+      2.16
      ],
      "gold_rel": 1
     },
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798686078.625865,
+   "ts": 1798689686.1531322,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -825,9 +825,6 @@
   }
  },
  "seen_news": [
-  "150f1bdc0616",
-  "10060bb50ec4",
-  "f551ee70bc1f",
   "28b6468277e2",
   "1f26cb02a6c0",
   "a88e914f7355",
@@ -3824,9 +3821,24 @@
   "6a83aa27eb62",
   "09adabe83f02",
   "4b97b59cee21",
-  "d9078169a51b"
+  "d9078169a51b",
+  "04e5232ba153",
+  "41aa000450d5",
+  "5ce90b6028cd"
  ],
  "news": [
+  {
+   "title": "China is preparing to attack Taiwan. Is the world ready?",
+   "source": "The Independent",
+   "theme": "Chine/Taïwan",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdWhILTEtY0hpWEd0Mm1jVDVRTTA3X3Ftbk1GY3VYMGFFVmdJUXMzb0cxUEhLNWZoakhic0xES2R6Z0RhWVhVUDVaNjVDSkxMWUVwWVRsVEs3WlB3R29CUHphcE5nWUtYRDREUmRXX0NLbTlCM3VqV3NwQVNUT2ZkaUVGcjh0SU9ZNXhweFVWNkRUTlZ6YTdkVUM1QWZ1d1hsSjNkd2Q5VkNSQQ?oc=5",
+   "published": "2026-12-31T03:30:00+00:00",
+   "id": "5ce90b6028cd",
+   "impact": 2,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump weighs renewed strikes on Iran, Israel puts military on high alert",
    "source": "Iran International",
@@ -3870,6 +3882,18 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
    "published": "2026-12-31T03:12:59+00:00",
    "id": "56cde96ff4aa",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+   "source": "Axios",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
+   "published": "2026-12-31T03:11:59+00:00",
+   "id": "41aa000450d5",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6202,30 +6226,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "source": "BBC",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iTmh6M2w1eXFhR1ZjRHhfS0JmaUhWNWt5MGhuTmlvd3o2N3MtY0VFT2xJVjA5Y0UwMkVYLXE4cEVYdFE1RDJZRk8zWUxWTU1CODVoNUFlUXRuMGs?oc=5",
-   "published": "2026-12-30T11:29:11+00:00",
-   "id": "bed8eb2c0cb5",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Lebanon braces for a turbulent new year as Hezbollah stand-off collides with Israeli escalation",
-   "source": "Middle East Eye",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNalUxc0FYQ05wS2FSalVsekdCb0pMeHJ4RjdIV04zRUJOMzh4b1FDd0Q2M05weS1MbWZ6NlRWd3JhdTlfV29SUjY5djctcktKWWhkWnRmbTBUamV4c01sMTVma1N4ODVnWVdIUEt3QXRPNVZJZWpOZ3EzbHZhTFRhTWFCb0xlNTZKM0d2eDhmUUpybVVWdXlSeGdBSC1hSElfV29rYTRfWFdlRnloVTBMWVBMZnZDQQ?oc=5",
-   "published": "2026-12-30T11:26:00+00:00",
-   "id": "29140287d23e",
-   "impact": 6,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -7907,7 +7907,8 @@
   "news|f1d346011bd1": 1798687889.502045,
   "news|b613f633bd9d": 1798687892.8486578,
   "news|56cde96ff4aa": 1798687893.6338398,
-  "brk|COPPER|h20|up|2026-12-28/2027-01-03": 1798687894.769451
+  "brk|COPPER|h20|up|2026-12-28/2027-01-03": 1798687894.769451,
+  "news|41aa000450d5": 1798689705.5601285
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8395,6 +8396,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-31T04:01:45.560212+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump meets with national security team to weigh fresh strikes on Iran</b>\n📰 Axios · Jeu 31/12 04:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5"
+  },
+  {
    "ts": "2026-12-31T03:31:34.769521+00:00",
    "kind": "breakout",
    "text": "🚀 <b>CASSURE FORTE</b> ⬆️\n\n<b>Cuivre</b> casse le plus haut sur 20 JOURS\nNiveau : 5.6375 → prix : <b>6.1010</b>\n\n🥇 Lecture or : <b>🟢 haussier pour l'or</b>\nCorrélation avec l'or : 20j 0.35 | 60j 0.49"
@@ -8688,11 +8694,6 @@
    "ts": "2026-12-30T21:16:17.661005+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump convenes Iran meeting as he considers fresh strikes</b>\n📰 Axios · Mer 30/12 21:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5"
-  },
-  {
-   "ts": "2026-12-30T21:01:44.719576+00:00",
-   "kind": "recap",
-   "text": "🌙 <b>BILAN DU JOUR — MERCREDI 30/12</b>\n\n<b>✅ PRÉVISION JUSTE</b>\nPrévu ce matin : 📉 BAISSIER (-25) à 3573.0 → maintenant 3532.4 (-40.6$)\n\n📈 <b>Fiabilité des prévisions</b> : 60% de bonnes directions (31 ✅ / 21 ❌ / 6 ➖ sur 58 jours)\n20 derniers jours : 44%  ·  ❌✅✅➖❌➖➖✅✅✅\n\n🌍 <b>Actifs corrélés aujourd'hui</b> : DXY +0.20% · Taux 10 ans -0.8 pb · EUR/USD -0.29% · S&P 500 -0.84%\n\n📰 <b>Ce qui a fait bouger</b>\n🟢 (+10) Looking back: The lasting effects of Trump's tariff war with China\n🟢 (+9) Democrats to Take Control of Congress in January; Washington Think Tank Says Risk of Trump Pressuring Fed Independence Has Fallen Sharply\n🟢 (+9) Power shift on Capitol Hill next year provides insulation around Fed independence\n🟢 (+8) Trepidation in Taiwan Rises After Trump’s Embrace of China’s Territorial Claims, Cuba Attack\n\n📅 <b>Demain (jeudi)</b>\nPas d'annonce majeure → journée plus technique, respecte tes niveaux."
   }
  ],
  "daily_forecast": {
