@@ -825,9 +825,6 @@
   }
  },
  "seen_news": [
-  "28b6468277e2",
-  "1f26cb02a6c0",
-  "a88e914f7355",
   "54254750ce72",
   "45a64512a8be",
   "4217c7b3169b",
@@ -3824,9 +3821,24 @@
   "d9078169a51b",
   "04e5232ba153",
   "41aa000450d5",
-  "5ce90b6028cd"
+  "5ce90b6028cd",
+  "e7fa2d1d84a6",
+  "372ae6e222ea",
+  "36809e6bd9d0"
  ],
  "news": [
+  {
+   "title": "Trump weighing resumption of major military strikes on Iran: Report",
+   "source": "The Hill",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDZlak5HbmJCazdRclQ4eEFRNUhOVngxN0ZNZWFZLTIxUlQ5THdKR2FnQzhaUEZNX2d2ckVMVmNPb1owSFAxY0R4ajk4WVQ5d2EtRk5ocTkxczgwQWlrcEtwdGRCWnRGU2x2U1gwLXVvNnRKTHlWUTNQVkZFTXA5Ylp2UGl3dnfSAYwBQVVfeXFMTVdOeXZNWTJLU3VPcThVQmg0VjJEcUZHZkIwZlQybkVSR1B4REhic1lZWFVUQkVrbEl3ZmhWWjVWLXhBa0hSQmgxUktGZlFtVE45VjRzV2Jrc243THpmZXJjTTQ4eWJZbmk5SUhZZlRPWkZJdGpPbnJoeWVnY1psbVBMNkd5cTFiZTU1X00?oc=5",
+   "published": "2026-12-31T03:36:00+00:00",
+   "id": "e7fa2d1d84a6",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "China is preparing to attack Taiwan. Is the world ready?",
    "source": "The Independent",
@@ -6214,22 +6226,9 @@
    "cat": "géopolitique",
    "raison": "baissier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "Russia Launches Massive Air Strike on Ukraine Ahead of New Year Truce",
-   "source": "Bloomberg.com",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUFjMzhxVHhsUkh6OWJjRDlzRGlIOWItZVZMWUF5UjUwMkk0LWVFNUhyR3A1QndkNVJLVE1lLWM5eUVQQ0JQVE5yclpGZktjeVo4MXBoRDhrQ3Rfd0lYYkcySHQ1MG5ra3dHSUw3dkVvMnNlQUFuRjFkbXB5Sk13R3hpQjE4STRVbE91WDBocWlkb0x0OWZUa2hLMlN5ZWlKc01MMU03QjlDSUt6R21TaHNna1dNYXZsWWIwbw?oc=5",
-   "published": "2026-12-30T11:35:14+00:00",
-   "id": "0cd1c011d493",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
-  "news|9b3164f4fc7f": 1796876169.4170918,
   "news|4908b66858a6": 1796877091.0000315,
   "news|d3e5121eb6df": 1796877091.972344,
   "news|370924c5ddea": 1796878915.2318723,
@@ -7908,7 +7907,8 @@
   "news|b613f633bd9d": 1798687892.8486578,
   "news|56cde96ff4aa": 1798687893.6338398,
   "brk|COPPER|h20|up|2026-12-28/2027-01-03": 1798687894.769451,
-  "news|41aa000450d5": 1798689705.5601285
+  "news|41aa000450d5": 1798689705.5601285,
+  "news|e7fa2d1d84a6": 1798690573.9305465
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8396,6 +8396,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-31T04:16:13.930648+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump weighing resumption of major military strikes on Iran: Report</b>\n📰 The Hill · Jeu 31/12 04:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDZlak5HbmJCazdRclQ4eEFRNUhOVngxN0ZNZWFZLTIxUlQ5THdKR2FnQzhaUEZNX2d2ckVMVmNPb1owSFAxY0R4ajk4WVQ5d2EtRk5ocTkxczgwQWlrcEtwdGRCWnRGU2x2U1gwLXVvNnRKTHlWUTNQVkZFTXA5Ylp2UGl3dnfSAYwBQVVfeXFMTVdOeXZNWTJLU3VPcThVQmg0VjJEcUZHZkIwZlQybkVSR1B4REhic1lZWFVUQkVrbEl3ZmhWWjVWLXhBa0hSQmgxUktGZlFtVE45VjRzV2Jrc243THpmZXJjTTQ4eWJZbmk5SUhZZlRPWkZJdGpPbnJoeWVnY1psbVBMNkd5cTFiZTU1X00?oc=5"
+  },
+  {
    "ts": "2026-12-31T04:01:45.560212+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump meets with national security team to weigh fresh strikes on Iran</b>\n📰 Axios · Jeu 31/12 04:11\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5"
@@ -8689,11 +8694,6 @@
    "ts": "2026-12-30T21:16:18.538531+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump convenes Iran talks as Israel goes on high alert over possible US attack</b>\n📰 Ynetnews · Mer 30/12 21:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTE84cGYycGVyOHEzZjI5TjFZNjZzVjNMZU1GYnlJcHZMNEF0V3pOM0ltakMyaXBBYUQzeGZZb3huZVdiNk9oUmdQeXB4bVBLYXFjNXA5UWJB?oc=5"
-  },
-  {
-   "ts": "2026-12-30T21:16:17.661005+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump convenes Iran meeting as he considers fresh strikes</b>\n📰 Axios · Mer 30/12 21:57\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5"
   }
  ],
  "daily_forecast": {
