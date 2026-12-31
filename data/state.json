@@ -1,16 +1,15 @@
 {
  "cache": {
   "fred": {
-   "ts": 1798733859.593719,
+   "ts": 1798756260.6464868,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
-     "last": 2.89,
-     "date": "2026-12-29",
-     "chg5": 0.02,
-     "chg20": 0.11,
+     "last": 2.9,
+     "date": "2026-12-30",
+     "chg5": 0.04,
+     "chg20": 0.02,
      "hist": [
-      2.31,
       2.31,
       2.32,
       2.36,
@@ -129,18 +128,18 @@
       2.86,
       2.87,
       2.87,
-      2.89
+      2.89,
+      2.9
      ],
      "gold_rel": -1
     },
     "BREAKEVEN": {
      "name": "Inflation anticipée 10 ans",
-     "last": 2.16,
-     "date": "2026-12-30",
-     "chg5": 0.0,
-     "chg20": -0.02,
+     "last": 2.2,
+     "date": "2026-12-31",
+     "chg5": 0.03,
+     "chg20": 0.04,
      "hist": [
-      2.23,
       2.24,
       2.26,
       2.25,
@@ -259,18 +258,18 @@
       2.17,
       2.17,
       2.18,
-      2.16
+      2.16,
+      2.2
      ],
      "gold_rel": 1
     },
     "US2Y": {
      "name": "Taux US 2 ans",
-     "last": 4.85,
-     "date": "2026-12-29",
-     "chg5": -0.01,
-     "chg20": 0.11,
+     "last": 4.83,
+     "date": "2026-12-30",
+     "chg5": -0.02,
+     "chg20": -0.01,
      "hist": [
-      4.21,
       4.16,
       4.21,
       4.26,
@@ -389,16 +388,17 @@
       4.86,
       4.85,
       4.85,
-      4.85
+      4.85,
+      4.83
      ],
      "gold_rel": -1
     },
     "FEDFUNDS": {
      "name": "Taux Fed (effectif)",
      "last": 4.14,
-     "date": "2026-12-29",
+     "date": "2026-12-30",
      "chg5": 0.0,
-     "chg20": 0.25,
+     "chg20": 0.0,
      "hist": [
       3.63,
       3.63,
@@ -415,7 +415,6 @@
       3.63,
       3.63,
       3.63,
-      3.63,
       3.88,
       3.88,
       3.88,
@@ -500,6 +499,7 @@
       3.89,
       3.89,
       3.89,
+      4.14,
       4.14,
       4.14,
       4.14,
@@ -825,11 +825,6 @@
   }
  },
  "seen_news": [
-  "728572bbfb9a",
-  "87ad2c13b7b0",
-  "0ac35cd558f8",
-  "a71259a0e357",
-  "2b58d4daca4b",
   "7ddf2ba754e3",
   "28f5ce88c6c6",
   "cd587a1ce4e6",
@@ -3824,7 +3819,12 @@
   "7d0f21393ba7",
   "f7c4a99c24d1",
   "0f9f531c503f",
-  "2b790dca3b1d"
+  "2b790dca3b1d",
+  "12e9eca0a658",
+  "db32b9f6d8d5",
+  "29e5c3965435",
+  "aafb979285ce",
+  "db31ee8a8686"
  ],
  "news": [
   {
@@ -3846,6 +3846,18 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TmRTbl92OFM1VDhFc19oekJPUHVEa2J2Y1Fjd25PSHNKRFI5UW93MkNSUnVpc0ppbUFoRl9TbEVrYWpDMVYyeFdYWC1NcElEb0QyYXVsRzBFb0FXSVpMelJPeVFnZHJVdG1Qam9zTTJLMXpma1lRaldn?oc=5",
    "published": "2026-12-31T22:08:43+00:00",
    "id": "56846388da04",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump raising Canadian auto tariffs to 35% from 25%",
+   "source": "CNBC",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXI3ZzdSVV9wdjQwUGE3OEZlbWZpZE5pT1lnZDlhQXQ1YW1MTG9mNWM4TnpSNExCQ2lDU1VSTnVLTnktZng4Y0pRdnBqQmFXV01fRlpmSTNEMjNQU1Y5VW1JYXJGMVhXTjYxUlpXYlFBbGVHaVd1RkJpTTNJcU00Z0UzZi1PTzdlTjFpSkJjRmxlTzFaOWhOZ25aVHR4QUo4QmdXWlFMNE9yaC12?oc=5",
+   "published": "2026-12-31T21:51:36+00:00",
+   "id": "29e5c3965435",
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
@@ -4449,6 +4461,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump warns of major war escalation if Iran peace process fails",
+   "source": "DD News",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3BHZVp6OWUtYjAxeVJ0RHlfZHowTUp1TUF4QTAzNDlSOWRwY3ZJU0xsY2w2NEU2aE5aSjF1TVZYVzFnczFsTWRXM2ZTWnV6eXN5ZGNDVHdHUTRGa3FOUE1rUGZ3TWM0Wld2T1JjZU51LTBkNFdkZUlSMl81eUtDSF9LQllPb05UTWFhY3NydkNMS1U?oc=5",
+   "published": "2026-12-31T17:20:09+00:00",
+   "id": "db32b9f6d8d5",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6202,30 +6226,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "US airlines warn Trump that tariffs on Embraer jets could hurt regional air service",
-   "source": "Air Data News",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZVJobnNUaTA1WWN2Z3JuYTNVRHJWSkNRTG0yZ2w4M2pubTU5TWtQWGFPQlFmN0R2WHpST2ZHMlJBNklPVVI0Y1hSbWpTRnFrYUt4V3B1ZlB1M2FUMkNWbTFFREI3TU9oZS1jUGgyaEhKWmRHNHFPdTVKZ3NNN21mNWEweDB0YWZPZGVoVGxxVVA5Z0JGclNFZHZiclF3VFZ3ZkEzUXpoX0FKdFdGUXlDTmx3?oc=5",
-   "published": "2026-12-31T09:37:39+00:00",
-   "id": "c1f7eb3bf3cd",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Tensions protectionnistes légères, risque d'inflation résiduel favorable à l'or.",
-   "method": "IA"
-  },
-  {
-   "title": "Goldman Sachs: Cooling AI Investment Won't Trigger U.S. Recession; Morgan Stanley Sees TSMC 2027 Capex Hitting $83 Billion",
-   "source": "BigGo Finance",
-   "theme": "Banques centr.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSy1KTHJ6SjZtRTY1NkphbG9xbmpHMnYtdVFzOWJISnVULWtmRFVVaHFsSVBNQmRYRXFUcXhKNzBpMHk4aUVkSTZGUmJhT2gyY25HOHB1LURGTWNCUWlGSUo2REtVUDBXaWw1Q3VBN0ZMZTRhQmc?oc=5",
-   "published": "2026-12-31T09:36:00+00:00",
-   "id": "97dfc58da54e",
-   "impact": -1,
-   "cat": "autre",
-   "raison": "Pas de récession US anticipée par Goldman, réduit la demande refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7924,7 +7924,8 @@
   "news|ae6b816aab74": 1798755367.3274257,
   "news|8521db93e581": 1798755368.2476444,
   "news|5593946d7b76": 1798755369.0293827,
-  "burst|Tarifs douaniers|166551": 1798755373.5974958
+  "burst|Tarifs douaniers|166551": 1798755373.5974958,
+  "news|db32b9f6d8d5": 1798756283.2393577
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8412,6 +8413,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-31T22:31:23.239426+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump warns of major war escalation if Iran peace process fails</b>\n📰 DD News · Jeu 31/12 18:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3BHZVp6OWUtYjAxeVJ0RHlfZHowTUp1TUF4QTAzNDlSOWRwY3ZJU0xsY2w2NEU2aE5aSjF1TVZYVzFnczFsTWRXM2ZTWnV6eXN5ZGNDVHdHUTRGa3FOUE1rUGZ3TWM0Wld2T1JjZU51LTBkNFdkZUlSMl81eUtDSF9LQllPb05UTWFhY3NydkNMS1U?oc=5"
+  },
+  {
    "ts": "2026-12-31T22:16:13.597595+00:00",
    "kind": "news_burst",
    "text": "🔥 <b>NEWS EN RAFALE : TARIFS DOUANIERS</b>\n6 articles en 45 min (normale ≈ 1.5) → un sujet s'emballe\n\n🥇 Impact moyen : +6.5/10 → 🟢 plutôt HAUSSIER pour l'or\n\n• (+10) Trump Raises Tariffs on Canadian Cars, Reigniting Trade War — <i>The New York Times</i>\n• (+10) Breaking News: President Trump said he would raise tariffs on Canadian cars and auto parts, reigniting a monthslong trade war. https://nytimes.visitlink.me/_eoazP — <i>Facebook</i>\n• (+5) Trump to slap 35% tariff on Canadian cars and auto parts — <i>NBC News</i>\n• (+5) Trump increases tariffs on Canadian autos and auto parts — <i>Politico</i>\n\n👀 Surveille le DXY et l'or : les gros mouvements suivent souvent ce genre de rafale."
@@ -8705,11 +8711,6 @@
    "ts": "2026-12-31T13:46:15.431804+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil prices jumped 6% amid fears of a possible escalation of the conflict between the U.S. and Iran</b>\n📰 Oninvest · Jeu 31/12 12:25\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmNqNjBLUDFETmdBcENVdXBJYjRveHpZX3hGM3o2Rm1mWWVSUjVvblZWQjhCSjJOU2ppU1UwVXUzQnZSQW5yNm1WcXR2RjZjdnAxLUU5bnE1RjN0eEM5N3lFNldLOUhZTmlsQjJHcnE3bS1hZkdFbTBHVFVKSzR2YVRQOExXck1RUjBIYndYNmJ0eUhqNmE3X0ZzTFhYcndudWFLUTNNMUs4Qy1tazdBUER0bmdBc1Q5NHhBRTh3SEZ0ajlHYW1J?oc=5"
-  },
-  {
-   "ts": "2026-12-31T13:46:14.619832+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Trump Iran strike: nuclear sites or regime leaders</b>\n📰 Israel Hayom · Jeu 31/12 12:56\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxOdFpteXdCM3JrVjNFYVpxcVdiT0tnM3ZqV1cxWDVUcXZHYzF6d1Atb083ZU1URS1BMC15SDVyS2JBbTBzLVZ0UTR4bmdJdjU5amxVMjZOcGNzQ0N1SndqdkhQLVlTd2VlN1cxUm81bkctOGp6OEFTaFpDMkFCZkZ2aUc4LS1MQWRJWENhUU8wcnVnN2xkdy1Ib0p6bE8?oc=5"
   }
  ],
  "daily_forecast": {
