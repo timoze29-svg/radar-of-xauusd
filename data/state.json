@@ -825,12 +825,6 @@
   }
  },
  "seen_news": [
-  "4e667f2c225c",
-  "4671aabf1d39",
-  "c93f0890dea6",
-  "3909f1094edd",
-  "3f34402c7d36",
-  "5a6f50c24c97",
   "102f2c32fde0",
   "3ae3c9310e2f",
   "6b34b2217e71",
@@ -3824,7 +3818,13 @@
   "715713e3c3ee",
   "9ab499b13d2b",
   "bb891132c2de",
-  "3ccdcbe306fe"
+  "3ccdcbe306fe",
+  "d4d61d47d5fe",
+  "534767a3c82a",
+  "a6be141d4ab4",
+  "18c97faa6d5a",
+  "c3eeab58d796",
+  "9be76c699365"
  ],
  "news": [
   {
@@ -3955,6 +3955,18 @@
    "published": "2026-12-31T18:52:10+00:00",
    "id": "1edf0f37385f",
    "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes",
+   "source": "WSJ",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
+   "published": "2026-12-31T18:52:00+00:00",
+   "id": "534767a3c82a",
+   "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -6214,24 +6226,9 @@
    "cat": "géopolitique",
    "raison": "Risque imminent de frappes massives et riposte, forte hausse de la valeur refuge.",
    "method": "IA"
-  },
-  {
-   "title": "Copper Price Forecast: Trump’s Tariff Sparks a Rally Above $6.30",
-   "source": "FXEmpire",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOektFRVlNVVkzQ090bjhub0hkTWx4WnFDMXJ1LVRsX1dRdGMwczNSZ3ladlQ2dFpQaUE2LUZkUTJFRnBVMjVhd1F1RU40OTI1TW02OFNhcnQwMUpMZktTZDNrQkQ5TEpFSVBsV2pnWXp3dTB4LWJqTkQyeTdXaDNJNzFJZFZKSkdZRzVQNUp5NllTSVlDUEgtOE5panRuS3JKSlFoT01BWU8zRkhta1JNd2N3?oc=5",
-   "published": "2026-12-31T09:23:45+00:00",
-   "id": "133a9f4b88ec",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Tarifs douaniers ravivant les anticipations d'inflation malgré le risque de dollar fort.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|f377c6b5df6b": 1796931981.3193128,
-  "big|EURUSD|2026-12-10": 1796931985.1277137,
-  "news|91e73fc7e49a": 1796935568.9006872,
   "rep|recap|2026-12-10": 1796936499.938118,
   "news|9c848317a324": 1796938295.176193,
   "news|131eebb260ca": 1796939171.4509947,
@@ -7920,7 +7917,8 @@
   "news|d5e08a60e93a": 1798744577.0905447,
   "news|eab5ec5a2c33": 1798745500.6246128,
   "news|5b92421fd274": 1798745504.4932477,
-  "news|83ffcef8af40": 1798745505.3296332
+  "news|83ffcef8af40": 1798745505.3296332,
+  "news|534767a3c82a": 1798749969.3426266
  },
  "last_bias_label": "FORTEMENT BAISSIER",
  "initialized": true,
@@ -8408,6 +8406,11 @@
  },
  "alerts": [
   {
+   "ts": "2026-12-31T20:46:09.342700+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Oil Prices Rebound As Trump Weighs Renewed Iran Strikes</b>\n📰 WSJ · Jeu 31/12 19:52\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5"
+  },
+  {
    "ts": "2026-12-31T19:31:45.329759+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran ‘ready for war’ as Trump considers more strikes</b>\n📰 The Times · Jeu 31/12 17:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxQb0RqSjdTQmluajBfNlRHNG94YzdOYTk4R18tdGdodDhUUm1WaklrUExQU25xOFlJUnFtc2lJeExpZFhrbG9wbUNXVkxxOUhsMFhmWHNoNXVyLU5ERjdLZ2w1eDhGN2R0ank0eDU4aXNwUDF3Rmx1NHIwcnhCWTRCcXdzUDFhR0dQWU5rMTFXN2VKc1NmQ0VOeg?oc=5"
@@ -8701,11 +8704,6 @@
    "ts": "2026-12-31T12:01:50.655112+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Cuba strikes open new chapter with no clear endgame</b>\n📰 tribune.com.pk · Jeu 31/12 12:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://tribune.com.pk/story/2648285/trumps-cuba-strikes-open-new-chapter-with-no-clear-endgame"
-  },
-  {
-   "ts": "2026-12-31T12:01:49.886647+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran warns it is ready for return to war as Trump said to mull resuming strikes</b>\n📰 channelnewsasia.com · Jeu 31/12 12:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.channelnewsasia.com/world/iran-warns-ready-war-trump-mull-resuming-strikes-6744566"
   }
  ],
  "daily_forecast": {
