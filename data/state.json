@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798828263.1382318,
+   "ts": 1798831866.1825693,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -825,9 +825,6 @@
   }
  },
  "seen_news": [
-  "1f6fa413331c",
-  "ef691b0c9ef5",
-  "97d288a64c2a",
   "534bc39eaf43",
   "b3ef90d4e630",
   "ec9c7099ef33",
@@ -3824,7 +3821,10 @@
   "fd02d2fe0eb4",
   "d6466b472971",
   "1e60aa2388fe",
-  "8fd43c3726ec"
+  "8fd43c3726ec",
+  "f219408e7ad0",
+  "eb9a16b867cf",
+  "8603e5db8c50"
  ],
  "news": [
   {
@@ -3858,6 +3858,18 @@
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWmRBRmtfQjZjNnJmdEdIaXZDZkU0WkpDbzhUdV8yZXB3X2x4NWdkcy03ajJWMjJaNzRiczExN2R3dDJMWFpOa1JMLVNBSDJPLVpGaVd2VUI2cVhsWmlKN3dNa281WmdpSUF0WjRDc2FTS1poaDhabU5rNjVYcUVPcU5PWkd5WlNXbmM1czYxbGRRcGhaZEwxWG1YY3JRVWVtdnl4Z3lIMGl4TUE0eWVQdFpPUVBvMkxRQTJ2M3JtcEVZU0JsY0MyZ2dxc2dBT3ZvWjZ3?oc=5",
    "published": "2027-01-01T18:14:50+00:00",
    "id": "0633afda01d1",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Israeli security official: ‘We cannot strike Iran alone’; Britain evacuates embassy staff",
+   "source": "Ynetnews",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ya2VJYWpTazBlSnBUSXhWbzg2WWJnYWR3cXRRNkRqM2I4LW9yZ0k4bTE1dVpNVF96V2tIUTdPRUhJSm1VLWhvYWJPZjgyODFOa0tHaXd3?oc=5",
+   "published": "2027-01-01T17:48:00+00:00",
+   "id": "8603e5db8c50",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6214,27 +6226,9 @@
    "cat": "politique US",
    "raison": "Simple réaction parlementaire confirmant les frictions tarifaires sans impact de marché direct.",
    "method": "IA"
-  },
-  {
-   "title": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
-   "source": "kfdm.com",
-   "theme": "Géopolitique",
-   "link": "https://kfdm.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
-   "published": "2026-12-31T23:00:00+00:00",
-   "id": "e6b103779bea",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "La rhétorique de guerre commerciale relancée alimente la prime de risque globale.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|e5646a5a35af": 1797014769.5378895,
-  "pre15m|2026-12-11T14:00:00-05:00": 1797014773.8946688,
-  "pre15m|2026-12-11T14:15:00-05:00": 1797015702.0950317,
-  "news|4fbec940e7c4": 1797017483.6424553,
-  "news|fa2957529c83": 1797017487.5122275,
-  "post|2026-12-11T14:00:00-05:00": 1797017488.662667,
   "post|2026-12-11T14:15:00-05:00": 1797018372.1685772,
   "news|750c5eddb620": 1797019335.4911726,
   "news|2886357c35e9": 1797019339.3453138,
@@ -7940,7 +7934,8 @@
   "news|0d95e866d4c6": 1798828285.4304976,
   "news|0633afda01d1": 1798828286.4042428,
   "news|6de6b6c3ac4b": 1798828287.2987092,
-  "news|b92a6b944730": 1798829165.0258396
+  "news|b92a6b944730": 1798829165.0258396,
+  "news|8603e5db8c50": 1798831889.4917455
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8428,6 +8423,11 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-01T19:31:29.491822+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli security official: ‘We cannot strike Iran alone’; Britain evacuates embassy staff</b>\n📰 Ynetnews · Ven 01/01 18:48\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ya2VJYWpTazBlSnBUSXhWbzg2WWJnYWR3cXRRNkRqM2I4LW9yZ0k4bTE1dVpNVF96V2tIUTdPRUhJSm1VLWhvYWJPZjgyODFOa0tHaXd3?oc=5"
+  },
+  {
    "ts": "2027-01-01T18:46:05.025911+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Officials: Israel cannot strike Iran alone if US opts against military action</b>\n📰 The Jerusalem Post · Ven 01/01 19:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMibkFVX3lxTFA4dElXOTlFcEcxRlhmU0NIN3ZoN0RsNUplR3R0MnFCaXpPbUVBS3FjdmdGTzBqMWdHX01lcFNDd1dRek1KazJKLW1hTGJ6YUtiVEhVUWpPQkEybjhwd0RmWUFKMms5Z0tDWlpEUFBB?oc=5"
@@ -8721,11 +8721,6 @@
    "ts": "2027-01-01T06:01:41.536205+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran says  loaded , locked  against threat of renewed US attacks</b>\n📰 economictimes.indiatimes.com · Ven 01/01 06:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://economictimes.indiatimes.com/news/defence/iran-says-loaded-locked-against-threat-of-renewed-us-attacks/articleshow/137213640.cms"
-  },
-  {
-   "ts": "2027-01-01T05:16:16.697334+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire</b>\n📰 The Hill · Ven 01/01 02:35\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPVExqckFRdDU5R0E1bmFzN1JXVjlhNmZ4bVBxYVBLMWVNbnZNS0ExSEV0b2pyU1lqQ1FWUU5GRkQ2bzAtbW5xWnpWWmZ2R3FNZ00tOU1UZEkzd082djQyZmdoTWNDVmk4Z29yd2RGSFRFd0pXX2dUYi1tX1VyM2xLT1k4b3paUUFmUWNOcXIxZDJUOWw20gGaAUFVX3lxTE5jVzBzSzJ2SWRydDhPckREV201LUpGcDlpa0wzQ0xYNkVUdFBFSl9VQzhkeTBBMXRfdjF4bWdEMG1WdHZyZmJ2eWR3enhnRzI1OGUySDY5cFItdW8wSDRrVDlzVV9OaW42UDlMS29qUV9HN0phanRuM2o1MlJHSlJPS3JOTXM2NnJ6Vk9HLVNkeGljVGJZUlhuMFE?oc=5"
   }
  ],
  "daily_forecast": {
