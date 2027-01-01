@@ -825,9 +825,6 @@
   }
  },
  "seen_news": [
-  "5cb4d4734507",
-  "790719f90713",
-  "2ce5ac3a1b4c",
   "b5be70764a00",
   "8cd337e351a6",
   "5a696bb23b03",
@@ -3824,9 +3821,24 @@
   "8a40b8b75578",
   "dee19a06592e",
   "6de6b6c3ac4b",
-  "aa0376cf0370"
+  "aa0376cf0370",
+  "cca0b3851c33",
+  "b92a6b944730",
+  "feb70972f9b2"
  ],
  "news": [
+  {
+   "title": "Officials: Israel cannot strike Iran alone if US opts against military action",
+   "source": "The Jerusalem Post",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4dElXOTlFcEcxRlhmU0NIN3ZoN0RsNUplR3R0MnFCaXpPbUVBS3FjdmdGTzBqMWdHX01lcFNDd1dRek1KazJKLW1hTGJ6YUtiVEhVUWpPQkEybjhwd0RmWUFKMms5Z0tDWlpEUFBB?oc=5",
+   "published": "2027-01-01T18:36:04+00:00",
+   "id": "b92a6b944730",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Senior defense official: Israel has no choice regarding Iran attack, will follow US lead",
    "source": "The Times of Israel",
@@ -6214,18 +6226,6 @@
    "cat": "géopolitique",
    "raison": "Frappes américaines et tensions militaires directes stimulant les flux vers l'or refuge.",
    "method": "IA"
-  },
-  {
-   "title": "US military seizes $475 million in Iranian cryptocurrency for terror victims",
-   "source": "jns.org",
-   "theme": "Géopolitique",
-   "link": "https://www.jns.org/news/u-s-news/us-military-seizes-475-million-in-iranian-cryptocurrency-for-terror-victims",
-   "published": "2026-12-31T23:00:00+00:00",
-   "id": "19220b5a101d",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Saisie judiciaire confirmant les frictions avec Téhéran, impact de court terme limité.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7939,7 +7939,8 @@
   "news|a29d5cf191a4": 1798826508.1181242,
   "news|0d95e866d4c6": 1798828285.4304976,
   "news|0633afda01d1": 1798828286.4042428,
-  "news|6de6b6c3ac4b": 1798828287.2987092
+  "news|6de6b6c3ac4b": 1798828287.2987092,
+  "news|b92a6b944730": 1798829165.0258396
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8427,6 +8428,11 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-01T18:46:05.025911+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Officials: Israel cannot strike Iran alone if US opts against military action</b>\n📰 The Jerusalem Post · Ven 01/01 19:36\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMibkFVX3lxTFA4dElXOTlFcEcxRlhmU0NIN3ZoN0RsNUplR3R0MnFCaXpPbUVBS3FjdmdGTzBqMWdHX01lcFNDd1dRek1KazJKLW1hTGJ6YUtiVEhVUWpPQkEybjhwd0RmWUFKMms5Z0tDWlpEUFBB?oc=5"
+  },
+  {
    "ts": "2027-01-01T18:31:27.298831+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump totes “great relationship” with China as Taiwan invasion fears loom</b>\n📰 NewsBreak: Local News &amp; Alerts · Ven 01/01 17:25\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0lqb0p3N3BmV0RCeTk4XzVJdG9WdGdTZ1N0MUFiQUJpYTVpZlNBUUIwcTltazVNbEpIS3hmeHdFTkplV0pCcVoxMm42emIzbWVSOVJrMEY0Y0FYM3Rsd2JrSmlWZ1Y4ZUhrLU10NjZpWlNPcnVFYUt4bTBFWUh0a2xEa1RRR2pnczh6cUVWOHYtd2tQZ1A0dWNSOTBuUEpjTmRueUdYYi1aTUxid0FjRC1kQW5TN3lDLXliT3dxQjBWa09SZ1E2SEZfNkZ4Zw?oc=5"
@@ -8720,11 +8726,6 @@
    "ts": "2027-01-01T05:16:16.697334+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire</b>\n📰 The Hill · Ven 01/01 02:35\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPVExqckFRdDU5R0E1bmFzN1JXVjlhNmZ4bVBxYVBLMWVNbnZNS0ExSEV0b2pyU1lqQ1FWUU5GRkQ2bzAtbW5xWnpWWmZ2R3FNZ00tOU1UZEkzd082djQyZmdoTWNDVmk4Z29yd2RGSFRFd0pXX2dUYi1tX1VyM2xLT1k4b3paUUFmUWNOcXIxZDJUOWw20gGaAUFVX3lxTE5jVzBzSzJ2SWRydDhPckREV201LUpGcDlpa0wzQ0xYNkVUdFBFSl9VQzhkeTBBMXRfdjF4bWdEMG1WdHZyZmJ2eWR3enhnRzI1OGUySDY5cFItdW8wSDRrVDlzVV9OaW42UDlMS29qUV9HN0phanRuM2o1MlJHSlJPS3JOTXM2NnJ6Vk9HLVNkeGljVGJZUlhuMFE?oc=5"
-  },
-  {
-   "ts": "2027-01-01T05:16:12.983591+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Says Nothing Imminent on Iran Amid Worries of New Strikes</b>\n📰 Bloomberg.com · Ven 01/01 03:21\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw?oc=5"
   }
  ],
  "daily_forecast": {
