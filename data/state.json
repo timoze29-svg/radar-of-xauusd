@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798765271.0021815,
+   "ts": 1798768871.852357,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -825,9 +825,6 @@
   }
  },
  "seen_news": [
-  "d36ed109b345",
-  "be3cc8139a2f",
-  "1cf4141c86f5",
   "9f07319b1048",
   "52442220286f",
   "0da14fae13ad",
@@ -3824,7 +3821,10 @@
   "c270895f8fe0",
   "8a82ad4c49ac",
   "04903e8227ed",
-  "20a178943155"
+  "20a178943155",
+  "b79270b449fa",
+  "7c684ff76916",
+  "dd22fb2900a4"
  ],
  "news": [
   {
@@ -4473,6 +4473,18 @@
    "impact": 4,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Israel Raised Alert Over Fears Iran Might Attack by Miscalculation, Official Says",
+   "source": "The Media Line",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVC1OYm1PczVqQUZ6bkp3eUhCRzk4aEMxTmRrTDdXeEtCbUhsSzhxTEJIdloxVjZXY2pSTVZjU1E0WkVXbGRxemVXR05kNkZFaUd4U1FtZGRwS1BpcWNzWDJ3Y3N3b0I1c0VtNHRfbWZEbUk1Y2lfUW04TlJraXZEYklQcDIzUXpqRGt6WG1UNWdxcmZTLTU5TXRRbU01THhpNkVVcElYei1WR2RSUExuWjJCcTRjVUU?oc=5",
+   "published": "2026-12-31T21:31:14+00:00",
+   "id": "7c684ff76916",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6214,23 +6226,9 @@
    "cat": "géopolitique",
    "raison": "Accalmie sur le front ukrainien tempérant légèrement les achats de précaution.",
    "method": "IA"
-  },
-  {
-   "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-   "source": "channelnewsasia.com",
-   "theme": "Géopolitique",
-   "link": "https://www.channelnewsasia.com/world/iran-warns-ready-war-trump-mull-resuming-strikes-6744566",
-   "published": "2026-12-31T11:30:00+00:00",
-   "id": "bc1cb17b8ed2",
-   "impact": 4,
-   "cat": "géopolitique",
-   "raison": "Risque sérieux d'embrasement militaire augmentant fortement l'attrait de l'or refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|3d48acbc2f17": 1796953572.0742319,
-  "news|d61e2d853f65": 1796953573.0538404,
   "news|612bcc327423": 1796955365.5892556,
   "news|da3928a36fe7": 1796964378.1165018,
   "news|e08a4d70dcae": 1796964381.5834856,
@@ -7925,7 +7923,8 @@
   "news|e30e957e4646": 1798766174.4703176,
   "news|ded2b712c7cd": 1798766178.3120077,
   "news|e4e7f9ab5882": 1798766179.0924196,
-  "news|4dbec4cf77d7": 1798766179.8796802
+  "news|4dbec4cf77d7": 1798766179.8796802,
+  "news|7c684ff76916": 1798768892.5764513
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8413,6 +8412,11 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-01T02:01:32.576585+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel Raised Alert Over Fears Iran Might Attack by Miscalculation, Official Says</b>\n📰 The Media Line · Jeu 31/12 22:31\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxOVC1OYm1PczVqQUZ6bkp3eUhCRzk4aEMxTmRrTDdXeEtCbUhsSzhxTEJIdloxVjZXY2pSTVZjU1E0WkVXbGRxemVXR05kNkZFaUd4U1FtZGRwS1BpcWNzWDJ3Y3N3b0I1c0VtNHRfbWZEbUk1Y2lfUW04TlJraXZEYklQcDIzUXpqRGt6WG1UNWdxcmZTLTU5TXRRbU01THhpNkVVcElYei1WR2RSUExuWjJCcTRjVUU?oc=5"
+  },
+  {
    "ts": "2027-01-01T01:16:19.879802+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to</b>\n📰 The New York Times · Jeu 31/12 23:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVJEbDBSWGZQeTlqaWN0MzJGTnZFR2k1STYwOW83RElDWEpuSmFoWnZQZnNEcERXRktRSDduZGFDSEZ5cmJBQnI3RjA5YTU5T2RzYUE3MjhiRmFKc25kWFRSaVZQWXBmT0g2U3B4amdmS1QyYVVHODNSVTNMaWZtX2s0WUJtZWduSWRTWmJwQXFTUQ?oc=5"
@@ -8706,11 +8710,6 @@
    "ts": "2026-12-31T15:31:24.093444+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Freeport Stock and More Winners and Losers From Trump’s Copper Tariffs Bombshell</b>\n📰 Barron's · Jeu 31/12 16:23\n🧠 haussier or (commerce, géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNOF9uZ3pORFV1X2FpZDhDS292M0xCakxDS0RnSE92UW8xLWxWOUg5dWpuT2M1bjZma20tbGdWa0dVWUhiSE9kc0dRNl9YZGhJWFItak0yWkhra0xkQ0MxTTdGZWtTM1NSRGl0UlNWNDdlYmJOTUExRDkwQlo2ZHJ2azFTZw?oc=5"
-  },
-  {
-   "ts": "2026-12-31T14:46:14.529099+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>‘Don’t threaten us’, Iran warns Trump, saying it’s more ready for war than ever</b>\n📰 ProtoThema English · Jeu 31/12 15:35\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxOM19scGFWcWw0bkt4bXpCT2FlRnlJLWRkVFVtLUJwSTRYb2YycmQ3YkNXNUhWVlpFcXRnWGh4OHZLVlhMVmg3My1hM1dlQk9JUVJnRDdyVmRfZTUtWUFKSV9LVmUydnAzWHhkTUVWZE1ScEFIY1FSa0IwMUliVTkwM2xpNFJ2aDJ3UUJYaW5PdTdmR001VG45bWVHcUp3dklaVDIybXJmRGExTzNQSW53?oc=5"
   }
  ],
  "daily_forecast": {
