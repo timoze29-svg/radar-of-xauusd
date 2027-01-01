@@ -1,7 +1,7 @@
 {
  "cache": {
   "fred": {
-   "ts": 1798801274.4302785,
+   "ts": 1798823753.345455,
    "data": {
     "REAL10Y": {
      "name": "Taux réel US 10 ans (TIPS)",
@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798819274.9758158,
+   "ts": 1798823753.4030108,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -628,7 +628,7 @@
    ]
   },
   "hourly_stats": {
-   "ts": 1798750919.3421676,
+   "ts": 1798823773.8612425,
    "data": {
     "gold_hours": {
      "0": {
@@ -788,9 +788,9 @@
      }
     },
     "dollar": {
-     "n_hours": 5941,
+     "n_hours": 5942,
      "horizon_h": 2,
-     "base_gold_up": 52.4,
+     "base_gold_up": 52.5,
      "base_dxy_down": 47.5,
      "down": {
       "3": {
@@ -825,11 +825,6 @@
   }
  },
  "seen_news": [
-  "38fda268f30b",
-  "f26efb6d8e60",
-  "63393a234e3c",
-  "8c6f655875d9",
-  "12d72e2e0c77",
   "cddc51a7f08b",
   "5193d96ff95f",
   "f2e6dcb25ab6",
@@ -3824,9 +3819,38 @@
   "5a2f3d73bb1a",
   "3745f746d284",
   "85c3d5e255b9",
-  "bc70c079d6a4"
+  "bc70c079d6a4",
+  "ef9e3efb0608",
+  "3960373083b7",
+  "6107ba8cb56d",
+  "dad5ea632ccb",
+  "d38497b2a468"
  ],
  "news": [
+  {
+   "title": "Trump to increase tariffs on Canadian auto imports to 35% from 25%",
+   "source": "Gephardt Daily",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFJOUjNscHRKNW5NanpKOF9SZEthaFZJcGdReGtwYTRNd2pVQ3J4eXVScU9fUnFkV1hzb09lTFJSOHo1akJ5RWRBTVhaa2ZldVBzbXc5Wkd1d3VpZGttZVV6RVIwbGMwZ2tPY1BJTDMzd3lNU2QtSEg4S2swRUNqZ3pwbkNsM3paelZBUkVRXzR3WnFFbHpTY1FHS2ZXR3FXSDc1b0ZR?oc=5",
+   "published": "2027-01-01T17:12:43+00:00",
+   "id": "dad5ea632ccb",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump greets 2027 with new tariffs on Canadian cars and auto parts",
+   "source": "WBUR",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZEJVUXFlSnpDU2lwNUZjZjYwUU9kcDdwLW40ZEVDeERUeWcwemZ5azBWbUdUSXh3RUtWb1kwOENmNHZjdGlvZDNBMXJneEF1T3hBcXotcWFHa3IxLVphVlJ5SDBKSGh5U2JtYUJGbWc?oc=5",
+   "published": "2027-01-01T16:59:47+00:00",
+   "id": "6107ba8cb56d",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
   {
    "title": "Russia, Ukraine accuse each other of ceasefire violations",
    "source": "France 24",
@@ -3837,6 +3861,18 @@
    "impact": -5,
    "cat": "géopolitique",
    "raison": "baissier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
+   "source": "Bloomberg.com",
+   "theme": "Tarifs",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
+   "published": "2027-01-01T16:30:07+00:00",
+   "id": "3960373083b7",
+   "impact": 5,
+   "cat": "commerce",
+   "raison": "haussier or (commerce)",
    "method": "mots-clés"
   },
   {
@@ -6189,42 +6225,6 @@
    "impact": 2,
    "cat": "commerce",
    "raison": "Barrières douanières accrues favorisant l'or face aux risques de ralentissement commercial.",
-   "method": "IA"
-  },
-  {
-   "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-   "source": "CBS News",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoQ3BtdWxvOGoxbkhpRXdWVElpeTlvZ2ptcVNFVFhWcUlxTXpIRm54MWstNV9LenpOT3V4eXBDYjUyWXh2T0NqT1RNQVJlc3FKdlp4bWM1aEptWkdVMXcxcV92M0hIejdkWVZCaE96X1pXa0c1YXc?oc=5",
-   "published": "2026-12-31T22:46:12+00:00",
-   "id": "31d5cd674a17",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Tension commerciale accrue avec un partenaire clé soutenant les réflexes de couverture.",
-   "method": "IA"
-  },
-  {
-   "title": "Regional meeting in Tehran to discuss escalation with the United States",
-   "source": "جريدة القدس",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeVcxZWJETFFSZWZFOW5iZE5tSkRvR3VzY3FwOVZCOURGazNrT1MxeHpqcnRvcnpGLXIyNlhWTG4yMnZSZ2RHN3FObjVUU0VSbjBBckM4MzRYWERsY2tEMHNjdURuSk1XS09DODdSaDdUTkRKWmNkeGFvVTVfUEhjckRKZHRSVkEzbVFQTDJNM3B5ZVhSbzFNUi1aWGVTWW81UkFxUVVxOFJVdw?oc=5",
-   "published": "2026-12-31T22:45:02+00:00",
-   "id": "163c98b3255a",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Réunion de crise à Téhéran maintenant la nervosité géopolitique au Moyen-Orient.",
-   "method": "IA"
-  },
-  {
-   "title": "Ukraine, Russia begin two-day prisoner exchange during cease-fire",
-   "source": "upi",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRG5fRUdaWFlwSmRvbUI5MC1EU1lKWWc1NTVrVV95eFhodVQ2ZEFiUlQ4UmdWcUlPVnBIdlRGcWVEV1gtVzc2aE5YMGJvbHZ6TWJad1ZlWVR1RzdVbkJmS0I0OWI2TXJtM3pyWG9HQ195cXFZNWRpSHBoREtuSWJGVnRFMzRjR1dVbmhabmx3OENUU0F5YWh5MGstdjF2d2vSAaQBQVVfeXFMTW1ydTktbVZiQ0tKYTVnTWxzNGJlYWxEdlgwV0o0eGtRNkNsc1hSaDVVWFg3Tjhsd1dPN3p0cFkyY2JsOXZjUUZHZ0dDM0FGb24tdnNORUpfTVJKYWxpdFZ1RlpoQ3RIR2x0dHVJSmFZc0FFemhINV81RG1iVmEwRl9pRGJEaTEzOGszRThobEZrMDNPVXlTeXVTWjJ2ek1JV0dZU0Q?oc=5",
-   "published": "2026-12-31T22:43:18+00:00",
-   "id": "04903e8227ed",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Cessez-le-feu temporaire et échange de prisonniers réduisant la prime de risque militaire.",
    "method": "IA"
   }
  ],
