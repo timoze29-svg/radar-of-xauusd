@@ -825,11 +825,6 @@
   }
  },
  "seen_news": [
-  "81c61fecb2d8",
-  "6f008a0ec819",
-  "1a5b17a72576",
-  "91e5100e83e6",
-  "92c3c2e6f15a",
   "a66f4ed962d6",
   "e342b9a665ae",
   "d6ddede36650",
@@ -3824,9 +3819,26 @@
   "6597d1b6abaa",
   "7c0d4e80ac41",
   "ccb08ceca482",
-  "12c59cd515d3"
+  "12c59cd515d3",
+  "6291fac3eda7",
+  "eccf82079733",
+  "4b45fc7a6aee",
+  "7405703d1550",
+  "8c6c02ad9a67"
  ],
  "news": [
+  {
+   "title": "Israel awaits Trump’s decision on a possible new strike against Iran",
+   "source": "Israel National News",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xNm1FX1ZWbU50MjcxQzFMdmlLc2ZhcXVIbVBxNnNvaGh6amYzRUJyZ2xyVGFZU29USzN6UThRQUtYamc5aEtSd3QwcE1JVk1LYWVPckx6ZkNfdw?oc=5",
+   "published": "2027-01-01T06:20:08+00:00",
+   "id": "6291fac3eda7",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Putin hails war effort as Russians wish for peace",
    "source": "Al Jazeera",
@@ -6214,22 +6226,9 @@
    "cat": "commerce",
    "raison": "Impact indirect via craintes protectionnistes et inflationnistes légères.",
    "method": "IA"
-  },
-  {
-   "title": "PHOTOS: Russia, Ukraine swap 700 prisoners as 48-hour New Year ceasefire begins",
-   "source": "KOKI FOX 23",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQQWxKU3NyTzBtSXNPZUtXT2pVaVB0eWhXampDcEplbHhlZWxJZWVzNjJ5UTh6WlpVSnh2ZVJkaGVDMnYxYTdPNDUzUFFqNVRhTGNwU2NKcGVwQ1NmTlBuMURacTVraUJrUEhMN0loUDhOWjFVd196RjcwTlQyRVNPd2NtalNEX1ZMVUF6cmNhMTU1OGxuSFNhRkJNd3JHU2dCMmE1RUF6S1BjQnlhWlFGZE1NQXdQTVZxNWtmZGlMUXRPWkRBNFZrVU1EeVdQaGJXRVZyZnhXTnl3TXNtZ3N4Q3IzcUUtcW9GSENoV2xiM0pGTl9ob1FVcFhEaUxEYndUc3BmSmJlZWxZd25nbFN3N3dBcmRhY2hyOWxLb2xDVk1EdEo3SlowdExfRWtuSHF0Rzk1ZmRJSjNZdw?oc=5",
-   "published": "2026-12-31T14:03:32+00:00",
-   "id": "7e2afacedbd7",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Trêve temporaire de 48 heures calmant très légèrement l'aversion au risque.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|fa88a85bc315": 1796971564.921927,
   "brk|OIL|h20|dn|2026-12-07/2026-12-13": 1796973464.5260522,
   "news|9de6d4a5aad5": 1796974288.829387,
   "news|03f4fe378eba": 1796975172.4425411,
@@ -7932,7 +7931,8 @@
   "news|d1db1bf7a627": 1798783306.1535368,
   "rep|daily|2027-01-01": 1798783308.1447878,
   "news|6597d1b6abaa": 1798784173.764849,
-  "news|2ee3d6c6e452": 1798784174.6918201
+  "news|2ee3d6c6e452": 1798784174.6918201,
+  "news|6291fac3eda7": 1798785971.4493923
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8420,6 +8420,11 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-01T06:46:11.449461+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel awaits Trump’s decision on a possible new strike against Iran</b>\n📰 Israel National News · Ven 01/01 07:20\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xNm1FX1ZWbU50MjcxQzFMdmlLc2ZhcXVIbVBxNnNvaGh6amYzRUJyZ2xyVGFZU29USzN6UThRQUtYamc5aEtSd3QwcE1JVk1LYWVPckx6ZkNfdw?oc=5"
+  },
+  {
    "ts": "2027-01-01T06:16:14.691949+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>'Nothing imminent... Iran is misbehaving': Trump addresses possible strikes at his New Year's party</b>\n📰 i24NEWS · Ven 01/01 05:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdE9RSEVyY2NEOHZid09VaEQ5VmdFUVo5aTc5VEhidEJ5SEc5aFpQdG9SVmdhc3JqcFl1MDVYUEtEdFR4NzFPek44SVhFbGVObE53QXNleWZrRkVrTzRZdEZrcF9XNVhmN1BoNEZ0WFYzZ3ptSzJfUVdUbXdoUjZScmFyMVNHSEpBTmlrSGphaVB3YnB5Qjg1S0h3V0p4dGllX2dnQ0x3N29UNHFzb2w5V0RPZ2JHMUxjSDJidVRmaXpSYXFadjdWSVkwdWw3NDluX2YzUmpaQi1KMjA?oc=5"
@@ -8713,11 +8718,6 @@
    "ts": "2026-12-31T18:46:19.510054+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>🚨RISING TENSIONS : President Trump Reportedly Weighs Renewed Iran Strikes As Tehran Threatens Wider War</b>\n📰 theyeshivaworld.com · Jeu 31/12 19:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.theyeshivaworld.com/news/israel-news/2643588/%F0%9F%9A%A8rising-tensions-president-trump-reportedly-weighs-renewed-iran-strikes-as-tehran-threatens-wider-war.html"
-  },
-  {
-   "ts": "2026-12-31T18:46:15.911039+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Donald Trump weighs Iran strikes as tensions in Strait of Hormuz escalate</b>\n📰 The Jerusalem Post · Jeu 31/12 19:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMEY1dzlNR3FTZTFhbDh5cjhhdkdDSVZ3c04yN1lPN1FSQVhnOHkyeWdleC05TDRSUVluNTdSd09kSXRmaEpsWEdQeDBBRENjaWJFUVNoZUNKS2hRZzBSX0NlY0wwNjY5T0E?oc=5"
   }
  ],
  "daily_forecast": {
