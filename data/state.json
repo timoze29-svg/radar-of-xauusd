@@ -825,7 +825,6 @@
   }
  },
  "seen_news": [
-  "2d663636929d",
   "691c0be60473",
   "d05e91350c9d",
   "46f26ae943b6",
@@ -3824,9 +3823,22 @@
   "b6ba5959dd8b",
   "b2448cb38bb2",
   "0dfb0dff60b0",
-  "94908bb2ec72"
+  "94908bb2ec72",
+  "47e7ca40a51e"
  ],
  "news": [
+  {
+   "title": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
+   "source": "Al Jazeera",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3htcVFMQ2o4R2lDRlFhUHVjOExYd1Uzell0VEpXTFpvZV9zWTRXVTVzVDA0NXFxR2E1dVpDemFhQWNyZE5XRHdGZ2QxdjF3SFhta0NwUTg2TzZDY1kzQlFWZlN6QVF6cTVPQVc5eDdla2E0bU1SMUladXVTSVBfclM1Z3ZwOG9LYU1WTUY4UHIyM0lHLUZLSUctOVB6UFZiTzI2U1JWeGhyTzRxZ2dzOHRhSdIBuAFBVV95cUxPVWJjZXhBTF9ORXhMQlVJVHk3aHhfVGN0WE13T1ZQWVd0RE5hMDlmM2ljU20zd1Z5VlZqTmg0S1h0T3VwY0ZDYjRGZXBGT1BvLWpwT3NXNVdrblZJOF9zcEVkaWp3S24yY0JJUVZEQ1llQWdLeTFlUUtSdHZ5ZUtkT3VLWDNGSGFMOTgzS1pleWVYMi1GU0E5bTRFTG1xWDViR2h0RC1QeFlzTlczeVlRTlA3dzdUOXBh?oc=5",
+   "published": "2027-01-01T03:32:56+00:00",
+   "id": "47e7ca40a51e",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Oil, US yield surge to weigh on India bonds at 2027 start",
    "source": "The Economic Times",
@@ -6214,18 +6226,6 @@
    "cat": "inflation",
    "raison": "Baisse locale des tarifs énergétiques suggérant une baisse des anticipations d'inflation.",
    "method": "IA"
-  },
-  {
-   "title": "Trump hits refined copper imports with new year tariff",
-   "source": "bordermail.com.au",
-   "theme": "Géopolitique",
-   "link": "https://www.bordermail.com.au/story/9415898/trump-hits-refined-copper-imports-with-new-year-tariff/",
-   "published": "2026-12-31T12:15:00+00:00",
-   "id": "25f57916a6cf",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Droits de douane protectionnistes de Trump ravivant les anticipations d'inflation.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7926,7 +7926,8 @@
   "news|7c684ff76916": 1798768892.5764513,
   "news|8164fb3107ab": 1798771567.1347702,
   "news|fc6697cf94dd": 1798771570.6028244,
-  "news|5b1130503465": 1798774889.4959404
+  "news|5b1130503465": 1798774889.4959404,
+  "news|47e7ca40a51e": 1798776091.640812
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8414,6 +8415,11 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-01T04:01:31.640907+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’</b>\n📰 Al Jazeera · Ven 01/01 04:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3htcVFMQ2o4R2lDRlFhUHVjOExYd1Uzell0VEpXTFpvZV9zWTRXVTVzVDA0NXFxR2E1dVpDemFhQWNyZE5XRHdGZ2QxdjF3SFhta0NwUTg2TzZDY1kzQlFWZlN6QVF6cTVPQVc5eDdla2E0bU1SMUladXVTSVBfclM1Z3ZwOG9LYU1WTUY4UHIyM0lHLUZLSUctOVB6UFZiTzI2U1JWeGhyTzRxZ2dzOHRhSdIBuAFBVV95cUxPVWJjZXhBTF9ORXhMQlVJVHk3aHhfVGN0WE13T1ZQWVd0RE5hMDlmM2ljU20zd1Z5VlZqTmg0S1h0T3VwY0ZDYjRGZXBGT1BvLWpwT3NXNVdrblZJOF9zcEVkaWp3S24yY0JJUVZEQ1llQWdLeTFlUUtSdHZ5ZUtkT3VLWDNGSGFMOTgzS1pleWVYMi1GU0E5bTRFTG1xWDViR2h0RC1QeFlzTlczeVlRTlA3dzdUOXBh?oc=5"
+  },
+  {
    "ts": "2027-01-01T03:41:29.496009+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks</b>\n📰 Reuters · Ven 01/01 03:59\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
@@ -8707,11 +8713,6 @@
    "ts": "2026-12-31T16:01:43.660198+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran’s foreign minister warns of 'decisive' response as US reportedly weighs fresh strikes</b>\n📰 Anadolu Ajansı · Jeu 31/12 16:30\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOHN5QlQ0U19VOHdYaGhCSUp0V1BGcDU1dE10YlVyX3NJZTMzVjhPZFNObDk3bWs0WmJlN3BHaXJFdmFzR3NnZGRnQUZqMjNLaGVGNEZtcWRjUjByd2VBMnNnRmRuMUJkZlRzWExSNkU3bl9lX1VrSVVSVXNkMjV2U2ZjSGhGbTVFRm5DVU42UDZqTldOeDNoQWhNOFU1eVd1bW9sWHFnV3R4UHVHaHpuQTh6blJuWk1GcDdTNUZvUHBhV0ZmS3h4dw?oc=5"
-  },
-  {
-   "ts": "2026-12-31T15:47:22.050900+00:00",
-   "kind": "bias",
-   "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -40)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-12), Sentiment news 24h (+9)"
   }
  ],
  "daily_forecast": {
