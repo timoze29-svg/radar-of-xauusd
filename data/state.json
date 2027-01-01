@@ -825,11 +825,6 @@
   }
  },
  "seen_news": [
-  "661555b2755e",
-  "02f9ed4ae436",
-  "008f5f78ccc9",
-  "2e1fe6ec03d5",
-  "108972fb027a",
   "d9c86be25380",
   "ffd6a6d18cc0",
   "d0f1208647ee",
@@ -3824,9 +3819,26 @@
   "a32bc44c1d76",
   "b7682219b4b2",
   "72c83043f4c8",
-  "58bb909f9ec9"
+  "58bb909f9ec9",
+  "d7529fe7dcb7",
+  "e900ea38796b",
+  "c2e77365c93b",
+  "afa3e5984db3",
+  "4f58f062aa6f"
  ],
  "news": [
+  {
+   "title": "Trump Meets National-Security Team on Iran as Potential Strikes Loom",
+   "source": "WSJ",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHFIQXA0TGVHdklzQk9PUTFCRUl2OHk2S1FhZU9RNnV3U2c5RVhScUhaWThiTHh3djNsSjBFdm5lMHFlRDVHYlhDLU5aNFItZ29iRHpWWWFfLUppZC1zSHhlMTQwVElETVlBY1BkRFZSRk1XOERvWXBIbGlQQ3BjSlJVa1lWc285ZndNc0JzUlhvOWFTM1U5WlhTcDMyRS1PbV9MTW5uNDY5b1I5NkcxNmZMWXV3UQ?oc=5",
+   "published": "2027-01-01T22:21:00+00:00",
+   "id": "e900ea38796b",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Trump says he’s considering new strikes against Cuba and Iran",
    "source": "NBC News",
@@ -6214,18 +6226,6 @@
    "cat": "géopolitique",
    "raison": "Confirmation d'une temporisation américaine diminuant la prime de risque immédiate.",
    "method": "IA"
-  },
-  {
-   "title": "No US intelligence to back Trump Cuban missile claim",
-   "source": "examiner.com.au",
-   "theme": "Géopolitique",
-   "link": "https://www.examiner.com.au/story/9415920/no-us-intelligence-to-back-trumps-cuban-missile-claim/",
-   "published": "2027-01-01T03:45:00+00:00",
-   "id": "bf55ac090386",
-   "impact": -1,
-   "cat": "géopolitique",
-   "raison": "Démenti des services de renseignement désamorçant une possible panique militaire cubaine.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -7945,7 +7945,8 @@
   "news|86e1688ed708": 1798839979.0009563,
   "news|5db1131065dc": 1798841771.170391,
   "news|58bb909f9ec9": 1798842686.6609569,
-  "news|72c83043f4c8": 1798842687.5663893
+  "news|72c83043f4c8": 1798842687.5663893,
+  "news|e900ea38796b": 1798843566.0272927
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8433,6 +8434,11 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-01T22:46:06.027369+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Meets National-Security Team on Iran as Potential Strikes Loom</b>\n📰 WSJ · Ven 01/01 23:21\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHFIQXA0TGVHdklzQk9PUTFCRUl2OHk2S1FhZU9RNnV3U2c5RVhScUhaWThiTHh3djNsSjBFdm5lMHFlRDVHYlhDLU5aNFItZ29iRHpWWWFfLUppZC1zSHhlMTQwVElETVlBY1BkRFZSRk1XOERvWXBIbGlQQ3BjSlJVa1lWc285ZndNc0JzUlhvOWFTM1U5WlhTcDMyRS1PbV9MTW5uNDY5b1I5NkcxNmZMWXV3UQ?oc=5"
+  },
+  {
    "ts": "2027-01-01T22:31:27.566547+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump expected to authorize renewed airstrikes on Iran: Report</b>\n📰 Anadolu Ajansı · Ven 01/01 22:46\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxQRENIbFdFZHZvaHkyN2c1ZDltemEzSUtYeEVoYjJ6LS1Ea0ktWk9xTVRGaEE5TjJRQ3AxS0FVczVoejFJVTQ2QXFOd2lYeEd2VlFaM3M3YUU1Q3RwWGlDX3ZPMmktal9CTlUxOHNRVlk2SHlKUEx3Q3p2a0tiODVoa2plbi1VOHFBbm0zTUk2VVRNR1Q4SVRlNFAzNS0xRmhsa0tUR1Rn?oc=5"
@@ -8726,11 +8732,6 @@
    "ts": "2027-01-01T11:32:56.703073+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : FORTEMENT BAISSIER → <b>Baissier</b> (score -39)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-14), Taux US 10 ans (5j) (-10)"
-  },
-  {
-   "ts": "2027-01-01T11:16:20.233050+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Weighs New Strikes On Iran, Taiwan Pushes Back, Trump's DC Projects</b>\n📰 NPR · Ven 01/01 11:44\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFh1LTB1MWJhaGs2bHNKUWtoY3RNVWhoRHpjRXRxR3NTZFliUFNCTnoxR0NHOEpqM3dqLUVGcFdWQnZXQzd3OVFZM0JRT2NlaGR4Q2JseWVYbnVHU0ZQZXF0d19lNzNxejYtZWhyV1NPak9KeERrMkR3a2tUUmt4R1NhYWJ1WC1FNURFTEhhNU1NSFhwbFBaTHNvOFRvekdOMlFIcXFwbGkxQVRjR29zcEVPNXJTUQ?oc=5"
   }
  ],
  "daily_forecast": {
