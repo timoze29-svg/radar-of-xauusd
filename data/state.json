@@ -825,12 +825,6 @@
   }
  },
  "seen_news": [
-  "7fb9a8c1af8a",
-  "74ff6c37eac9",
-  "c6bae411101d",
-  "8d1289303a02",
-  "e2c2e4b38b3b",
-  "21f5cbff6feb",
   "d4cc57545825",
   "d708968f2037",
   "2e84cc7b3bf6",
@@ -3824,7 +3818,13 @@
   "dabe0d14646b",
   "626362e8d1ac",
   "744e526149de",
-  "ed9940eb222d"
+  "ed9940eb222d",
+  "43f2f16ba031",
+  "b4691e4cdbbe",
+  "cc4809e15dba",
+  "66ccd11c8d1f",
+  "ba0078b06c05",
+  "02021b8a5cd0"
  ],
  "news": [
   {
@@ -3834,6 +3834,18 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGlLQW1lRVhZUklZcWxNQURudjlaeS1YaV82ZzhHT2R0b2J6MGx6TFk2LWRISXdRMkticElOREtIbVhscG1RZnRnMlAxOEg3MFhjTkp5YTdsc2xKd3U4em13TFMydlRkVjJLMVY3ZldwMFd4MWlHRms1TEdodnZ6SERwQzV3WVZ3amN4b0V3TXVZQUVBOExXYVpEelBIZXct?oc=5",
    "published": "2027-01-01T04:14:02+00:00",
    "id": "41d71b065af7",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Israel sees closing window for US strikes on Iran, fears Tehran could strike first",
+   "source": "Ynetnews",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mT19vOWFkUE9tTjJxRDhNMEJnWm9fSEpiQlZFQWpfWUMzT3M1ZWRzdWtwd2U4RE0zYzBGTGVkdzBXTy1kUzZRN3A4QlI4Z0R4T1VSQ3Zn?oc=5",
+   "published": "2027-01-01T03:53:49+00:00",
+   "id": "66ccd11c8d1f",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -4728,6 +4740,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Trump blows a gasket over Tucker Carlson’s ‘war porn’ claims",
+   "source": "Yahoo",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObjNiSHc3MkhPUFU0NUcwZWFrZzg5VXFHcWtxSDVyYjBVZXRuNWhQeEU5SHRRUGU4Zlc2ZWpxUkF3MmtmaEQ3SXJnX1dXY21yMm9fem5FLTFKTGVreW5BVlJ6U0F6b1lLWlZoSHV5ZFRBME1mejlkTUppZ0lSei00eTZpdWNvTzhiSkZ3QUVnUnZzYk9K?oc=5",
+   "published": "2026-12-31T21:15:42+00:00",
+   "id": "cc4809e15dba",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
    "title": "Oil futures climb about 6% as Middle East tensions escalate",
    "source": "Traders Union",
    "theme": "Moyen-Orient",
@@ -4761,6 +4785,18 @@
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields",
+   "source": "TradingView",
+   "theme": "Dollar",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQldRRUtiY3NLcTJoWGdYcjhRUEEyS215c3l2MVgwQWdUZXdZcEUyaHJ5VTktRjNyU3RIbmEyblh4eGxiaEJzWW5zMVEwZDB5WXB0SURGOENmbi0wQ0d1X3VmOFhYMmFma2txVHlFUXlyRTZIclk5TzVfWW9YaG9rX21BMUVqd0lDbFYwbDYtRVpQUDhaWmxkcDNwZXQ3bU90RUtxaVB0S2o2MFdQMXdSVmZHbWVSM0JmT2s3dmxR?oc=5",
+   "published": "2026-12-31T20:21:40+00:00",
+   "id": "ba0078b06c05",
+   "impact": -5,
+   "cat": "dollar",
+   "raison": "baissier or (dollar)",
    "method": "mots-clés"
   },
   {
@@ -6189,42 +6225,6 @@
    "impact": 2,
    "cat": "politique US",
    "raison": "Inquiétudes sur la dette américaine alimentant la thèse de dépréciation monétaire.",
-   "method": "IA"
-  },
-  {
-   "title": "Avigdor Liberman addresses Iran strike rumors, says follow official IDF rules",
-   "source": "The Jerusalem Post",
-   "theme": "Iran / Israël",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4aVBucmYwUWtBS09kdjhNUUVQSXRlSnFtTXlQRE1rSzFXV3VLRHFQb2xVckxaNkFxdHJsSlI5Y01wOE9ZQ20xWFdESE1tTnNlZ29LeTlnVWlKV3JUQlBBWFB0Y1pGLUVCZGlwZHZR?oc=5",
-   "published": "2026-12-31T12:54:16+00:00",
-   "id": "7ea55724203b",
-   "impact": 1,
-   "cat": "géopolitique",
-   "raison": "Rumeurs d'escalade avec l'Iran maintenant une légère prime de risque géopolitique.",
-   "method": "IA"
-  },
-  {
-   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "source": "CNBC",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
-   "published": "2026-12-31T12:52:18+00:00",
-   "id": "c451d741b4e6",
-   "impact": 1,
-   "cat": "commerce",
-   "raison": "Nouveaux droits de douane stimulant de faibles anticipations d'inflation par coûts.",
-   "method": "IA"
-  },
-  {
-   "title": "Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981",
-   "source": "BullionVault",
-   "theme": "Or",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnI2bmI3Q0tDN0U5eFBBSktfUEtteWc5N19qN2lrOG40RTBUR3FJTVlvcEtrYzNaUTdWdUpYTlVEeDZqODFELVoxNk9xOEF1ZFp6UGQ5UlZzREMyTUNhcU0wRW9WOG5hUnB6bVVEYmZHWVlZZVF2YW5tUU10UzZYOTdsQkUzcWU5Ym0xa2RIeDQ?oc=5",
-   "published": "2026-12-31T12:38:07+00:00",
-   "id": "24f9e75f46ed",
-   "impact": -2,
-   "cat": "or",
-   "raison": "Bilan annuel très négatif entretenant une dynamique technique et un sentiment baissiers.",
    "method": "IA"
   }
  ],
@@ -7931,7 +7931,9 @@
   "news|41d71b065af7": 1798776978.200727,
   "news|9f1fcad4feb5": 1798776981.64903,
   "news|bf55ac090386": 1798776982.432524,
-  "news|6fe8a5ecd378": 1798776983.2163265
+  "news|6fe8a5ecd378": 1798776983.2163265,
+  "news|66ccd11c8d1f": 1798777879.615507,
+  "news|cc4809e15dba": 1798777880.4036226
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8419,6 +8421,16 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-01T04:31:20.403741+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump blows a gasket over Tucker Carlson’s ‘war porn’ claims</b>\n📰 Yahoo · Jeu 31/12 22:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxObjNiSHc3MkhPUFU0NUcwZWFrZzg5VXFHcWtxSDVyYjBVZXRuNWhQeEU5SHRRUGU4Zlc2ZWpxUkF3MmtmaEQ3SXJnX1dXY21yMm9fem5FLTFKTGVreW5BVlJ6U0F6b1lLWlZoSHV5ZFRBME1mejlkTUppZ0lSei00eTZpdWNvTzhiSkZ3QUVnUnZzYk9K?oc=5"
+  },
+  {
+   "ts": "2027-01-01T04:31:19.615583+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel sees closing window for US strikes on Iran, fears Tehran could strike first</b>\n📰 Ynetnews · Ven 01/01 04:53\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mT19vOWFkUE9tTjJxRDhNMEJnWm9fSEpiQlZFQWpfWUMzT3M1ZWRzdWtwd2U4RE0zYzBGTGVkdzBXTy1kUzZRN3A4QlI4Z0R4T1VSQ3Zn?oc=5"
+  },
+  {
    "ts": "2027-01-01T04:16:23.216482+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israeli Deputy FM: Mistake to Assume Military Strikes Will Make Iran Surrender</b>\n📰 Haaretz · Jeu 31/12 21:33\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgJBVV95cUxNMlByVFNQekgwQjlTWVdXVHMyUmJGNExBMWRKa1BaNEVzclp3MGVQT3Z0YmlDR1RIUmpYZ0dLSEhSVzlYUGVHc1poT3FSeElMdVJ2elZMRFg5ZUFCZUFycUtZWXNGRFNESlNZeFJmdDJENFJ6b3VEY0hFd2xWbEIxcTQtUmR5ZmtHTW9UOXJuX1BJMDBrdkZlN25pRXo4RVZJNFZHUUdENVJxQUtOQ01jUTJ5cWlyVDMwNjFMVWVXWXFrVUhqdV9rXzl0MmRUX1pUWGZDajhNUVRBYUctbklkUlhnWXRIcGFMSDMwNHZqQjJuenN2ZmZvN3hDbDA2bWZEcElhZXloOTk1b2VDTWc?oc=5"
@@ -8707,16 +8719,6 @@
    "ts": "2026-12-31T16:17:59.462848+00:00",
    "kind": "bias",
    "text": "🧭 <b>CHANGEMENT DE BIAIS OR</b> : Baissier → <b>FORTEMENT BAISSIER</b> (score -40)\nMoteurs principaux : Momentum or (vs MM50) (-14), Dollar (DXY 5j) (-12), Taux US 10 ans (5j) (-10)"
-  },
-  {
-   "ts": "2026-12-31T16:17:58.331342+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Iran threatens ‘painful’ Middle East war as Trump mulls new strikes</b>\n📰 CNN · Jeu 31/12 02:34\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidEFVX3lxTE13RGpuX21xcEpobDk0VlZwUU9DRUpDWklJakZmWnlfcFEzMVFpNVdtUlc2NTkxQ3E0d19hODE2MnRlX2NtUncxUXpCaXhaMU9KQ3VCQTBTZXJRUHVJWnhFeld4M1I2STNFZS1lRUhNX1FTOWlB?oc=5"
-  },
-  {
-   "ts": "2026-12-31T16:17:57.421568+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🔴 BAISSIER (-8/10)\n\n<b>US Dollar Index Forecast 2027: DXY Holds Near 107 as Fed Rate Hikes Support Dollar</b>\n📰 FXLeaders · Jeu 31/12 17:01\n🧠 baissier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxOcHlEc0E5aTczb1VNUUhVYlVUYlRNazB6UUtPb0NlVlpDSVI0elpSaU4zbVVhczNmeE5CY3RtRkNkWWg0ZGM3X3lvQ2RBRl9WeWxKMHBseUpRaThmaFZ1VG1KUWFJVDA4ek5hNlFrcld2UlFRbXhrdkVGSVdERlRJWndBTWRCV1FmbmpDdFVhZW81RjFUamc?oc=5"
   }
  ],
  "daily_forecast": {
