@@ -825,8 +825,6 @@
   }
  },
  "seen_news": [
-  "cddc51a7f08b",
-  "5193d96ff95f",
   "f2e6dcb25ab6",
   "f3c1ae0be390",
   "2405f0e0bb72",
@@ -3824,7 +3822,9 @@
   "3960373083b7",
   "6107ba8cb56d",
   "dad5ea632ccb",
-  "d38497b2a468"
+  "d38497b2a468",
+  "4da1f52e2dd4",
+  "b99bf63a63aa"
  ],
  "news": [
   {
@@ -3921,6 +3921,18 @@
    "impact": 5,
    "cat": "commerce",
    "raison": "haussier or (commerce)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’",
+   "source": "CNN",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUNVeUlYcmdJS3NxNkt2VVQ0aDU4YzgyOXVzTzhfNG1EZW9najJDZnZSNlB2QnJ4dWZCQk5ZcF9fN3pBWG1CaVQ4dXlIekVXTTFMYzZGRVJzQ3hEbC1FY0xVc25wREdwNW52N1lLbVNXbVF0U1VLdHhlSEd0aW1aSnUzdk1vZVhlbnBYYlFnQ3NjM2dma3l5OFc3MTBKSEdPdUM0U2R4Qk9oTV9iOHJ0MzZuS3VZckJBWERDRjk4Nm1nNGk3Zm9QYnZ3?oc=5",
+   "published": "2027-01-01T16:02:00+00:00",
+   "id": "b99bf63a63aa",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
   },
   {
@@ -6214,23 +6226,9 @@
    "cat": "politique US",
    "raison": "Réticences internes républicaines tempérant l'escalade mais maintenant un climat d'incertitude.",
    "method": "IA"
-  },
-  {
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35% - ABC News",
-   "source": "Breaking News, Latest News and Videos",
-   "theme": "Tarifs",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblpSWVZndXQ5cmNnN1o3bTBmdFk0UFE4NFdyUDVTU25Wa285eDdWRS1XQ3BxRVRvTVFqalEzRHVQS0JWWUdXMk1nOWZ3RHdCaWdPNmdJR3BRSlgwWGxMSmFQb0UzLXA1d0ZGUEoyVU83VUpXUktMU1IyMk9BMW52eU1aTTI4aGdFMU9mNU1aMUhiWGlWLUZMSXpMbVo?oc=5",
-   "published": "2026-12-31T22:46:40+00:00",
-   "id": "ba77d24cf3cb",
-   "impact": 2,
-   "cat": "commerce",
-   "raison": "Barrières douanières accrues favorisant l'or face aux risques de ralentissement commercial.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|a029ee08fbfc": 1797007572.9954648,
-  "news|b2c968628b85": 1797009367.3464985,
   "news|edfcfb314267": 1797011170.3892658,
   "pre1h|2026-12-11T14:00:00-05:00": 1797011171.7195823,
   "pre1h|2026-12-11T14:15:00-05:00": 1797012245.7376711,
@@ -7939,7 +7937,8 @@
   "news|e061deca54a7": 1798819317.8597999,
   "news|d4f126953ad5": 1798820349.6044874,
   "news|5ca2e7bc1623": 1798821086.3790836,
-  "news|4533afdaf21f": 1798821971.3982322
+  "news|4533afdaf21f": 1798821971.3982322,
+  "news|b99bf63a63aa": 1798824683.857864
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8427,6 +8426,11 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-01T17:31:23.857970+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’</b>\n📰 CNN · Ven 01/01 17:02\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUNVeUlYcmdJS3NxNkt2VVQ0aDU4YzgyOXVzTzhfNG1EZW9najJDZnZSNlB2QnJ4dWZCQk5ZcF9fN3pBWG1CaVQ4dXlIekVXTTFMYzZGRVJzQ3hEbC1FY0xVc25wREdwNW52N1lLbVNXbVF0U1VLdHhlSEd0aW1aSnUzdk1vZVhlbnBYYlFnQ3NjM2dma3l5OFc3MTBKSEdPdUM0U2R4Qk9oTV9iOHJ0MzZuS3VZckJBWERDRjk4Nm1nNGk3Zm9QYnZ3?oc=5"
+  },
+  {
    "ts": "2027-01-01T16:46:11.398299+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Says New Strikes Against Iran Are Not Imminent but Leaves Military Options Open</b>\n📰 wjcw.com · Ven 01/01 17:15\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://www.wjcw.com/2027/01/01/trump-says-new-strikes-against-iran-are-not-imminent-but-leaves-military-options-open/"
@@ -8720,11 +8724,6 @@
    "ts": "2027-01-01T04:16:18.200816+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Israel Says It Carried Out 10,800 Strikes in Iran in 2026 War</b>\n📰 The Defense Post · Ven 01/01 05:14\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGlLQW1lRVhZUklZcWxNQURudjlaeS1YaV82ZzhHT2R0b2J6MGx6TFk2LWRISXdRMkticElOREtIbVhscG1RZnRnMlAxOEg3MFhjTkp5YTdsc2xKd3U4em13TFMydlRkVjJLMVY3ZldwMFd4MWlHRms1TEdodnZ6SERwQzV3WVZ3amN4b0V3TXVZQUVBOExXYVpEelBIZXct?oc=5"
-  },
-  {
-   "ts": "2027-01-01T04:01:31.640907+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’</b>\n📰 Al Jazeera · Ven 01/01 04:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3htcVFMQ2o4R2lDRlFhUHVjOExYd1Uzell0VEpXTFpvZV9zWTRXVTVzVDA0NXFxR2E1dVpDemFhQWNyZE5XRHdGZ2QxdjF3SFhta0NwUTg2TzZDY1kzQlFWZlN6QVF6cTVPQVc5eDdla2E0bU1SMUladXVTSVBfclM1Z3ZwOG9LYU1WTUY4UHIyM0lHLUZLSUctOVB6UFZiTzI2U1JWeGhyTzRxZ2dzOHRhSdIBuAFBVV95cUxPVWJjZXhBTF9ORXhMQlVJVHk3aHhfVGN0WE13T1ZQWVd0RE5hMDlmM2ljU20zd1Z5VlZqTmg0S1h0T3VwY0ZDYjRGZXBGT1BvLWpwT3NXNVdrblZJOF9zcEVkaWp3S24yY0JJUVZEQ1llQWdLeTFlUUtSdHZ5ZUtkT3VLWDNGSGFMOTgzS1pleWVYMi1GU0E5bTRFTG1xWDViR2h0RC1QeFlzTlczeVlRTlA3dzdUOXBh?oc=5"
   }
  ],
  "daily_forecast": {
