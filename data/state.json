@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798859749.316989,
+   "ts": 1798864265.7747676,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -624,6 +624,17 @@
      "actual": "",
      "gold_label": "Fed — décision / discours",
      "gold_weight": 10
+    },
+    {
+     "title": "President Trump Speaks",
+     "country": "USD",
+     "impact": "Medium",
+     "date": "2027-01-02T09:00:00-05:00",
+     "forecast": "",
+     "previous": "",
+     "actual": "",
+     "gold_label": "",
+     "gold_weight": 4
     }
    ]
   },
@@ -825,13 +836,6 @@
   }
  },
  "seen_news": [
-  "0c21f1742f07",
-  "e2530526d4f2",
-  "a8c32a11bed9",
-  "b2fd3f0358c0",
-  "2945dd1124c9",
-  "dbc485021c86",
-  "fc50f384b749",
   "b9b82d4ae410",
   "1e8f652d3349",
   "4dbf98624b21",
@@ -3824,9 +3828,28 @@
   "b662fcf4babd",
   "4423bc7a628f",
   "d648ffa72495",
-  "3a4bcb3f57f7"
+  "3a4bcb3f57f7",
+  "05582108f275",
+  "7df1513284e5",
+  "80697677744e",
+  "0dfa4ea8b816",
+  "f2fd1aa3bbe3",
+  "fb09a144d4b5",
+  "be8ca3f6c3dc"
  ],
  "news": [
+  {
+   "title": "Update | US and Israel strike Iran, targeting nuclear site and supreme leader",
+   "source": "South China Morning Post",
+   "theme": "Iran / Israël",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTEzYUwzQnlLNTdCMkxPSmhLYmVBTVI2NDFackpvbENHWnNQTVhsTkxNZ0locVNQVHFpMGs3Y3ExXy1SbUVLMVZKSzVZS0lGTkFTYjZCNFJ4LTdfemJkQWk4SU5KWXFmUGI3bzQzMUVtS3JYdURYUk82SlV1b0xwZ1laNUJaVEJwOTBIWmtWRzBXZmo1VWpaTktVdWVwOFNOYWRuMUluSG4yZ19XYk41Zm9LTWzSAbQBQVVfeXFMT3g2OUtjWWVNX3laSXowZHRrV0JRWkE4ZjV6Q0t3cUU0bC1JYUpMTkc1QjJWcmRLVkRxcnFZNEx3SXN2UFZoa3g4WEMyWGpteF92TjRvVjNNbkR1QlJJczN4SUJYQzhxQTFWT3ZFRVpiM2RucS1mU1JVTzFfVTZFMDV5eUpRUUtqNm9hODh5emZRVGk0cXdCaGR5UWRiY3QzMndOMXNPMHdYRVQ1WnlKb3FVM1FI?oc=5",
+   "published": "2027-01-02T03:50:02+00:00",
+   "id": "f2fd1aa3bbe3",
+   "impact": 10,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "Explosions and terror in Iran as Trump carries out New Year strikes",
    "source": "dailystar.co.uk",
@@ -4008,6 +4031,18 @@
    "method": "mots-clés"
   },
   {
+   "title": "Iran war escalation: Air India, IndiGo warn of flight delays, cancellations",
+   "source": "The Indian Express",
+   "theme": "Moyen-Orient",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYW4tbVFmd3M5WEJjSnRSbC1wSEpYblVMYjl4bjd4U2UwajlJbXMzUWZTX2dhV05GbGFndEIxVWcwN0lCWF9udncxZDM4UEZISjc0ZWNQdllPa2E3NXY3N3pRX1hDREJ3SlY3UTRjQ1luQ0xMTy10QkN0U3NzQl9QcXhrU1AtXzlBel9Ca09sZjB3N0hJQUw1dWc2R2dDR1ZMVDhBNTUtVkVuT19OQzY5d2dxd0JQZ1R5VzlXVG5GSdIBxgFBVV95cUxNVURZYTlWT05ncUNZckRGbHVaRGdWR1AwWXg0LUlnbldjSzFWd1QzTGh0UzBkUkxHc1d0NzJ2b2wzQ1ZZb25OYVNqa21TY3p6NWZVUVJMcElHR0JoZjhGdDQ4V1ZqRlFQSm0wVXEwS2s4VGxHVkZPd2wtN29SYTRiaDhYd0NVbGMwZTFwTVBfN1RrU0xJNUdLRHhHQWg5VnZVTERZUlU0U1daTnFnZWt5NTdpcE1IdTVOOC1Pd2tXNW9MZmx4YlE?oc=5",
+   "published": "2027-01-02T03:33:29+00:00",
+   "id": "fb09a144d4b5",
+   "impact": -4,
+   "cat": "géopolitique",
+   "raison": "désescalade (attaque écartée / reportée) → baissier or",
+   "method": "mots-clés"
+  },
+  {
    "title": "What we know about US and Israel's latest strikes on Iran",
    "source": "BBC",
    "theme": "Iran / Israël",
@@ -4038,6 +4073,18 @@
    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOYnp4cDVUeUUzaExOelRXTThqLUliblBrRm5vNUlnaG5fS2JfTnBDTk1GOS01UjNQc0xJV1JkNldaYW1sYjhSaE5QRDZ5ZnBzZFBxMFhGNGV5Z1BEYldIa0ZVN1d3TFJxUFNkekpWelpselltWjFJSFJfRGljekJ6azFIemdWUXpJdTZMcmc4Nm5SMGRIdURxeHRrRVo3Vjk1OW1LbUl5VVAwaWZ2SGVBT18zZHhxZHVFUnJ5ellmSGVveWJxNl9FQnF3Qko0eWdmM2JFekRRb0pKVC0zTFVWZmFjU3ltZ0IzbkJQRE1mUjE2dks4OTBWNGhTeS01SDlTd3U0M21tOTZLQjd6bFVHbTFoTFJpbnNEWThzcFFB?oc=5",
    "published": "2027-01-02T03:10:00+00:00",
    "id": "6e384b401fbc",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Trump’s Iran strikes set up showdown with incoming Democratic Congress",
+   "source": "The Hill",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41V0hlN1FVUnlwQ1pmYW5wdlN4OVpSdmJSR2dYLXVHejNwdU8yTHdaYWFpc19Kbi1idEQ2bFdaVDhwUENoZ20zdXZmaUtiWWpoc2ozaWhFSU9rVWFJTkZEUDB5bUtaQ01kUkJ6Q0w4Y3duYnPSAXhBVV95cUxOaElwalBDQ3h0OFVUVEFmbk9jUmFFaUJLT0NIaWV6TEc4cWpDTGpSd3Z0QndJQ3Z0U2FKcnJPY2ttV1M3elVFdDczbG5JSXVGLTZEUzI3NzA1ZmxQdHViU24xckdMZ2tfUTdmZ25qbWxPNlV3cE5HSVM?oc=5",
+   "published": "2027-01-02T03:08:00+00:00",
+   "id": "80697677744e",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6190,48 +6237,9 @@
    "cat": "géopolitique",
    "raison": "Apaisement relatif du discours chinois réduisant la prime de risque géopolitique.",
    "method": "IA"
-  },
-  {
-   "title": "India forex reserves rise by USD 1 . 56 billion to USD 702 . 43 billion : RBI",
-   "source": "middleeaststar.com",
-   "theme": "Géopolitique",
-   "link": "http://www.middleeaststar.com/news/279537347/india-forex-reserves-rise-by-usd-156-billion-to-usd-70243-billion-rbi",
-   "published": "2027-01-01T15:00:00+00:00",
-   "id": "690f9cce9322",
-   "impact": 1,
-   "cat": "banques centrales",
-   "raison": "Accumulation continue de réserves par la RBI soutenant la demande institutionnelle.",
-   "method": "IA"
-  },
-  {
-   "title": "Fragile Ukraine - Russia ceasefire continues despite claims of violations",
-   "source": "mirror.co.uk",
-   "theme": "Géopolitique",
-   "link": "https://www.mirror.co.uk/news/world-news/fragile-ukraine-russia-ceasefire-continues-38029745",
-   "published": "2027-01-01T15:00:00+00:00",
-   "id": "97c8f35d120f",
-   "impact": -2,
-   "cat": "géopolitique",
-   "raison": "Maintien d'un cessez-le-feu érodant la prime de risque refuge.",
-   "method": "IA"
-  },
-  {
-   "title": "6 killed in strike on Yemeni port , Houthis blames Saudi Arabia",
-   "source": "siasat.com",
-   "theme": "Géopolitique",
-   "link": "https://www.siasat.com/6-killed-in-strike-on-yemeni-port-houthis-blames-saudi-arabia-3611842/",
-   "published": "2027-01-01T15:00:00+00:00",
-   "id": "ad7067ef4bc8",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Regain de tension en mer Rouge soutenant modérément la demande refuge.",
-   "method": "IA"
   }
  ],
  "fired": {
-  "news|2bdf5034f4ac": 1797049883.1562686,
-  "news|2894269a5609": 1797049884.0055356,
-  "news|f57ff17b2a7f": 1797049884.7910893,
   "news|3306bb363cbc": 1797051696.7400603,
   "news|d15e0b055c8a": 1797053483.5859663,
   "news|0dbc9b8b09fb": 1797059764.5529644,
@@ -8047,7 +8055,9 @@
   "news|7c8ed82b6693": 1798862513.6045077,
   "burst|Iran|166561": 1798862514.6304007,
   "burst|Israël|166561": 1798862515.4663837,
-  "news|4231d982c70f": 1798863369.6165884
+  "news|4231d982c70f": 1798863369.6165884,
+  "news|f2fd1aa3bbe3": 1798864288.7654817,
+  "news|80697677744e": 1798864289.67248
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8535,6 +8545,16 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-02T04:31:29.672591+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump’s Iran strikes set up showdown with incoming Democratic Congress</b>\n📰 The Hill · Sam 02/01 04:08\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE41V0hlN1FVUnlwQ1pmYW5wdlN4OVpSdmJSR2dYLXVHejNwdU8yTHdaYWFpc19Kbi1idEQ2bFdaVDhwUENoZ20zdXZmaUtiWWpoc2ozaWhFSU9rVWFJTkZEUDB5bUtaQ01kUkJ6Q0w4Y3duYnPSAXhBVV95cUxOaElwalBDQ3h0OFVUVEFmbk9jUmFFaUJLT0NIaWV6TEc4cWpDTGpSd3Z0QndJQ3Z0U2FKcnJPY2ttV1M3elVFdDczbG5JSXVGLTZEUzI3NzA1ZmxQdHViU24xckdMZ2tfUTdmZ25qbWxPNlV3cE5HSVM?oc=5"
+  },
+  {
+   "ts": "2027-01-02T04:31:28.765562+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>Update | US and Israel strike Iran, targeting nuclear site and supreme leader</b>\n📰 South China Morning Post · Sam 02/01 04:50\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTEzYUwzQnlLNTdCMkxPSmhLYmVBTVI2NDFackpvbENHWnNQTVhsTkxNZ0locVNQVHFpMGs3Y3ExXy1SbUVLMVZKSzVZS0lGTkFTYjZCNFJ4LTdfemJkQWk4SU5KWXFmUGI3bzQzMUVtS3JYdURYUk82SlV1b0xwZ1laNUJaVEJwOTBIWmtWRzBXZmo1VWpaTktVdWVwOFNOYWRuMUluSG4yZ19XYk41Zm9LTWzSAbQBQVVfeXFMT3g2OUtjWWVNX3laSXowZHRrV0JRWkE4ZjV6Q0t3cUU0bC1JYUpMTkc1QjJWcmRLVkRxcnFZNEx3SXN2UFZoa3g4WEMyWGpteF92TjRvVjNNbkR1QlJJczN4SUJYQzhxQTFWT3ZFRVpiM2RucS1mU1JVTzFfVTZFMDV5eUpRUUtqNm9hODh5emZRVGk0cXdCaGR5UWRiY3QzMndOMXNPMHdYRVQ1WnlKb3FVM1FI?oc=5"
+  },
+  {
    "ts": "2027-01-02T04:16:09.616686+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>New Strikes on Iran, But No Signs of A New Strategy</b>\n📰 The Atlantic · Sam 02/01 03:47\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTdKcUcxbTdsSDFMX1JVM1p1U3FEUEQyVkFrbXhsMkZFa3QxWEpkV3NKUktselItTkhyRTJPY0I3dW1WbUg5VFhiTV93bmcxTmVzMGhBUFNTYWNBNDZzZndlQnJwXzFyV0djVllibS04T3YxSjE2WEZpTEk4YUdYQ2JGMW9XVzFwZ2RkWWhmdHQ?oc=5"
@@ -8823,16 +8843,6 @@
    "ts": "2027-01-02T00:46:18.199294+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US Launches Missile and Drone Strikes in Iran, Trump Says</b>\n📰 Bloomberg.com · Sam 02/01 00:25\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5"
-  },
-  {
-   "ts": "2027-01-02T00:46:17.211223+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US and Israel launch new strikes on Iran</b>\n📰 Politico · Sam 02/01 00:28\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxPZk5aNUZ1ZmFtSlBQOVdES3FoMnpIM3lMWnk4ZVJPTGc0VHVwczRaS2xEbURWX29sVFVoT3luN1J1UDJqUGlZdG4tV0tSZDgtazNjUEM1dnZPS04xeEYyVWk0Q2NFcnQzM1hHM293R3djN0FhMzBld1hzWFBucFRJOEZheTNIcE0?oc=5"
-  },
-  {
-   "ts": "2027-01-02T00:46:16.203788+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes</b>\n📰 The New York Times · Sam 02/01 00:45\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3EtUmwyVDBIOTZ6d0VJWWt4Z1luVnExeWFGM2JpcE5vVWw1U2ZTWlpsTFJHY2xsZVU1b2pwX24xb1EyZlNpTTAwY0Q2ODZrZjZRcGxUckdwcjByWDZBcHpuV3IyR3A1N045SW1vSHJoU2s0ZllrWmNWc0pJOTd0cDRpS0xxMEtkeHlBS1F3ZHJibmM2dFFDMFQ2OA?oc=5"
   }
  ],
  "daily_forecast": {
