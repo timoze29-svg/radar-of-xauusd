@@ -836,7 +836,6 @@
   }
  },
  "seen_news": [
-  "a712ffcb8fc1",
   "9dde13c30894",
   "318d776f4dd6",
   "fbaf5132a620",
@@ -3835,9 +3834,22 @@
   "6e807f46e161",
   "f8107eecd1e9",
   "f7e7c5cc8590",
-  "7306c97b39a0"
+  "7306c97b39a0",
+  "06dceb212d86"
  ],
  "news": [
+  {
+   "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday, health ministry says",
+   "source": "KCRA",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRUg2VTUwRHlXdngzX2lGWkdPbFlqYU1FVVQ1YkpBOUszQjRIdGZoVjd6SGNUM0J2ZU5Fb094LWdkMDZaQjVhUy1OZ0ptRi1iNUhiUThBdk11YlVIdjhEM29hNEVIdTNzZUdHQ2JyYzVhRkVFczRiVHNqVURDMzBaLWhKczBWVzBkZnJXYjVPN1NQemhESGtFZEpUNThXUnZLb3U1TXl4RTZPV0RCUG9TSC1hY2tVYWpZUjhHdHp0MzJtNFNYMHdlZA?oc=5",
+   "published": "2027-01-02T11:49:00+00:00",
+   "id": "06dceb212d86",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
   {
    "title": "EU leaders: Escalation in Middle East is a threat to peace and stability in region and whole world",
    "source": "The Sofia Globe",
@@ -6225,18 +6237,6 @@
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
-  },
-  {
-   "title": "US and Israel Launch New Strikes on Iran as Tehran Responds With Missiles Amid Regional Escalation",
-   "source": "International Business Times",
-   "theme": "Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5aFRGTVh1Y3pJdTlPd1I3YXhyRlhjNGFoM25OajFIUkFGb0U1RkplVHBhTFFMREg1SDRFSEZULUhmYXhXRHJPREZCV1FqRnBYc3ZyUHVQNVZXbmlVR2h4WXQ1YjlZLXR3X3V6MEJTT1EyN0IzeGZz?oc=5",
-   "published": "2027-01-02T01:25:37+00:00",
-   "id": "a948e9d8adc7",
-   "impact": 10,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
   }
  ],
  "fired": {
@@ -8148,7 +8148,8 @@
   "news|dda4eb6ec914": 1798889493.9305103,
   "news|ca2f5e8ccde7": 1798889494.7300885,
   "news|dd209f9ba903": 1798889495.4989145,
-  "news|779827e1cbc5": 1798890387.4805984
+  "news|779827e1cbc5": 1798890387.4805984,
+  "news|06dceb212d86": 1798891307.542621
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8636,6 +8637,11 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-02T12:01:47.542692+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Nearly 100 people killed in US and Israeli strikes in Iran Saturday, health ministry says</b>\n📰 KCRA · Sam 02/01 12:49\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRUg2VTUwRHlXdngzX2lGWkdPbFlqYU1FVVQ1YkpBOUszQjRIdGZoVjd6SGNUM0J2ZU5Fb094LWdkMDZaQjVhUy1OZ0ptRi1iNUhiUThBdk11YlVIdjhEM29hNEVIdTNzZUdHQ2JyYzVhRkVFczRiVHNqVURDMzBaLWhKczBWVzBkZnJXYjVPN1NQemhESGtFZEpUNThXUnZLb3U1TXl4RTZPV0RCUG9TSC1hY2tVYWpZUjhHdHp0MzJtNFNYMHdlZA?oc=5"
+  },
+  {
    "ts": "2027-01-02T11:46:27.480686+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Fetterman backs Trump’s Iran strikes: ‘We are the force of good’</b>\n📰 The Hill · Sam 02/01 04:51\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkNHQWl4WjZrSGRfbkpuUmtCYlpBN1VqOXdPZG05MUtfbGN0eS02QmtSQVFJbEhCbVJ4NE52dWNVMnJrUUp3R1E2aDBTUjZucjJYZ0dielFSWjlNRE85QnlJN0VpcWozcm1ZaS1JN0V2bXZhdXQxNG5HWTdSY2NSNjM0bDI4UEc1NTh0YkxVT0wwM3fSAZgBQVVfeXFMUElFSWFMdGNQSE9mLWxmVGxZNnhHYjVqOVlzVWMxUEMxZ1RZM2ZNMG9HVTlnU3d5R01jNWNMTERxaG5TaFRrcWJRMmhTMWlsM3pvcUVGdXBTZ183aWswSVlFMjJsMEw4UUpYZEdYYlN0VTVxeU1vNDByMWJHNnI0RE9WQ0djNUpLQ2dmMTRnMnlyb1dNQjhsOTk?oc=5"
@@ -8929,11 +8935,6 @@
    "ts": "2027-01-02T09:02:03.861470+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Acts of aggression constitute a violation of UN Charter : Iran calls US strikes</b>\n📰 arabherald.com · Sam 02/01 09:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 http://www.arabherald.com/news/279538650/acts-of-aggression-constitute-a-violation-of-un-charter-iran-calls-us-strikes-crime-against-humanity"
-  },
-  {
-   "ts": "2027-01-02T09:02:02.878885+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>U . S . And Israel Launch Strikes Against Iran</b>\n📰 1430kasi.iheart.com · Sam 02/01 09:00\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://1430kasi.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/"
   }
  ],
  "daily_forecast": {
