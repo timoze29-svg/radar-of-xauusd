@@ -836,7 +836,6 @@
   }
  },
  "seen_news": [
-  "4d41edef4f9b",
   "327e47001480",
   "53c2ee49ba37",
   "6de3e430c285",
@@ -3835,7 +3834,8 @@
   "8df651172d41",
   "d7f719762c71",
   "54f2159e6052",
-  "37a2d5a0457f"
+  "37a2d5a0457f",
+  "3ae92afcaffd"
  ],
  "news": [
   {
@@ -4409,6 +4409,18 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
    "published": "2027-01-02T02:19:24+00:00",
    "id": "e426e97c8c20",
+   "impact": 8,
+   "cat": "géopolitique",
+   "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "GOP’s Cotton, Thune jump to defend New Year’s Day strikes against Iran",
+   "source": "The Hill",
+   "theme": "Trump",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQckJvWGpfdXRQSnhoUzBTR3ZlblViUGhvWlR4bl92anRJY1RvT2JVbFVMcmFwUmF1alFiaTVhWmlzc2ZRdGJQZElPRUMzYk5XOTVTMHVEaEZESDZJOV9nUGRneGN1LXNpUEZDcVpmMmp4WG93Tk1vTmJBRUxtWUlXRWxMUTBldDZxVG95bEZ30gGTAUFVX3lxTE16UW5pTkRfb0FISXkwdVJleFFuMmY4SVB4M3M1UWEyUTA1VzUyZ05Qbk1YWDV1VkZYSGtiTGx2Y1MwMmdvekc5VnRWUzRHck1paU02V28zUEJuUS12aUZUbmo4M3BBMnRDZUpyQi1ISXQ2RFE4cTdLWlkwWlU4cVpseWVMVFRmeWdtVVo5b3Vrb0JCRQ?oc=5",
+   "published": "2027-01-02T02:18:00+00:00",
+   "id": "3ae92afcaffd",
    "impact": 8,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
@@ -6222,18 +6234,6 @@
    "published": "2027-01-01T17:41:59+00:00",
    "id": "cc71a5d1fcbd",
    "impact": 10,
-   "cat": "géopolitique",
-   "raison": "haussier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-   "source": "AP News",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
-   "published": "2027-01-01T17:41:00+00:00",
-   "id": "8a40b8b75578",
-   "impact": 1,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
    "method": "mots-clés"
@@ -8072,7 +8072,8 @@
   "news|67eef0dc3020": 1798869699.5808527,
   "news|8df651172d41": 1798870565.8028915,
   "news|099777939bf6": 1798870566.5820112,
-  "news|d7f719762c71": 1798870567.3449328
+  "news|d7f719762c71": 1798870567.3449328,
+  "news|3ae92afcaffd": 1798871496.4043713
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8560,6 +8561,11 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-02T06:31:36.404441+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>GOP’s Cotton, Thune jump to defend New Year’s Day strikes against Iran</b>\n📰 The Hill · Sam 02/01 03:18\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxQckJvWGpfdXRQSnhoUzBTR3ZlblViUGhvWlR4bl92anRJY1RvT2JVbFVMcmFwUmF1alFiaTVhWmlzc2ZRdGJQZElPRUMzYk5XOTVTMHVEaEZESDZJOV9nUGRneGN1LXNpUEZDcVpmMmp4WG93Tk1vTmJBRUxtWUlXRWxMUTBldDZxVG95bEZ30gGTAUFVX3lxTE16UW5pTkRfb0FISXkwdVJleFFuMmY4SVB4M3M1UWEyUTA1VzUyZ05Qbk1YWDV1VkZYSGtiTGx2Y1MwMmdvekc5VnRWUzRHck1paU02V28zUEJuUS12aUZUbmo4M3BBMnRDZUpyQi1ISXQ2RFE4cTdLWlkwWlU4cVpseWVMVFRmeWdtVVo5b3Vrb0JCRQ?oc=5"
+  },
+  {
    "ts": "2027-01-02T06:16:07.345058+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US-Israel strikes target Iran’s supreme leader and other officials</b>\n📰 Al Jazeera · Sam 02/01 04:58\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0VjdGtuZ2FQcXVQc3dmS0tYY3hybXhXM2cxS29HQjI0VkdQVWowWTZyS0JDRGR3ZzUxXzZ2Ym02UFRNS0tfc1RWOWFDUGVZUGFVUDJMcW9yOFZYNjg0a25NdVpQRGV3bVJaT1drcktyZ0V3VlhBZHJxbmFYa2hkWm4xVE5zbFJWa3B4NnRfWGcycU9MaFFqV3Zoa2J6b3FkaTZha1RxOWhRQTFiSnpKdE9xRdIBuAFBVV95cUxPZXJ6NUpVN3FXMThCRmd0MUF3MVgzNzZIeE1hSUJsbFVicEJCa2R2RFJDSXdkOHB5S1hWNXVuZVp3X3RTTmNIbEx0QTM5cl9aQ3dBLXNJVE1BenhjY1dhRENWNzhWbS1CXzZ1V0RmN1VrMUJUT3ZmYWw0U05IY2gtSjROZ3lTM2xkV0JHZEVXdnoxTndZcmNFMWRoSVdqRDBPY3RvZVJEWDM3UlZpSTkyWE9MQ1hZNWhV?oc=5"
@@ -8853,11 +8859,6 @@
    "ts": "2027-01-02T02:31:42.986100+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>2027 opens with war as US-Israel strikes on Iran threaten wider Middle East conflict</b>\n📰 AzerNews · Sam 02/01 03:01\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fY0pmeXE0MHczZXh4ZjRaUnRBYXAxTGJsYTJzS2pneVkxSF8wQXVYTy1aSDlGazR4bnlBbk1iRTJnT20tdXp5eDFnR3RhM2tNX2xSOXVlYw?oc=5"
-  },
-  {
-   "ts": "2027-01-02T02:31:42.214824+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+9/10)\n\n<b>PM urges de-escalation after US and Israel strike Iran</b>\n📰 Yahoo News Australia · Sam 02/01 03:04\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE40VGY2dVVMRTBXY1BJcUR6eC1KVEhsQ1hkZFJzX19BR3JGdUZFaUJKSjF4UXZhdTdmYUlPMmZSWUpJdGEtRkdCQzlpSlNLLXlVT0oxeS1maThvbXVZZWR1N0RCWGdxSUFOYnpYcWo0UGtCdjYxeC0yY2dB?oc=5"
   }
  ],
  "daily_forecast": {
