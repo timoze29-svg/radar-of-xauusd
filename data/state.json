@@ -590,7 +590,7 @@
    }
   },
   "calendar": {
-   "ts": 1798864265.7747676,
+   "ts": 1798868750.463442,
    "data": [
     {
      "title": "President Trump Speaks",
@@ -836,10 +836,6 @@
   }
  },
  "seen_news": [
-  "20a616104f64",
-  "069302264518",
-  "c2c689c6c16e",
-  "60a51419ec47",
   "88b1c0256ca7",
   "6c60193d60ca",
   "8ab30740254e",
@@ -3835,9 +3831,25 @@
   "4054486c96f4",
   "b135a055c020",
   "2593677d2a8b",
-  "7be44bfd6c0c"
+  "7be44bfd6c0c",
+  "5da53ef4df6d",
+  "66bd8baf1204",
+  "3ecf432f93f2",
+  "56ce56fc6fd8"
  ],
  "news": [
+  {
+   "title": "Tom Lee: \"Fed to Cut Rates Within 6 Months... S&P 500 Headed to 8,500\"",
+   "source": "BigGo Finance",
+   "theme": "Inflation US",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GTTBqNlJ6cE83OEpZbTZhaWhDM1UyaVM3LUVVS1ZKR1hJdEFJbG1KRW5uQ0VHRTJ2aVVHV2p6SjZuRnZjLWt2YzJEVU4zWnV1VnYyNFBLYzRjNldmQUFFWHdiRkpobW5TYzJwYUhFWkJPSFJVd0E?oc=5",
+   "published": "2027-01-02T05:25:00+00:00",
+   "id": "3ecf432f93f2",
+   "impact": 8,
+   "cat": "fed",
+   "raison": "haussier or (fed)",
+   "method": "mots-clés"
+  },
   {
    "title": "Fundstrat’s Tom Lee Says Fed May Ease Tightening Within Six Months, Opening Rebound Window for Bitcoin",
    "source": "bloomingbit",
@@ -4256,6 +4268,18 @@
    "impact": 10,
    "cat": "géopolitique",
    "raison": "haussier or (géopolitique)",
+   "method": "mots-clés"
+  },
+  {
+   "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
+   "source": "Axios",
+   "theme": "Trump / Iran",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3l5QzZaTHdnZTVNdTkwTkxyT0JObjNQV2hXY3ByaUpxSEpNaUFZTEdoUUcwX2xPdXF1TmkwZUdpNExxRlBtYUZkR09CZVJrZEh2dF9UU3NZT0ctTmt5RlJ0ZWJZYk1Ocy1Ndm42ZXB3S20xT1JmVzFWX1Z1cl91bQ?oc=5",
+   "published": "2027-01-02T02:34:36+00:00",
+   "id": "66bd8baf1204",
+   "impact": -4,
+   "cat": "géopolitique",
+   "raison": "désescalade (attaque écartée / reportée) → baissier or",
    "method": "mots-clés"
   },
   {
@@ -6213,30 +6237,6 @@
    "cat": "commerce",
    "raison": "Escalade protectionniste alimentant la volatilité et une demande modérée de couverture.",
    "method": "IA"
-  },
-  {
-   "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
-   "source": "Sky News",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc2JhMVZGMzZfSkdZWm1zWUd1Z0xyZWNYSFp3bWVrNnhURVczOVc5YXlqQUgzTEtLTEZYZ0pRaEpvQmRidmsyQ25LU2JPaE8xZFhUOVpSVTVSdTdLc2w5T2h6LXhvUm9YN2U1czdpRmpYMjUybHJ2VTVLX25ZcDNJdGVpQktSQmVpX3NvaGtIaUwwcDJZY0tqaS1aSTk1NzZOX3R4cjFQTGhnemhHeDVwclFQZUM?oc=5",
-   "published": "2027-01-01T16:46:08+00:00",
-   "id": "1e60aa2388fe",
-   "impact": -5,
-   "cat": "géopolitique",
-   "raison": "baissier or (géopolitique)",
-   "method": "mots-clés"
-  },
-  {
-   "title": "Russia, Ukraine accuse each other of ceasefire violations",
-   "source": "France 24",
-   "theme": "Russie/Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObko5Q3V1RVRhTXBmZnBsTmItMzlxS2Y1enhkNHdvQzZXMEptaWRpQlNoZ19Ecm9HXzctWEd5R21fTFZ6MkMzWVVHVWE1RDVIcFVGMXMxUXNfSGtBQ2x6Y3U5QWhZbWZQNVA2VzZfeDBlV3JRTXZCbkI0V21tLW9zMTJWV0M5Wk1EZ2htSQ?oc=5",
-   "published": "2027-01-01T16:41:05+00:00",
-   "id": "bc70c079d6a4",
-   "impact": 2,
-   "cat": "géopolitique",
-   "raison": "Violations du cessez-le-feu maintenant une prime de risque géopolitique constante.",
-   "method": "IA"
   }
  ],
  "fired": {
@@ -8064,7 +8064,8 @@
   "news|c12a96c97f23": 1798866968.9050276,
   "news|f9a2f4f640fc": 1798866969.8179274,
   "news|4054486c96f4": 1798867888.2087283,
-  "news|494976b380bc": 1798867889.1683767
+  "news|494976b380bc": 1798867889.1683767,
+  "news|3ecf432f93f2": 1798868768.9093404
  },
  "last_bias_label": "Baissier",
  "initialized": true,
@@ -8552,6 +8553,11 @@
  },
  "alerts": [
   {
+   "ts": "2027-01-02T05:46:08.909417+00:00",
+   "kind": "news",
+   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Tom Lee: \"Fed to Cut Rates Within 6 Months... S&amp;P 500 Headed to 8,500\"</b>\n📰 BigGo Finance · Sam 02/01 06:25\n🧠 haussier or (fed) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE1GTTBqNlJ6cE83OEpZbTZhaWhDM1UyaVM3LUVVS1ZKR1hJdEFJbG1KRW5uQ0VHRTJ2aVVHV2p6SjZuRnZjLWt2YzJEVU4zWnV1VnYyNFBLYzRjNldmQUFFWHdiRkpobW5TYzJwYUhFWkJPSFJVd0E?oc=5"
+  },
+  {
    "ts": "2027-01-02T05:31:29.168540+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>Eyewitness captures moment US-Israel strike hits Iran</b>\n📰 Al Jazeera · Sam 02/01 05:27\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXQyaDNFb2wtd190RjBfSTByc0J3bFNZNDFZXzJGMmVRelhiWk80UHBIZ2tjSjNFbEM0emdvOHdrUnVLYVRsWEllOEVqVkVoVnVzc29hejY4QWdSOTd6UUcyOG1tUjFkbklSMGtWY0g1ZkhkMUVpc0dNNWZtUnZVV0JVaUZibF96dHMwMk9NYTgzQXpYcElMQnVYRDBEeDhfX0phSHZB0gGrAUFVX3lxTFBKNk5BOEV4c2UyUFZxaVFkRmVfY2NNanhsWVk5bnhQTldOUi14ZHUxZzByZGdwQnhxZmdrQW5NVm9CZTNYXzhNclZ5eVVjM3VBQ0RUdGpwNnF1RVpuZmxaTVI0MTU2TnkzczRKQThwclhFb2RHLS1VTEpWMG55ZW55cEtBenBaYTYwOGpMTldVLTNGRmxiWUMxZktMbzRSM0xUVmk1emRjamVlaw?oc=5"
@@ -8845,11 +8851,6 @@
    "ts": "2027-01-02T01:54:21.595448+00:00",
    "kind": "news",
    "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+8/10)\n\n<b>US, Israel Attack Iran With Large-Scale Airstrikes; Massive MOAB ‘Mother of All Bombs’ Dropped</b>\n📰 Air &amp; Space Forces Magazine · Sam 02/01 02:32\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxPQVN4b3hYOTRCT2VrUktnTE5HaHlqRWFxMTdoS0xsdWxxTWVnemI2VXVRZzJyTWVXaDZtT3IxS0EwQ3JyQS14Y3RabDFFQVo4c2tTdjN3Q203dURjWkVHQkFodkRBR0xudlBsN1U1TWYwd2lkeFBMNEJubEJPYzVBc25fSTEwOGxIQk9ZMXByVXY5ZENFYTU0Ny1JMzR6dw?oc=5"
-  },
-  {
-   "ts": "2027-01-02T01:54:18.085910+00:00",
-   "kind": "news",
-   "text": "⚡ <b>NEWS À FORT IMPACT OR</b> — 🟢 HAUSSIER (+10/10)\n\n<b>U.S. and Israel Launch Renewed Airstrikes Against Iran as Trump Warns of Escalation</b>\n📰 NBC Palm Springs · Sam 02/01 02:43\n🧠 haussier or (géopolitique) [mots-clés]\n🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOGdEZkFfSmpVNHdpR2V4WkdHWUlnN3VQSTRPWkZCN2VyLVc0V0RvT3BueDlwNjF5SWR4Qml2Z3BNeDdzNkdDZlBZNnZRWHFibjMzTFM2aWdnZ01ScVNYb0Qzc21DTFFiRlhWRGV3UEJwTnZicVRpYlpFVm1sckRkRmVNUjdTWml3SWNIVFNoWGJiX19zaU0yMHpNZE9uMEJWdEFqeUxCX3dlMk5SaHRLTXRsQ3ZfRHI4WUZCdXhmMllHMkVBQXNzUU85SFB6Z0xPQzFyalF3?oc=5"
   }
  ],
  "daily_forecast": {
